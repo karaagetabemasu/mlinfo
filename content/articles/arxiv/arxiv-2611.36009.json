@@ -1,0 +1,33 @@
+{
+  "abstract": "World Action Models (WAMs) have shown strong capabilities in robotic manipulation by jointly predicting actions and future visual observations. However, iterative denoising incurs high inference latency, hindering continuous robot control in real time. Although recent methods have reduced the cost of visual prediction at inference, action denoising still requires multiple sequential calls to the action diffusion transformer (DiT) and accounts for over 70% of total inference latency. To address this bottleneck, we propose Speculative Action Generation (SAG), a plug-and-play speculative sampling framework that enables multiple denoising steps per action DiT call without additional training or auxiliary models. Specifically, SAG implements two alternative algorithms: (1) SAG-Residual adapts speculative sampling to deterministic action denoising using a local residual criterion for acceptance and Euler updates for correction. (2) SAG-Coupling reformulates action denoising as a stochastic differential equation to enable probabilistic acceptance and uses coupling for correction. Extensive experiments on simulated and real-world tasks demonstrate that SAG accelerates WAM action generation by $1.7$--$3.3\\times$ with comparable task performance and can be extended to flow-based vision language action (VLA) models with up to a $2.9\\times$ speedup on $π_{0.5}$. Our project page is available at https://sag-wam.github.io/.",
+  "abstract_ja": "",
+  "authors": [
+    "Lingkun Xiu",
+    "Xiaobo Wang",
+    "Bingwen Wei",
+    "Ruoyu Zhao",
+    "Jiahong Ning"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.36009",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "World Action Models (WAMs) have shown strong capabilities in robotic manipulation by jointly predicting actions and future visual observations. However, iterative denoising incurs high inference…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Speculative Action Generation for World Action Models",
+  "url": "https://arxiv.org/abs/2611.36009",
+  "use_case": ""
+}

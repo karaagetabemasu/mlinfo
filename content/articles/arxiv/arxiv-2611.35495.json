@@ -1,0 +1,27 @@
+{
+  "abstract": "Consumer health platforms increasingly run federated learning on home edge nodes so that raw clinical data never leaves the household. In any real deployment, however, households own different sensing hardware (a basic home owns a scale and a blood-pressure cuff, a premium home adds body-composition and continuous-glucose sensing), so different clients can physically measure different features. This device-tier feature heterogeneity violates the shared-feature-space assumption of federated averaging, yet it is largely unstudied next to the usual label/quantity non-IID setting. Using only real, public survey data (U.S. NHANES, n approx. 9,360) and a CPU-only consumer machine, we show that the common workaround of training on the features every home shares discards 15.6 AUROC points for diabetes-risk scoring. A simple tier-aware federated averaging rule, which averages each weight only over the homes whose devices observe that feature, recovers 13.9 of those points, lands within 1.6 points of a centralized upper bound, and converges in 2 rounds instead of 26, although only one quarter of homes own the top-tier sensor. We report the on-device cost (wall-clock, package energy, uplink bytes) measured on the node itself, and show that the per-tier marginal contribution forms a monotone reward ladder suitable for an on-chain incentive layer. Code and data scripts are public.",
+  "abstract_ja": "",
+  "authors": [
+    "Eli Yune",
+    "Umer Majeed",
+    "Mahesh Balan"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35495",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Consumer health platforms increasingly run federated learning on home edge nodes so that raw clinical data never leaves the household. In any real deployment, however, households own different…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Device-Tier Heterogeneity in Federated Health-Risk Scoring: A Measured Study on Consumer Edge Nodes",
+  "url": "https://arxiv.org/abs/2611.35495",
+  "use_case": ""
+}

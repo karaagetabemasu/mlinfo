@@ -1,0 +1,29 @@
+{
+  "abstract": "Offline reinforcement learning benchmarks built from clinical records cannot estimate what happens after treatments that were rarely given, so they must invent those dynamics. ICU-Sepsis, a widely used example, averages the transitions of well-logged actions (the mean rule); its package also offers sending the patient to death (the terminate rule). The choice changes conclusions: a uniformly random policy is worth 0.78 under the mean rule and 0.01 under termination. We show that the two rules bracket the truth. Termination gives a lower bound on a policy's value under every way of completing the missing dynamics, and the mean rule gives an upper bound when rarely logged actions carry no hidden benefit. One policy is then certified to beat another when its lower bound exceeds the other's upper bound, and a one-parameter sensitivity analysis says how much hidden benefit would overturn the claim. On a sepsis simulator with exactly known dynamics and exact logged rows, none of the 152,237 certified comparisons was wrong; with estimated rows, most remaining mistakes come from estimating the logged rows. On ICU-Sepsis, only 6.6% of comparisons that involve rarely logged actions are certified without the no-hidden-benefit assumption. Benchmarks of this kind should report an interval for each policy.",
+  "abstract_ja": "",
+  "authors": [
+    "Md. Ashraful Kabir Alif",
+    "Ashfiqun Mustari",
+    "Sadia Afrin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35627",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Offline reinforcement learning benchmarks built from clinical records cannot estimate what happens after treatments that were rarely given, so they must invent those dynamics. ICU-Sepsis, a widely…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Which Comparisons Can a Clinical Offline RL Benchmark Support? Interval Reporting for Unsupported Actions",
+  "url": "https://arxiv.org/abs/2611.35627",
+  "use_case": ""
+}

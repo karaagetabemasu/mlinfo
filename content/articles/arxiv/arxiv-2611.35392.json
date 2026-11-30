@@ -1,0 +1,32 @@
+{
+  "abstract": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the appearance of demonstrations does not ensure that frozen policies make comparable predictions on them. We introduce Mute to protect robot demonstrations for vision-language-action models while preserving their value as an offline benchmark. The method builds on an asymmetry between training and evaluation: a perturbation can be a shortcut for a learner even when it barely changes a frozen policy's predictions. Mute encodes continuous action windows as weights over shared noise patterns, selecting patterns that strongly activate pretrained visual encoders while eliciting weak responses from frozen reference policies. It places these patterns on the least sensitive image tiles and verifies both action-error changes and prediction drift before release. Across three LIBERO suites, SmolVLA trained on protected demonstrations achieves at most 7% task success, compared with 74--85% of clean training, while the reference's action error changes by at most 2%. Protection also extends to Meta-World, RoboTwin and SO-100, and transfers to OpenVLA. On a real bimanual robot, $π_0$ trained on protected demonstrations fails every trial for which clean training achieves high success.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiaming He",
+    "Shizhe Zhang",
+    "Jingsong Liang",
+    "Yi Yu",
+    "Chen Lv"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35392",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2611.35392",
+  "use_case": ""
+}

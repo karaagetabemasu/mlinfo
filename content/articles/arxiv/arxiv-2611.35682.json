@@ -1,0 +1,31 @@
+{
+  "abstract": "Evaluating autonomous-driving planners requires safety-critical traffic interactions that are rarely encountered in recorded data. Guided traffic generators can induce collisions and adapt to ego responses, but a collision objective alone does not fully specify the interaction being tested: which actor initiates the conflict, what maneuver it performs, and how strongly it intervenes. Accident evidence can inform these choices, yet closed-loop execution introduces a further challenge: fixed trajectories cannot adapt to the ego response, while unconstrained replanning may alter the intended maneuver and its timing. We present CrashDojo, which connects accident-grounded interaction selection to persistent request-guided control of a frozen traffic world model. Road structure, participant roles, and accident evidence rank candidate actor-mechanism requests, fixing the selected actor, maneuver parameters, and timing before rollout. Geometry-specific objectives guide target motion on the original request clock, while contextual motion references and observed ego-target proximity modulate contact pressure during execution. Candidate checks assess executable trajectory prefixes. Across five planners on 100 nuScenes and 100 nuPlan scenes, CrashDojo matches or exceeds SAFE-SIM in initial-target contact in three of four dataset-planner groups while reducing target-background contact and target body off-road rates in all four. Motion-distribution comparisons and a separate three-seed component study further characterize the generated encounters.",
+  "abstract_ja": "",
+  "authors": [
+    "Bowen Jing",
+    "Haoyun Tang",
+    "Ruiyang Hao",
+    "Chenchen Ge",
+    "Weitao Zhou"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35682",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "model-based",
+  "summary": "Evaluating autonomous-driving planners requires safety-critical traffic interactions that are rarely encountered in recorded data. Guided traffic generators can induce collisions and adapt to ego…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners",
+  "url": "https://arxiv.org/abs/2611.35682",
+  "use_case": ""
+}

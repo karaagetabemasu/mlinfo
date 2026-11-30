@@ -1,0 +1,33 @@
+{
+  "abstract": "In this paper, we introduce query-free attacks that manipulate models across the diverse universe of audio AI by exploiting their common CLAP dependency, without accessing or querying them. Public Contrastive Language-Audio Pretraining (CLAP) models are widely reused as input audio encoders across otherwise independent systems for audio classification, generation, retrieval, captioning, and question answering. We study a query-free threat model where an adversary has white-box access only to the public CLAP checkpoints, but no access or queries to the target model and no knowledge of its task, architecture, parameters, or training data. We study two classes of attacks, both optimized entirely offline against the public checkpoints. First, we study conventional attacks that apply a small norm-bounded perturbation to the waveform to change CLAP's output using ensemble PGD, then test transfer to the unseen downstream system. Second, we introduce the first concept-based adversarial audio attack. These attacks generate replacement audio that stays within the same semantic concept as the original (e.g., sound of a slightly different gunshot; meow of a slightly different kitten) while being incorrectly encoded by CLAP. We show that both attacks transfer downstream, and concept attacks in particular transfer even to peripheral CLAP-family-dependent systems that share no public CLAP checkpoint parameters. These attacks can continue to survive under downsampling, low-pass filtering, MP3 compression, and over-the-air playback and re-recording on cheap consumer speakers/microphones outdoors amid heavy ambient noise in Hollywood's recording district.",
+  "abstract_ja": "",
+  "authors": [
+    "Rasmus Torp",
+    "Manzi Fabrice Niyigaba",
+    "Adam Breuer"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35515",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In this paper, we introduce query-free attacks that manipulate models across the diverse universe of audio AI by exploiting their common CLAP dependency, without accessing or querying them. Public…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "audio"
+    ],
+    "task": [
+      "classification",
+      "generation",
+      "qa"
+    ]
+  },
+  "title": "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies",
+  "url": "https://arxiv.org/abs/2611.35515",
+  "use_case": ""
+}

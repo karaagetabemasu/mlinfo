@@ -1,0 +1,32 @@
+{
+  "abstract": "Adaptive density control in 3D Gaussian Splatting (3DGS) allocates scene capacity by splitting or cloning Gaussians whose recent gradients exceed a threshold. However, a gradient signal that temporarily exceeds the densification threshold does not necessarily indicate a persistent need for additional capacity, and acting on such signals can create unnecessary Gaussians and increase training cost. We introduce SSF-GS, a plug-and-play steady-state filter (SSF) that withholds the backbone's density-control decisions while signals remain unsettled. SSF combines signal smoothing with normalized consecutive-window validation, allowing Gaussian parameters to be further optimized so that high gradient signals more reliably indicate a persistent rather than temporary need for additional capacity. This suppresses unnecessary intermediate Gaussian generation, reducing the final Gaussian count and memory pressure. Results across MipNeRF360, Tanks&Temples, and Deep Blending show that SSF reduces the final Gaussian count by 17.9%-30.6%, peak GPU memory by 8.5%-11.8%, and training time by 6.2%-14.3% relative to vanilla 3DGS, with comparable or higher PSNR. SSF also complements existing efficient training methods, providing additional training-time reduction with modest rendering quality change on accelerated backbones, e.g., enabling FastGS+AdpSplit+SSF to train on MipNeRF360 in 250 seconds (-82.1% relative to vanilla 3DGS's 1,400 seconds). Extensions to dynamic and sparse-view reconstruction demonstrate its applicability to methods that employ signal-based densification across diverse training settings.",
+  "abstract_ja": "",
+  "authors": [
+    "Yongjae Lee",
+    "Abhay Kumar Yadav",
+    "Rama Chellappa",
+    "Deliang Fan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35382",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Adaptive density control in 3D Gaussian Splatting (3DGS) allocates scene capacity by splitting or cloning Gaussians whose recent gradients exceed a threshold. However, a gradient signal that…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SSF-GS: Steady-State Filtered Densification for Efficient 3D Gaussian Splatting",
+  "url": "https://arxiv.org/abs/2611.35382",
+  "use_case": ""
+}

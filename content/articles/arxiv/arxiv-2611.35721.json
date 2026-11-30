@@ -1,0 +1,33 @@
+{
+  "abstract": "Many robot policies, including vision-language-action models and world action models, generate actions using diffusion or flow matching. For a fixed robot, generating joint-position targets avoids inverse kinematics. Revolute-joint angles can be represented on the unit circle $\\mathbb{S}^1$, motivating three design criteria: continuous representations, consistency with circular geometry, and manifold-preserving generation. The raw scalar representation cuts the circle open and maps it to an interval on the real line, introducing a discontinuity and distorting angular distances. The sine-cosine representation restores continuity, but unconstrained Euclidean flow matching can produce off-manifold predictions that decode to incorrect joint angles. We therefore propose AngularFM, a flow matching method that represents each joint angle as a phase on $\\mathbb{S}^1$ and learns an angular velocity field over flow time to generate joint-position targets. Starting from noise sampled around the current joint angles, AngularFM evolves each phase along its circle, satisfying all three design criteria by construction. We introduce a suite of rotation-sensitive manipulation tasks and show that AngularFM improves the overall success rate. It also achieves high success rates on LIBERO and RoboTwin 2.0 and outperforms baselines on six real-world tasks using Franka and AgileX robots.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiahang Tu",
+    "Yucheng Wang",
+    "Yuzhuo Chen",
+    "Xiaohan Li",
+    "Xinyu Wang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35721",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Many robot policies, including vision-language-action models and world action models, generate actions using diffusion or flow matching. For a fixed robot, generating joint-position targets avoids…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "AngularFM: Flow Matching on Joint Circles for Robot Manipulation",
+  "url": "https://arxiv.org/abs/2611.35721",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "Gender bias in text-to-image (T2I) models is usually measured by counting how many men and women they draw. Yet when a user asks for a woman firefighter, the model draws one, and there is nothing left to count. What remains is depiction bias, as men are drawn doing the job while women are drawn posing for the camera. We introduce POSE, an open-vocabulary audit of how a specified person is shown. Across various occupations and T2I models, we observe depiction biases consistently. We find that the layout carrying this bias is committed in the first steps of sampling, and that a gender followed in those steps tends to stick. Building on this, we propose Early Attribute Marginalization (EAM), a training-free sampler that follows the average of the man and woman predictions during the early steps and then the user's prompt. EAM reduces the structural depiction gap by 79-97% while keeping the requested gender in at least 95% of images. More broadly, the order in which diffusion models build an image lets us keep what the user asks for while removing what the stereotype adds.",
+  "abstract_ja": "",
+  "authors": [
+    "Rajatsubhra Chakraborty",
+    "Ritabrata Chakraborty",
+    "Xujun Che",
+    "Cori Faklaris",
+    "Sijia Qian"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35210",
+  "likes_count": 0,
+  "publishedAt": "2026-11-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Gender bias in text-to-image (T2I) models is usually measured by counting how many men and women they draw. Yet when a user asks for a woman firefighter, the model draws one, and there is nothing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Strike a POSE: Auditing and Undoing Gender Depiction Bias in Text-to-Image Generation",
+  "url": "https://arxiv.org/abs/2611.35210",
+  "use_case": ""
+}

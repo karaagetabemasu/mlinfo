@@ -1,0 +1,32 @@
+{
+  "abstract": "Image-conditioned diffusion policies inherit sensitivity to lighting through their visual encoders, so differences in the observed illumination can cause their predicted actions to vary even when the underlying task geometry is unchanged. Existing approaches primarily address such sensitivity by using augmentation or observation preprocessing, while the focus of equivariant robot policies has instead centered on achieving spatial equivariance. We introduce CARROT, a new diffusion policy whose vision encoder is equivariant to global luminance shifts and produces invariant spatial conditioning for action generation. This makes the conditional action distribution invariant to these shifts without modifying the denoiser or diffusion objective. We evaluate CARROT under progressively less idealized lighting changes, ranging from a controlled global luminance shift to spatially varying perturbations of illumination intensity, direction, color, and shadow, and finally a measured change in illumination intensity and direction on real robot hardware. In every shifted setting, CARROT achieves the highest task success rate among Diffusion Policy and augmentation, preprocessing, restoration, and point-cloud baselines, while matching the vanilla policy on clean observations. These results establish photometric equivariance as a principled architectural basis for illumination-robust policies.",
+  "abstract_ja": "",
+  "authors": [
+    "Yulong Yang",
+    "Fan Wu",
+    "Christine Allen-Blanchette",
+    "Amit Chakraborty"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35860",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Image-conditioned diffusion policies inherit sensitivity to lighting through their visual encoders, so differences in the observed illumination can cause their predicted actions to vary even when the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Color Equivariant Representations Enable Illumination Robust Diffusion Policies",
+  "url": "https://arxiv.org/abs/2611.35860",
+  "use_case": ""
+}

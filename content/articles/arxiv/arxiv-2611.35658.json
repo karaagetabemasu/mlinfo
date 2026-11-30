@@ -1,0 +1,33 @@
+{
+  "abstract": "Reference-based image editing requires rewards that jointly evaluate reference consistency, instruction adherence, source preservation, and visual quality. Obtaining such four-aspect supervision at scale is difficult: human ratings and commercial vision-language models (VLMs) are costly, whereas open-source VLMs suffer from entangled systematic bias and uninformative guessing. We present Reliability-Guided Reward Label Repair ($R^2$LR), which decouples whether an automatic score is informative (reliability) from how it should be calibrated (bias correction). Anchored by a modest set of human-scored examples, an expectation-maximization (EM) model learns an aspect-specific reliability gate and an instruction-conditioned confusion matrix. High-risk annotations undergo targeted in-context re-scoring with retrieved human demonstrations before filtering, and retained scores are calibrated via the informative-channel posterior. We then train a single-pass four-aspect reward model with reliability-weighted aspect-wise tie supervision to constrain equal target aspect scores according to label reliability. $R^2$LR reduces annotation error, outperforms open-source VLMs and commercial judges (including GPT-5.6 and Gemini-3.1-pro) in human preference alignment, and improves downstream RL-tuned editing on Qwen-Image and FLUX.2-klein-4B.",
+  "abstract_ja": "",
+  "authors": [
+    "Xijie Huang",
+    "Donghao Luo",
+    "Chao Wen",
+    "Chengming Xu",
+    "Peng Tang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35658",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Reference-based image editing requires rewards that jointly evaluate reference consistency, instruction adherence, source preservation, and visual quality. Obtaining such four-aspect supervision at…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "$R^2$LR: Reliable Reward Learning for High-Fidelity Reference-Based Image Editing",
+  "url": "https://arxiv.org/abs/2611.35658",
+  "use_case": ""
+}

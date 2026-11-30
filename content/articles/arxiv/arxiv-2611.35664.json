@@ -1,0 +1,27 @@
+{
+  "abstract": "Per-frame diffusion stylization is the quality reference for video stylization, but at about 222 ms per frame it is too slow for streaming use. A cheaper alternative reuses a keyframe's stylization residual -- the teacher output minus the source frame -- warping it to the following frames with optical flow and skipping the teacher between keyframes. We present a pre-registered empirical measurement of residual reuse across frequency band, transport vehicle, and operating point on held-out clip sets. A natural frequency-split hypothesis (chain the smooth low band, anchor the detail-carrying high band) finds no statistically supported gain over anchoring the whole residual; the factorial attributes the gain over chained reuse mainly to anchoring the high band. An energy-matched control attributes about half of that gain on ukiyo-e and most of it on van Gogh to amplitude preservation alone. Anchor sampling keeps about half of the teacher's style gain at an amortized 51 ms/frame, a quarter of the teacher's cost. The anchor-over-chain ordering replicates under a second, content-preserving teacher and on full-length sequences up to 91 frames. A lookahead feather blending each interval's last frames toward the next keyframe cuts the boundary jump by about half; on fresh clips the reduction confirms, at some content fidelity cost and no extra teacher calls.",
+  "abstract_ja": "",
+  "authors": [
+    "Naoto Nishida"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35664",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Per-frame diffusion stylization is the quality reference for video stylization, but at about 222 ms per frame it is too slow for streaming use. A cheaper alternative reuses a keyframe's stylization…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "DeltaStyle: Residual Reuse for Efficient Streaming Video Stylization",
+  "url": "https://arxiv.org/abs/2611.35664",
+  "use_case": ""
+}

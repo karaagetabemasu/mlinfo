@@ -1,0 +1,33 @@
+{
+  "abstract": "Dataset distillation for object detection compresses a large training set into a few annotated synthetic images. Recomposition methods reuse real instances with their exact annotations and achieve strong performance without pixel optimization. However, they limit the distilled appearance to the small fraction of instances selected under the budget. Introducing the appearance of the remaining instances through a generative model raises a second problem, which we call reference sharing. Reliable appearance statistics require large clusters, so many instances share each reference. A shared point target such as a cluster prototype or mode then homogenizes their appearance. To address these issues, we propose a two-stage framework that freezes the geometry of real instance blocks and re-renders their appearance with a frozen mask-conditioned flow model under Gaussian-Reference Flow Guidance (GFG). GFG estimates a diagonal Gaussian from each appearance cluster and applies it within the region of every aligned instance. In the guidance target, the cluster variance determines the weights of the cluster mean and the current state of the instance coordinate by coordinate. Instances that share a reference therefore receive different targets, point-reference guidance is the zero-variance limit, and the guidance stays bounded at the clean endpoint without a stop time. Experiments on COCO and PASCAL VOC show that our method achieves the highest AP at all evaluated budgets and transfers across four detector families.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaixin Deng",
+    "Guang Li",
+    "Takahiro Ogawa",
+    "Miki Haseyama"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35544",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Dataset distillation for object detection compresses a large training set into a few annotated synthetic images. Recomposition methods reuse real instances with their exact annotations and achieve…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Gaussian-Reference Flow Guidance for Object Detection Dataset Distillation",
+  "url": "https://arxiv.org/abs/2611.35544",
+  "use_case": ""
+}

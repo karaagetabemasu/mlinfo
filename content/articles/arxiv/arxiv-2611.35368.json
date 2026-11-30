@@ -1,0 +1,29 @@
+{
+  "abstract": "We present VideoDispatch, a multi-agent pipeline for agentic long video understanding. VideoDispatch contains two parts: a Root agent and Subagents. The Root agent first takes a glance at the whole video by seeing low-resolution frames and writes notes about those seen frames. The Root agent also decides which frames to keep for supporting the final answer. It then dispatches several Subagents with different subtasks. Each subtask is a natural-language instruction that tells the Subagent what to find. The Subagent first uses CLIP embedding similarity to find the frames that best match its instruction. It views these frames and decides whether to search again, view more frames, or answer the subtask. Once it answers, it returns the answer to the Root agent together with the supporting frames. Finally, the Root agent answers the question using its own notes and kept frames from the glance, together with the Subagents' answers and supporting frames. On three long-video benchmarks with the same backbone for all methods, VideoDispatch matches the strongest video agents while using fewer tokens. At an equal token budget, it also outperforms uniform frame sampling on LVBench and LongVideoBench long.",
+  "abstract_ja": "",
+  "authors": [
+    "Chenwei Xu",
+    "Rahul Ghosh",
+    "Han Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35368",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "We present VideoDispatch, a multi-agent pipeline for agentic long video understanding. VideoDispatch contains two parts: a Root agent and Subagents.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "VideoDispatch: Global Planning and Local Searching for Long Video Understanding",
+  "url": "https://arxiv.org/abs/2611.35368",
+  "use_case": ""
+}

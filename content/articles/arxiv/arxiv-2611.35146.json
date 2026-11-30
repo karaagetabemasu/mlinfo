@@ -1,0 +1,35 @@
+{
+  "abstract": "Hand labeling 3D boxes for dense traffic is slow, and South Asian traffic adds vehicle classes unknown to pub- lic detectors. We present HESTIA, an annotation pipeline that decides in camera images which objects exist and lets LiDAR place them. Two merged 2D detectors, a bearing gate, Segment Anything Model (SAM) tracking and a blind vision language model (VLM) verifier produce masks and tracks. A lift, a box refiner, temporal fusion and a yaw model turn them into 3D boxes. The refiner and yaw model are trained on Waymo Open labels. On the nuScenes train split the HESTIA pseudo labels reach 0.337 eight class mean average precision (mAP). VESPA trains on no label and re- ports 0.110 there, and every box of both labelers carries a confidence score of one. A CenterPoint 3D detector trained on these labels scores 0.664 class agnostic mAP, against 0.530 with VESPA labels. On nuScenes val the smoothing of temporal fusion raises tracking accuracy AMOTA from 0.340 to 0.365. The second 2D detector is a YOLO11x fine tuned on South Asian road datasets and adds cycle rickshaws and auto rickshaws. The VLM verifier is fine tuned on driving and South Asian datasets. We release DHAKA200 with our 3D boxes and instance masks. It holds two hundred Dhaka scenes in nuScenes format. Every city that a self-driving or driver-assist system enters brings its own traffic mix and vehicle types. An automatic 3D labeler lets a team build training data for that city without months of hand labeling.",
+  "abstract_ja": "",
+  "authors": [
+    "Zamiul Rashid",
+    "Mollah Md Saif",
+    "Hironmoy Roy Rudra",
+    "Debjoty Bhowmik",
+    "Md. Rafid Khan"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35146",
+  "likes_count": 0,
+  "publishedAt": "2026-11-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Hand labeling 3D boxes for dense traffic is slow, and South Asian traffic adds vehicle classes unknown to pub- lic detectors. We present HESTIA, an annotation pipeline that decides in camera images…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification",
+  "url": "https://arxiv.org/abs/2611.35146",
+  "use_case": ""
+}

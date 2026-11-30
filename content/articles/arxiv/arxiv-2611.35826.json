@@ -1,0 +1,28 @@
+{
+  "abstract": "Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the joint configuration in which it was measured. In this paper, we present Robot View, a mapping and inspection system for the XR2 wheeled humanoid that maintains a persistent RGB-D and LiDAR map across viewer restarts. The camera-LiDAR mount is estimated at a reference posture from a planar checkerboard with a known outer boundary, using residuals on both the board plane and its measured outline; the system then uses forward kinematics to apply this correction at other head postures. Surface appearance is retained as oriented Gaussian primitives, range measurements are kept in a short-lived scan buffer alongside a persistent voxel archive, and a reopened map remains read-only until two independently timestamped scans agree with the archived geometry. On the six fixed-posture board placements used to select the correction, the mean per-placement 95th percentile of absolute point-to-plane error decreases from 206.52 to 23.53 mm, and five of the six placements satisfy all three acceptance criteria. The calibration is evaluated quantitatively, while the mapping and recovery components are demonstrated on the robot; their quantitative evaluation is left to future work.",
+  "abstract_ja": "",
+  "authors": [
+    "Junyao He",
+    "Zaide Zhang"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35826",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot",
+  "url": "https://arxiv.org/abs/2611.35826",
+  "use_case": ""
+}
