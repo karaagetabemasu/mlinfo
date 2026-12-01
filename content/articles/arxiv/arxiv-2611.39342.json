@@ -1,0 +1,29 @@
+{
+  "abstract": "Latent world models plan by searching for actions whose imagined outcome approaches a goal, but this signal is reliable only a few steps ahead. Hierarchical planners extend reach by proposing subgoals with a coarser world model, yet the lower-level planner often cannot reach those subgoals. We argue that the upper level should model where its own lower-level planner lands when pursuing a subgoal, rather than how the world evolves under abstract actions. We call this a self-model, and the resulting recursive planner RS-JEPA. Since reach can only be measured by execution, the self-improvement loop trains the self-model only on executed pursuits and their hindsight relabels, and the hierarchy improves with use. Under deterministic dynamics, a perfect world model and exact search, we prove that an optimistic self-model collapses a hierarchy of any depth to its flat planner and that a calibrated hierarchy of depth K has the reach of a flat planner whose horizon is exponential in K at compute linear in K. Training on executed outcomes provably reaches a unique fixed point within K rounds, while training on imagined outcomes leaves an optimistic self-model in place. Because each level searches a short subproblem the level below can solve, and a prior learned from past plans warm-starts that search, the planner needs far fewer model evaluations per decision than flat search. It applies to any JEPA world model; we instantiate it on V-JEPA 2-AC and LeWM. Under the language-conditioned protocol for LIBERO and RoboCasa, with about 10,000 self-improvement episodes per suite, RS-JEPA reaches 50.7% success on LIBERO-Long, with about 44x fewer model evaluations per decision than V-JEPA 2-AC at equal success and 18x fewer at their operating points. Within the same system, a world-model upper level in place of the self-model loses most of the gain. On a real robot, self-improvement also raises success.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhewen He",
+    "Junyi Hu",
+    "Jiazhao Liang",
+    "Haomian Huang",
+    "Zhenhua Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39342",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Latent world models plan by searching for actions whose imagined outcome approaches a goal, but this signal is reliable only a few steps ahead. Hierarchical planners extend reach by proposing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Recursive Self-Models for Efficient and Long-Horizon JEPA Planning",
+  "url": "https://arxiv.org/abs/2611.39342",
+  "use_case": ""
+}

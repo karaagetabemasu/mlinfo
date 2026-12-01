@@ -1,0 +1,25 @@
+{
+  "abstract": "We train league self-play agents for Exploding Kittens, a two-player card game with hidden information, 186 discrete actions and a $\\pm1$ reward only at the end of each game. Ten training runs cover five recipes, and we evaluate the agents over 1.33 million games. Two open-weight LLMs that see exactly what the agents see lose 8.5:1 (Qwen3-30B-A3B) and 6.5:1 (Gemma-4-31B). We then study three parts of the recipe. Keeping fixed outside opponents in training makes a recipe the hardest to beat for every outside opponent we tested, but its agents average 17.7th of 20 in a playoff against the other trained agents. Distilling five different algorithms and a rule-based bot into a six-expert mixture gives a student weaker than its best teacher, and after self-play, agents distilled from six checkpoints of one algorithm beat those distilled from the varied teachers. The mixture-of-experts gate picks different experts in different game phases, but using one expert instead of two changes only 1.3-2.7% of moves. Finally, the best agent depends on how wins are counted: in a 50-agent round robin, one agent is first by games won but eighth by opponents beaten, and in 15% of the trios drawn from the top 20, the three agents beat each other in a circle.",
+  "abstract_ja": "",
+  "authors": [
+    "Karthik Ragunath Ananda Kumar"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40291",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "We train league self-play agents for Exploding Kittens, a two-player card game with hidden information, 186 discrete actions and a $\\pm1$ reward only at the end of each game. Ten training runs cover…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Alpha-Kitten: League Self-Play Beats Open-Source LLMs at a Stochastic Imperfect-Information Card Game",
+  "url": "https://arxiv.org/abs/2611.40291",
+  "use_case": ""
+}

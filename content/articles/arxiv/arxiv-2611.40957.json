@@ -1,0 +1,32 @@
+{
+  "abstract": "Conventional score distillation provides distribution-level supervision for one-step diffusion restoration but typically requires a Teacher Model and an Auxiliary Network. Drifting removes the Auxiliary Network by estimating supervision directly from sample sets. However, deterministic paired restoration provides only one high-quality target and one student output per input, a limitation we term conditional sample collapse. We address this limitation through OTTER, which introduces Nonparametric Score Distillation as a teacher-free, task- and backbone-agnostic training objective for paired image restoration. Our central insight is that spatial recurrence within a single image pair supplies internal surrogate samples for attraction and repulsion. We construct these sample sets from recurring high-quality residuals and corresponding student residuals relative to the low-quality input. Attraction weights computed solely from high-quality residuals reduce sensitivity to student errors. Regression toward the drifted target operates on the high-frequency band of decoded images, while paired reconstruction losses preserve fidelity. In the diffusion setting, OTTER trains with a single diffusion-scale network forward pass per iteration, without a Teacher Model, Auxiliary Network, Discriminator, or alternating optimization. Experiments on real-world image super-resolution and all-in-one image restoration demonstrate improved fidelity and perceptual similarity with U-Net, diffusion transformer, and Restormer backbones.",
+  "abstract_ja": "",
+  "authors": [
+    "Seungho Choi",
+    "Sanglim Han",
+    "Victoria Vesna",
+    "Jihyong Oh"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40957",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Conventional score distillation provides distribution-level supervision for one-step diffusion restoration but typically requires a Teacher Model and an Auxiliary Network. Drifting removes the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation",
+  "url": "https://arxiv.org/abs/2611.40957",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Large-model agents can tackle diverse manipulation tasks by composing reusable skills and adapting to execution feedback. However, sequentially alternating planning and execution on robots typically wastes time and delays recovery from failures. We propose RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling, a framework that coordinates perception, planning, motion, and recovery under a shared wall-clock budget. During execution, the planner can commit follow-up skills, wait for fresh observations, or react to intermediate reports. For real-time deployment, we train a compact planner through embodied fine-tuning and latency-aligned DAgger, pausing each student rollout while a slower teacher labels decisions from the student's observed states. We further refine the planner on successful rollouts to encourage concise decisions and accelerate inference with output-aligned speculative decoding. In simulation with the API-based teacher fixed, asynchronous scheduling improves completion over sequential execution across all three benchmarks within reasonable time budgets, and the full RA-RT system leads across most benchmarks and time budgets. Our locally deployed 9B planner achieves higher completion rates in less time than prior baselines. Without real-robot fine-tuning, it transfers to four single- and dual-arm real robot setups with low-latency execution.",
+  "abstract_ja": "",
+  "authors": [
+    "Chi Zhang",
+    "Shumin Meng",
+    "Yingge Xie",
+    "Xiao Long",
+    "Zhaoxi Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40946",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Large-model agents can tackle diverse manipulation tasks by composing reusable skills and adapting to execution feedback. However, sequentially alternating planning and execution on robots typically…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling",
+  "url": "https://arxiv.org/abs/2611.40946",
+  "use_case": ""
+}

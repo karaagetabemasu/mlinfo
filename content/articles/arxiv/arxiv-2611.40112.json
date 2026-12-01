@@ -1,0 +1,29 @@
+{
+  "abstract": "Large language models (LLMs) are increasingly deployed in robot control, but syntactically valid outputs could produce closed-loop behavior inconsistent with task objectives. We study a performance predictor that sample-efficiently learns to detect such control-relevant hallucinations in LLM-generated model predictive control. Since closed-loop performance evaluations require costly simulation or hardware rollouts, we introduce conformal entropy-regularized excitation sampling (CERES), which selectively samples evaluations to enhance the predictor accuracy. CERES favors evaluations that expand the sampled feature space and have low prediction nonconformity scores among K-nearest previously evaluated prompts. As new evaluations are observed, least-squares adaptation updates the predictor online, with dynamically tuned adaptive conformal inference calibrating prediction uncertainty to maintain the target coverage. We establish (i)~regret bounds for the prediction and calibration under such adaptation, (ii)~coverage and entropy bounds validating the K-nearest approximation of local uncertainty, and (iii)~finite-sample bounds on the informativeness of CERES-selected evaluations. CERES extends to parallel evaluation across heterogeneous robots through robot-specific prompt constraints. Experiments on nonlinear control tasks and four robotic platforms demonstrate (i)--(iii) empirically, with CERES outperforming baselines while requiring fewer closed-loop evaluations. In multi-robot settings, CERES achieves a 9\\% MSE reduction and a 60\\% relative $R^2$ increase within 11 and 9 online adaptations, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Sihang Wei",
+    "Melkior Ornik",
+    "Hiroyasu Tsukamoto"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40112",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Large language models (LLMs) are increasingly deployed in robot control, but syntactically valid outputs could produce closed-loop behavior inconsistent with task objectives. We study a performance…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Learning to Probe LLM-Generated Controllers Online with Conformally Regularized Data Sampling",
+  "url": "https://arxiv.org/abs/2611.40112",
+  "use_case": ""
+}

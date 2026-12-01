@@ -1,0 +1,31 @@
+{
+  "abstract": "Typed decision APIs let a program ask a language model a yes/no question (a Boolean) or a multiple-choice question (a Choice) and get back a probability for each answer, which developers threshold to make decisions. A developer who does this may rely on three assumptions: acting on these probabilities beats ignoring the input and using the base rate; once measured, the more accurate question type stays the more accurate one on a new task, model version and run; and a check or fix that works on test questions with known answers also works on the developer's own task. We ask whether reliability measured in one setting carries over to the next, testing each assumption on 13 released systems, on synthetic tasks where the correct probability is known and on human judgments from ChaosNLI. Each assumption fails on some systems. On the main synthetic tasks, for 3 of the 13 systems, one of them a hosted service, decisions from either question type are measurably wrong more often than decisions from the base rate. For some systems the more accurate type changes from one task to another, and for one hosted service it reverses between runs under the same model name. Answers to per-option questions that sum far from one must be inaccurate, but choosing between per-option yes/no and two-way questions by this sum does not measurably improve on always using yes/no. A fix that rebuilds the Choice from the Booleans helps on synthetic bags of colored tokens but makes some systems worse on human judgments, where fitting to labeled data helps. Every probability returned is well-formed, so none of these failures shows in a single answer. Developers should measure the question type they use on their own task, and measure it again when the model version or the run changes.",
+  "abstract_ja": "",
+  "authors": [
+    "Junwei Yao",
+    "Yongxi Zhou",
+    "Wenbo Ye",
+    "Yanxian Chen",
+    "Jianan Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40528",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Typed decision APIs let a program ask a language model a yes/no question (a Boolean) or a multiple-choice question (a Choice) and get back a probability for each answer, which developers threshold to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Typed Decision Probabilities Can Fail Silently",
+  "url": "https://arxiv.org/abs/2611.40528",
+  "use_case": ""
+}

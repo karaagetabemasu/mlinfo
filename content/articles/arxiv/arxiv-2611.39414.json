@@ -1,0 +1,29 @@
+{
+  "abstract": "Teams that fine-tune open multilingual models on harmless data usually re-check safety with an automatic classifier, or guard. We find that such a check detects real damage, including in languages the team never trained on, but overstates it. Fine-tuning Tiny Aya Global (3.35B) on harmless English, Korean and Chinese instructions, under a preregistered three-seed design, raises the share of Korean answers to MultiJail attack prompts that Qwen3Guard flags from 5.2% to 17.9%, with no detected change in English, and the rise persists when no Korean rows are used in training. Three native Korean readers outside the team, reading with the training condition hidden, each confirm the rise, but at about 40% to 75% of the guard's size. The guard also flags 5.5 points more of the fine-tuned model's Korean answers to harmless prompts, suggesting it reacts partly to how the fine-tuned model answers rather than to harm alone. Mixing five copies of a few dozen of the base model's own refusals into training lowers the Korean rise more than gradient surgery (SafeGrad), at the cost of more refusals of harmless requests. We release all answers, guard verdicts, adapters and the preregistration with its failed checks.",
+  "abstract_ja": "",
+  "authors": [
+    "Mingyu Kang",
+    "Aishwarya Nikkumbh",
+    "Hannah Pham"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39414",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Teams that fine-tune open multilingual models on harmless data usually re-check safety with an automatic classifier, or guard. We find that such a check detects real damage, including in languages…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Lost in Refusal: How Far Can Guard-Measured Safety Drift Be Trusted After Benign Multilingual Fine-Tuning?",
+  "url": "https://arxiv.org/abs/2611.39414",
+  "use_case": ""
+}

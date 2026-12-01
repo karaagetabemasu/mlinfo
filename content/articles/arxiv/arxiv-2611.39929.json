@@ -1,0 +1,28 @@
+{
+  "abstract": "Muon orthogonalizes matrix updates, but full distributed orthogonalization requires full-matrix communication when matrices are sharded across devices. Blockwise Muon avoids this communication by orthogonalizing each shard independently, but ignores cross-shard structure. The missing cross-shard structure is especially relevant to sparse mixture-of-experts (MoE) models, where MoE token routing changes update statistics across experts and training steps. We present Muon-LoGo (Muon with on-demand LOcal-to-Global Orthogonalization), a method that chooses blockwise or full orthogonalization for each matrix. Muon-LoGo monitors the coefficient of variation of spectral norms across tensor-parallel shards. Muon-LoGo normalizes each observation using recent statistics for the same matrix and performs full orthogonalization only when the normalized score exceeds a threshold. We establish norm control, endpoint recovery, and per-matrix convergence for adaptive geometry switching. Under an explicit score-calibration assumption, we derive a threshold-dependent reference-error bound. We also give exact communication accounting for independent matrix-level decisions. Experiments on 0.4B-parameter dense and MoE language models show that Muon-LoGo improves over Blockwise Muon. On the MoE model, Muon-LoGo achieves a final validation loss within 0.5% of Full Muon while reducing full-orthogonalization communication by 65.0%.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiarun Shen",
+    "Xiao Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39929",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Muon orthogonalizes matrix updates, but full distributed orthogonalization requires full-matrix communication when matrices are sharded across devices. Blockwise Muon avoids this communication by…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections",
+  "url": "https://arxiv.org/abs/2611.39929",
+  "use_case": ""
+}

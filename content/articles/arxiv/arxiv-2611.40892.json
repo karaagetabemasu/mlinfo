@@ -1,0 +1,36 @@
+{
+  "abstract": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkinson's Disease (PD), and Alzheimer's Disease (AD)) from healthy controls (HC). By using an anatomically normalized cohort of 336 subjects acquired under the Fast Macula protocol, we evaluate multiple learning strategies over those en-face maps: traditional machine learning models (XGBoost), convolutional neural networks, variational autoencoders (VAEs) with perceptual loss, and self-supervised Vision Transformers under frozen feature extraction or LoRA fine-tuning strategies. Model evaluation was conducted using a strict nested 5-fold stratified group cross-validation with 10 macro-runs to eliminate data leakage and ensure statistical robustness. Additionally, we complemented the statistical evaluation with Monte Carlo Dropout uncertainty estimation and a qualitative evaluation with two interpretability frameworks (SHAP and Grad-CAM++). Our results demonstrate that GCL-IPL enfaces carry the primary discriminative signal, whereas RNFL alone suffers severe performance degradation in PD and AD. Across all disease cohorts, competitive performance was achieved, reaching peak AUCs of 0.82 for MS, 0.73 for PD, and 0.77 for AD while maintaining low spatial uncertainty ($μ_σ \\leq 9\\%$) under imbalanced scenarios.",
+  "abstract_ja": "",
+  "authors": [
+    "Iker Moran-Cavero",
+    "Monica Hernandez",
+    "Elvira Mayordomo",
+    "Naiara Artiaga",
+    "Beatriz Cordon"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40892",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark",
+  "url": "https://arxiv.org/abs/2611.40892",
+  "use_case": ""
+}

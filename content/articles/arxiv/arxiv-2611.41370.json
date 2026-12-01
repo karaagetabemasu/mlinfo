@@ -1,0 +1,29 @@
+{
+  "abstract": "Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by initialization. Moreover, many tasks are intrinsically multi-modal, admitting several qualitatively distinct high-quality solution families that single-trajectory optimizers or unimodal sampling distributions tend to miss. We propose Multi-Modal Trajectory Optimization via Diffusion (MToD), a training-free framework that casts trajectory optimization as sampling from a Boltzmann distribution over control sequences and solves it using a denoising-style reverse diffusion process. Rather than learning a denoiser or differentiating through dynamics, MToD estimates diffusion scores via Monte Carlo importance weighting from physics-simulator rollouts, enabling coarse-to-fine global exploration while naturally preserving multiple modes. Building on this sampler, MToD warm-started MPC decouples offline multi-modal discovery from online execution: diverse candidate trajectories are generated and refined offline, compact mode sets are extracted for warm starts, and a lightweight tracker selects and tracks the modes in closed loop. We evaluate the methods on a numerical benchmark, a torque-limited pendulum swing-up, and a high-dimensional humanoid standup task. Across all three settings, our methods consistently discover multiple qualitatively distinct trajectory modes and achieve lower closed-loop cost than representative baselines.",
+  "abstract_ja": "",
+  "authors": [
+    "Tianyu Liu",
+    "Wen Yang",
+    "Haoran Ding",
+    "Yoshihiko Nakamura",
+    "Anqing Duan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41370",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion",
+  "url": "https://arxiv.org/abs/2611.41370",
+  "use_case": ""
+}

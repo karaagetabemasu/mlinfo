@@ -1,0 +1,31 @@
+{
+  "abstract": "Trustworthy serving of open-weight language models requires balancing truthfulness, safety, and confidence calibration. Weight-space merging navigates these trade-offs without retraining by interpolating a base checkpoint with an instruction-tuned or reasoning variant. Standard deployments serve one preference-tuned fixed merge for all queries, yet static merges can make mistakes while another merge from the same pair answers correctly. Recent input-conditioned merging methods try to capture this headroom by routing every query dynamically. However, across four model pairs and six router families we study, unconditional per-query routing consistently loses to the fixed merge. Our analysis shows that merge paths are intrinsically parsimonious, with dozens of merges acting like a few independent models, while leaving the fixed merge incurs a steep choice cost that prompt features cannot recover. Given that, we introduce a certified fallback and build PaSM (Pareto Specialist Mixture), enforcing decision parsimony by keeping the fixed merge unless held-out evidence certifies a clear gain. Wrapping four adapted routers lifts every method by more than five points. PaSM achieves the highest average utility, is the only compared method to significantly beat the fixed merge where safety dominates, and answers most queries from one resident checkpoint, while a compact bank of about ten actions per pair suffices.",
+  "abstract_ja": "",
+  "authors": [
+    "Chong Tian",
+    "Chenxu Yang",
+    "Junyi Guan",
+    "Zonghang Li",
+    "Hong Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39813",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Trustworthy serving of open-weight language models requires balancing truthfulness, safety, and confidence calibration. Weight-space merging navigates these trade-offs without retraining by…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models",
+  "url": "https://arxiv.org/abs/2611.39813",
+  "use_case": ""
+}

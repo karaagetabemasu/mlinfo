@@ -1,0 +1,35 @@
+{
+  "abstract": "Autoregressive (AR) generation is essential for long videos, as each segment builds on the last. AR diffusion models entangle motion with appearance and model physics poorly. Agents separate them only via slow tool calls. Prior decoupled designs train tokenizers for reconstruction and confine causality to short clips. We decouple motion from appearance with semantic delta tokens: an AR model predicts motion as tokens, which a diffusion model renders. Our tokens have three properties. (1) Semantic: predicting semantic feature evolution, not reconstructing appearance, makes them easier to learn. (2) Chunk-level: chunks are encoded independently, enabling chunk-wise causal generation of long videos. (3) Delta: encoding only inter-frame change, 32 tokens per chunk suffice, nearly 50x fewer than a 480p frame's roughly 1,500 SigLIP tokens. Built on these tokens, we present DeTAR, which pairs the renderer with a vision-language model reasoning natively from the first frame, optionally with video or text. Extensive experiments show that DeTAR captures physical dynamics, generates well beyond five-second training clips, transfers motion zero-shot, and enables fine-grained temporal control.",
+  "abstract_ja": "",
+  "authors": [
+    "Liyu Jia",
+    "Mingyuan Zhang",
+    "Wang Lin",
+    "Weijia Wu",
+    "Xiaoyu He"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40891",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Autoregressive (AR) generation is essential for long videos, as each segment builds on the last. AR diffusion models entangle motion with appearance and model physics poorly.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Semantic Delta Tokens for Autoregressive Video Generation",
+  "url": "https://arxiv.org/abs/2611.40891",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Carrier sleep has been considered a promising approach to reduce the energy consumption of base stations (BSs) when part of their capacity is unused. However, putting the secondary carrier to sleep reduces the available capacity, and adaptive video clients respond to this reduction by requesting lower bitrates. As a result, the BS observes less traffic even though the service quality declines. To overcome this challenge, we propose EchoWM, a structured world model that captures this action-dependent application response for rate-preserving carrier sleep control. Specifically, EchoWM combines the known capacity, buffer, and energy mechanics of the cell with a neural network that learns the rate adaptation of clients. When client reports are delayed or lost, EchoWM reconstructs the present client state from the latest report and the intervening carrier commands, and then a receding-horizon planner evaluates candidate sleep schedules. Simulation results show that with limited real interactions, EchoWM achieves the highest mean energy saving among the learning-based controllers under the rate and stall limits, i.e., 23.83\\% compared with 15.83\\% for a deep Q-network (DQN). With more interactions, DQN catches up with and slightly surpasses EchoWM, while a tuned buffer rule saves more energy under the nominal report delay. However, without retuning, the buffer rule violates the rate-loss limit when the report delay becomes longer, whereas EchoWM preserves its service. These results indicate that structured application modeling is beneficial when real interactions are limited and client feedback is delayed.",
+  "abstract_ja": "",
+  "authors": [
+    "Loc X. Nguyen",
+    "Ji Su Yoon",
+    "Phuong-Nam Tran",
+    "Huy Q. Le",
+    "Eui-Nam Huh"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40939",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "model-free",
+  "summary": "Carrier sleep has been considered a promising approach to reduce the energy consumption of base stations (BSs) when part of their capacity is unused. However, putting the secondary carrier to sleep…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "EchoWM: Learning Application Feedback for Rate-Preserving Carrier Sleep Control",
+  "url": "https://arxiv.org/abs/2611.40939",
+  "use_case": ""
+}
