@@ -1,0 +1,29 @@
+{
+  "abstract": "Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image. A successful plan can lead a failing one by only a small margin. A barely noticeable change to the goal image can reverse that choice, but the final outcome does not reveal the plan left behind. We replay recorded candidates to find which ones reach the target. Using their predictions and replay outcomes, we perturb only the goal used for scoring. With the same plans and predictions, the planner chooses a failure in about two thirds of decisions where the clean choice succeeds and a failing alternative is available. We then attack full episodes using only the goal encoder. The image changes once, before the first action. The robot keeps observing and replanning, but judges new plans against the same altered goal. Success falls for DINO-WM and LeWM on all four simulated tasks. On Push-T, LeWM reaches the target in 46 of 50 clean episodes and none under attack. Most runs still fail when only the background changes and every pixel of the block and pusher remains intact.",
+  "abstract_ja": "",
+  "authors": [
+    "Hyungmin Kim",
+    "Jinhyeok Jang",
+    "Min-Gyu Kim"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00695",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning",
+  "url": "https://arxiv.org/abs/2612.00695",
+  "use_case": ""
+}

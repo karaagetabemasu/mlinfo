@@ -1,0 +1,33 @@
+{
+  "abstract": "Reconstructing a dynamic scene from video is usually split across separate systems for camera pose, depth, optical flow and segmentation, whose outputs must then be reconciled. We present the Unified 4D Reconstructor (U4DR), a feed-forward network that reads a video clip and predicts, in one pass and in a shared world frame, everything a 4D reconstruction needs: metric depth, per-pixel viewing rays from which camera intrinsics and poses follow in closed form, semantic segmentation, optical flow and a moving-object mask. All outputs are read from one frozen DINOv3 encoder and one shared decoder, and geometry is a single ray-depth representation, which makes the recovered cameras consistent with the predicted depth by construction. Information is exchanged across frames by state-space layers instead of softmax attention. Because their state has a fixed size, a model trained on short clips runs over an entire video one frame at a time, without windowing or retraining. Because no dataset labels all five tasks, U4DR is trained on an 18-dataset mixture in which each dataset supervises only the labels it has, with the loss weights set automatically by gradient-norm balance. On eight test datasets, against Depth-Anything-3, MoGe-3, Any4D and a public reimplementation of D4RT, U4DR attains the lowest mean absolute relative depth error (0.175, against 0.253 for the strongest competitor) and the most accurate point clouds.",
+  "abstract_ja": "",
+  "authors": [
+    "Masahiro Ogawa",
+    "Qi An",
+    "Atsushi Yamashita"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01487",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Reconstructing a dynamic scene from video is usually split across separate systems for camera pose, depth, optical flow and segmentation, whose outputs must then be reconciled. We present the Unified…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "3d"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models",
+  "url": "https://arxiv.org/abs/2612.01487",
+  "use_case": ""
+}

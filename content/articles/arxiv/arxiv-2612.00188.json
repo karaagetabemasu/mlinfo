@@ -1,0 +1,27 @@
+{
+  "abstract": "Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear paths. This can mean walking while pushing or pulling an object such as a cart, a trolley, or a chair. A common design pairs a learned locomotion policy with a separate upper-body controller, which is convenient as long as the hands carry nothing. Once the hands close on such an object, the arms stay in a posture the locomotion policy may never have seen, and the object pushes back with forces that depend on how the robot moves. We study this coupling in simulation on the Fauna Sprout humanoid, which pulls a wheeled frame while walking backward. We keep the robot, the policy family, and the frame's geometry fixed and change one ingredient at a time. A velocity policy that tracks backward commands well with its arms free stops walking backward when its arms are held in the grasp pose. Fine-tuning it for the grasp posture recovers 87% of the commanded speed. Pulling a 2.5 kg frame lowers this to 75%, and a 10 kg frame on the same floor stalls the robot. Forces that oppose the hands' motion slow the robot toward a stall, as the frame does, while randomly directed forces do not slow it. Training with such drag loads raises the speed with a rigidly grasped 5 kg frame from 51% to 85% of the command, although the gain depends on how the grasp is modeled. A feedback loop on the velocity command then restores speed and heading on light frames for every policy. On the rigidly grasped 10 kg frame that stalled the robot, the loop brings the policies trained with hand loads to the commanded speed, but the one trained without loads to only 41% of it.",
+  "abstract_ja": "",
+  "authors": [
+    "Sri Aditya Deevi",
+    "Guillem Casadesus Vila",
+    "Grace X. Gao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00188",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear paths. This can mean walking while pushing or pulling an object such as a cart, a trolley,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+  "url": "https://arxiv.org/abs/2612.00188",
+  "use_case": ""
+}

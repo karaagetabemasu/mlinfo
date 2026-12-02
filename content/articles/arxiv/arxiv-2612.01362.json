@@ -1,0 +1,29 @@
+{
+  "abstract": "Riemannian conditional flow matching (RCFM) regresses velocities along geodesics determined by endpoint couplings. Within this framework, the choice of endpoint coupling has been key to improving RCFM performance, but finding an endpoint coupling with low squared geodesic cost can be computationally expensive. In this study, we introduce Geodesic-Cost-Selected Circular Slicing on Manifolds ( $\\texttt{GeoSliM}$ ), an efficient coupling-search method for manifold-valued data. $\\texttt{GeoSliM}$ utilizes slice maps for manifold-valued data to circles, constructs a coupling on each slice by circular optimal transport, and selects the candidate with the lowest squared geodesic cost on the original manifold. For a batch of size $N$ and $L$ slices in fixed dimension, $\\texttt{GeoSliM}$ takes $O(LN\\log N)$ time to construct the candidate couplings and evaluate their squared geodesic costs. We also prove that, under some conditions, $\\texttt{GeoSliM}$ can realize any permutation coupling, and we show that the cost on a finite batch converges to its population counterpart at a rate independent of the dimension. In large-batch experiments, $\\texttt{GeoSliM}$ constructed couplings faster than the Sinkhorn algorithm, and those couplings had lower squared geodesic cost than the independent coupling. On both protein-torsion and text-embedding tasks, replacing Sinkhorn with $\\texttt{GeoSliM}$ allowed RCFM to match the target distribution more closely in less training time.",
+  "abstract_ja": "",
+  "authors": [
+    "Kento Kaetsu",
+    "Noboru Isobe",
+    "Masaaki Imaizumi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01362",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Riemannian conditional flow matching (RCFM) regresses velocities along geodesics determined by endpoint couplings. Within this framework, the choice of endpoint coupling has been key to improving…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Circularly Sliced Transport Couplings for Riemannian Flow Matching",
+  "url": "https://arxiv.org/abs/2612.01362",
+  "use_case": ""
+}

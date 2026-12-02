@@ -1,0 +1,32 @@
+{
+  "abstract": "Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked. In egocentric streams, the sounds of objects outside the wearer's view often change, such as a microwave beeping once heating is done, and a wearer busy with another task may miss these changes. To alert the wearer to such changes, an assistant must perceive off-screen sounds and use this perception to decide when to speak up, staying silent for changes the wearer likely already knows about, such as those in view or made by the wearer. However, existing benchmarks mainly target on-screen sounds and test perception and the decision on different sources, so they cannot tell which one causes a wrong alert. We therefore introduce EgoSOS, a streaming benchmark that evaluates off-screen sound understanding and proactive alerting on the same sound sources, with 2,249 human-verified questions from 380 Ego4D and EPIC-KITCHENS clips. All 14 models we evaluate fall well below humans, failing in perception by attributing off-screen sounds to visible objects and reporting changes for continuing sounds, and in the decision by speaking up for the wrong changes and at the wrong times. To isolate the decision from perception, we give models each sound source's annotated identity, state, and visibility, with which they largely solve perception questions but still struggle with decision questions about the same changes. EgoSOS thus separates perception and decision as two bottlenecks, which our training-free baselines narrow but do not close. We will release the EgoSOS benchmark soon.",
+  "abstract_ja": "",
+  "authors": [
+    "Chaeyoung Jung",
+    "Juil Koo",
+    "Kim Jun-Seong",
+    "Teja Gollapudi",
+    "Siddhant Arora"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01461",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked. In egocentric streams, the sounds of objects…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "audio",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
+  "url": "https://arxiv.org/abs/2612.01461",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "Discrete motion tokenization has been widely adopted for text-to-motion generation, enabling compact representations for generative modeling. However, existing tokenization typically encodes motion at fixed temporal intervals, coupling motion content with execution speed. This leads to inconsistent token representations of the same movement across different execution speeds. To address this limitation, we propose the Kinematic Arc-Length Tokenizer (KATok), which decouples motion content and temporal pacing by arc-length reparametrization and encodes them into complementary token streams. Content tokens represent what movement is performed, while pacing tokens encode when each part occurs. This decomposition enables consistent content representations while making temporal pacing an explicit target for generation. We leverage this structure in a text-conditioned generator that first predicts content tokens, followed by pacing tokens conditioned on the generated content and text. By reconstructing motion from both streams, KATok enables flexible pacing control while preserving the underlying movement. On HumanML3D and Motion-X, our method achieves high-quality motion reconstruction and text-to-motion generation. Further analyses confirm the stability of content representations across different execution speeds, demonstrating the effectiveness of decoupling motion content from temporal pacing.",
+  "abstract_ja": "",
+  "authors": [
+    "Yoonhyeok Choi",
+    "Youngmin Kim",
+    "Donghyun Kim",
+    "Junhyeok Kim",
+    "Seong Jae Hwang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01596",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Discrete motion tokenization has been widely adopted for text-to-motion generation, enabling compact representations for generative modeling. However, existing tokenization typically encodes motion…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization",
+  "url": "https://arxiv.org/abs/2612.01596",
+  "use_case": ""
+}

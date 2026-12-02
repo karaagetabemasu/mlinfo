@@ -1,0 +1,35 @@
+{
+  "abstract": "Binary image--caption benchmarks reduce each item to one hard-negative decision. We introduce \\textbf{SemanticStress} to measure how model decisions change as semantic contradiction accumulates. Its 446 noise-reduced ladders each fix one image and six grounded atomic facts, then construct four captions that contradict exactly 0, 2, 4, or 6 facts while keeping that inventory fixed. Dose therefore specifies the controlled amount of semantic contradiction, not an equal-interval human-difficulty scale. The ladders span object identity, attribute binding, relations, and compositional binding, and were retained from 465 candidates through full-coverage joint consensus review by a five-person panel. We exhaustively evaluate 5,352 counterbalanced ordered caption comparisons per model, separately measuring adjacent-dose sensitivity, endpoint detection, reversal consistency, and strict-chain recovery. Across six generative vision--language models, endpoint accuracy substantially overstates graded sensitivity: the strongest model reaches 95.9\\% preserve--high accuracy, compared with 77.5\\% item-weighted and 76.6\\% factor-macro adjacent accuracy. Under separate label-preserving donor-image controls, Qwen's aligned-minus-control contrast grows from 20.2 points at dose gap 2 to 28.0 points at gap 6; CLIP and SigLIP2 show no supported advantage, while BLIP exhibits factor-specific gains under its score-based protocol. SemanticStress exposes graded semantic dose--response across models and factors beyond single positive--negative comparisons. Benchmark metadata, evaluation code, and a reproducibility manual are available on \\href{https://github.com/HaoranZhao2000/SemanticStress}{https://github.com/HaoranZhao2000/SemanticStress} without redistributing upstream image bytes.",
+  "abstract_ja": "",
+  "authors": [
+    "Haoran Zhao",
+    "Biao Xiang",
+    "Sehyuk Park",
+    "Eduard Hovy",
+    "Caren Han"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/HaoranZhao2000/SemanticStress",
+  "hasCode": true,
+  "id": "arxiv-2612.01508",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Binary image--caption benchmarks reduce each item to one hard-negative decision. We introduce \\textbf{SemanticStress} to measure how model decisions change as semantic contradiction accumulates.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding",
+  "url": "https://arxiv.org/abs/2612.01508",
+  "use_case": ""
+}

@@ -1,0 +1,36 @@
+{
+  "abstract": "Execution errors in fitness videos often involve subtle deviations in posture or joint coordination at specific phases of a movement. Existing action quality assessment (AQA) methods mainly provide holistic scores or textual feedback, with limited visual evidence of when and where errors occur. Linking corrections to this evidence helps learners review the affected movement and make targeted adjustments on their next attempt. Conventional video grounding uses a language query to specify the event to localize. We therefore introduce Spatio-Temporal Grounded Action Quality Assessment (STG-AQA), which requires a model to identify execution errors from video, ground each error in time and on the body, and provide an overall quality judgment and a correction for each error. To support this task, we construct the STG-AQA benchmark from EgoExo-Fitness and the Qualcomm Exercise Video Dataset (QEVD), aligning error descriptions, temporal intervals, body-region boxes, and corrective feedback under a common evaluation protocol. For this task, we propose Fit-o3, a vision-language model (VLM) that presents visual evidence for each reported error before issuing an overall judgment and recommending how to correct each error. We teach this assessment structure through supervised fine-tuning (SFT) and refine the model with group relative policy optimization (GRPO) using a Grounded Assessment Reward (GAR) defined over pass/fail accuracy, temporal error localization, body-region localization, and report format. Fit-o3 surpasses all evaluated open-source baselines in joint spatio-temporal error localization and on two of the three corrective feedback metrics.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruxiang Duan",
+    "Yi Sun",
+    "Xiaoye Liang",
+    "Yiming Huang",
+    "Yiheng Zhu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01826",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Execution errors in fitness videos often involve subtle deviations in posture or joint coordination at specific phases of a movement. Existing action quality assessment (AQA) methods mainly provide…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Fit-o3: Spatio-Temporally Grounded Action Quality Assessment in Fitness Videos",
+  "url": "https://arxiv.org/abs/2612.01826",
+  "use_case": ""
+}
