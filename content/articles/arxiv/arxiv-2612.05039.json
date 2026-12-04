@@ -1,0 +1,32 @@
+{
+  "abstract": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the forecasting horizon. Derivative alignment offers a natural way to capture such temporal evolution, while numerical differentiation of discrete observations is highly sensitive to noise and high-frequency perturbations. We propose Sobolev Loss, a forecasting objective that enables value and derivative supervision through differentiable function reconstruction. Specifically, it reconstructs predicted and target sequences as smooth functions, aligns their reconstructed values and analytic derivatives at the original timestamps, and supervises the reconstruction residuals to preserve information outside the smooth representation. We perform residual autocorrelation diagnostics on the training data to automatically calibrate variable-specific reconstruction bandwidths, avoiding additional validation-based hyperparameter tuning. Sobolev Loss modifies only the training objective, leaving model architectures and inference procedures unchanged. Extensive experiments across diverse datasets, forecasting horizons, and forecasting backbones, including deep time-series models and time-series foundation models, demonstrate broad improvements in forecasting accuracy and provide evidence of improved temporal fidelity.",
+  "abstract_ja": "",
+  "authors": [
+    "Haochen Xu",
+    "Linduo Huang",
+    "Songqiao Han",
+    "Minqi Jiang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05039",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the forecasting horizon.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": [
+      "forecasting"
+    ]
+  },
+  "title": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+  "url": "https://arxiv.org/abs/2612.05039",
+  "use_case": ""
+}

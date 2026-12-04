@@ -1,0 +1,31 @@
+{
+  "abstract": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.",
+  "abstract_ja": "",
+  "authors": [
+    "Bofang Jia",
+    "Xinyang Song",
+    "Runxu He",
+    "Wei Xiao",
+    "Fengyin Ke"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.06153",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+  "url": "https://arxiv.org/abs/2612.06153",
+  "use_case": ""
+}

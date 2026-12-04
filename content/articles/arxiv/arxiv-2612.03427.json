@@ -1,0 +1,28 @@
+{
+  "abstract": "Generalization to states outside of the training data distribution (OOD) is a major challenge in robot learning, as policy performance tends to degrade in these states and can violate safety. Existing work in uncertainty-aware robot learning proposes to recover by performing gradient descent towards lower uncertainty in-distribution (ID) states. Yet this approach fails under ambiguity in the observation dimensions, which is common in many real-world tasks. We model recovery as Jacobian multi-objective optimization, allowing us to resolve dimensional ambiguity using a learnable aggregator function. We show how Hamilton-Jacobi reachability can provide formal guarantees that the recovery will converge to ID states in finite time, given that the initial OOD state is within a reachable set. We also investigate the influence of uncertainty representation on recovery -- a point which has been neglected in prior work. Our evaluation shows that recovery is highly dependent on a smooth uncertainty landscape: ensemble models and Gaussian processes (GP) successfully recover, while evidential deep learning (EDL), which shows discontinuous gradient fields, fails. Empirical results across multiple experiments in simulation and on a real robot platform show that our proposed Jacobian-descent strategy successfully disambiguates entangled observation dimensions where gradient-descent fails, improving policy performance by 58 -- 77\\% in OOD scenarios without additional data collection, corrective sampling, or retraining.",
+  "abstract_ja": "",
+  "authors": [
+    "Wilbert Peter Empleo",
+    "Angel Manuel Montejo Quesada",
+    "Chengyandan Shen",
+    "Iñigo Iturrate"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.03427",
+  "likes_count": 0,
+  "publishedAt": "2026-12-02",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Generalization to states outside of the training data distribution (OOD) is a major challenge in robot learning, as policy performance tends to degrade in these states and can violate safety.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Safe Recovery from Uncertainty for Learned Robot Policies using Jacobian Descent",
+  "url": "https://arxiv.org/abs/2612.03427",
+  "use_case": ""
+}

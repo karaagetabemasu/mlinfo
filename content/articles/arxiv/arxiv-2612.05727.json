@@ -1,0 +1,31 @@
+{
+  "abstract": "Vision-only automatic annotation has emerged as a scalable alternative to LiDAR-based manual labeling for 3D semantic occupancy. However, existing methods struggle to recover complete object geometry under occlusion and limited viewpoints, producing incomplete labels for downstream occupancy learning. In this paper, we propose Asset-to-Occupancy (A2O), a novel automatic annotation framework that leverages image-to-3D models to obtain complete object geometry in dynamic driving scenes. Since the generated assets already provide the full shape of each object, the remaining problem is to determine their metric scale and pose in the scene, which we address in a coarse-to-fine manner. Specifically, Surface-Anchored Asset Alignment (SA$^3$) initializes the scale and pose of each asset from the partially observed surface, and Asset-Level Gaussian Optimization (ALGO) refines its pose through image-space supervision and its scale through temporal consistency, preserving the generated shape. Structure-aware Occupancy Splatting (SOS) then voxelizes the aligned assets together with the static scene, giving priority to objects and keeping a thin ground surface. On the Occ3D-nuScenes benchmark, A2O achieves state-of-the-art annotation quality among camera-only methods, outperforming the previous best method by 5.64\\% mIoU. Furthermore, an occupancy model trained on A2O-generated labels outperforms its counterpart trained on existing auto-generated labels by 3.74\\% mIoU.",
+  "abstract_ja": "",
+  "authors": [
+    "Konyul Park",
+    "Daehun Kim",
+    "Joonwon Choi",
+    "Jun Won Choi"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05727",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Vision-only automatic annotation has emerged as a scalable alternative to LiDAR-based manual labeling for 3D semantic occupancy. However, existing methods struggle to recover complete object geometry…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling",
+  "url": "https://arxiv.org/abs/2612.05727",
+  "use_case": ""
+}

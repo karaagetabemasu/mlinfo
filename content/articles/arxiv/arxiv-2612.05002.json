@@ -1,0 +1,35 @@
+{
+  "abstract": "Robot-use agents (RUAs) built on large language models (LLMs) now compete with vision-language-action (VLA) models and world action models (WAMs) on robot manipulation leaderboards. We ask how far agents can go when their advances depend entirely on frontier proprietary models, where it stops, and whether the token costs of repeated LLM calls are acceptable for practical deployment. Our system, ManipISA, provides agents with an interactive code-execution framework that enables competitive robotic manipulation with low-cost LLMs. Inspired by the layered abstraction of instruction set architectures (ISAs) in computer systems, ManipISA connects the LLM and the execution layer through explicit action semantics. The LLM handles high-level planning and target generation, while the execution layer computes robot motions, monitors execution, and verifies target attainment. Post-action visual and state feedback supports closed-loop replanning. Without privileged inputs, out-of-the-box ManipISA with DeepSeek Flash/high achieves a Score of 39.18 and a success rate of 32.65% on RoboDojo, surpassing the published GPT-6 Astra direct-control baseline (28.97/22.48%) and DeepSeek Flash baseline (2.99/1.92%), as well as several vision-language-action (VLA) and world action model (WAM) baselines. Under the evaluated configuration, it achieves a token API cost per success (CPS) of $0.4592. We also evaluate ManipISA with GPT-6 Astra as its planner, achieving a success rate of 57.14% and a Score of 61.31 across the full RoboDojo task suite. Code is available at https://github.com/Harbara-Ai/ManipISA.",
+  "abstract_ja": "",
+  "authors": [
+    "Lei Ye",
+    "Xin Li",
+    "Annan Wang",
+    "Zunhan Wang",
+    "Lei Yang"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/Harbara-Ai/ManipISA",
+  "hasCode": true,
+  "id": "arxiv-2612.05002",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Robot-use agents (RUAs) built on large language models (LLMs) now compete with vision-language-action (VLA) models and world action models (WAMs) on robot manipulation leaderboards. We ask how far…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+  "url": "https://arxiv.org/abs/2612.05002",
+  "use_case": ""
+}

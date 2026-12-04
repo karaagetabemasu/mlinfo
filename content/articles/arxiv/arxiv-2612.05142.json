@@ -1,0 +1,34 @@
+{
+  "abstract": "In few-step text-to-image diffusion, DDIM, DPM-Solver++ and flow-matching Euler end with an update that returns the denoiser's posterior-mean estimate, averaging out the detail the last noisy latent leaves undecided. Keeping the preceding trajectory fixed and replacing only this update by the ODE solution from the same latent closes 14-48% of the four-step HPSv2.1 gap to a long run on SD1.5, SDXL, SD3 and FLUX.1-dev, yet removes only 2-8% of the squared distance to the long run's image: the last update mainly decides how well the image is rendered. A distilled student approximates this solution in one evaluation. Our Student Finish (S-Finish) keeps the teacher's first N-1 updates and computes the last with the model's public distilled student, without training or added network evaluations. Blind human raters preferred S-Finish over the teacher's own last update on held-out prompts in 85% and 87% of non-tie judgements on SD1.5 (Hyper-SD, LCM) and in 64% on SD3, and it raises HPSv2.1 by 0.008-0.038 on all four models. At equal cost, the student alone scores higher on learned preference, but on SD1.5 S-Finish stays closer to real photographs: on held-out COCO prompts, seven evaluations with the Hyper-SD finish reach the KID of the 50-evaluation teacher.",
+  "abstract_ja": "",
+  "authors": [
+    "Jing Wang",
+    "Dehui Lin",
+    "Chen Liu",
+    "Jovin Ng",
+    "Chee Keong Kwoh"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05142",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "In few-step text-to-image diffusion, DDIM, DPM-Solver++ and flow-matching Euler end with an update that returns the denoiser's posterior-mean estimate, averaging out the detail the last noisy latent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Rethinking the Final Update: Recovering Quality in Few-Step Diffusion with Distilled Students",
+  "url": "https://arxiv.org/abs/2612.05142",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "Sensor-based Random Tree (SRT) exploration builds a tree of visited configurations and, when no new configuration can be reached, backtracks through its parents. An earlier enhancement (E-SRT) replaced this walk with a shortest path to the first ancestor whose estimated information gain exceeds a threshold, and reported time savings of up to 30 %. We re-implement both methods for a TurtleBot3 Burger with its 360-degree LDS-01 lidar and identify why E-SRT's savings partly come from stopping early: rooms that the robot observes through a doorway fall inside the safe regions of corridor nodes, so the SRT validity rule leaves no admissible candidate and the robot returns home with whole rooms unexplored. A first remedy, global utility-based node selection, appeared faster only because it also stopped earlier and was slower at equal completeness. We therefore propose H-SRT, a hybrid that keeps E-SRT's local ancestor search, falls back to the nearest informative node anywhere in the tree, scores nodes with a cached, occlusion-aware lookahead gain on the occupancy map, and admits candidates inside other safe regions when the map predicts unseen space. In a pre-registered test on four unseen environments, three sensor ranges and 20 paired seeds (1440 runs), H-SRT covered more than E-SRT in 11 of 12 conditions and reached 90 % coverage sooner in 12 of 12 (mean coverage 95.2 % vs. 67.5 %). It was faster than basic SRT at non-inferior coverage in only 4 of 12, and a frontier planner remains more complete at 1.9x the time. We also show that the single exploration metric proposed with E-SRT is invariant to its weights.",
+  "abstract_ja": "",
+  "authors": [
+    "Haitham El-Hussieny"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05378",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Sensor-based Random Tree (SRT) exploration builds a tree of visited configurations and, when no new configuration can be reached, backtracks through its parents. An earlier enhancement (E-SRT)…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "A Map-Aware Hybrid Backtracking Strategy for Random-Tree-Based Robotic Exploration",
+  "url": "https://arxiv.org/abs/2612.05378",
+  "use_case": ""
+}

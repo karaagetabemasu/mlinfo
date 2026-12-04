@@ -1,0 +1,27 @@
+{
+  "abstract": "Global traversability maps built from overhead data can extend a ground vehicle's planning horizon far beyond its onboard sensors. In practice, such maps are fit once offline and deployed unchanged, so their accuracy can decay with temporal changes in the environment. The vehicle, meanwhile, continuously observes its own speed, providing a direct measure of the terrain's traversability from the vehicle's perspective. We introduce an online probabilistic model that uses these sparse onboard measurements to correct a stale global map. A Gaussian process (GP) learns the residual between observed and predicted speed over learned appearance and geometry embeddings, so corrections propagate to terrain of similar composition while regions the vehicle has not observed retain the offline estimate. GP uncertainty is used to gate replanning when a map change is sufficiently supported. We present results in simulation and in field testing aboard a Clearpath Warthog over large distances at two outdoor sites, including recovery from a route rendered impassable by seasonal growth. Across the field trials, the adapted maps yield higher effective velocity, smoother traversal, and fewer operator interventions than the offline prior.",
+  "abstract_ja": "",
+  "authors": [
+    "Kasi Viswanath",
+    "Jason M. Gregory",
+    "Srikanth Saripalli"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.04979",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Global traversability maps built from overhead data can extend a ground vehicle's planning horizon far beyond its onboard sensors. In practice, such maps are fit once offline and deployed unchanged,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Offline to Online: Real time Speed and Traversability adaptation for Global Costmaps",
+  "url": "https://arxiv.org/abs/2612.04979",
+  "use_case": ""
+}

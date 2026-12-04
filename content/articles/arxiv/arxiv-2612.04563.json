@@ -1,0 +1,27 @@
+{
+  "abstract": "Flood design at ungauged rivers is a regional frequency problem: the distribution of annual maxima must be predicted from covariates and short, uneven gauge records. Machine learning usually regresses quantiles fitted at gauges, inheriting their sampling noise, with no guarantee of monotone curves or a predictive distribution for a new river. We train a density neural network on raw records instead. Set-Transformer attention pooling summarizes 85 simulated annual maxima as a set; with 271 catchment descriptors, density heads give the mean, log-scale and skew of a log-Pearson type III distribution and a spread head the between-river spread; a deep ensemble is averaged with boosted trees. Training maximizes a random-effects marginal likelihood that integrates out each river's offset, enabling training on 1.11 million annual maxima at 27,383 gauges. For any learner so trained, the likelihood reduces to generalized least squares in the Gaussian linear case, the offset variance must be estimated out of fold, the normal update is the best linear unbiased predictor, and the lifetime-risk design flood is bounded above by the predictive curve. At 17,242 gauges with 30 or more years, held out by basin, landscape or climate, with a dissimilarity-dependent spread, the predictive 100-year flood was exceeded in 0.54 to 0.82% of years (nominal 1%), and its quantile score on observed floods was 33 to 41% lower than that of regression of at-site quantiles; the flood for a 10% risk in 50 years was exceeded at 6.5 to 10.7% of rivers (8.6 to 9.6% after five local years). Curves cover 6.67 million reaches.",
+  "abstract_ja": "",
+  "authors": [
+    "Chiranjib Chaudhuri"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.04563",
+  "likes_count": 0,
+  "publishedAt": "2026-12-02",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Flood design at ungauged rivers is a regional frequency problem: the distribution of annual maxima must be predicted from covariates and short, uneven gauge records. Machine learning usually…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Global Design Flood Curves with Uncertainty from a Density Neural Network Trained on Flood Records",
+  "url": "https://arxiv.org/abs/2612.04563",
+  "use_case": ""
+}
