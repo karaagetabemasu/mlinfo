@@ -1,0 +1,32 @@
+{
+  "abstract": "Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time. This paper provides controlled evidence that denoising-time assignment can be consequential in VLA action generation. We mix two full action experts at the velocity-field level with a fixed smooth schedule, enabling fixed-schedule interventions that keep expert capacity matched while changing when each expert is emphasized. The empirical evidence is organized as a matched chain in the studied settings: semantically distinct expert pairs test denoising-phase assignment through forward versus reversed schedules, while an anchor-free isomorphic-expert control tests schedule sensitivity without manually designed expert semantics. Experiments on LIBERO and CALVIN provide evidence of directionality under these matched interventions: aligned schedules can outperform their time-reversed counterparts under matched strength, suggesting that when each expert is emphasized can matter for action denoising. We complement these findings with a squared-error risk analysis showing that phase-wise sign changes in expert advantage imply a time-dependent optimal mixture, together with a schedule-weighted objective note explaining why copied experts can still functionally differentiate under non-constant schedules. These results provide theoretical guidance for future action-expert designs that exploit denoising-time structure.",
+  "abstract_ja": "",
+  "authors": [
+    "Baolong Gao",
+    "Yuhan Dong",
+    "Xudong Zhang",
+    "Yikai Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.03961",
+  "likes_count": 0,
+  "publishedAt": "2026-12-02",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time. This paper provides controlled evidence that denoising-time assignment…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation",
+  "url": "https://arxiv.org/abs/2612.03961",
+  "use_case": ""
+}

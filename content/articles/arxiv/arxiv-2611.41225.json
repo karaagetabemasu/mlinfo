@@ -1,0 +1,32 @@
+{
+  "abstract": "Action-chunked vision-language-action (VLA) policies amortise high inference costs by executing predicted trajectory chunks open-loop. On resource-constrained, low-cost manipulators, this open-loop execution renders the robot highly vulnerable to joint friction, tracking lag, and actuator command attenuation. We present SPINDLE (Shortfall Proprioceptive Inversion for Next-step Disturbance Local Execution), a finetuning-free execution-layer corrector for frozen VLAs. It pairs an offline-calibrated, locally linear command-to-motion model with a 0.18M-parameter learned residual of the nominal dynamics, both fitted on clean rollouts. At every control step, it compares predicted and measured proprioceptive states, inverts the shortfall through the calibrated gains, and adds a bounded correction to the next action, without re-querying the VLA. On 300 held-out LIBERO-Object contexts with a 50-step open-loop horizon, SPINDLE improves task success by 24.3-32.3 percentage points (pp) under actuator attenuation, by 28.0-33.3 pp under transient all-joint Coulomb friction, and by 17.7-28.3 pp under sustained friction; a single calibration fitted on SmolVLA-T rollouts is reused unchanged for two other different policies. In 240 physical trials on a 6-DOF myCobot 320, SPINDLE elevates object placement success rate by 6.7 to 13.3 pp across both native and zero-shot VLA architectures while reducing query frequency, operating at only 0.4 ms of CPU time per step. Project website: https://farida-ali.github.io/spindle/",
+  "abstract_ja": "",
+  "authors": [
+    "Farida Mohsen",
+    "Thowayba Elkaffash",
+    "Hasan Kurban",
+    "Mohamed Mabrok",
+    "Nader Meskin"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41225",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Action-chunked vision-language-action (VLA) policies amortise high inference costs by executing predicted trajectory chunks open-loop. On resource-constrained, low-cost manipulators, this open-loop…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
+  "url": "https://arxiv.org/abs/2611.41225",
+  "use_case": ""
+}

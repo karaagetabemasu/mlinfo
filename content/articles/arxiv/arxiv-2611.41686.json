@@ -1,0 +1,33 @@
+{
+  "abstract": "An event camera at a second viewpoint can constrain the depth of moving objects, but exploiting independently recorded event and RGB streams is difficult: the temporal offset is unknown, the pair is uncalibrated, and events have no direct counterpart in RGB images. We present EvSync4D, a framework that calibrates such a pair from an ordinary moving checkerboard, without a shared trigger or clock, and uses calibrated events to refine the metric geometry of moving objects. We first recover the recording offset by correlating cross-modal motion and refine it to sub-frame precision jointly with the epipolar geometry. Board poses from the RGB view then predict the moving grid, and aligning raw events with its projected lines jointly estimates the event-camera intrinsics and distortion, the metric extrinsics, and a residual offset, with no corner detection in the event view, intensity reconstruction, or task-specific training. On the calibrated static rig, sparse event correspondences correct the scale and local errors of a monocular depth prior, while pretrained RGB tracks, event-view consistency, and local shape preservation regularize moving-object geometry over time. Experiments on synthetic and real data demonstrate higher calibration accuracy and improved depth estimation accuracy for moving objects.",
+  "abstract_ja": "",
+  "authors": [
+    "Wanqi Yuan",
+    "Brendan Desjardins",
+    "Nianyi Li"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41686",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "An event camera at a second viewpoint can constrain the depth of moving objects, but exploiting independently recorded event and RGB streams is difficult: the temporal offset is unknown, the pair is…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry",
+  "url": "https://arxiv.org/abs/2611.41686",
+  "use_case": ""
+}

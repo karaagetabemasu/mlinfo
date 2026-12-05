@@ -1,0 +1,37 @@
+{
+  "abstract": "Speech is a rich signal, and labeled audio-text pairs are costly to obtain, making self-supervised learning essential for scalable speech representation learning. A core challenge is generating pseudo-labels that are both informative and efficient: HuBERT-style targets improve downstream performance but rely on external encoders and multi-stage pipelines, while BEST-RQ achieves simplicity at the cost of weaker labels. We propose BiRQ, a bilevel self-supervised learning framework that reuses part of the encoder to generate pseudo-labels. Intermediate representations are discretized by a random-projection quantizer to produce enhanced labels, while anchoring labels to the raw input stabilizes training. Training is cast as a first-order bilevel problem solved end-to-end with differentiable Gumbel-softmax targets, so the pipeline needs no external label encoder and reduces memory cost. Building on BiRQ, we propose Auto-BiRQ, which learns the labeling layer jointly with the encoder. The best layer shifts across architectures and datasets. We relax nested layer selection into a single softmax-weighted objective trained by the same single-loop solver and prove that its solution is $ε$-optimal for the original selection problem and concentrates on one layer. On the 960-hour LibriSpeech, 150-hour AMI, and 5,000-hour YODAS benchmarks, BiRQ improves over BEST-RQ on 137M, 155M, and 275M Conformers, while Auto-BiRQ learns a selection that concentrates on a single layer and matches BiRQ's performance.",
+  "abstract_ja": "",
+  "authors": [
+    "Liuyuan Jiang",
+    "Xiaodong Cui",
+    "Brian Kingsbury",
+    "Tianyi Chen",
+    "Lisha Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00731",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Speech is a rich signal, and labeled audio-text pairs are costly to obtain, making self-supervised learning essential for scalable speech representation learning. A core challenge is generating…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "self-supervised"
+    ],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": [
+      "embedding"
+    ]
+  },
+  "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL",
+  "url": "https://arxiv.org/abs/2612.00731",
+  "use_case": ""
+}

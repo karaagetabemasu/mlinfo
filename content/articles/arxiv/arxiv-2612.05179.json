@@ -1,0 +1,32 @@
+{
+  "abstract": "Improving a trained model involves choosing which components to update and whether to change the training objective. Probes can estimate task variables from learned representations, but whether such diagnostics can inform these choices remains unclear. We compare alternative training procedures from the same checkpoints under specified budgets. In physical prediction, models with similar initial prediction errors and linear probe scores for the drag coefficient respond differently to an additional loss that encourages representations of histories from the same system to agree. At matched update counts, this loss reduces mean prediction error by 65.4% relative to continuation without it in models pretrained to align incorrectly paired histories from different systems. Models pretrained to align histories within a single rollout gain little from the loss. The large gain is absent under another training configuration despite low initial linear probe scores. During encoder updates in mismatched models, drag becomes easier to decode while prediction error temporarily rises. In within-rollout models, training the predictor alone improves prediction with the representation fixed. In offline control, decoded task directions support higher returns through separately trained reference policies, while adaptation gains for the original policies vary across training procedures and budgets. In physical prediction and in-context regression, adding diagnostic features to selectors using task performance, reference information and training progress does not reliably improve procedure selection. Diagnostics for further training should be judged by the outcomes they predict and the decisions they improve.",
+  "abstract_ja": "",
+  "authors": [
+    "Ji Dai",
+    "Jiayi Li",
+    "Zihan Zhou",
+    "Quan Fang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05179",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Improving a trained model involves choosing which components to update and whether to change the training objective. Probes can estimate task variables from learned representations, but whether such…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Can Representation Diagnostics Guide Further Training?",
+  "url": "https://arxiv.org/abs/2612.05179",
+  "use_case": ""
+}

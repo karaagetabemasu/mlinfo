@@ -1,0 +1,33 @@
+{
+  "abstract": "New manipulation tasks rarely require entirely new skills; instead, they recombine familiar action primitives while introducing only a few unseen ones. However, existing continual manipulation policies update uniformly at the task or stage level, ignoring this compositional structure and forcing a trade-off between catastrophic forgetting and restricted plasticity. We present SPARE, a primitive-aware residual mixture-of-experts policy that absorbs familiar primitives into existing action experts and expands capacity guided by kinematic novelty. SPARE assigns demonstration segments to experts in a self-supervised manner via kinematic novelty detection and error-driven competition. Because updating the shared backbone shifts the representations fed into inherited specialists, SPARE anchors expert-facing features and output velocities to the previous-stage policy to keep reused experts effective while mitigating forgetting. On the official RoboCasa lifelong benchmark, SPARE outperforms continual-learning and replay baselines in cumulative success and final-stage skill retention. On a continual benchmark we construct from RoboTwin 2.0, SPARE improves stage-2 retention after stage 3 by 15.4% and zero-shot composition by 6.0% over experience replay with distillation. On the dual-arm robot G2A, we collect demonstrations and train across five tasks over three stages. SPARE reaches 44.8% overall success, outperforming replay with distillation by 16.8%, with gains of 18.0% in stage-2 retention and 12.0% in final-stage acquisition. These results demonstrate that adapting at the primitive level scales continual robot manipulation across open-ended task streams. Our code, benchmark splits, and post-trained checkpoints will be opensourced.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhenlin He",
+    "Haoming Xu",
+    "Mingyue Li",
+    "Lei Lei",
+    "Yaqing Xu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39458",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "New manipulation tasks rarely require entirely new skills; instead, they recombine familiar action primitives while introducing only a few unseen ones. However, existing continual manipulation…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs",
+  "url": "https://arxiv.org/abs/2611.39458",
+  "use_case": ""
+}

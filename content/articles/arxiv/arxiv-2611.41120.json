@@ -1,0 +1,31 @@
+{
+  "abstract": "Goal-image planners built on action-conditioned world models score each predicted outcome by its feature distance to a goal image. For a frozen V-JEPA 2-AC predictor, we ask what changes when its predicted features are compared with the same goal image in another space, and whether sentences can then take the place of goal images. To answer both questions, we map these features into SigLIP's image-text space with ForeSay, a head trained on demonstration frames without text or task-outcome labels. In rearranged LIBERO layouts, a held object must go into a basket without displacing the basket or other objects, and every planner receives a release point above the basket. A planner guided only by distance to this point places no object safely. With the same final goal image, safe placement rises from 35.6% in raw features to 70.1% after projection. On raw features, changing the distance metric or pooling does not close this gap. Raw distance restricted to obstacle patches recovers contact information that whole-frame distance dilutes. In the projected space, scoring the predictions with phrases fixed before testing separates the basket relations reached by candidates executed from new states. Target sentences written by a VLM from the current frame reach 84.1% safe placement without any goal image. Staged goal images, which require a prior execution in the same layout, reach 86.4%.",
+  "abstract_ja": "",
+  "authors": [
+    "Yanshen Xie",
+    "Shicheng Yin",
+    "Kaixuan Yin",
+    "Yang Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41120",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Goal-image planners built on action-conditioned world models score each predicted outcome by its feature distance to a goal image. For a frozen V-JEPA 2-AC predictor, we ask what changes when its…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "ForeSay: Reading World-Model Predictions with Language",
+  "url": "https://arxiv.org/abs/2611.41120",
+  "use_case": ""
+}

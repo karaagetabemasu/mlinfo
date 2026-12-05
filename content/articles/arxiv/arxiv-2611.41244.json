@@ -1,0 +1,30 @@
+{
+  "abstract": "Anomaly detection in temporal graphs is an important challenge with numerous applications. In recent years, a large number of methods for detecting edge, node, and graph-level anomalies have been developed. Yet, most methods target anomalies that manifest at individual timestamps, overlooking window-level anomalies: anomalies that may arise from an abnormal temporal ordering of graph snapshots. While some tensor-based methods have been proposed for detecting abnormal windows, existing solutions struggle with the sparsity of real-world temporal graphs and neglect the nodal attributes. To address these limitations, this work introduces MuTGN, a novel tensor-based autoencoder architecture for window anomaly detection in attributed temporal graphs. MuTGN leverages multilinear algebra to map entire windows of an attributed temporal graph into a compact latent core tensor from which both the evolving graph topology and time-varying node attributes can be reconstructed. Anomalies are then detected by training MuTGN on normal data and identifying windows with high reconstruction errors. In particular, MuTGN is (a) \\emph{temporally and structurally aware}: it can assess whether any segment of an attributed temporal graph is dynamically and/or topologically abnormal; (b) \\emph{aggregation-free}: it is designed to operate directly on highly sparse temporal graphs without requiring time aggregates to densify graph snapshots; (c) \\emph{efficient}: for a window containing $N$ nodes, $K$ timestamps, $M_A$ observed time-stamped edges, and $M_X$ observed time-node feature vectors, its inference time complexity is $\\mathcal{O}(K + N + M_A + M_X)$; and (d) \\emph{effective}: it significantly outperforms state-of-the-art alternatives in detecting a broad range of injected anomalies and successfully detects a real-world Internet outage.",
+  "abstract_ja": "",
+  "authors": [
+    "Maryam Rahmani",
+    "Claire Guilloteau",
+    "Esteban Bautista"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41244",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Anomaly detection in temporal graphs is an important challenge with numerous applications. In recent years, a large number of methods for detecting edge, node, and graph-level anomalies have been…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs",
+  "url": "https://arxiv.org/abs/2611.41244",
+  "use_case": ""
+}

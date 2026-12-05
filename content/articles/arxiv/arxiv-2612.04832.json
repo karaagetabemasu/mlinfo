@@ -1,0 +1,33 @@
+{
+  "abstract": "Generative policies have become a leading approach to robot manipulation, but larger models increase inference costs on compute-limited platforms. One-step flow policies reduce sampling cost but still repeat visual encoding and flow prediction at every policy query. In this paper, we ask whether the flow vector must be recomputed for every action chunk. We propose 0-step Flow policy (0-Flow), which computes the flow once and reuses it for several subsequent chunks. Our key insight is that, during temporally coherent motion, the latent displacement from recent motion to future actions may remain similar across consecutive queries. In a one-step flow from the robot's history, this displacement is exactly the flow vector, whose prediction dominates inference cost. 0-Flow caches this flow vector and adds it to a starting point encoded from the latest robot states, generating new action chunks with zero flow-network evaluations on reuse queries. A reused vector alone does not guarantee accurate actions, so 0-Flow is trained to predict current actions using earlier flow vectors from the same demonstration. An adaptive reuse gate decides when to recompute. Compared with recomputing at every query, 0-Flow saves 55.4% of inference time on 15 LIBERO tasks and 54.6% on five real-robot tasks, with similar success rates. The adaptive reuse gate trades some time savings for more reliable execution, particularly on long-horizon tasks.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuxuan Hu",
+    "Jindou Jia",
+    "Jiaxiao Shi",
+    "Xiangyu Chen",
+    "Chuhao Zhou"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.04832",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Generative policies have become a leading approach to robot manipulation, but larger models increase inference costs on compute-limited platforms. One-step flow policies reduce sampling cost but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.04832",
+  "use_case": ""
+}

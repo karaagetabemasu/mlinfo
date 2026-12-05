@@ -1,0 +1,34 @@
+{
+  "abstract": "How would generated images differ if a source of training data, such as an artist's portfolio, had never been used? Rebuilding the model without that source answers this exactly but requires expensive retraining for each set of removed sources, while training data attribution methods only approximate the answer. We instead build diffusion models that answer this question exactly without retraining. Such a model consists of a shared base model and one component per source, built from its data alone, and removes sources by recombining the remaining components; we call this removal counterfactually exact if it yields exactly the generations of the model rebuilt without them. Equal weights of the components keep exactness but ignore the conditioning input, which harms generation quality, whereas a selector trained on all sources breaks it. We therefore let each source score from its own component how relevant the input is, and let a rule fixed in advance turn the scores into the weights and the merge of the components. We show that recombination stays exact whenever the data of each source affect only its own component and the weights and the merge depend only on the conditioning input, the generation state, and the components. Experiments in text-to-image generation and inpainting show that the models use the sources that each input needs more often than prior compositions that stay exact, and that removing a source changes mainly the generations that relied on it. Exact counterfactuals thus let us measure how each generation depends on each source, and the composition lets us adjust this dependence.",
+  "abstract_ja": "",
+  "authors": [
+    "Naoki Murata",
+    "Yuhta Takida",
+    "Masaaki Imaizumi",
+    "Toshimitsu Uesaka",
+    "Chieh-Hsin Lai"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40604",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "diffusion",
+  "summary": "How would generated images differ if a source of training data, such as an artist's portfolio, had never been used? Rebuilding the model without that source answers this exactly but requires…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "What If This Source Had Never Been Used? Condition-Adaptive Diffusion Composition with Exact Source Counterfactuals",
+  "url": "https://arxiv.org/abs/2611.40604",
+  "use_case": ""
+}

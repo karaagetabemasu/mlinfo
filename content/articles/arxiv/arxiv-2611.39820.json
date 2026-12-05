@@ -1,0 +1,30 @@
+{
+  "abstract": "Cross-layer key--value sharing lets a language model construct the history of a sequence before its final layers predict the next token. We use this separation to reduce the average cost of generating tokens. In \\emph{Mixture of Predictors} (MoP), the original prefix updates the shared state at every step. A learned router selects positions for a distilled two-layer decoder with a 512-token attention window, bypassing the full decoder. Low confidence predictions by the small decoder are rerouted back to the full decoder, which makes predictions together with the non-selected tokens. We evaluate four pretrained models on 1,260 questions from five benchmarks. At 512--800 resident requests on GH200 GPUs, the short decoder supplies 36.5--48.9\\% of decoded tokens and throughput rises by 13.7--18.2\\% over each model's full-depth decoder. This speedup comes with minimal accuracy penalty, differences range from $-0.64$ to $+2.13$ percentage points. On Bolt, for example, throughput rises from 11,622 to 13,222 tokens/s at 600 requests, and the two systems answer 676 and 675 of their 1,253 jointly completed questions correctly.",
+  "abstract_ja": "",
+  "authors": [
+    "Bohang Sun",
+    "Max Zhu",
+    "Pietro Lio",
+    "Jialin Yu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39820",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Cross-layer key--value sharing lets a language model construct the history of a sequence before its final layers predict the next token. We use this separation to reduce the average cost of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "MoP: Mixture of Predictors",
+  "url": "https://arxiv.org/abs/2611.39820",
+  "use_case": ""
+}

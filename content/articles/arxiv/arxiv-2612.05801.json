@@ -1,0 +1,37 @@
+{
+  "abstract": "Detecting change between images acquired at two time points requires separating changes of interest from pseudo-changes introduced by differences in acquisition and alignment. In longitudinal retinal optical coherence tomography, this challenge arises when determining whether disease activity has decreased, remained stable, or worsened between two examinations: differences in retinal orientation, visible area, and local alignment coexist with, and can obscure, pathological change. Direct image-pair classifiers must resolve this ambiguity implicitly, whereas registration is conventionally used only to align images before comparison. We propose a registration-guided framework that addresses geometric variation explicitly and uses the estimated intervisit deformation as evidence of change. Anatomical standardization first flattens each scan and masks nonretinal background; an unsupervised registration network then estimates dense intervisit deformation; and a dual-stream classifier combines image features with displacement and divergence maps to predict the direction of activity change. Under a unified training protocol, the framework outperformed five reproduced baselines on a public longitudinal dataset for neovascular age-related macular degeneration, achieving a macro-averaged F1 score of 0.86. Without any retraining or fine-tuning, external validation on an in-house central serous chorioretinopathy cohort and a public dataset containing diabetic retinopathy and diabetic macular edema achieved macro-averaged F1 scores of 0.73 and 0.63, respectively. These results indicate that registration-derived geometry provides evidence of change that complements image appearance, beyond its conventional role in alignment.",
+  "abstract_ja": "",
+  "authors": [
+    "Tianze Tang",
+    "José Morano",
+    "Marzieh Oghbaie",
+    "Botond Fazekas",
+    "Qing Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05801",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Detecting change between images acquired at two time points requires separating changes of interest from pseudo-changes introduced by differences in acquisition and alignment. In longitudinal retinal…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Deformation as Evidence: Registration-Guided Change Detection in OCT",
+  "url": "https://arxiv.org/abs/2612.05801",
+  "use_case": ""
+}

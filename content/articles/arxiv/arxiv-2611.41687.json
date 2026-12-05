@@ -1,0 +1,25 @@
+{
+  "abstract": "In autonomous racing, vehicle dynamics models are usually developed and fitted on track data. Afterwards, they are used on the same track or on another one. The latter case is more complex, especially when the type of the track changes. We test three different models, fitted on a road course, on a banked oval: a single-track physics model, the Deep Dynamics Model and a re-implementation of DynSSM. On the road course, the physics model is more accurate on the 2 s horizon than an extrapolation with constant velocities. This changes on the banked oval: here, all three are worse than the extrapolation. While driving, the car sees the error of each onestep prediction one sample later. We propose DELTA, an online layer which sorts these errors into a table over speed and lateral acceleration. Every prediction step adds the matching table value. It needs no offline training and about 30 lines of code. Furthermore, it is deployable with all three models we evaluate and lowers the 2 s error of the physics model and DynSSM by 60 to 66 %, that of DDM by 34 to 55 %. With DELTA, the physics single-track model comes close to the best learned model, about 8 % behind it at 2 s when fitted from neutral initial values, and it predicts 16 384 candidates over 2 s in about 10 ms on a GPU. The gain of DELTA is confirmed with data from another team and car, using the BETTY dataset. Using DELTA, all three models keep the car on track with improved predictions in a closed-loop simulation on unseen ovals.",
+  "abstract_ja": "",
+  "authors": [
+    "Niklas Holle"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41687",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In autonomous racing, vehicle dynamics models are usually developed and fitted on track data. Afterwards, they are used on the same track or on another one.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing",
+  "url": "https://arxiv.org/abs/2611.41687",
+  "use_case": ""
+}

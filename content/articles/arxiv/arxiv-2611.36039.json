@@ -1,0 +1,36 @@
+{
+  "abstract": "Vision-language models for 3D computed tomography (CT) learn from scans paired with radiology reports, yet most treat the report, whole or in pieces, as a caption. A report is closer to a checklist: it states dozens of findings, many of them negative, each in a small part of the scan, and often says where. We propose STAT (STatus-Aligned Typed findings), which supervises every reported finding, with its status and its stated location, on the patch tokens of the scan. An open-weight language model rewrites each report sentence into typed findings: a finding name, a status of present, absent, or uncertain, and a location. The status sets the target, so a negated mention never trains its finding as present. Each finding is scored against all patch tokens by log-sum-exp pooling, and its lobe or side is predicted at the tokens it selects, without masks or boxes. Only a linear head of 0.65M parameters is trained between frozen encoders, so one design choice can change at a time. On these encoders, report sentences add about 20 points of AUROC over whole reports in-domain, typed findings add 4 more, more than half of it through the status, and patch tokens and the CT encoder (over a natural-image one) add 2 to 6 each. Trained on these weak labels, which include the benchmark findings, STAT reaches the highest zero-shot macro AUROC on in-domain chest CT (87.7), chest CT from an external hospital (82.8), and abdominal CT (92.3), ahead of models that train their encoders. It outperforms prior zero-shot models, which also train on labels of the benchmark findings, by 2.1 points in-domain and 3.9 at the external hospital, where the prior state-of-the-art zero-shot model scores 78.9 and the classifier 79.6. The same head points at findings and organs without mask supervision, and training stated locations as words lifts organ words from 42% to 58% on their organ.",
+  "abstract_ja": "",
+  "authors": [
+    "Ömer Faruk Durugöl",
+    "Jiayi Wang",
+    "Teodora Spasojevic",
+    "Hadrien Reynaud",
+    "Ibrahim Ethem Hamamci"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.36039",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Vision-language models for 3D computed tomography (CT) learn from scans paired with radiology reports, yet most treat the report, whole or in pieces, as a caption. A report is closer to a checklist:…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Clinical Reports Are Not Image Captions",
+  "url": "https://arxiv.org/abs/2611.36039",
+  "use_case": ""
+}

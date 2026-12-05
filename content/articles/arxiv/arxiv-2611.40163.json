@@ -1,0 +1,34 @@
+{
+  "abstract": "Autonomous airport taxiing requires accurate localization on complex airport surfaces. Backup systems that do not depend on satellite navigation are needed to reduce failure risk and improve operational resilience. Vision-based systems have emerged as a promising alternative, but existing vision-based approaches do not yet provide probabilistic absolute position estimates with calibrated uncertainty. We present an end-to-end pipeline that combines an image segmentation network with a Bayesian filtering approach to produce a probabilistic position estimate. Instead of directly using the image segmentations in the filter, we first compute the principal components to compress the high-dimensional segmentation masks into compact representations. We calibrate the probabilistic position estimate via a post-hoc multivariate Student-t distribution transfer. To support training and evaluation, we release the first publicly available dataset for vision-based airport surface localization, consisting of 10,000 static image-mask pairs and 120 trajectories at Ohio University Airport. We evaluate our framework on a suite of simulated trajectories based on tracking accuracy and calibration of the reported probabilistic estimate. Across 60 test trajectories, the filter achieves a median cross-track error of 0.07 m, a median along-track error of 1.95 m, and an expected calibration error of 0.045 after post-hoc distributional recalibration.",
+  "abstract_ja": "",
+  "authors": [
+    "Eleanor J. Prince",
+    "Olivia B. Bruvik",
+    "Marc R. Schlichting",
+    "Sydney M. Katz",
+    "Caroline E. Cahilly"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40163",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Autonomous airport taxiing requires accurate localization on complex airport surfaces. Backup systems that do not depend on satellite navigation are needed to reduce failure risk and improve…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "Filtering Framework for Aircraft Localization During Taxiing Using Semantic Segmentation",
+  "url": "https://arxiv.org/abs/2611.40163",
+  "use_case": ""
+}

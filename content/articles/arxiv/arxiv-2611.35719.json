@@ -1,0 +1,29 @@
+{
+  "abstract": "Neural inertial odometry typically estimates motion from a single inertial measurement unit (IMU). On wearable systems and embodied platforms, IMUs at different locations capture complementary cues to body motion, allowing a velocity estimate from one IMU to serve as a training signal for the other. The reliability of this signal, however, varies with local motion, and either sensor stream may be interrupted. The central challenge is to derive reliable cross-IMU supervision from observations of varying quality while retaining the ability to estimate body motion from either IMU alone. To this end, we introduce ICML, a dual-IMU odometry framework that combines Intra-IMU spectral encoding with Cross-IMU Mutual Learning. Within each branch, a Local Dynamics Expert (LDE) captures multiscale motion changes from wavelet subbands, while a Global Spectral Expert (GSE) models cross-frequency dependencies in the full-window Fourier spectrum. A learned gate fuses these representations, enabling each branch to independently estimate the velocity of a common body reference point and its componentwise uncertainty. For each synchronized window, we jointly model the branches' predictive variances and error correlation to derive minimum-variance fusion weights for each velocity component. These weights fuse the estimates at inference and determine how strongly each branch teaches its peer during training, allowing either branch to take the lead as motion and relative reliability vary across axes. Experiments on RoNIN, CoWear, GrandTour, and a self-collected UAV dataset span wearable, aerial, and quadruped motion. Against the strongest reported single-IMU baselines, ICML reduces ATE by 12.4--30.5% across the four datasets. The code is publicly available at https://github.com/Ly041021/ICML.",
+  "abstract_ja": "",
+  "authors": [
+    "Yan Li",
+    "Yang Liu",
+    "Yuanchao Shu",
+    "Jiming Chen",
+    "Liang Li"
+  ],
+  "category": "mlops",
+  "codeUrl": "https://github.com/Ly041021/ICML",
+  "hasCode": true,
+  "id": "arxiv-2611.35719",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "deployment",
+  "summary": "Neural inertial odometry typically estimates motion from a single inertial measurement unit (IMU). On wearable systems and embodied platforms, IMUs at different locations capture complementary cues…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Trust to Teach: Intra-IMU Spectral Encoding and Cross-IMU Mutual Learning for Inertial Odometry",
+  "url": "https://arxiv.org/abs/2611.35719",
+  "use_case": ""
+}

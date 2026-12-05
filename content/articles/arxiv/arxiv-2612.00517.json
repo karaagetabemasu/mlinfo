@@ -1,0 +1,29 @@
+{
+  "abstract": "Musculoskeletal humanoids have many muscles actuating far fewer joints, resulting in a high-dimensional, underdetermined control problem that makes efficient and generalizable policy learning challenging. Learned world models enable efficient first-order optimization through differentiable dynamics predictions. However, forward-prediction training does not directly constrain their derivatives, and inaccurate gradients can limit generalization to unseen motions. Alternatively, differentiable simulators provide high-fidelity physics-based gradients and improve generalization, but their backward computation is expensive. To address both challenges, we propose AdjointMimic, a hybrid physics-neural adjoint method. We decompose the position Jacobian into an efficiently computable physical term and a configuration-dependent residual that dominates backward computation, approximating only the latter with a neural network. We retain simulator rollouts and combine the learned residual with physical derivatives for policy training. Since the residual contributes to the backward signal through its product with the incoming adjoint, we train it with an adjoint-weighted objective that directly penalizes errors in this contribution. Across two redundantly actuated musculoskeletal humanoid benchmarks, AdjointMimic improves motion generalization success rate by 159% over all baselines on average, while reducing training cost by 2.33 times and 1.56 times compared with differentiable simulation.",
+  "abstract_ja": "",
+  "authors": [
+    "Pingchuan Ma",
+    "Yifan Li",
+    "Zhi Tu",
+    "Mayank Darbari",
+    "Zhen Tan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00517",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Musculoskeletal humanoids have many muscles actuating far fewer joints, resulting in a high-dimensional, underdetermined control problem that makes efficient and generalizable policy learning…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation",
+  "url": "https://arxiv.org/abs/2612.00517",
+  "use_case": ""
+}

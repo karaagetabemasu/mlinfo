@@ -1,0 +1,31 @@
+{
+  "abstract": "When a person asks for their data to be removed from a machine learning model, the safest answer is to retrain the model without that data. Retraining is expensive, so most methods take a shortcut, and it is hard to tell whether the shortcut really removed the data. We look at this problem from two sides. First, we build models whose weights are written rather than trained: fixed features designed before any data are seen, followed by steps that each have an exact formula. For these models, a cheap deletion gives exactly the model that retraining would give, even when the pipeline also tunes a hyperparameter and labels unlabelled data for itself. In 2,400 deletion requests on three datasets, the cheap deletion matched retraining every time, up to rounding error. Exact deletion is not privacy, though: comparing the model before and after a deletion reveals which records were deleted (AUC 0.89-0.98). Second, for ordinary networks trained by gradient descent, we prove that no test of the model's outputs can show that the data are gone, so we compare internal layers with retrained models instead. A backdoor case study shows why this matters. With only 10% of the poisoned images known, a one-layer edit lowers the attack success rate on CIFAR-10 ResNet-18 to 1.5-7.8%, while retraining on the remaining data keeps it at 76-100%. Yet the trigger is still stored in earlier layers and returns after one to ten training steps.",
+  "abstract_ja": "",
+  "authors": [
+    "Soumik Bhattacharjee",
+    "Musa Tur Farazi",
+    "Md Nasir Uddin",
+    "Tishna Sabrina",
+    "Chowdhury Mohammad Rakin Haider"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41496",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "When a person asks for their data to be removed from a machine learning model, the safest answer is to retrain the model without that data. Retraining is expensive, so most methods take a shortcut,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Forgetting by Rewriting: Exact Unlearning for Written Networks, and Why Output Scores Cannot Prove Forgetting",
+  "url": "https://arxiv.org/abs/2611.41496",
+  "use_case": ""
+}

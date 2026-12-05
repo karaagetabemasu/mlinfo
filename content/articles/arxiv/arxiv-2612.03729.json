@@ -1,0 +1,31 @@
+{
+  "abstract": "Vision-language agents for mobile manipulation are increasingly distilled from frontier models into compact students for local deployment, yet prevailing training treats the teacher's reply to a failed skill as ground truth rather than as an untested answer. Executing candidate retries from saved simulator states reveals two obstacles: most failures of a distilled student admit no successful retry, and its teacher, which answers without execution, distinguishes them only weakly, so imitation makes the student more persistent. Methods that retain only verified corrections provide no label for failures the agent should abandon. We introduce ActiveMoMa, a framework that decouples recovery proposal from verification. Its verified distillation executes candidates from the teacher, the student and a parameter grid from saved states of the student's own failures. The outcomes supervise the retry-or-replan decision, the skill parameterization and the replan target, and the student learns active recovery: to retry where a retry can succeed and otherwise to seek another way to complete the task. Trained solely in simulation on a different robot, it transfers to a real robot and new tasks through a shared skill interface for perception, planning and physical grasping whose tools report only measured outcomes. On BEHAVIOR-1K, ActiveMoMa replans at 54% of unrecoverable failures and 13% of recoverable ones, whereas its teacher does so at 38% and 24%, and the same student without verification at 3% and 0%. On unseen instances of six household tasks it attains 72.4%, against 66.4% without verification and within one point of its teacher. The 8B student decides over 8 times faster than its teacher and wastes about 40% fewer calls after failures than without verification. Executed outcomes thus supervise recovery more effectively than a stronger model's untested judgment.",
+  "abstract_ja": "",
+  "authors": [
+    "Lin Qian",
+    "Yuehao Huang",
+    "Xinhai Li",
+    "Xiaotao Zhang",
+    "Xuanrui Cui"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.03729",
+  "likes_count": 0,
+  "publishedAt": "2026-12-02",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Vision-language agents for mobile manipulation are increasingly distilled from frontier models into compact students for local deployment, yet prevailing training treats the teacher's reply to a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation",
+  "url": "https://arxiv.org/abs/2612.03729",
+  "use_case": ""
+}

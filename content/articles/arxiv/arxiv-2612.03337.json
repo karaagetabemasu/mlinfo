@@ -1,0 +1,32 @@
+{
+  "abstract": "Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models offer an end-to-end framework by jointly modeling visual observations, language instructions, and control actions. Although each instruction typically describes a compact maneuver, its execution unfolds over time and across changing viewpoints, requiring the policy to jointly model temporal evolution and the cross-view geometry linking observations to the current scene. To this end, we propose AeroChrono, a temporal VLA model for language-guided fine-grained UAV flight. AeroChrono combines geometry-conditioned visual history with short-horizon future-motion supervision to capture temporal information during continuous flight. Specifically, it expresses historical viewing geometry in the current heading-aligned local frame and retrieves decision-relevant history under a fixed visual-token budget. It further derives multi-horizon displacement and relative-yaw targets from future poses in demonstration trajectories to learn short-term motion trends. The future-motion head is used only during training, while cached historical visual features enable efficient online control at deployment without additional manual annotations. Experimental results demonstrate that AeroChrono achieves a 7.69% higher success rate (SR) and a 7.67% higher normalized Dynamic Time Warping (nDTW) than state-of-the-art baselines. Real-world flights further demonstrate AeroChrono's capability for online closed-loop control.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaibo Yang",
+    "Enze Zhu",
+    "Xuyang Li",
+    "Wenxiang Huo",
+    "Yongkang Zou"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.03337",
+  "likes_count": 0,
+  "publishedAt": "2026-12-02",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight",
+  "url": "https://arxiv.org/abs/2612.03337",
+  "use_case": ""
+}

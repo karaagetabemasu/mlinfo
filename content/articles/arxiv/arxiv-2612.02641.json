@@ -1,0 +1,27 @@
+{
+  "abstract": "Multiscale generative models learn from transformed versions of the training data along a path of intermediate representations, such as different noise levels in diffusion models or spatial resolutions in multiresolution models. Can learning along such paths reduce the sample complexity of generative modeling? We investigate this question while holding the original training samples and a local learning algorithm fixed. For binary coordinates arranged on a cycle with an Ising distribution, the learner uses neighboring triples to estimate an interaction parameter $κ$, which controls the strength of dependence between neighboring coordinates. We compare learning only from the original samples followed by Gibbs sampling at stationarity, multiresolution learning by repeatedly retaining every other coordinate, and discrete diffusion through independent coordinate flips. For fixed dimension $N$ and finite $κ$, we derive the leading $1/n$ coefficients of expected KL risk for the Gibbs and multiresolution samplers. Our analysis shows that multiresolution learning has the smaller coefficient when dependence between coordinates is sufficiently strong. As $κ\\to\\infty$, the ratio of Gibbs to multiresolution coefficients approaches $(N-1)/\\log_2 N$, which grows without bound with $N$. By contrast, we prove that the discrete diffusion path destroys nearest-neighbor locality. For each fixed positive finite terminal time and sufficiently strong interaction, the resulting reverse sampler based on learned Ising distributions has nonvanishing KL risk uniformly over training sample size. These results show that multiscale learning can substantially reduce sample complexity, but the advantage depends on choosing a path suited to the learning algorithm and the target distribution's dependence structure, as well as on the strength of that dependence.",
+  "abstract_ja": "",
+  "authors": [
+    "Amir R. Asadi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.02641",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multiscale generative models learn from transformed versions of the training data along a path of intermediate representations, such as different noise levels in diffusion models or spatial…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Multiscale Learning Can Reduce Sample Complexity",
+  "url": "https://arxiv.org/abs/2612.02641",
+  "use_case": ""
+}

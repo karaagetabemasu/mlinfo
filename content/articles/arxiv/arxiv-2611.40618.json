@@ -1,0 +1,31 @@
+{
+  "abstract": "In the perimeter defense problem, a team of defenders must intercept intruders approaching a protected region before any of them crosses its boundary. Decentralized solutions generally decide which defender engages which intruder by communicating, through a consensus-based auction or a partition of the perimeter that the team maintains jointly, so team performance inherits the reliability of the communication channel. This paper asks whether the assignment can instead be resolved from each defender's own observations. It presents CARE (Communication-free planning using Adaptive Regions of Engagement), a policy in which a defender senses over its full detection radius but commits only within an engagement region whose radius is the distance to its nearest observed teammate. Duplicate commitments are not prevented but allowed to decay: the overlap that admits an intruder to the candidate sets of two defenders shrinks as the two defenders converge on the intruder. Each defender additionally maintains a wrapped-normal estimate of the bearings at which it has observed arrivals, and drifts its home position toward the density-weighted centroid of its own arc. This recovers the benefit of an adaptive partition without requiring any communication. Across 193 scenarios and 38,600 seed-paired episodes, CARE, without any communication, marginally outperforms both baselines run with their communication intact, by \\(0.012\\) in capture rate over an adaptive partitioning method and by \\(0.005\\) over a decentralized bundle auction with unrestricted communication. Removing the auction's messages lowers its capture rate by \\(0.161\\), whereas a single hop of target-intent sharing raises CARE's by only \\(0.0004\\), indicating that the coordination CARE forgoes is not coordination it needs. CARE is demonstrated on a Crazyflie team.",
+  "abstract_ja": "",
+  "authors": [
+    "Prajwal Vijay",
+    "Vignesh Gurumurthy",
+    "Varad Vaidya",
+    "Shubham Singhal",
+    "Shridhar Velhal"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40618",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "In the perimeter defense problem, a team of defenders must intercept intruders approaching a protected region before any of them crosses its boundary. Decentralized solutions generally decide which…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "CARE: Communication-Free Planning using Adaptive Regions of Engagement for Perimeter Defense",
+  "url": "https://arxiv.org/abs/2611.40618",
+  "use_case": ""
+}

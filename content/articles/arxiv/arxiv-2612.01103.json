@@ -1,0 +1,30 @@
+{
+  "abstract": "Period estimation for irregularly sampled series is usually a search over trial frequencies, on a grid whose density grows with record length and whose highest peak can be a harmonic of the true period. Several learned estimators take such frequency-resolved inputs and inherit the same grid. We introduce LagFormer, which identifies the period from self-similarity on a logarithmic lag axis, where a fixed relative resolution suffices. An exact correlogram bins every pair of observations by time difference, handling arbitrary sampling without interpolation, and compares observed values alongside channels learned by a transformer. Since each period bin spans a whole number of lag bins, every candidate period's multiples lie at fixed lag offsets, which a harmonic comb gathers for a network outputting a distribution over log-period. A local refinement sharpens the estimate within the selected harmonic. Trained only on synthetic series that replay real sampling and noise, LagFormer finds the period within 10% on 90.2% of held-out synthetic series, against 69.3% for a Lomb-Scargle periodogram and 85.0% for PDM, without a fine global frequency search. On real survey time series it agrees with the catalogue period on 80.6%, and among series where LagFormer and the published period select the same multiple, LagFormer's period produces a tighter overlay of repeated cycles in 51.9% of cases.",
+  "abstract_ja": "",
+  "authors": [
+    "Tejas Lohia",
+    "Matthew Graham",
+    "Andrew Drake",
+    "Ashish Mahabal"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01103",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Period estimation for irregularly sampled series is usually a search over trial frequencies, on a grid whose density grows with record length and whose highest peak can be a harmonic of the true…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": []
+  },
+  "title": "LagFormer: Regressing Periods from Sparse, Irregularly Sampled Series",
+  "url": "https://arxiv.org/abs/2612.01103",
+  "use_case": ""
+}

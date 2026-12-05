@@ -1,0 +1,29 @@
+{
+  "abstract": "Robot planners and generative policies can propose many candidate actions, but the robot must decide before execution which one will succeed. An action's outcome is far easier to recognize from its execution recording than to predict from the scene and plan. On dynamic grasping, a reader of a short outcome clip reaches AUC 0.85 from 16 labeled source episodes, while a pre-action predictor reaches 0.70 using all 158. Generated futures do not close this gap. In a pushing diagnostic, a readout that identifies the best action perfectly from simulator-rendered futures performs near chance on DreamDojo generations. Read-to-Verify (R2V) therefore uses recorded executions to train a pre-action verifier. A reader fitted on labeled executions scores additional recordings, and a verifier predicts those scores from the scene and proposed action alone. With the action generator fixed, a tree-based R2V verifier raises grasp success from 47.5% with one candidate to 69.0% with the full pool, versus 59.6% for direct supervision, and the improvement holds for both tree and neural verifiers on the full evaluation set. With 16 labeled source episodes and additional unlabeled recordings, a neural verifier matches direct supervision on 128 labeled episodes. Recording-window and self-training controls attribute the gain to outcome information in the recordings.",
+  "abstract_ja": "",
+  "authors": [
+    "Sunwoo Hong",
+    "Ali Pesaranghader",
+    "Se-Young Yun"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39882",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Robot planners and generative policies can propose many candidate actions, but the robot must decide before execution which one will succeed. An action's outcome is far easier to recognize from its…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Hindsight Unlocks Robot Test-Time Compute",
+  "url": "https://arxiv.org/abs/2611.39882",
+  "use_case": ""
+}

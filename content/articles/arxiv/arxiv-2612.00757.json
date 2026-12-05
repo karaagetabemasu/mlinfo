@@ -1,0 +1,28 @@
+{
+  "abstract": "Trajectory optimization can synthesize highly dynamic robot behaviors, but computing these trajectories under collision, contact, and input constraints can take seconds to minutes. Reducing solve times to milliseconds could enable robots to replan as their environment changes and would allow trajectory optimization to run inside control loops or learning pipelines. To address this gap, this paper introduces FLINT, a trajectory optimizer based on the Affine Geometric Heat Flow, a partial differential equation whose evolution drives trajectories toward low-cost solutions. FLINT uses an adaptive step numerical simulation scheme to construct a solution to the affine geometric heat flow and an augmented-Lagrangian method to handle constraints. Motivated by the theory of finite-time gradient flows, this paper bounds the steps FLINT needs to reach a chosen stationarity tolerance for each augmented Lagrangian subproblem. In addition, this paper shows how to compute control inputs from the planned trajectory and bound how closely those inputs reproduce the planned motion in the robot model. Experiments on a 7-joint arm, a mobile manipulator in point-cloud scenes, and a 22-joint humanoid demonstrate FLINT computes constrained trajectories in tens of milliseconds, between one and four orders of magnitude faster than other trajectory optimizers while maintaining comparable or better success rates. The project page can be found at https://roahmlab.github.io/FLINT/.",
+  "abstract_ja": "",
+  "authors": [
+    "Ram Vasudevan",
+    "Ryan Tsai",
+    "Seth Isaacson",
+    "Cesar E. Ramos Chuquiure"
+  ],
+  "category": "mlops",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00757",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "pipeline",
+  "summary": "Trajectory optimization can synthesize highly dynamic robot behaviors, but computing these trajectories under collision, contact, and input constraints can take seconds to minutes. Reducing solve…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization",
+  "url": "https://arxiv.org/abs/2612.00757",
+  "use_case": ""
+}

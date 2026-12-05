@@ -1,0 +1,28 @@
+{
+  "abstract": "Large language models (LLMs) are used in increasing amounts for automated essay scoring (AES), yet evaluations typically test few proprietary models, rarely report token usage or cost, and summarize agreement with a single coefficient. We score 1,000 essays from ASAP 2.0 with 18 open-weight LLMs (21B-1.6T parameters) and 4 proprietary models using one role-based rubric prompt with schema-constrained output. No open-weight model reaches the quadratic weighted kappa (QWK) of 0.70 required for operational automated scoring (best QWK 0.604), model size is a weak predictor of agreement, and Gemma-4-31B is statistically tied with the best model, the 744B GLM-5.2, at 6.4x lower token cost. All models share two error patterns: predicted scores cluster in the middle of the scale, and they correlate far less with essay length than human scores do (Spearman $ρ$ = 0.42 vs. 0.73). When 100 human-scored essays are used to map scores onto the human scale (post-hoc calibration), essay length alone (QWK 0.688) outperforms every LLM, whereas combining the three strongest LLMs with length reaches 0.758, comparable to human-human agreement, and largely transfers to unseen prompts. Zero-shot LLM scoring is thus limited by calibration, not model capacity. Code is available at https://anonymous.4open.science/r/close-in-order_off-in-scale-48D1",
+  "abstract_ja": "",
+  "authors": [
+    "Kai Rangel",
+    "Eduardo Davalos"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39949",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Large language models (LLMs) are used in increasing amounts for automated essay scoring (AES), yet evaluations typically test few proprietary models, rarely report token usage or cost, and summarize…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Close in Order, Off in Scale: Calibrating Zero-Shot LLM Essay Scores with Human Ratings",
+  "url": "https://arxiv.org/abs/2611.39949",
+  "use_case": ""
+}

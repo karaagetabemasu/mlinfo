@@ -1,0 +1,35 @@
+{
+  "abstract": "Implants are absent from preoperative cone-beam computed tomography (CBCT), and commercial planning software often restricts access to planned implant coordinates. To obtain training labels, registration-based methods align paired scans and transfer the positions of visible implants from postoperative to preoperative CBCT. This requires paired acquisitions and makes the labels sensitive to registration errors. Registration-free masking retains the postoperative labels but obscures local anatomy relevant to planning. In this paper, we propose an implant-removal paradigm that uses 3D texture restoration to generate image--label training pairs without paired-scan registration. Each pair consists of a postoperative CBCT scan restored at the implant site and its original implant-position annotation in the same coordinate system. To realize this paradigm, we develop UnImplant, a 3D latent diffusion restoration network. Dual-context conditioning (DCC) guides latent generation with local and target-occluded whole-jaw features. A known-region anchored decoder (KAD) complements this conditioning by directly injecting observed tissue features as multiscale volumetric residuals during image reconstruction, improving texture consistency and boundary continuity. The restored postoperative scans are used to train downstream networks, which are evaluated directly on real preoperative CBCT. We also introduce and will publicly release ImplantAtlas, the first public multi-center CBCT dataset for dental implant planning, comprising 2,566 scans from three clinical centers. Extensive experiments on ImplantAtlas demonstrate the effectiveness of our implant-removal paradigm and highlight its potential for dental implant planning.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinquan Yang",
+    "Kun Tang",
+    "Jianfeng Ren",
+    "Xin Chen",
+    "Kian Ming Lim"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01256",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Implants are absent from preoperative cone-beam computed tomography (CBCT), and commercial planning software often restricts access to planned implant coordinates. To obtain training labels,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "3D Texture Restoration based Pair-Data Generation for Dental Implant Planning",
+  "url": "https://arxiv.org/abs/2612.01256",
+  "use_case": ""
+}

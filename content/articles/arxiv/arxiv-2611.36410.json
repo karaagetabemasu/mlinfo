@@ -1,0 +1,26 @@
+{
+  "abstract": "Regret matching needs no step-size tuning and drives the counterfactual regret minimisation solvers behind superhuman poker agents. Decision-time solvers need the last iterate that agents play in practice to converge, whereas classical guarantees cover only the time-averaged strategy, whose use requires storing a second strategy copy while the last iterate can cycle. In self-play on a 2p0s matrix game, a scale-invariant modification restores an optimal parameter-free average-iterate convergence rate, yet its effective step size is the inverse regret-vector length. Because this trajectory-dependent quantity might not converge, fixed-step contraction arguments fail, while clipping makes updates nonsmooth and fixed points form a cone. Prior work proved a conditional last-iterate rate requiring two payoff evaluations per round, leaving open both how large the step size grows for a single-call learner under simultaneous or alternating schedules and a finite-round test for entering the convergence regime. Here, we analyse scale-invariant predictive regret matching plus with one payoff evaluation per round under both schedules, proving an explicit upper bound showing its regret norm saturates at a finite limit. We derive the exact local recursion on the equilibrium face and its closed-form convergence rate, finding sharp stability thresholds on the limiting step size of $1/\\sqrt3$ and $2/3$ with a fastest contraction rate of $1/\\sqrt2$. We also provide a single-round certificate applying whenever the algorithm lands strictly below its schedule's threshold from any initial regrets. Across 240 random games, our closed-form rates match empirical slopes, all 163 games with a rank-unique mixed equilibrium are certified below threshold, and alternating updates approach a factor-of-two speedup on larger games. These results give explicit parameter-free last-iterate rates at one evaluation per round.",
+  "abstract_ja": "",
+  "authors": [
+    "Boning Li",
+    "Longbo Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.36410",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Regret matching needs no step-size tuning and drives the counterfactual regret minimisation solvers behind superhuman poker agents. Decision-time solvers need the last iterate that agents play in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Linear Last-Iterate Convergence of Single-Call Scale-Invariant Regret Matching",
+  "url": "https://arxiv.org/abs/2611.36410",
+  "use_case": ""
+}

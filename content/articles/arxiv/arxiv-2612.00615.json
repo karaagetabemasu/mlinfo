@@ -1,0 +1,31 @@
+{
+  "abstract": "Cross-lingual topic assignment allows a document service trained in one language to index texts written in another. We test how scoring rules affect model comparisons on matched English, German, and Polish versions of 600 European Union laws. For each of two backbones, we compare two low-rank adaptation configurations selected on English development data under equal search budgets. We examine fixed and refitted English heads and estimate label offsets on 128 separate, unlabeled parallel laws. For the fixed heads, target-language mean R-precision rose from 33.47% to 44.87% (+11.40 percentage points, joint 95% interval 9.11 to 13.44). Document ordering within each language and topic was invariant to the score transformation. For fixed three-label output on Polish laws, the Qwen micro-F1 gap (rank 64 minus rank 16) shifted from -5.46 to +4.15 percentage points after alignment, reversing the two configurations' order. In the full candidate set, multilingual E5 had the highest point estimates on both legal metrics in both target languages under raw and aligned scoring. On held-out natural language inference, the two Qwen configurations kept the same ordering under the prespecified calibration test, while refitting the classifier reversed the SmolLM3 ordering under raw scoring. The results identify which model comparisons depend on the output rule, the classifier head, and the available calibration texts.",
+  "abstract_ja": "",
+  "authors": [
+    "Yunsong Hong",
+    "Yiheng Yang",
+    "Pinyi Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00615",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Cross-lingual topic assignment allows a document service trained in one language to index texts written in another. We test how scoring rules affect model comparisons on matched English, German, and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "How Scoring Choices Affect Model Comparisons in Cross-Lingual Legal Document Classification",
+  "url": "https://arxiv.org/abs/2612.00615",
+  "use_case": ""
+}

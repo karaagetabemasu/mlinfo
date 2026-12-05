@@ -1,0 +1,36 @@
+{
+  "abstract": "Zero-shot anomaly detection (ZSAD) aims to detect anomalies in unseen categories without target-domain training. CLIP-based methods learn normal and abnormal text anchors, while recent approaches also adapt visual features. We find that visual adaptation changes how these anchors evolve: they continue to move, but their separation barely grows, unlike in prompt-only learning. We call this phenomenon anchor erosion. We propose CoMAS, a Cross-Model Anchor Sharing framework in which two complementary decoders share one pair of text anchors. In Shared-Anchor Co-Reading, a lightweight structural decoder on frozen DINO features reads the same anchors as the adapted CLIP decoder, so that both decoders score patches against a common normal-abnormal reference and both pixel-level losses train the anchors, which keep separating despite visual adaptation. On the CLIP branch, a DINO-Guided Adapter injects structural context into the adapted features, while Cross-Model Residual Generation corrects their normal bias through a bounded, patch-specific visual residual. The two maps are fused into the final anomaly map. Across 15 industrial and medical datasets, CoMAS achieves the best image-level AUROC on all nine detection benchmarks and the best PRO on 11 of 12 localization benchmarks among the compared CLIP-based methods. Controlled comparisons with the same encoders show that shared-anchor learning improves cross-domain transfer beyond simply adding a second encoder or increasing anchor separation. The code will be available at https://github.com/wenyang001/CoMAS.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenyang Liu",
+    "Yuanming Zhang",
+    "Tianyi Liu",
+    "Kejun Wu",
+    "Adams Wai-Kin Kong"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/wenyang001/CoMAS",
+  "hasCode": true,
+  "id": "arxiv-2612.05319",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Zero-shot anomaly detection (ZSAD) aims to detect anomalies in unseen categories without target-domain training. CLIP-based methods learn normal and abnormal text anchors, while recent approaches…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection",
+      "generation",
+      "anomaly-detection"
+    ]
+  },
+  "title": "When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection",
+  "url": "https://arxiv.org/abs/2612.05319",
+  "use_case": ""
+}

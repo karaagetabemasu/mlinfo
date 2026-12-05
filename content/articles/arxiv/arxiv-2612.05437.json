@@ -1,0 +1,31 @@
+{
+  "abstract": "Multimodal imbalanced learning aims to prevent multimodal models from over-relying on a subset of modalities and under-exploiting complementary evidence. Existing methods primarily mitigate modality competition by regulating encoder optimization, overlooking the role of the decision layer in allocating classwise evidence and returning supervision to modality encoders. In this paper, we identify an imbalance-reinforcing feedback loop: unequal modality learning biases classwise decision allocation, which in turn determines the supervision returned to each modality, reinforcing the imbalance. Encoder-side modulation can rebalance encoder optimization, yet it cannot directly intervene in the decision layer that determines the supervision returned to each modality. To interrupt this feedback loop, we propose Counterfactual Dual Reallocation (CDR), a dual-sided optimization framework. On the encoder side, CDR preserves modality-specific supervision through counterfactual residual transport. On the decision side, CDR reallocates classwise decision updates according to counterfactual modality evidence, with detached evidence accumulated over each epoch to provide reliable guidance despite sparse class observations within individual mini-batches. CDR introduces no additional trainable parameters or inference overhead while consistently improving both multimodal performance and robustness across multiple benchmarks, fusion architectures, and controlled settings.",
+  "abstract_ja": "",
+  "authors": [
+    "Siqi Lu",
+    "Yongbin Zheng",
+    "Jianhang Yao",
+    "Wanying Xu",
+    "Jiansong Yang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.05437",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Multimodal imbalanced learning aims to prevent multimodal models from over-relying on a subset of modalities and under-exploiting complementary evidence. Existing methods primarily mitigate modality…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Breaking the Feedback Loop: Counterfactual Dual Reallocation for Multimodal Imbalanced Learning",
+  "url": "https://arxiv.org/abs/2612.05437",
+  "use_case": ""
+}

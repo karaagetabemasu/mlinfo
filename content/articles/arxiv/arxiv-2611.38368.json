@@ -1,0 +1,29 @@
+{
+  "abstract": "Strong cross-encoder rerankers are expensive, which motivates applying them only to as many candidates as each query needs. We study a simple training-free instance of this idea, margin-gated cascade reranking (MGCR): a cheap cross-encoder scores 50 candidates, and a strong cross-encoder re-sorts a top prefix whose length is set per query by the first large gap in the cheap scores. We evaluate it on SciFact, NFCorpus, and FiQA with lexical and dense first stages. At its default setting MGCR uses 14-17x fewer strong-reranker calls than reranking all 50 candidates, with 4.5-5.0x lower modelled reranking latency. The saving does not come from per-query adaptation. In all six settings the default is equivalent to always reranking the top three (paired equivalence within +/-0.01 nDCG@10); reassigning MGCR's prefix lengths to random queries changes nDCG@10 by less than 0.007, with none of 24 tests significant after multiple-comparison correction; and at matched call budgets MGCR is never detectably better than fixed top-k. On FiQA, where full strong reranking helps clearly, the default MGCR loses 0.021-0.035 nDCG@10 against it. Finally, skipping the cheap reranker and applying the strong one directly to the first-stage top-10, at similar latency, is worse than MGCR on two of three BM25 settings but better on FiQA with dense retrieval. We conclude that cheap-score margins are too weak a signal for choosing reranking depth in this setup, and that shuffled-depth and direct-reranking controls are needed before crediting savings to an adaptive gate.",
+  "abstract_ja": "",
+  "authors": [
+    "Phuong Huu Vu Tran"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.38368",
+  "likes_count": 0,
+  "publishedAt": "2026-11-27",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Strong cross-encoder rerankers are expensive, which motivates applying them only to as many candidates as each query needs. We study a simple training-free instance of this idea, margin-gated cascade…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "retrieval"
+    ]
+  },
+  "title": "Margin-Gated Cascade Reranking: Does Per-Query Depth Selection Beat a Fixed Top-k?",
+  "url": "https://arxiv.org/abs/2611.38368",
+  "use_case": ""
+}

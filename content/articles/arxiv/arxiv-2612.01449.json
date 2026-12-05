@@ -1,0 +1,29 @@
+{
+  "abstract": "Hyperparameter (HP) transfer, which avoids expensive tuning on large neural networks by reusing values tuned on small models, can substantially reduce large-scale pretraining costs. Yet existing evidence is largely qualitative and does not precisely characterize the computational gain. We study HP transfer more rigorously through the framework of fast transfer [Ghosh et al. 2025], which relates computational benefits to the convergence rates of the optimal loss and HPs with model scale $n$. We first prove a second-order Tensor Program master theorem for general neural computations at a fixed training horizon $T$. For fully connected polynomial networks trained by gradient descent in the Maximal Update Parameterization ($μ$P), this yields a sharp $n^{-1/2}$ fluctuation of the loss and optimal HPs. While this quantifies loss and HP convergence, we argue that fixed-$T$ asymptotics do not explain the computational benefit of $μ$-transfer, as the leading centered loss fluctuations conflict with empirically observed scaling laws and loss monotonicity. This motivates us to investigate jointly diverging model width $n$ and training horizon $T$ in a minimal tractable setting: tuning the (stochastic) gradient descent learning rate $η$ in a power-law random features model. For population gradient descent, we use a resolvent expansion to derive sharp loss asymptotics and HP convergence, and establish necessary and sufficient spectral conditions for fast transfer at width-dependent time horizons. For the stochastic gradient setting, we rigorously study the Volterra description of the SGD dynamics and the optimal learning rate schedule, and show that while the optimal peak learning rate is not constant, in certain regimes fast transfer is possible after $T$-dependent normalization of the loss curves.",
+  "abstract_ja": "",
+  "authors": [
+    "Garrett G. Wen",
+    "Alberto Bietti",
+    "Nikhil Ghosh",
+    "Theodor Misiakiewicz",
+    "Denny Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01449",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Hyperparameter (HP) transfer, which avoids expensive tuning on large neural networks by reusing values tuned on small models, can substantially reduce large-scale pretraining costs. Yet existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "On fast hyperparameter transfer across width and training horizon",
+  "url": "https://arxiv.org/abs/2612.01449",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Quadruped navigation requires velocity commands that account for the execution response of the robot and its locomotion controller. We learn compact visual navigation policies through a differentiable motion predictor trained on recorded execution. The predictor maps measured states and candidate commands to future planar poses and body velocities. During offline imitation learning, it remains frozen while trajectory, footprint-aware safety, and reference endpoint losses update the policy through predicted motion. The policy combines depth, a local goal, recent commands, and causal motion history to generate forward-velocity and yaw-rate sequences. Evaluations on simulated trajectories and held-out Unitree Go2 recordings show improved prediction over analytic SE(2) integration. Closed-loop evaluation on 1,500 matched simulation episodes compares our framework with analytic-integration training and navigation baselines. On Cluttered-Hard, training through the learned predictor improves the in-goal rate from 92.93\\% to 95.20\\%. The deployed navigation model contains 5.39 million parameters and averages 12.00 ms per complete inference call on a Jetson Orin NX. We further deploy the policy on a physical Unitree Go2 through its existing locomotion controller.",
+  "abstract_ja": "",
+  "authors": [
+    "Longrui Yang",
+    "Nianjin Ye",
+    "Zhenyu Hou",
+    "Bo Yang",
+    "Bingling Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.04842",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Quadruped navigation requires velocity commands that account for the execution response of the robot and its locomotion controller. We learn compact visual navigation policies through a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Learning Visual Navigation Policies through Differentiable Motion Prediction",
+  "url": "https://arxiv.org/abs/2612.04842",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "A small-parameter vision-language model can miscount an image and independently endorse a third quantity that differs from both its open count and the annotation. We diagnose this error, third-count false acceptance (TCFA), through five relations among annotated, open, and proposed counts. Across six open-weight checkpoints in four model families, nearly identical balanced accuracy can conceal sharply different acceptance profiles. We measure paired recovery ($J_{43}$) as joint acceptance of the annotation and rejection of the frozen Base counting error on the same image. On COCO-ReM Dev, calibrating Gemma-3 $q/v$ (seed 0) standard continuation at a 20% false-acceptance budget raises paired recovery from 26 to 58 of 318 images without changing scores. Across 24 paired evaluations spanning COCO-ReM Test, external TallyQA Test, two 4B models, three seeds, and two readouts, hard-positive continuation raises true acceptance, false acceptance, and third-count acceptance in every run. Under default generated decisions, paired recovery changes by +3.62 percentage points for Qwen3.5 and -5.69 for Gemma-3 on COCO-ReM Test (with false acceptance up by 4.06 and 26.16 points), and by -0.53 and -14.50 points on TallyQA Test (with false acceptance up by 1.68 and 15.47 points). Transferring locked Dev 20% FAR thresholds to seed-0 Test sequence scores eliminates Qwen3.5's COCO-ReM advantage (-0.19 points at approximately 18% FAR) while raising Gemma-3's TallyQA recovery on standard continuation by +21.08 points (25 to 103 of 370). Even among images passing $J_{43}$, 36%-62% after calibration (and 43%-87% under default generation) still endorse at least one third wrong count, showing why paired recovery and TCFA must be evaluated alongside false acceptance.",
+  "abstract_ja": "",
+  "authors": [
+    "Shengqi Zhou",
+    "Wenxiang Zhu",
+    "Zhentao Cang",
+    "Yuhan Zhu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40594",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A small-parameter vision-language model can miscount an image and independently endorse a third quantity that differs from both its open count and the annotation. We diagnose this error, third-count…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Third-Count False Acceptance in Small-Parameter VLMs: Diagnosis, Calibration, and Recovery Limits",
+  "url": "https://arxiv.org/abs/2611.40594",
+  "use_case": ""
+}

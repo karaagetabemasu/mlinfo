@@ -1,0 +1,33 @@
+{
+  "abstract": "State-of-the-art deepfake detectors can be highly accurate but operate as black boxes, and their decisions are typically explained through saliency maps that show where a detector focuses but not why, leaving the interpretation to human experts. To explain decisions in natural language while retaining the forensic capability of such detectors, we propose EwF (Explaining without Forgetting), a detector-agnostic framework in which a frozen, off-the-shelf deepfake detector acts as a forensic expert for a multimodal large language model (MLLM). A lightweight adapter maps the detector's spatial feature map, location by location, into forensic tokens that enter the MLLM next to its native image tokens, so that a new detector can be plugged in by training only the adapter and performing low-rank adaptation of the MLLM. A staged training scheme first adapts the framework to deepfake detection, on data that match the detector's training regime, and then teaches it to explain its decisions. We couple Qwen3-VL-4B with four detectors of different architectures and training regimes, and evaluate intra-dataset (FaceForensics++, two compression levels) and cross-dataset (Celeb-DF, DFDC, WildDeepfake) detection performance, as well as detection and explanation performance on DD-VQA. Paired statistical tests show that EwF preserves or significantly improves the detection performance of every coupled detector, while its explanations outperform those of state-of-the-art methods for explainable deepfake detection.",
+  "abstract_ja": "",
+  "authors": [
+    "Evlampios Apostolidis",
+    "Dimitrios Kaltsios",
+    "Vasileios Mezaris"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.35875",
+  "likes_count": 0,
+  "publishedAt": "2026-11-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "State-of-the-art deepfake detectors can be highly accurate but operate as black boxes, and their decisions are typically explained through saliency maps that show where a detector focuses but not…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Explaining Without Forgetting: Bridging Off-the-Shelf Detectors with a Multimodal LLM for Explainable Deepfake Detection",
+  "url": "https://arxiv.org/abs/2611.35875",
+  "use_case": ""
+}

@@ -1,0 +1,32 @@
+{
+  "abstract": "Generating Chinese calligraphy with harmonious passage-level layouts and natural stroke connections across characters remains challenging. Existing glyph-level methods sever these connections, while layout-conditioned page methods require externally specified spatial guidance. We present CalliCanvas, a Planner-Writer framework for high-fidelity passage-level calligraphy generation from reference columns. The Planner predicts geometrically valid layouts from reference columns and target text, ensuring non-overlapping columns and monotonic reading order. Conditioned on the reference and a visual guide compiled from this layout, the Writer jointly synthesizes the full page via conditional flow matching to preserve glyph fidelity while producing natural inter-character connections. Furthermore, the predicted layout guides spatio-temporal token caching, combining periodic token refreshes with condition-background KV/hidden-state reuse to achieve a 6.90x speedup over dense 28-step inference. To address data scarcity, we train CalliCanvas with SFT on authentic reassembled columns followed by preference alignment, and release the training dataset alongside the 347-case CalliCanvasBench. Evaluations confirm superior layout and style fidelity over GPT-Image-2.6 and Seedream-5.",
+  "abstract_ja": "",
+  "authors": [
+    "Junming Chen",
+    "Yuxuan Luo",
+    "Zhouhui Lian"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.02117",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Generating Chinese calligraphy with harmonious passage-level layouts and natural stroke connections across characters remains challenging. Existing glyph-level methods sever these connections, while…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References",
+  "url": "https://arxiv.org/abs/2612.02117",
+  "use_case": ""
+}

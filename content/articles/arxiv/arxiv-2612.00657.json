@@ -1,0 +1,33 @@
+{
+  "abstract": "World Action Models (WAMs), which jointly predict future observations and robot actions, have emerged as a promising paradigm for generalist robot control. Their effectiveness is closely tied to how world and action predictions are coupled during pretraining. Existing WAMs condition one modality on the other, merge both into a shared token sequence, or use multi-stream joint attention between world, action, and text. However, these designs restrict information to one direction or let the high-dimensional world signal dominate the compact action signal. We introduce JAM (Joint World-Action Modeling), a WAM pretraining framework in which world and action streams exchange information through MM-DiT-style joint attention, while text conditions both streams. JAM further uses 2D Motion Tracks to provide an embodiment-agnostic image-space target that makes world-action correspondence explicit and extends supervision to action-free human videos. Pretrained primarily on action-labeled robot data, JAM scales consistently with compute and model capacity. Across six simulation benchmark families and real-world experiments, the same pretrained JAM model adapts to single-arm, bimanual, mobile, and humanoid embodiments. The benefit of coupling comes from pretraining, not from generating the future at test time: coupling in both directions improves closed-loop success over decoupled streams, whereas either direction alone does not, and without retraining the adapted weights act as an action-only policy that matches or exceeds joint sampling on humanoid and mobile manipulation. Clamping the world stream to an observed future yields an inverse-dynamics model whose advantage over the policy grows with pretraining.",
+  "abstract_ja": "",
+  "authors": [
+    "Lixuan He",
+    "Howard Ji",
+    "Howard Xiao",
+    "Chenyuan Zhou",
+    "Yang You"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00657",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "World Action Models (WAMs), which jointly predict future observations and robot actions, have emerged as a promising paradigm for generalist robot control. Their effectiveness is closely tied to how…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments",
+  "url": "https://arxiv.org/abs/2612.00657",
+  "use_case": ""
+}

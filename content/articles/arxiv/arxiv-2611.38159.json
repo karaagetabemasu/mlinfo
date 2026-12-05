@@ -1,0 +1,31 @@
+{
+  "abstract": "The search for life on other planets hinges on a single number: the statistical significance of a biosignature gas detection. Quantifying it robustly is hard: signals may sit close to the noise level, different molecules overlap in wavelength, and the Bayesian analysis needed to account for every plausible absorber becomes intractable as the number of free parameters grows, with nested sampling, the standard tool, becoming impractical beyond roughly 30 parameters. In practice, simpler models are used instead, at the risk of spurious detections. Here, we introduce a scalable machine learning alternative to nested sampling for Bayesian model comparison in exoplanet atmosphere retrieval: a Savage-Dickey density ratio (SDDR) method based on Neural Ratio Estimation (NRE). A single network returns both the marginalized posterior of a given molecule and the Bayes factor $K$ for its presence, even when marginalizing over many other parameters. We compare it to three alternative neural estimators, Flow Matching, Evidence Networks, and SDDR with Neural Posterior Estimation (NPE), and find it to be significantly more accurate. In a controlled three-parameter scenario where the true Bayes factor is known, SDDR-NRE has the lowest error and stays calibrated up to $\\ln K = 10$, while the alternatives break down at or before $\\ln K \\approx 5$. It then scales to a twenty-one-parameter atmosphere, where it reproduces the nested sampling posteriors and recovers $\\ln K$ with an RMSE of $0.99$ nats in about 5 ms per spectrum, against a nested sampling reference whose own runs disagree by $0.61$ nats and take 2.5-11 hours per spectrum. This method is a step towards detection significances that account for every plausible absorber, and for the robust detection of life on other planets.",
+  "abstract_ja": "",
+  "authors": [
+    "Nicolas Waehner",
+    "Carolina Cuesta-Lazaro",
+    "Daniel Muthukrishna",
+    "Ana Glidden",
+    "Cecilia Garraffo"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.38159",
+  "likes_count": 0,
+  "publishedAt": "2026-11-27",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "The search for life on other planets hinges on a single number: the statistical significance of a biosignature gas detection. Quantifying it robustly is hard: signals may sit close to the noise…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+  "url": "https://arxiv.org/abs/2611.38159",
+  "use_case": ""
+}

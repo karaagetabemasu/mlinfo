@@ -1,0 +1,27 @@
+{
+  "abstract": "Text-to-motion generators are judged by kinematic metrics such as foot skating, ground penetration and floating, and their output now drives humanoid robots. We test whether these metrics predict which generated motions a simulated Unitree G1 can execute. We send 7,920 motions from four generators through one retargeting pipeline to two independently trained tracking controllers, which agree on most verdicts (Cohen's kappa 0.82 overall, 0.62 to 0.78 within bands of flight length). Under these controllers and their height-based rule, execution depends mostly on how intense a motion is, above all how high it rises: the success rate falls from 87 to 91% for flights under 0.2 s to 23 to 26% for flights of 0.4 s or more. Neither controller leaves the ground on long, high flights, so this part describes the controllers rather than the robot. Once intensity is held fixed, the metrics add little: computed on joints, none raises the AUROC of four intensity descriptors by more than 0.013. Judged instead by how closely the robot follows the motions it executes, skating and jerk add a little (at most 0.03 in rank correlation). Most of what remains is pose validity. Motions whose feet point backwards relative to the trunk fail 84% and 95% of the time, against 30% for the others. Nearly all are skeletons with left and right swapped; with the labels put back, they execute as often as comparable motions (63% and 65%). A balance metric adds little beyond such a check. Because failure follows intensity, best-of-N selection mostly keeps the sample that asks least of the robot, and part of the differences between generators comes from how much their motions ask. We recommend reporting success per intensity band. The findings hold for the simulated robot, controllers, pipeline and criterion studied here.",
+  "abstract_ja": "",
+  "authors": [
+    "Saeed Ghorbani"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.00551",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Text-to-motion generators are judged by kinematic metrics such as foot skating, ground penetration and floating, and their output now drives humanoid robots. We test whether these metrics predict…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot",
+  "url": "https://arxiv.org/abs/2612.00551",
+  "use_case": ""
+}

@@ -1,0 +1,28 @@
+{
+  "abstract": "Language models become slower to relearn a new vocabulary the longer they were pretrained, a symptom that has been read as lost plasticity. We trace this lag in OLMo 2 to one choice of the optimizer: the input embedding table is exempt from weight decay, while the gains that scale the output of every sublayer are decayed. The gains settle at the equilibrium of weight decay; the table keeps growing. A new table then meets two mismatches. Scale: a fixed learning rate is a shrinking step relative to the table. Reading: once the table has outgrown the gains, the layers above the first read raw embedding rows, and a new table without the statistics of the old rows falls behind. A $2\\times2$ intervention on pretraining (table decayed or exempt $\\times$ gains decayed or not) reproduces both mismatches and their growth with age; decaying the table removes the first and limits the second. Along the public checkpoints the lag of the standard probe is the sum of the two mismatches minus an advantage of age: with the step scaled to the table and a new table made of resampled old rows, older checkpoints relearn faster at a common relative step and as fast as young ones when each uses its best step. With the trunk frozen, what drifts with age is the interface between table and trunk rather than the trunk's ability to learn. A second public run of a larger model shows the same three terms. Decaying the table costs 0.04 to 0.06 nats of pretraining loss in our small networks; users of released checkpoints can instead scale the embedding learning rate with the table and start new embeddings from the statistics of the old ones. The account covers embedding relearning with the trunk frozen or trained along at a small fine-tuning rate.",
+  "abstract_ja": "",
+  "authors": [
+    "Issa Nakatsuka",
+    "Masayoshi Kubo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.40743",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Language models become slower to relearn a new vocabulary the longer they were pretrained, a symptom that has been read as lost plasticity. We trace this lag in OLMo 2 to one choice of the optimizer:…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Selective Weight Decay Opens Two Mismatches Between a Language Model and Its Embedding Table",
+  "url": "https://arxiv.org/abs/2611.40743",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Image aesthetic assessment (IAA) is commonly evaluated with the Pearson linear correlation coefficient (PLCC) and the Spearman rank correlation coefficient (SRCC), which measure the agreement between predicted and reference scores. However, the absolute-error and pairwise-preference rewards used by existing reinforcement learning methods do not explicitly optimize either metric. We propose ARM (Aligning Rewards with Metrics), a reinforcement learning method that incorporates PLCC and SRCC directly into the reward. ARM samples multiple responses per image, assembles score lists from images of the same dataset, and uses a combination of PLCC and SRCC as the list-level objective. To obtain response-level feedback, ARM builds a counterfactual list by replacing one predicted score with the mean score of the other responses for the same image while keeping the predictions for all other images fixed. The difference between the objectives of the original and the counterfactual list is a reward that measures the contribution of this response to the list-level correlation. We evaluate ARM on six public benchmarks and on ARM-5K, a new test set built from 20K internal OPPO smartphone photographs. Averaged over the seven benchmarks, ARM achieves the highest PLCC and SRCC among all compared methods, with relative improvements of 3.18\\% and 3.62\\% over Aes-R1, the strongest reinforcement learning baseline.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhaowang Wu",
+    "Lin Liao",
+    "Boyong Du",
+    "Weiwei Duan",
+    "Yuxiang Nong"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01149",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Image aesthetic assessment (IAA) is commonly evaluated with the Pearson linear correlation coefficient (PLCC) and the Spearman rank correlation coefficient (SRCC), which measure the agreement between…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "ARM: Aligning Rewards with Metrics for Image Aesthetic Assessment",
+  "url": "https://arxiv.org/abs/2612.01149",
+  "use_case": ""
+}

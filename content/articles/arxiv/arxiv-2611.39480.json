@@ -1,0 +1,31 @@
+{
+  "abstract": "Trustworthy humanoids must follow a command however it is phrased. Changes in wording or syntax can leave a physical robot stalled in place or cause a fall during simulated tracking. How can a generator preserve an action when its wording changes and alter that action when its meaning changes? STRIDE combines motion-conditioned attribution with relation-conditioned trajectory anchoring. During training, it pools token features by reconstruction sensitivity (Grad x Input) on a shared noisy motion state to align paraphrases of different lengths and word orders. At a state reached under the paired command, the student learns to match its own original-command prediction for a paraphrase (PRE) or a frozen reference model's edited-command prediction for a semantic edit (EDIT). On ECHO Lite, STRIDE raises motion embedding similarity across paraphrases (RepCos) from 0.571 to 0.835. Compared with same-input on-policy distillation under matched training, STRIDE reduces the motion distribution distance across rewordings (FID_D) by 30.0% and raises paired MuJoCo tracking completion from 91.7% to 92.9%. Adding edit anchoring raises paired left/right accuracy from 54.9% to 76.9%. On a physical Unitree G1, STRIDE crosses its forearms and walks forward under reworded commands. ECHO Lite stalls on the walking task. Inference retains the original sampler and requires no relation labels.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenshuo Chen",
+    "Zhuo Chen",
+    "Honglin Chu",
+    "Shaofeng Liang",
+    "Lei Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.39480",
+  "likes_count": 0,
+  "publishedAt": "2026-11-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Trustworthy humanoids must follow a command however it is phrased. Changes in wording or syntax can leave a physical robot stalled in place or cause a fall during simulated tracking.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
+  "url": "https://arxiv.org/abs/2611.39480",
+  "use_case": ""
+}

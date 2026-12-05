@@ -1,0 +1,32 @@
+{
+  "abstract": "Extending few-step autoregressive video models beyond their native resolution is challenging: denoising offers few opportunities to correct structural errors before they propagate through the generation history. We present ARLIFT, a training-free framework that couples low- and high-resolution generation using the same frozen backbone. The low-resolution branch first completes the video; its final block latents are spatially upsampled into fixed references for corresponding high-resolution blocks. Gaussian-filtered reference residuals guide coarse structure while preserving the high-resolution prediction's contribution to fine detail. Guidance decays across prediction stages and is disabled in the final stages. We adopt compact MemRoPE histories independently in both branches to support temporal continuity. On Krea Realtime 14B and LongLive 2.0 5B, ARLIFT doubles the native width and height and improves VBench imaging quality over interpolation and the compared resolution-extrapolation baselines. Temporal results vary by backbone; LongLive ablations show improved subject consistency, background consistency, and motion smoothness with compact history.",
+  "abstract_ja": "",
+  "authors": [
+    "Gezhi Zhu",
+    "Xuemei Zhou",
+    "Teng Long",
+    "Vincent Tao Hu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.01190",
+  "likes_count": 0,
+  "publishedAt": "2026-12-01",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Extending few-step autoregressive video models beyond their native resolution is challenging: denoising offers few opportunities to correct structural errors before they propagate through the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation",
+  "url": "https://arxiv.org/abs/2612.01190",
+  "use_case": ""
+}

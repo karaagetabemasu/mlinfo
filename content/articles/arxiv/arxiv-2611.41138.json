@@ -1,0 +1,37 @@
+{
+  "abstract": "Generic video-to-video summarization aims to select informative content from a video to form a video summary under a predefined duration budget. Earlier methods in this domain score frozen visual features or intermediate captions, which limits representation quality. Recent generative approaches based on large language models (LLMs) are typically trained via supervised methods, without explicitly optimizing task-specific metrics. To address these limitations, we introduce VidSum-R1, a framework, which adapts a pretrained video LLM through supervised fine-tuning (SFT) and Group Relative Policy Optimization (GRPO). In contrast to other generative methods that output or score only the selected frames, our model learns an adaptive variable-length interval representation that scores the entire video timeline in a single LLM response. This lets the model adapt the temporal granularity of its scores to each video. SFT establishes this representation from reference importance score annotations. Furthermore, in contrast to prior generative methods that typically perform supervised training only, we introduce GRPO-style training, jointly optimizing two summarization-specific rewards via reinforcement learning (reference-summary overlap and frame-score mean squared error). We evaluate our proposed approach on the large-scale VideoXum and Mr.~HiSum video summarization datasets, showing that our model achieves state-of-the-art results among all compared methods in the literature, across 3 metrics on both datasets, while also studying and highlighting the limitations of the evaluation protocols with respect to the F1 metric.",
+  "abstract_ja": "",
+  "authors": [
+    "Andreas Goulas",
+    "Evlampios Apostolidis",
+    "Vasileios Mezaris",
+    "Ioannis Patras"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2611.41138",
+  "likes_count": 0,
+  "publishedAt": "2026-11-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Generic video-to-video summarization aims to select informative content from a video to form a video summary under a predefined duration budget. Earlier methods in this domain score frozen visual…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation",
+      "summarization"
+    ]
+  },
+  "title": "VidSum-R1: Optimizing Video-to-Video Summarization with GRPO",
+  "url": "https://arxiv.org/abs/2611.41138",
+  "use_case": ""
+}
