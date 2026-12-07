@@ -1,0 +1,33 @@
+{
+  "abstract": "Multimodal Dataset Distillation (MDD) compresses a large image-text corpus into a few synthetic pairs that retain its training utility for cross-modal learning. Leading trajectory-based MDD methods reproduce real-data training dynamics by matching the image and text projectors through separate parameter distances. However, we observe that students with comparable parameter-matching errors can induce markedly different changes in image-text relations. We term this a parameter-relation mismatch: parameter error alone does not reliably indicate how well teacher-induced relation changes are preserved. This mismatch arises because image-text similarity depends jointly on both projectors, whereas separate parameter distances do not explicitly account for the combined effects of their errors. To address this mismatch, we propose Modality-INTeraction transition matching (MINT), which retains full-head parameter matching while aligning the directions of teacher and student changes in a cross-modal interaction proxy. This complementary supervision encourages synthetic pairs to better preserve the relation changes induced by real-data training. We further average stage-aligned expert checkpoints to improve target reliability and introduce Synchronous Hyperspherical Mixup to enrich student training signals. Experiments on Flickr30K and MS-COCO demonstrate improved relation alignment and retrieval performance across distillation budgets. With only 100 synthetic pairs on MS-COCO, MINT surpasses the strongest baseline by 6.4 and 5.1 percentage points on IR@10 and TR@10, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Anqi Zhao",
+    "Xin Zhang",
+    "Wen Li",
+    "Lixin Duan",
+    "Joey Tianyi Zhou"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.07069",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multimodal Dataset Distillation (MDD) compresses a large image-text corpus into a few synthetic pairs that retain its training utility for cross-modal learning. Leading trajectory-based MDD methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "MINT: Modality-Interaction Transition Matching for Multimodal Dataset Distillation",
+  "url": "https://arxiv.org/abs/2612.07069",
+  "use_case": ""
+}

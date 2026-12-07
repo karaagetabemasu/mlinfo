@@ -1,0 +1,34 @@
+{
+  "abstract": "Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must either write a complicated reward or divide the task into sub-tasks, write a reward for each, and keep each new reward from undoing the skills learned before it, and must redo all of it for every new robot. We present AutoStageRL, which turns one human video and a robot description into a trained policy for any type of embodiment. A vision-language model (VLM) decomposes a long-horizon task into stages (sub-tasks), reads the task's intent from the human video, and writes a reward for each stage, and one policy learns the stages in sequence on top of the robot's pretrained whole-body controller. Because 95% of the VLM's first-attempt sub-task rewards give no learning signal, two mechanisms make the generated rewards usable: reward checks reject untrainable rewards before any training, and a skill-continuity constraint keeps skills acquired in earlier stages rewarded in later stages. We show it on three types of embodiment, a quadruped manipulator (B1Z1), a humanoid (G1), and a wheeled manipulator (CURI), with one human video per task shared by all three. AutoStageRL reaches a 68.1-98.6% success rate on pick-and-lift, drawer opening, and carry-and-place, whereas Eureka-style baselines and an expert-designed reward never complete a task. With AutoStageRL, different embodiments can be taught a new task using only a human video, task observations, and a robot description.",
+  "abstract_ja": "",
+  "authors": [
+    "Andrew Ting Yan Li",
+    "Zhelin Yang",
+    "Quentin Rouxel",
+    "Fei Chen"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.06980",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+  "url": "https://arxiv.org/abs/2612.06980",
+  "use_case": ""
+}

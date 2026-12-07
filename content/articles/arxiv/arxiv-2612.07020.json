@@ -1,0 +1,33 @@
+{
+  "abstract": "Maneuvering a fixed-wing aircraft through a multimodal autopilot requires decisions that combine a discrete maneuver mode with continuous set points, whereas reinforcement learning (RL) studies on aircraft typically use either a discrete maneuver library or continuous control-surface commands. This article formulates the supervisory control of such an autopilot as a parameterized-action Markov decision process. A learned supervisor selects a maneuver mode and its continuous inputs, and an autopilot built on nonlinear dynamic inversion executes them through the inner-loop control augmentation system of a high-fidelity six-degree-of-freedom jet trainer model. On this platform, seven tasks are defined: heading control, altitude control, and target tracking at five difficulty levels. Four parameterized-action RL algorithms from the literature are evaluated without modification or hyperparameter tuning: three model-free algorithms (the parameterized deep Q-network, hybrid proximal policy optimization, and hybrid action representation) and the model-based hybrid latent imagination (HyLI). A hand-designed expert supervisor serves as a reference. With less than a third of the interaction budget of the model-free algorithms, HyLI reaches the level of the expert supervisor in aggregate and exceeds its return on heading control, and all 35 of its training runs exceed a constant-mode hold policy. The learned supervisors use controllers that the expert supervisor leaves unused, including the direct inner-loop controller on the demanding tracking tasks, and rely on frequent controller switching; holding-time constraints during training are therefore the next step.",
+  "abstract_ja": "",
+  "authors": [
+    "İhsan Mert Muhacıroğlu",
+    "Atahan Cilan",
+    "Emrecan Şirin",
+    "Göktuğ İbrahim Taşdöşeyenler",
+    "Ümit Can Bekar"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.07020",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Maneuvering a fixed-wing aircraft through a multimodal autopilot requires decisions that combine a discrete maneuver mode with continuous set points, whereas reinforcement learning (RL) studies on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Parameterized-Action Reinforcement Learning for Supervisory Control of a Multimodal Dynamic-Inversion Autopilot",
+  "url": "https://arxiv.org/abs/2612.07020",
+  "use_case": ""
+}

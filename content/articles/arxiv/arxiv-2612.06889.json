@@ -1,0 +1,27 @@
+{
+  "abstract": "Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is the same in both halves and stays in the score, so shrinkage of the baseline can score above zero without any data from the new context. Correcting the absolute level, R* = 1 - (1 - R)/(1 - q), is classical disattenuation applied to the reference side of a split-sample skill score, with the noise share q estimated from independent splits of the training data. Around it we make three contributions: (i) the covariance of the error of the q estimate, shared by every context scored against the same training data, with a plug-in estimate and a first-order coverage result under Gaussian context effects (that the plug-in is large enough rests on simulation); (ii) a reporting principle: decisions rest on contrasts with pre-specified training-only comparators, whose sign needs no q estimate; (iii) for leave-one-context-out with few contexts, a variance decomposition and a nested interval built from refits that leave out pairs of contexts. In exchangeable-context simulations the nested interval covered 0.93 to 0.97 with four to ten contexts, where the usual interval covered 0.87 to 0.91, but it under-covered for a panel-rescaled baseline against a comparator selected on the same folds; none of the intervals studied is justified for a new-study target under leave-one-out. In functional MRI data about half of the baseline's item-specific yardstick was noise: with four subjects every predictor scored above the measured group mean and none above the noise-free group mean. In Perturb-seq screens training-only shrinkage alone scored 0.07 to 0.14 over the measured mean.",
+  "abstract_ja": "",
+  "authors": [
+    "Jinsong Tan"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.06889",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
+  "url": "https://arxiv.org/abs/2612.06889",
+  "use_case": ""
+}

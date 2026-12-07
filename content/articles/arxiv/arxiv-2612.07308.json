@@ -1,0 +1,28 @@
+{
+  "abstract": "Learned controllers for closed-loop anesthesia are often compared with model-based baselines that lack information the learned policy exploits implicitly, such as a model of the monitor delay. We ask where learning still adds value once that information is supplied. A recurrent policy is trained through a differentiable simulation of BIS-guided propofol infusion over a randomized patient population and compared on the same simulated patients with a ladder of model-based controllers given progressively more information, from a delay model and nonlinear MPC to the patient's covariates. The learned policy has the lowest overall cost; its relative gain is largest in maintenance, where its tracking error is 19% lower than that of a delay-aware multiple-model unscented Kalman filter. The patient's covariates remove about half of its advantage; the rest lies in tracking potency changes and combined model errors. An ablation shows that starting the policy from the classical Kalman-filter-plus-LQR design is not the source of the gain: a network trained without it does as well, if less reliably. Explicit delay models remain better under long monitor delays.",
+  "abstract_ja": "",
+  "authors": [
+    "Ranan Venancio",
+    "Luís Conde Bento",
+    "Lio Gonçalves",
+    "Teresa Mendonça"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.07308",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Learned controllers for closed-loop anesthesia are often compared with model-based baselines that lack information the learned policy exploits implicitly, such as a model of the monitor delay. We ask…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+  "url": "https://arxiv.org/abs/2612.07308",
+  "use_case": ""
+}

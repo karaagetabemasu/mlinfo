@@ -1,0 +1,29 @@
+{
+  "abstract": "When only endpoint shapes are observed, dense correspondence specifies where source points should arrive but leaves the intermediate trajectory underconstrained. Temporal rigidity can guide this trajectory but can also interfere with endpoint fitting when reaching the target requires local stretch or shear. To guide the trajectory while allowing the deformation required at the endpoint, we propose Chebyshev Differential Flows (CheF), an unsupervised framework for joint shape matching and interpolation. Guided by a spectral correspondence estimate, CheF represents per-face Jacobian trajectories with low-order shifted Chebyshev polynomials. The endpoint deformation depends only on the sum of the odd-order coefficients, so coefficient changes that preserve this sum can yield different interior paths. To guide the choice among these paths, we introduce an endpoint-conditioned metric trend that regularizes how local stretch and shear evolve toward their predicted endpoint values. Alternatively, for temporal as-rigid-as-possible (ARAP) regularization, we project the energy gradient onto the subspace of coefficient changes that preserve the odd-order sum. CheF achieves competitive correspondence accuracy on near-isometric and non-isometric benchmarks and improves interpolation accuracy on sequences with ground-truth intermediate shapes. Our ablation study shows that projecting the temporal ARAP gradient reduces endpoint drift under an isolated update and improves correspondence accuracy over unprojected ARAP. CheF is publicly available at https://github.com/SpatialAILab/chef.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiin Im",
+    "Sisung Liu",
+    "Je Hyeong Hong"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/SpatialAILab/chef",
+  "hasCode": true,
+  "id": "arxiv-2612.07245",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "When only endpoint shapes are observed, dense correspondence specifies where source points should arrive but leaves the intermediate trajectory underconstrained. Temporal rigidity can guide this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance",
+  "url": "https://arxiv.org/abs/2612.07245",
+  "use_case": ""
+}

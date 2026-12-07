@@ -1,0 +1,28 @@
+{
+  "abstract": "Tower-based booster recovery requires two machines to meet at one point in space and time: the vehicle must null its position, velocity and attitude errors at the catch height, and the catcher arms must be at the right azimuth and reach when it arrives. Unlike a catch tower with fixed arms, our tower's arms rotate about the vertical axis and extend radially, both under slow rate limits, so the catcher can move to meet the booster. We study this as a single continuous-control problem in which one policy commands both the booster (throttle, two gimbal angles and roll torque) and the rotating, extending arms. A catch is declared only if seven conditions hold at the instant the booster crosses the catch plane, so the terminal reward is sparse and conjunctive. We use model-free reinforcement learning throughout. In a MuJoCo implementation of this task, proximal policy optimization (PPO) trained from scratch never catches the booster, and at a 50 Hz decision rate PPO does not improve on a policy cloned from a cascaded controller. Holding each action of a residual policy on top of that controller for five simulator steps (10 Hz decisions) is the change that makes PPO improve: residual PPO reaches 65.2 +/- 3.2% over four seeds and 72.5% for the best policy, against 57.9% for the controller alone. A controller-fade analysis shows that the learned residual supplies 33-53% of the control effort. All results are in a noise-free simulator.",
+  "abstract_ja": "",
+  "authors": [
+    "Tanay Kumar",
+    "Priyank Dubey"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.06528",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "model-free",
+  "summary": "Tower-based booster recovery requires two machines to meet at one point in space and time: the vehicle must null its position, velocity and attitude errors at the catch height, and the catcher arms…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Learning to Catch a Rocket Booster with Residual Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.06528",
+  "use_case": ""
+}

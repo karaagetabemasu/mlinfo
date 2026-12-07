@@ -1,0 +1,25 @@
+{
+  "abstract": "When should a robot executing a natural-language route instruction stop, and which errors change that decision? We audit the stop on fixed trajectories with a per-episode ledger that separates three failures: never entering the success region, entering but stopping outside, and stopping inside after traveling too far. On Room-Across-Room demonstrations the terminal clause does not improve endpoint retrieval and an explicit-landmark query does not rescue it, so the bottleneck lies in the retrieval protocol rather than the wording. The success-rate and SPL losses decompose exactly per episode: monotone distance error leaves the offline argmin stop unchanged, while 13% scale underestimation collapses a causal threshold from 129 to 20 stopped successes on the same 154 trajectories. We characterize the scales at which a threshold stops correctly: they form a union of intervals, nonempty if and only if the estimated argmin lies inside the success region. On the six feasible closed-loop rollouts the admissible bands are 3-7% wide and disjoint, so no global scale serves all episodes, and a learned estimate loses eleven points under per-scene calibration. Displacing the goal by epsilon shortens the stop by epsilon, leaving a repairable horizon of $0.29$ m against a measured retrieval error of $12.9$ m. The audit separates rank fidelity from deployable stopping and gives exact bookkeeping for the last decision of every VLN episode.",
+  "abstract_ja": "",
+  "authors": [
+    "Shilin Zhang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.07064",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "When should a robot executing a natural-language route instruction stop, and which errors change that decision? We audit the stop on fixed trajectories with a per-episode ledger that separates three…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Which Errors Change the Stop? Exact Stopping Diagnostics for Vision-and-Language Navigation",
+  "url": "https://arxiv.org/abs/2612.07064",
+  "use_case": ""
+}

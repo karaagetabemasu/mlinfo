@@ -1,0 +1,33 @@
+{
+  "abstract": "Graphical user interface (GUI) agents interact with applications to complete user tasks, but incorrect clicks can propagate errors through subsequent decisions. We study click-decision reliability before execution through three model-internal signals: reasoning uncertainty, coordinate uncertainty, and reasoning-action representation coupling. We measure reasoning uncertainty using chain-of-thought entropy, develop a structure-aware coordinate uncertainty measure that accounts for digit position and coordinate length, and quantify coupling using cosine similarity between reasoning and coordinate-generation hidden representations. Higher reasoning entropy is associated with erroneous clicks, while accounting for the unequal spatial effects of coordinate digits and uncertainty in coordinate length improves error detection. Erroneous clicks often exhibit stronger representation-level coupling, indicating that greater reasoning-action similarity does not necessarily imply more reliable decisions. We combine these signals through fixed-weight and supervised logistic-regression fusion for click-error detection. Scores use token distributions and hidden representations from standard decoding, without reference annotations for the current decision, additional sampling, or external verifier calls at inference time. Offline experiments on individual click predictions from three GUI agents across four mobile benchmarks show improved macro-average detection performance over individual signals. Under five-fold episode-grouped cross-validation, supervised fusion achieves a macro-average AUROC of up to 0.7353.",
+  "abstract_ja": "",
+  "authors": [
+    "Bin Zeng",
+    "Ruoyu Chen",
+    "Xianghao Jiao",
+    "Wei Wang",
+    "Shangquan Sun"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.06972",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Graphical user interface (GUI) agents interact with applications to complete user tasks, but incorrect clicks can propagate errors through subsequent decisions. We study click-decision reliability…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection",
+      "generation",
+      "regression"
+    ]
+  },
+  "title": "What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents",
+  "url": "https://arxiv.org/abs/2612.06972",
+  "use_case": ""
+}

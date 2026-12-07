@@ -1,0 +1,30 @@
+{
+  "abstract": "Feature upsampling converts coarse vision foundation model (VFM) features into dense representations for pixel-level tasks, yet two challenges remain. First, pixel-level VFM features are not directly observed. Methods that construct dense pseudo-targets from coarse features can provide useful spatial guidance, but regressing these targets may suppress fine-scale variation that is absent from the supervision. Second, image-guided upsamplers often form dense features largely through spatial mixing of coarse tokens, leaving limited opportunity to adapt the source representation before densification. To address these issues, we introduce FRED, a feature upsampling framework that combines a lightweight local token refiner with supervision tailored to partial observations. Specifically, the refiner first adapts the coarse representation before upsampling, while supervision follows a simple principle of preserving feature values where they are observed and supervising properties and relations where they are not. Extensive experiments across backbones and upsampling architectures show that, FRED consistently improves fine-grained boundary-sensitive representation and downstream video propagation performance, with gains of up to $10.89$ points in boundary mIoU and $8.75$ J\\&F on DAVIS. These results demonstrate the effectiveness of jointly refining coarse representations and exploiting partial observations to guide high-quality feature upsampling. Code will be released.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoqiong Liu",
+    "Weishi Shi",
+    "Heng Fan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.06530",
+  "likes_count": 0,
+  "publishedAt": "2026-12-03",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Feature upsampling converts coarse vision foundation model (VFM) features into dense representations for pixel-level tasks, yet two challenges remain. First, pixel-level VFM features are not directly…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "FRED: Refining Coarse Features for Dense Feature Upsampling without Dense Feature Targets",
+  "url": "https://arxiv.org/abs/2612.06530",
+  "use_case": ""
+}
