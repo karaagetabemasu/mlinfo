@@ -1,0 +1,28 @@
+{
+  "abstract": "Looped Mixture-of-Experts (Looped MoE) models scale test-time reasoning by iterating a shared sparse core, yet decoding remains bottlenecked by expert memory bandwidth as each pass loads every expert activated across candidate tokens. We introduce LoopSeer, a lossless, training-free speculative decoding framework addressing three obstacles. First, it aligns drafter feature extraction layers to matching prelude, core, and coda stages across loop counts. Second, since wide draft trees stall once expert loading cost outweighs the gain from extra accepted tokens, it locks a hardware-matched budget and allocates slots globally across requests by survival score. Third, it verifies all passes synchronously using causal short convolution windows along each token's root-to-node path, preventing sibling corruption in flat buffers. Across two Inkling 2 Mini family checkpoints on 4 reasoning and coding benchmarks, LoopSeer delivers up to 2.37x single-request speedup with an external drafter, over twofold native speedup with zero external weights, and 1.47x to 2.22x batched speedup up to 1,837 tok/s with top dynamic throughput.",
+  "abstract_ja": "",
+  "authors": [
+    "Muhan Xiao",
+    "Shijian Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10513",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Looped Mixture-of-Experts (Looped MoE) models scale test-time reasoning by iterating a shared sparse core, yet decoding remains bottlenecked by expert memory bandwidth as each pass loads every expert…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+  "url": "https://arxiv.org/abs/2612.10513",
+  "use_case": ""
+}

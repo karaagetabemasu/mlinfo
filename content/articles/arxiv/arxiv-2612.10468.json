@@ -1,0 +1,33 @@
+{
+  "abstract": "Maps are a distinct visual modality, conveying geographic information through symbols, labels, road networks, and spatial layout rather than natural appearance. Although general vision-language models (VLMs) excel on natural images, they still perform poorly on map images. Existing studies mainly evaluate this limitation using heterogeneous task formulations, while adaptation efforts remain task-specific. This leaves neither a widely adopted definition of the capabilities a unified map-understanding model should acquire nor a common basis for training and evaluation. To address this gap, we propose a three-level capability hierarchy comprising spatial perception, relational understanding, and route-level reasoning. Building on this hierarchy, we construct MapCogBench, a large-scale benchmark over map images from a navigation map service that supports unified training and evaluation across 11 tasks, with about 600K training and 9K test samples. We then train MapVLM based on Qwen3-VL-8B using multi-task supervised fine-tuning followed by reinforcement learning. Despite its 8B size, it surpasses four proprietary models across all 11 tasks, especially on route-level reasoning, where accuracy rises from near zero in the base model to over 0.7. Cross-level analyses reveal positive transfer from lower-level to higher-level tasks, showing that the hierarchy is more than a ranking by task complexity. Although the hierarchy may appear to motivate a phased lower-to-higher schedule, joint training across all levels yields better performance on two backbones, indicating that a capability hierarchy need not be mirrored in the training schedule.",
+  "abstract_ja": "",
+  "authors": [
+    "Guikai Xi",
+    "Deng Wang",
+    "Yue Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10468",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Maps are a distinct visual modality, conveying geographic information through symbols, labels, road networks, and spatial layout rather than natural appearance. Although general vision-language…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "MapVLM: Hierarchical Map Understanding from Spatial Perception to Route-Level Reasoning",
+  "url": "https://arxiv.org/abs/2612.10468",
+  "use_case": ""
+}

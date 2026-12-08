@@ -1,0 +1,34 @@
+{
+  "abstract": "Parameter-efficient personalization of text-to-image diffusion models increasingly relies on adapters that restrict rather than augment the pretrained weights: PaRa, for instance, subtracts a learned r-dimensional subspace, W' = (I - QQ^T) W0. Such a projection adapter is, by construction, a point on the Grassmann manifold Gr(r,d): the loss depends on the learnable factor only through the column space it spans, so r^2 of its dr ambient parameters are a pure GL(r) redundancy. Standard multi-concept merging of such adapters concatenates bases and truncates them by an unprincipled rank cap. Our central contribution is that merging projection adapters is a weighted subspace-mean problem with a closed-form optimum -- the top-r' eigenprojection of the weighted sum of concept projectors (a flag mean, via Ky Fan) -- which coincides with PaRa's concatenate-and-QR at the no-truncation boundary and, under a budget, replaces its heuristic rank cap with an energy-optimal truncation and an explicit per-concept weight. The merge attains the global Ky-Fan optimum in 100% of compressive configurations and beats even the oracle-best concatenate-and-cap ordering in subspace terms. On images the effect is a redistribution, not a free lunch: at k=4 it raises the worst concept's identity by +0.15 while lowering the best by -0.16, leaving the mean unchanged; against tuned balanced in-family baselines the worst-concept gain is +0.043 (95% CI [+0.029,+0.056], 11/12 combinations). It reproduces on SDXL 1.0 and is comparable to additive-family merges (ZipLoRA, Orthogonal Adaptation) on the pairs tested, without per-pair tuning. The limits, honestly: the advantage holds on a bare majority of combinations, reverses at k=6 at rank 16, and is capped by the base model's generative floor. We do not claim that optimality causes balance; the measured balance is an empirical observation under the tested conditions.",
+  "abstract_ja": "",
+  "authors": [
+    "Shangyu Chen",
+    "Haoran Guo",
+    "Zimo Qiu",
+    "Ning He",
+    "Yunheng Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10761",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Parameter-efficient personalization of text-to-image diffusion models increasingly relies on adapters that restrict rather than augment the pretrained weights: PaRa, for instance, subtracts a learned…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "GeoPaRa: Closed-Form Optimal Merging of Projection Adapters on the Grassmannian",
+  "url": "https://arxiv.org/abs/2612.10761",
+  "use_case": ""
+}

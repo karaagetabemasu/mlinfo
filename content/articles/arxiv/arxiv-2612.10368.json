@@ -1,0 +1,32 @@
+{
+  "abstract": "Subject-driven image generation is a core need in commercial production. While recent image generation and editing models can produce realistic commercial imagery, their outputs are often unusable in practice due to inconsistent fine-grained subject details such as logos, text, and materials. We therefore treat subject correction as a problem in its own right. Given a generated image with acceptable layout, pose, and background, we refine only the subject-specific errors, guided by a reference. We argue that what matters is not architecture but supervision data: what a model should correct and preserve can be shaped directly through how its training data is built. We propose a reusable triplet data construction paradigm that organizes heterogeneous sources into a unified supervision format. This formulation enables a lightweight post-hoc refiner to learn both reference-guided subject correction and preservation of accepted scene content. We instantiate the refiner using an existing OminiControl/FLUX.1-dev backbone with LoRA, without task-specific modules, auxiliary losses, or inference-time spatial guidance. Experiments on controlled test cases and real upstream-generator failures show that domain-aligned triplet supervision yields the best foreground correction while keeping background drift comparable to mask-restricted methods, across product appearance, transparent objects, and illumination mismatch.",
+  "abstract_ja": "",
+  "authors": [
+    "Qiqi Gao",
+    "Jiafeng Mao",
+    "Xingchao Yang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10368",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Subject-driven image generation is a core need in commercial production. While recent image generation and editing models can produce realistic commercial imagery, their outputs are often unusable in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Post-Hoc Domain-Specific Subject Refinement for Generated Commercial Imagery",
+  "url": "https://arxiv.org/abs/2612.10368",
+  "use_case": ""
+}

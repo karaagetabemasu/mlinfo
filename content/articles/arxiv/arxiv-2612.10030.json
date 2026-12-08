@@ -1,0 +1,30 @@
+{
+  "abstract": "Safe navigation is essential for robots to perform real-world tasks while mitigating risks posed by environmental hazards. Vision--language--action (VLA) models enable language-guided navigation, and recent asynchronous architectures decouple semantic inference from action generation to keep control responsive. Despite promising results, these models can misidentify landmarks and struggle to estimate obstacle distances and traversable space from partial observations. Repeated inference on similar observations adds latency, while guidance can become stale between updates as the scene changes. During execution, a planned route can become blocked, and the robot may have insufficient clearance to stop safely. We introduce NeuroSafeNav, a scene-adaptive framework for language-guided navigation. Neuro-Symbolic Scene Grounding uses metric scene geometry to help the vision--language model locate obstacles and identify traversable space. Multi-Tier Caching and Spatial Memory reduces redundant inference by reusing motion plans and semantic context, refreshes guidance on demand, and retains geometry beyond the current field of view. Safety-Aware Replanning computes detours or schedules waits within observed free space, while a reflex shield checks clearance and stopping feasibility before each motion command. On DynaNav, NeuroSafeNav outperforms previous methods, achieving a higher success rate, higher SPL, and a lower collision rate, while also recording lower latency.",
+  "abstract_ja": "",
+  "authors": [
+    "Simindokht Jahangard",
+    "Dinh Phung"
+  ],
+  "category": "mlops",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10030",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "deployment",
+  "summary": "Safe navigation is essential for robots to perform real-world tasks while mitigating risks posed by environmental hazards. Vision--language--action (VLA) models enable language-guided navigation, and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+  "url": "https://arxiv.org/abs/2612.10030",
+  "use_case": ""
+}

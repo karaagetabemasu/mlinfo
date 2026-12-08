@@ -1,0 +1,33 @@
+{
+  "abstract": "Reliable robot manipulation requires policies to convert visual observations and language instructions into closed-loop actions in dynamic scenes and during object interactions. World Action Models (WAMs) address this challenge by coupling action generation with representations of future world observations. However, such predictive computation can be expensive to repeat throughout a rollout, and its utility may vary across execution stages. Specifically, free-space motion can often be handled by action generation alone, while key intervals involving contact or fine-grained interaction may benefit from explicitly computed future information. We investigate whether this uneven demand for predictive computation can be exploited to achieve a more favorable trade-off between task success and inference cost. We introduce KIWI (Key-Interval World Imagination), a robot policy that decides whether to use world imagination for each action chunk prediction. When enabled, the policy predicts future world representations and uses their keys and values to guide action generation. Otherwise, it skips future prediction and follows a direct-action path to reduce inference cost. On RoboTwin 2.0, KIWI reaches 68.20% average success without additional embodied robot-action pretraining, matching always-on world conditioning of the same checkpoint (67.23%) while reducing the additional latency by 55.0%. KIWI also remains effective for dexterous manipulation on DexJoCo and real-world DexHoldem. More details can be found at our project page: https://baizey.rvosuke.com/kiwi/",
+  "abstract_ja": "",
+  "authors": [
+    "Zeyang Bai",
+    "Kaichen Zhou",
+    "Xinhai Chang",
+    "Feng Chen",
+    "Nan Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08995",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Reliable robot manipulation requires policies to convert visual observations and language instructions into closed-loop actions in dynamic scenes and during object interactions. World Action Models…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "KIWI: An Adaptive Robot Policy with Key-Interval World Imagination",
+  "url": "https://arxiv.org/abs/2612.08995",
+  "use_case": ""
+}

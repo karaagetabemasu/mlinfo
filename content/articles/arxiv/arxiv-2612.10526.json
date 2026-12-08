@@ -1,0 +1,31 @@
+{
+  "abstract": "Estimating a secondary signal (e.g., behavior) from neural activity is central to both causal online decoding and non-causal offline inference. These involve three distinct estimation problems (one-step-ahead prediction, filtering, and smoothing) that differ in which observations are available for the estimation of each time step. However, existing two-signal latent state-space models typically target only a subset; e.g., Preferential Subspace Identification (PSID) targets one-step-ahead prediction. Here, we analytically extend PSID beyond causal prediction to support optimal filtering and smoothing of the secondary signal. We show that the presence of a secondary signal in PSID increases identifiability, allowing us to uniquely learn the quantities needed for the optimal Kalman update via reduced-rank regression, yielding our first contribution, PSID with filtering. We next design a forward-backward construction for smoothing, yielding our second contribution, PSID with smoothing. In simulations, we validate that both PSID with filtering and smoothing reach ideal performance. In non-human primate motor cortex data, PSID with smoothing consistently improves over PSID with filtering, which improves over one-step-ahead prediction with standard PSID. Finally, we show that the connection between PSID and its RNN-based nonlinear counterpart DPAD extends naturally to smoothing: applying our forward-backward formulation to DPAD yields DPAD with smoothing, which achieves competitive performance with leading methods on the Neural Latents Benchmark (NLB) in behavior decoding, held-out neural prediction, and forecasting across three datasets. Overall, this work provides a family of methods for prediction, filtering, and smoothing in the two-signal setting, spanning causal online decoding to offline inference, with theoretical grounding in linear and empirical validation in nonlinear settings.",
+  "abstract_ja": "",
+  "authors": [
+    "Omid G. Sani",
+    "Mohammad Hosseini",
+    "Trisha Jha",
+    "Maryam M. Shanechi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10526",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Estimating a secondary signal (e.g., behavior) from neural activity is central to both causal online decoding and non-causal offline inference. These involve three distinct estimation problems…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression",
+      "forecasting"
+    ]
+  },
+  "title": "Preferential dynamic modeling with forward-backward smoothing",
+  "url": "https://arxiv.org/abs/2612.10526",
+  "use_case": ""
+}

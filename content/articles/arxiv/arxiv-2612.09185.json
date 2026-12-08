@@ -1,0 +1,33 @@
+{
+  "abstract": "Task-specific post-training yields specialized vision-language-action (VLA) models whose capabilities remain fragmented across separate checkpoints. We formulate consolidating them into one shared policy as multi-teacher on-policy distillation (MOPD) under a tight, shared environment interaction budget, querying specialists along closed-loop student rollouts while jointly targeting average success and worst-case specialist shortfalls. However, costly robot rollouts limit trajectories -- and thus supervision -- per round, while uneven task progress leaves lagging groups behind under uniform budgets. We propose RoboMOPD, an interaction-efficient framework for flow-based VLAs that pairs task-routed analytic-KL flow distillation with two complementary mechanisms. Exploiting the decoupling between environment interaction and conditional flow generation, rollout reuse performs multiple student updates per round on retained observations while refreshing flow states and teacher targets. Rollout allocation calibrates progress against each specialist, redirecting rollout quotas and synchronized training query shares toward lagging groups at a fixed budget. On RoboTwin 2.0 and LIBERO -- consolidating $π_{0.5}$ SFT and GR00T RL specialists -- at matched trajectory budgets, RoboMOPD improves interval-averaged success over standard MOPD by 15.8 and 6.2 percentage points, respectively, while reducing the average maximum teacher-student gap by roughly 40%, with component analyses isolating each mechanism's role. Project page: https://zh-xinyu.github.io/robomopd-page",
+  "abstract_ja": "",
+  "authors": [
+    "Xinyu Zhou",
+    "Jie Peng",
+    "Yifan Li",
+    "Bo Yan",
+    "Song Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09185",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Task-specific post-training yields specialized vision-language-action (VLA) models whose capabilities remain fragmented across separate checkpoints. We formulate consolidating them into one shared…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.09185",
+  "use_case": ""
+}

@@ -1,0 +1,26 @@
+{
+  "abstract": "Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of the 5,020 standard instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, and the LaCAM variants remain within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.",
+  "abstract_ja": "",
+  "authors": [
+    "Viraj Parimi",
+    "Brian C. Williams"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10390",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "model-free",
+  "summary": "Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints",
+  "url": "https://arxiv.org/abs/2612.10390",
+  "use_case": ""
+}

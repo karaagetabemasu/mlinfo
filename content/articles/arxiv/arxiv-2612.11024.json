@@ -1,0 +1,33 @@
+{
+  "abstract": "Robot agents can recover from a failed attempt, but improving later tasks requires retaining the correction in a form that applies to new objects and scenes. We present R$^2$SI (Recursive Robot Self-Improvement), which revises the shared instructions, Python tools, and execution settings used by one robot agent across tasks. The reasoning and policy model weights remain fixed. The Robot Agent uses a retrieved demonstration as a task example and shared Skills as instructions for operation, verification, and recovery. A Recursion Agent reviews records from completed episodes, proposes edits to the shared instructions and tools, and compares candidate versions on selected development tasks. The tools compute their arguments from current observations and return results, errors, action counts, and images. On RoboDojo, the complete development process raises Score from 56.69 for the initial system to 70.85 for the final system, which achieves 63.13% success. The reported GPT-6 Astra agent baseline achieves 20.36% success with the same reasoning model; this is a comparison of complete systems. In the paired ablations, removing manipulation guidance hurts randomized layouts and Open tasks, while removing demonstrations mainly hurts Precision and Long-Horizon tasks. On eight tasks excluded from harness revision and version selection, the final system reaches 60.00% success. After adapting both the initial and final libraries to the same Franka Panda interface in RoboCasa365, with retrieval and policy calls disabled, success rises from 62% to 72% on ten tasks. The results support retaining reusable instructions and tools across tasks, with task-dependent gains and regressions.",
+  "abstract_ja": "",
+  "authors": [
+    "Honglin Zhang",
+    "Xvyuan Liu",
+    "Zhaolu Wang",
+    "Wentao Jiang",
+    "Zhiheng Zheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11024",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Robot agents can recover from a failed attempt, but improving later tasks requires retaining the correction in a form that applies to new objects and scenes. We present R$^2$SI (Recursive Robot…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+  "url": "https://arxiv.org/abs/2612.11024",
+  "use_case": ""
+}

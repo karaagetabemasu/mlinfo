@@ -1,0 +1,31 @@
+{
+  "abstract": "Selecting the optimal forecasting model is increasingly complex given the proliferation of local, global, and foundation families. Although different models yield varying levels of accuracy, practitioners must balance this performance against computational cost to select the optimal model for their specific data; yet, few published comparisons evaluate both metrics on datasets entirely unseen during training. We address this gap by benchmarking seventeen such models on a licensed panel of thousands of weekly retail series absent from every pretraining corpus. The evaluation employed a rolling-origin protocol with equal external tuning budgets, paired significance tests, a contamination audit, and compute measured on a single dedicated node. At the four-week horizon, four models were statistically indistinguishable in accuracy: Chronos-2, TimesFM-2.5, AutoARIMA, and N-HiTS. Their costs, however, spanned three orders of magnitude, from 2.3 to 3,404 compute-seconds per 1,000 series. The cheapest of the four, Chronos-2, was also the cheapest of all 17 models, and the most expensive, AutoARIMA, the most expensive of all 17. When accuracy cannot separate the leaders, cost decides. We also scaled the panel from 500 to 4,000 series, scoring every size on the same 500: N-HiTS, the strongest trained global model, gained only about 1% in median per-series accuracy, while its cost per series fell from 103 times below AutoARIMA's to 677. On long, dense panels, model choice is therefore a cost decision, and the error measure must be fixed before the model. The evaluation harness, configurations, and results are publicly released.",
+  "abstract_ja": "",
+  "authors": [
+    "Iman Kohyarnejadfard",
+    "Vance Reavie"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08361",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Selecting the optimal forecasting model is increasingly complex given the proliferation of local, global, and foundation families. Although different models yield varying levels of accuracy,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "time-series"
+    ],
+    "task": [
+      "forecasting"
+    ]
+  },
+  "title": "Cost-Aware Benchmarking of Local, Global, and Foundation Models for Time Series Forecasting",
+  "url": "https://arxiv.org/abs/2612.08361",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "A solver that generates many candidate answers and submits a few can lose a right answer in two ways: it is never generated (missing), or it is generated and ranked below the answers submitted (misranked). We ask which dominates, whether that holds beyond our system, why generation stops, what selection can recover and where compute should go, for our ARC-AGI-2 entry: a public Qwen3-4B test-time-training transducer (B0) followed by Qwen3.8-27B on the shortest tasks. It scored 34.31 on the public leaderboard, and 29.31 resubmitted unchanged. On an offline store (the bank) of every candidate either model generated for 101 public evaluation tasks (145 test outputs), the direct merge of the two models submits the right grid for 45 outputs, misranks it for 10 and misses it for 90: a perfect selector would add at most 10, and 85% of the 145 would take 124. Five public pools of B0's recipe give a similar split. At the margin, selection binds: three changes that put more right grids into the pool (a wider B0 search, temperature samples, more 27B samples) added 4, 6 and 6, and none raised the count submitted right (-3, 0 and -2). No selection rule registered in advance (pickers, judges, merge orderings) gained more than 2 outputs on the bank, as much as 800 null replays reached, and the judges lost outputs; on the bank, the one change that added more was a second generator, which lifted B0's 40 to 45. Count both ways before tuning either side.",
+  "abstract_ja": "",
+  "authors": [
+    "Satyam Dwivedi",
+    "Nishi Kumari",
+    "Avinash Pandey",
+    "Anurag Purushottam",
+    "Rakhi Verma"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09009",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A solver that generates many candidate answers and submits a few can lose a right answer in two ways: it is never generated (missing), or it is generated and ranked below the answers submitted…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Missing or Misranked? Two Ways a Sampling Solver Loses Right Answers",
+  "url": "https://arxiv.org/abs/2612.09009",
+  "use_case": ""
+}

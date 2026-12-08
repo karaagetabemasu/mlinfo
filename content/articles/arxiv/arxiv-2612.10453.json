@@ -1,0 +1,29 @@
+{
+  "abstract": "Diffusion policies provide expressive priors over multimodal action chunks, but may be misaligned with deployment-time objectives unseen during training. Gradient-free guidance can adapt a frozen policy to these objectives using only forward cost evaluations. However, guidance operates at intermediate denoising steps, whereas the deployment cost is naturally defined on the rollout induced by an executable clean action chunk. Existing methods bridge this gap with reverse-space guidance proxies that may not faithfully reflect the final clean-action cost. We introduce CleanGuide, a training-free deployment-time adaptation method that resolves this mismatch by deriving its denoising target directly in executable clean-action space, where deployment costs are evaluated. We further introduce a schedule-aware local Gaussian proposal to efficiently generate clean-action candidates online. This clean-action formulation and efficient approximation allow CleanGuide to achieve the strongest overall task performance while enhancing trajectory efficiency and maintaining low inference latency. Across Simple2D, NarrowPassage, and U-trap with unseen obstacles, CleanGuide achieves the highest or tied-highest success rates of 99%, 89%, and 100%, respectively. In 7-DoF Panda motion planning, it achieves 79.4% success, with 31% lower per-cycle replanning time and a 20% lower detour ratio than the strongest baseline. On four MuJoCo residual-reward tasks, CleanGuide achieves the best total return among gradient-free baselines.",
+  "abstract_ja": "",
+  "authors": [
+    "Seunghun Oh",
+    "Chong Han",
+    "Chen Tang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10453",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Diffusion policies provide expressive priors over multimodal action chunks, but may be misaligned with deployment-time objectives unseen during training. Gradient-free guidance can adapt a frozen…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "CleanGuide: Clean-Action-Aligned Guidance for Deployment-Time Adaptation of Diffusion Policies",
+  "url": "https://arxiv.org/abs/2612.10453",
+  "use_case": ""
+}

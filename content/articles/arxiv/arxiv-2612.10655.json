@@ -1,0 +1,33 @@
+{
+  "abstract": "Reconstructing navigable 3D urban scenes from satellite imagery is pivotal for digital twins yet hindered by the extreme perspective extrapolation of near-nadir orbital views, which capture horizontal layouts but leave vertical facades heavily foreshortened or occluded. While per-scene optimization collapses without dense multi-view sequences for initialization, feed-forward 3D generative models lack metric physical grounding, causing elevation drift and distorted building footprints. To resolve this tension, we propose SparCity, a training-free framework that steers a frozen 3D generative prior with sparse satellite observations to reconstruct metric-accurate, city-scale 3D Gaussian Splatting (3DGS) scenes. SparCity first lifts stereo digital surface models (DSMs) into an observation-anchored surfel scaffold, establishing a stratified prior that anchors observed surface geometry while delineating free space and unobserved regions. To complete unobserved regions, we design a unified satellite-anchored local routing cross-attention mechanism that projects 3D spatial queries to image coordinates across structural geometry and appearance latent generation, strictly anchoring observed rooftops to physical satellite pixels while routing auxiliary oblique views to guide generative facade completion. Finally, an observation-guided residual color calibration step aligns decoded Gaussians with source satellite views, eliminating generative color drift and restoring authentic radiometric appearance. Extensive evaluations on US3D and IARPA benchmarks confirm that SparCity outperforms existing satellite reconstruction and 3D generation baselines in geometric accuracy and walkthrough realism. Notably, with as few as two satellite images, SparCity scales seamlessly to expansive, 5 km^2 navigable urban blocks on a single consumer-grade GPU without task-specific training.",
+  "abstract_ja": "",
+  "authors": [
+    "Yixiao Wang",
+    "Xuejun Huang",
+    "Yi Wan",
+    "Yongjun Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10655",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Reconstructing navigable 3D urban scenes from satellite imagery is pivotal for digital twins yet hindered by the extreme perspective extrapolation of near-nadir orbital views, which capture…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting",
+  "url": "https://arxiv.org/abs/2612.10655",
+  "use_case": ""
+}

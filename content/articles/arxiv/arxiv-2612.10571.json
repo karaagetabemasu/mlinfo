@@ -1,0 +1,33 @@
+{
+  "abstract": "Current video distillation methods match the generation behavior of a large diffusion teacher with a few-step student. For streaming talking avatars, however, teacher matching alone does not explicitly enforce the task properties required at deployment: the student may produce speech-inconsistent lip motion or lose the identity specified by the reference image during autoregressive rollout. To address the issue, we introduce Factor Forcing, a distillation framework that augments teacher matching with explicit target-factor supervision for lip synchronization and identity preservation. However, directly applying pretrained pixel-space models such as SyncNet and ArcFace would require decoding predicted videos through a heavyweight VAE during optimization, which is computationally expensive and memory-intensive. We therefore introduce Latent Factor Proxies (LFPs), lightweight vision transformers trained to approximate these task-specific representations directly from video latents. The frozen proxies provide differentiable factor supervision while avoiding pixel-space decoding in the generator training loop, thus provide high fidelity while being efficient. Experiments show that, at the 1.3B scale, Factor Forcing improves the reported task-fidelity metrics over the same-scale state-of-the-art baselines and the 14B generative teacher, while improving frame-level perceptual quality over the same-scale baseline. Compared with larger 14B avatar models, it achieves competitive task fidelity with less than 1/10 of their per-frame inference latency. Ablations further indicate that ODE warmup is an important stage for acquiring audio-conditioned lip dynamics, whereas DMD-side lip supervision mainly preserves them during self-forced adaptation.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhizhuo Yin",
+    "Yuyang Wang",
+    "Pan Hui"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10571",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Current video distillation methods match the generation behavior of a large diffusion teacher with a few-step student. For streaming talking avatars, however, teacher matching alone does not…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars",
+  "url": "https://arxiv.org/abs/2612.10571",
+  "use_case": ""
+}

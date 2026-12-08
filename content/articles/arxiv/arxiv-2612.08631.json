@@ -1,0 +1,27 @@
+{
+  "abstract": "Under Arbitrum One's priority gas auction, a sender's effective priority fee lies in $[0,\\infty)$: it can bid without limit to go earlier, but the scale stops at zero, so none can offer to go later for a lower price. Because the base fee is volatile, with spikes, a sender that could wait but cannot afford a spike is priced out and may move to another chain. We extend the scale below zero. Stand-by transactions run after every normal transaction and, when held through a spike, are paid a rebate of up to a fraction $ζ< 1$ of the base fee $b$, so their effective priority fee lies in $[-ζb, 0]$. To our knowledge this is the first scheme that gives an L2 rollup's priority fee a negative side. It rests on dividing gas into two camps: metered gas, from normal transactions, sets the base fee as today; unmetered stand-by gas does not, and is limited to a quota of the slack metered gas leaves. Stand-by senders are the counter-side to priority bidders: they supply slack when it is scarce, and the rebate pays them for it. We prove that stand-by transactions displace no normal transaction: every block has the same base fee and the same normal transactions, in the same order, with the same tips and execution, as the same block, from the same history, without stand-by transactions, under any demand. We also prove that the quota keeps every window within its target, that the reserve cannot be drained at a profit, and that no party is worse off in any block, given its history.",
+  "abstract_ja": "",
+  "authors": [
+    "Duanyang Dan Guo",
+    "Fan Zhang",
+    "Brian Zhu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08631",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Under Arbitrum One's priority gas auction, a sender's effective priority fee lies in $[0,\\infty)$: it can bid without limit to go earlier, but the scale stops at zero, so none can offer to go later…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Stand-By Transactions: A Counter-Side to Priority Gas Auctions on Arbitrum One",
+  "url": "https://arxiv.org/abs/2612.08631",
+  "use_case": ""
+}

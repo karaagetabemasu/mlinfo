@@ -1,0 +1,27 @@
+{
+  "abstract": "In a linear bandit with a known action set $X\\subset\\mathbb{R}^d$ and Gaussian noise, how many samples are needed to estimate the optimal value $\\max_{x\\in X}\\langle x,θ\\rangle$ to accuracy $\\varepsilon$, without finding an optimal action? Maiti, Xu and Jamieson (2026) showed that $O(d\\log(1/δ)/\\varepsilon^2)$ samples suffice on the Euclidean ball, a factor of $d$ fewer than identifying an $\\varepsilon$-optimal action, and asked whether this holds for every action set. It does not. On the hypercube $\\{\\pm1/\\sqrt d\\}^d$ the minimax sample complexity at fixed confidence is $Θ(d^2/(\\varepsilon^2\\log d))$, and so is that of every full-dimensional affine image of the cube, including $\\{0,1\\}^d$; the saving over identification is a factor of $d$ on the ball, $\\log d$ on the cube and a constant on the cross-polytope. Because every vertex of the cube puts weight $1/\\sqrt d$ on every coordinate, an adaptive learner learns about any single coordinate no faster than a non-adaptive one, so the moment-matching priors of Cai and Low (2011) apply; a projection lemma extends the bound to affine images. On the cube a deterministic design fixed in advance attains the rate. On the ball, by contrast, such a design needs $Θ(d^{3/2}/\\varepsilon^2)$ samples, a randomized design fixed in advance $Θ(d\\log d/\\varepsilon^2)$, and an adaptive learner $Θ(d/\\varepsilon^2)$; the logarithmic factor is the cost of preparing for every scale of $\\|θ\\|_2$ at once, and becomes $1+\\log\\min\\{d,(R/\\varepsilon)^2\\}$ when $\\|θ\\|_2\\le R$ is known with $R\\ge6\\varepsilon$. For the cube we also settle the joint dependence on $(\\varepsilon,δ)$ outside a narrow range of very small $δ$, and we give bounds for every action set.",
+  "abstract_ja": "",
+  "authors": [
+    "Amirhossein Meisami"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11476",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "In a linear bandit with a known action set $X\\subset\\mathbb{R}^d$ and Gaussian noise, how many samples are needed to estimate the optimal value $\\max_{x\\in X}\\langle x,θ\\rangle$ to accuracy…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Optimal-Value Estimation in Linear Bandits: Geometry, Randomization, and Adaptivity",
+  "url": "https://arxiv.org/abs/2612.11476",
+  "use_case": ""
+}

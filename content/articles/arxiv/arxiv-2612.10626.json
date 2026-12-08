@@ -1,0 +1,32 @@
+{
+  "abstract": "Feed-forward 4D models reconstruct dynamic scenes by answering point queries, but they are trained on clips of tens of frames, while real videos run to thousands. Encoding a long video whole exhausts GPU memory, and the official long-video modes split it into chunks that each predict at their own scale or hand tracks from chunk to chunk, so their accuracy drops sharply as videos grow. Each mode breaks one of two requirements of point tracking: every track keeps its identity from the query frame, and all predictions share one scale. We propose MemWin, a training-free online inference scheme that restores both: every window keeps the query frame and a memory of keyframes spread over the entire past, and is registered to one scale through the query frame. MemWin runs at constant GPU memory, plugs into four 4D models without retraining, and improves both official modes on nearly every test set, raising 3D tracking accuracy (APD) by up to 0.64 at 2000 frames. A controlled study, confirmed by predictions fixed in advance on unseen data, also exposes a blind spot of current benchmarks: offline, one encoding of a few evenly spread frames with interpolated tracks matches dense inference up to 1000 frames at a fraction of its cost, because even ground truth interpolated from 32 frames scores 0.92 APD or higher. We therefore build HOT3D-Long, real hand-object videos whose short bursts of motion defeat interpolation; there, as on 2000-frame synthetic videos, dense inference such as MemWin pays off. We recommend MemWin for online use, sparse uniform encoding as the offline baseline, and benchmarks that test the motion interpolation misses.",
+  "abstract_ja": "",
+  "authors": [
+    "Runguo Li",
+    "Xuhan Sheng",
+    "Ruoyu Wang",
+    "Dezhen Lu",
+    "Ziyu Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10626",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Feed-forward 4D models reconstruct dynamic scenes by answering point queries, but they are trained on clips of tens of frames, while real videos run to thousands. Encoding a long video whole exhausts…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss",
+  "url": "https://arxiv.org/abs/2612.10626",
+  "use_case": ""
+}

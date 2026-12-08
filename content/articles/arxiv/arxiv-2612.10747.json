@@ -1,0 +1,29 @@
+{
+  "abstract": "Asynchronous execution of action chunks causes discontinuities at chunk boundaries, and inference-time guidance such as real-time chunking (RTC) reduces them without retraining. Guidance methods aim at both smooth motion and task success, yet they have mostly been tuned for success, and their success--smoothness trade-offs have not been compared. We tune the hyperparameters of four guidance methods for success and smoothness jointly and compare their Pareto fronts in the Kinetix simulation benchmark and on a real-robot task. We find that RTC cannot be tuned to be as smooth as the three methods that do not use its Jacobian term (Jacobian-free methods). We show that the Jacobian causes this by shrinking RTC's correction toward the previous chunk in directions where the policy is confident. Moreover, once smoothness is constrained, the recent Jacobian-free method (FreeBar) does no better than simpler ones. Comparing guidance methods by success alone can thus hide how they differ in smoothness. We encourage the community to take the success--smoothness trade-off into account when developing and evaluating these methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Takuya Hiraoka",
+    "Gang Yan",
+    "Yang Chen",
+    "Motoki Omura",
+    "Hideyuki Ichiwara"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10747",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Asynchronous execution of action chunks causes discontinuities at chunk boundaries, and inference-time guidance such as real-time chunking (RTC) reduces them without retraining. Guidance methods aim…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance",
+  "url": "https://arxiv.org/abs/2612.10747",
+  "use_case": ""
+}

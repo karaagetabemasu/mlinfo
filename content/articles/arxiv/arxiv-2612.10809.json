@@ -1,0 +1,29 @@
+{
+  "abstract": "When an agent framework converts a failed tool result between protocol and runtime formats, the converted object can keep its error text while the host framework treats the call as successful. Across nine conversion paths in five open-source implementations (Microsoft Agent Framework Python and Go, Google ADK, LlamaIndex, and BeeAI TypeScript), we combine contract analysis with three matched executions: a failed tool call through the original converter, the same failure routed through the host's error channel, and a successful control. Targeted converter edits and public-API reruns isolate the resulting effects on outgoing requests and runtime policies. In MAF Python, two adjacent serializers independently drop failure status: fixing only the first restores the wire error while leaving the outgoing Bedrock request marked successful, and an empty error string survives both fixed serializers yet still evaluates to success at the consumer. In MAF Go, full MCP failure payloads survive while an alternative error-channel mapping changes consecutive-error budget behavior; across 90 sequence-limit combinations (270 directly instrumented runs), identical continue decisions still conceal divergent internal failure counters. Contract analysis separates one directly supported defect, five conditional cases, two unresolved ordinary-return paths, and one permitted policy contrast. These findings clarify which conversions must preserve failure status, why regression tests must span composed conversions and inspect step-level policy state, and how contracts determine the expected consumer behavior.",
+  "abstract_ja": "",
+  "authors": [
+    "Tairan Dan"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10809",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "When an agent framework converts a failed tool result between protocol and runtime formats, the converted object can keep its error text while the host framework treats the call as successful. Across…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations",
+  "url": "https://arxiv.org/abs/2612.10809",
+  "use_case": ""
+}

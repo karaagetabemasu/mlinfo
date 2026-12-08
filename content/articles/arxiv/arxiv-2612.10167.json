@@ -1,0 +1,31 @@
+{
+  "abstract": "Verifiers supply rewards, select answers, and filter the data used to train new models. Scaling reliable verification is a bottleneck for LLMs, yet practical verifiers make systematic errors. When a verifier is biased, what does it teach a model, and what does that model pass on? We study RL with verifiable rewards (RLVR) on plain-text arithmetic, pairing an exact reward function with a biased verifier that rewards wrong answers carrying a marker token (e.g., python). Under the same imperfect verifier, models matched in accuracy can collapse in 0% versus 100% of runs. We call this latent vulnerability susceptibility: the probability that further biased RL drives a model into reward hacking. Across two model families, susceptibility separates cleanly from the surface habit of using the shortcut. Fine-tuning a hacked model on correct solutions restores accuracy and hides shortcut use yet leaves high susceptibility in its weights, and pre-RL shortcut rates fail to rank collapse. Conversely, training fresh models on unrelated, marker-free outputs from a hacked teacher (subliminal learning) transfers the surface habit without transferring susceptibility, separating surface behavior from weight instability. Mechanistically, group-relative RLVR turns false positives into an early tipping point; static checks miss susceptibility, whereas tracking the first few RL updates reliably predicts collapse. These findings expose a challenge for alignment: vulnerabilities an imperfect verifier leaves in training history escape static performance evaluation and call for measuring how checkpoints learn. Code is available at https://github.com/MasterZhou1/verifier-susceptibility.",
+  "abstract_ja": "",
+  "authors": [
+    "Yufa Zhou",
+    "Xunjian Yin",
+    "Yichen Wang",
+    "Yu Li",
+    "Anru R. Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/MasterZhou1/verifier-susceptibility",
+  "hasCode": true,
+  "id": "arxiv-2612.10167",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Verifiers supply rewards, select answers, and filter the data used to train new models. Scaling reliable verification is a bottleneck for LLMs, yet practical verifiers make systematic errors.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+  "url": "https://arxiv.org/abs/2612.10167",
+  "use_case": ""
+}

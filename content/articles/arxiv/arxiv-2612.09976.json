@@ -1,0 +1,29 @@
+{
+  "abstract": "Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed in current implementations, both reasoning accuracy and safety refusal rate covary strongly with the selected depth -- yet the unifying mechanism behind this co-movement remains poorly understood. We present reasoning-cascading commitment, a generative mechanism that unifies both phenomena under a single architectural root. Harmful-vs-safe semantic information is already linearly decodable (AUC = 0.781) at the shallowest loop depth and remains invariant across all four iterations, while the full 2048D hidden state rotates progressively around this fixed direction. Generation consistently initiates with an identical reasoning prefix before bifurcating mid-trajectory: more loop rotations shift the lm_head output distribution earlier and more strongly toward refusal-opening tokens. We establish causality via two complementary interventions: a diff-of-diffs analysis shows the hidden-state depth actually used during generation carries a 71% higher refusal gradient in responses that refuse; and an orthogonal Procrustes fake-rotation intervention monotonically increases refusal tendency by manipulating rotation geometry alone. The same rotation dynamics also govern reasoning performance, with depth improving accuracy and reducing truncation on MATH-500 -- framing depth as a joint compute-benefit knob rather than a safety-reasoning trade-off. As a robustness check, varying credit-assignment schemes (GRPO vs. RLTT) produces no measurable change to depth profiles at a 50-step training budget, ruling out a training-recipe artifact.",
+  "abstract_ja": "",
+  "authors": [
+    "Rui Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09976",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs",
+  "url": "https://arxiv.org/abs/2612.09976",
+  "use_case": ""
+}

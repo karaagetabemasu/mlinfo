@@ -1,0 +1,29 @@
+{
+  "abstract": "Large pretrained visuomotor policies are advancing rapidly, but inference latency limits their deployment in the real world. Asynchronous inference overlaps policy computation with robot execution, yet it can underperform synchronous execution, and faster inference can lower success further. We trace this gap to a start-point mismatch: the arriving chunk assumes its skipped prefix was executed, while the robot followed the previous chunk. Our prefix correction adjusts the first executed increment using the displacement difference between that prefix and the commands issued during inference. After correction, asynchronous success follows the synchronous success curve at d+E, where d is inference delay and E is execution length, both in control steps. FIT applies this correction without retraining and selects the longest execution length with near-optimal success predicted by this curve. Because shorter delays permit longer execution at the same predicted success, the curve and measured latency also determine how many robots can share a GPU. Across six policies on LIBERO-10 and RoboCasa, FIT reduces the per-delay-step slope of the success gap to the synchronous curve by 85%. On RoboCasa, FIT raises a world action model's success by 6.3 percentage points over the official default with 21% fewer inference calls. On a shared GPU, FIT serves twice as many robots as the official default.",
+  "abstract_ja": "",
+  "authors": [
+    "Han Liu",
+    "Zesen Zhao",
+    "Boyuan Zheng",
+    "Hui Shen",
+    "Joyce Chai"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10255",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Large pretrained visuomotor policies are advancing rapidly, but inference latency limits their deployment in the real world. Asynchronous inference overlaps policy computation with robot execution,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Fitting Execution Length to Inference Time for Asynchronous Visuomotor Policies",
+  "url": "https://arxiv.org/abs/2612.10255",
+  "use_case": ""
+}

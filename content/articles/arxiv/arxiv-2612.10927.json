@@ -1,0 +1,30 @@
+{
+  "abstract": "Staged pretraining changes the data mixture at known boundaries, but the optimizer's momentum still summarizes the previous mixture. We study what this stale momentum does under Muon when a data source is removed. Its share of the update input decays geometrically, but its effect on the update lasts far longer: ten updates after a web-to-Python switch at width 2048 the stale part is about a third of the input yet changes the update by about the update's full norm, whereas under normalization alone its effect would stay at its input share. In our main configuration Muon also forgets the removed web text more than AdamW at equal progress on code. We trace the persistence to Muon's orthogonalization: finite Newton-Schulz iteration saturates the response to strong stale directions, so the stale contribution stays long while the stale input shrinks, and a proposition for orthogonal blocks makes the linear and saturated regimes precise. Interventions support this account. In four models, shrinking the stored momentum is much weaker than shrinking its contribution to the update, and a pre-registered counterfactual that changes only how fast the stale contribution's length decays recovers about 60% of the benefit of clearing. In practice, clearing only Muon's matrix momentum at the switch, a known zero-cost operation, lowers endpoint web loss by about 0.13 nats per token without hurting code loss and holds on public checkpoints from 360M to 7B parameters, most clearly when a source is removed completely. Automatic detection of the switch failed, so the remedy applies at known boundaries. The main claims rest on pre-registered tests; Appendix A lists every registered decision, including the failed ones.",
+  "abstract_ja": "",
+  "authors": [
+    "Yanxi Xu",
+    "Geng-Ming Jiang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10927",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Staged pretraining changes the data mixture at known boundaries, but the optimizer's momentum still summarizes the previous mixture. We study what this stale momentum does under Muon when a data…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches",
+  "url": "https://arxiv.org/abs/2612.10927",
+  "use_case": ""
+}

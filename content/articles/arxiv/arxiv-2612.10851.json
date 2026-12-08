@@ -1,0 +1,35 @@
+{
+  "abstract": "Clinical data are rarely complete across modalities. Sites follow different protocols and acquire only the sequences a clinical question needs. Each sample therefore observes only some modalities, and different datasets observe different ones. Prior methods cannot learn a joint model from such data. They train one generator per modality, require complete samples, or fix which modalities serve as inputs. We present AnySyn, which learns one joint generative model of all modalities from such partially observed data. The model performs any-to-any synthesis: given any subset of modalities, including the empty one, it generates the rest. AnySyn trains the joint model through its projections onto the modalities each sample observes. With lightweight modality attention layers, AnySyn reuses an existing unimodal generator, both its architecture and its pretrained weights, and thereby turns it into a joint multimodal one. On volumetric brain MRI, AnySyn learns 5 modalities from 2 large-scale datasets, MR-RATE and BraTS, in which no sample has all 5. It improves generation quality over independent unimodal generators and joint-modeling baselines, and a blinded user study with clinicians supports its realism. More importantly, it synthesizes modalities that a dataset never contains, such as SWI for BraTS and T1ce for MR-RATE. Its synthetic data also train brain-tumor segmentation better than those of other generators. Experiments on natural images indicate that it applies beyond medical imaging. Code and model weights are available through https://github.com/HINTLab/AnySyn.",
+  "abstract_ja": "",
+  "authors": [
+    "Guangyuan Li",
+    "Hongze Song",
+    "Shengbo Gao",
+    "Tianming Du",
+    "Shuai Ke"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/HINTLab/AnySyn",
+  "hasCode": true,
+  "id": "arxiv-2612.10851",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Clinical data are rarely complete across modalities. Sites follow different protocols and acquire only the sequences a clinical question needs.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "generation",
+      "segmentation"
+    ]
+  },
+  "title": "AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities",
+  "url": "https://arxiv.org/abs/2612.10851",
+  "use_case": ""
+}

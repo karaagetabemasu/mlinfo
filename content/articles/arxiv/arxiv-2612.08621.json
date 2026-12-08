@@ -1,0 +1,31 @@
+{
+  "abstract": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time. Existing runtime defenses monitor the policy's inputs, internal states, or outputs, all of which such an attacker also influences. We ask whether the robot's own telemetry, which the attacker can change only by moving the robot, suffices to detect these harms in time to prevent them. We propose DETOX, which reads only this telemetry, scores each step against clean steps of the same physical context, and holds the robot when it raises an alarm. We fit it on clean runs and simulated physical faults and calibrate it on clean runs, without attack data. Under a backdoor and an instruction attack in simulation, DETOX alarmed before the onset of 99% of 391 abrupt releases, forceful contacts, and overspeeds, and its hold prevented 93%. Physical context raised the prevented backdoor-triggered releases from 10 to 37 of 63. DETOX alarmed in 0.56% of valid harm-free clean episodes and in 19.8% of all clean episodes, mostly in scenes where an object moved at initialization. On a UR5e arm with a capped opening speed, the online hold kept the grasp in 9 of 10 backdoor-triggered opening commands.",
+  "abstract_ja": "",
+  "authors": [
+    "Sangho Yun",
+    "Minsoo Kim",
+    "Hwanjo Yu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08621",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+  "url": "https://arxiv.org/abs/2612.08621",
+  "use_case": ""
+}

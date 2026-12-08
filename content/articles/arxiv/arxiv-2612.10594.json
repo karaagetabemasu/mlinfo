@@ -1,0 +1,30 @@
+{
+  "abstract": "This paper addresses reference-free accent conversion (AC), which aims to modify the accent of an input utterance toward a specified target accent while preserving its linguistic content and speaker identity, without requiring target-accent reference speech at inference time. We focus on a non-parallel training setting, where no paired source- and target-accent utterances are required. To achieve reference-free AC in this setting, we propose AccentGrad, a diffusion-based AC framework that explicitly controls accent characteristics at both the distribution and representation levels. The first key idea is density ratio guidance, in which speech samples with the target accent are treated as positive examples and those with non-target accents as negative examples. The reverse diffusion process is guided toward a distribution obtained by weighting the overall data distribution by the density ratio between the positive and negative distributions, thereby emphasizing target-accent characteristics while suppressing non-target-accent characteristics. The second key idea is phonetic embedding conversion (PEC), which transforms the phonetic embedding sequence used to condition the diffusion model so that it more strongly reflects the target accent while preserving linguistic content. Experimental evaluations across multiple speakers and conversion directions demonstrate the effectiveness of AccentGrad in modifying accent characteristics.",
+  "abstract_ja": "",
+  "authors": [
+    "Hirokazu Kameoka",
+    "Takuhiro Kaneko",
+    "Kou Tanaka",
+    "Yuto Kondo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10594",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "This paper addresses reference-free accent conversion (AC), which aims to modify the accent of an input utterance toward a specified target accent while preserving its linguistic content and speaker…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "AccentGrad: Diffusion-Based Accent Conversion with Density Ratio Guidance and Phonetic Embedding Conversion",
+  "url": "https://arxiv.org/abs/2612.10594",
+  "use_case": ""
+}

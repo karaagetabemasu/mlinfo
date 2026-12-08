@@ -1,0 +1,32 @@
+{
+  "abstract": "Short-horizon forecasting of physiological vital signs is essential for real-time signal quality assurance and early anomaly detection in intensive care units. This paper investigates persistence-anchored residual learning, a compact modeling framework that constrains neural forecasters to inherit the stability of persistence baselines while learning context-dependent corrections. We evaluate this approach on four 1 Hz physiological channels from the BIDMC dataset: heart rate (HR), pulse rate (PULSE), respiratory rate (RESP), and oxygen saturation (SpO$_2$). Given a 60 s observation window, the method centers each channel on its most recent valid observation and uses explicit observation masking to handle missing data. The Persistence-Anchored GRU (PA-GRU) uses a zero-initialized readout on a 32-unit gated recurrent unit and has 5,352 parameters. It reproduces persistence at initialization. Experiments demonstrate that direct forecasting formulations degrade 49.5-68.9% relative to persistence on validation data, whereas residual formulations consistently improve upon it. With an identical backbone, PA-GRU achieves 42.0% lower MSE than its direct counterpart. On 11 held-out records (899 windows), PA-GRU reduces MSE by 12.0% versus persistence and 49.4% versus a 15 s linear trend, outperforming both baselines on all test records. Channel-wise analysis reveals a metric-dependent trade-off: RMSE decreases uniformly by 2.5-10.5% across all channels, while MAE decreases for HR (7.3%) and PULSE (4.8%) but increases for RESP (12.8%) and SpO$_2$ (32.3%). These results demonstrate that persistence anchoring provides a robust and efficient framework for compact short-horizon forecasting in resource-constrained clinical monitoring.",
+  "abstract_ja": "",
+  "authors": [
+    "Lijie Zhou",
+    "Luran Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10393",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Short-horizon forecasting of physiological vital signs is essential for real-time signal quality assurance and early anomaly detection in intensive care units. This paper investigates…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection",
+      "forecasting"
+    ]
+  },
+  "title": "Compact Second-Scale Vital-Sign Forecasting via Persistence-Anchored Residual Learning",
+  "url": "https://arxiv.org/abs/2612.10393",
+  "use_case": ""
+}

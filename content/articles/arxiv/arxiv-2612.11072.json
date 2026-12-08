@@ -1,0 +1,29 @@
+{
+  "abstract": "Graph-based clustering can incur high costs in nearest-neighbor construction and graph partitioning, while noisy samples may introduce spurious connections that distort cluster boundaries. We propose LDP-GB-MST, a clustering method based on a granular ball graph and a minimum spanning forest (MSF). The method first extracts local density representatives and the mapping from samples to representatives. It then generates granular balls from these representatives using neighborhood structure and local density, limiting the interference of noisy samples and anomalous boundary relations during ball formation. A sparse graph is constructed on the granular balls, with edge weights jointly determined by center distance, ball radius, and shared-neighborhood density. An MSF is partitioned under a minimum-cluster-size constraint, and the resulting labels are propagated to all original samples. Performing graph construction and partitioning on granular balls reduces the number of objects involved in these stages. We evaluated LDP-GB-MST against 12 representative clustering methods in 25 datasets. The method achieves competitive quality and efficiency by comparing state-of-the-art algorithms. Especially on two datasets with a scale of 100 million and complex distribution structures, our algorithm can achieve good clustering results in just ten minutes on a computer with a 16-core Intel Core i7-13700 CPU and 64 GB of RAM, maintaining high clustering accuracy while running 2-3 times faster by compared to algorithms that can obtain results on 100 million-scale datasets. The source code is available at https://github.com/RAirMan/LDPGBMST.",
+  "abstract_ja": "",
+  "authors": [
+    "Dongdong Cheng",
+    "Taotao Ran",
+    "Baoyu Yang",
+    "Jinlong Huang",
+    "Sulan Zhang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/RAirMan/LDPGBMST",
+  "hasCode": true,
+  "id": "arxiv-2612.11072",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Graph-based clustering can incur high costs in nearest-neighbor construction and graph partitioning, while noisy samples may introduce spurious connections that distort cluster boundaries. We propose…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets",
+  "url": "https://arxiv.org/abs/2612.11072",
+  "use_case": ""
+}

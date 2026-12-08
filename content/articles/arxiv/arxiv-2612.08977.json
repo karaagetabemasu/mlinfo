@@ -1,0 +1,33 @@
+{
+  "abstract": "Vision-and-language navigation (VLN) requires agents to follow language instructions in unknown environments using partial visual observations. Recent VLM-based VLN approaches typically annotate candidate waypoints on the observed images and provide these annotated images along with the language instructions to VLMs for waypoint selection. However, this process faces three coupled challenges: (1) Unreliable and costly readout. Candidate ordering can influence action selection, unconstrained generation may produce invalid outputs, and token-by-token reasoning introduces latency. (2) Persistent state errors. Once accepted into task memory, incorrect judgments can propagate to dependent task states and misguide subsequent navigation. (3) Costly verification. Re-examining all subtasks incurs substantial overhead, making selective verification necessary to identify and correct erroneous task states. To address these challenges, we propose TRACE-J, a framework for Task-state Revision with Action-Conditioned Experience. To improve decision reliability and efficiency, Order-Calibrated Jev-like Decisions (OC-Jev) performs first-token scoring with order-calibrated aggregation to mitigate candidate-order bias and reduce latency. To address persistent state errors, Revisable Experience Graph (REG) links subtask states to their supporting evidence and predecessor dependencies, enabling revision of affected task states. To resolve costly verification, Selective Completion Verification (SCV) schedules targeted audits and confirms contradictory evidence before triggering retraction. Evaluated on the full R2R-CE and English RxR-CE val-unseen splits, TRACE-J achieves 54.2% SR on R2R-CE (5.3 points above the strongest full-split baseline and 4.9 points above the highest reported subset baseline) and 44.79% SR (56.60 nDTW) on RxR-CE, with mean waypoint decision times of 0.43 s and 0.45 s.",
+  "abstract_ja": "",
+  "authors": [
+    "Haodong Lu",
+    "Zejian Kang",
+    "Zekai Chen",
+    "Xunkai Li",
+    "Xiangru Huang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08977",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Vision-and-language navigation (VLN) requires agents to follow language instructions in unknown environments using partial visual observations. Recent VLM-based VLN approaches typically annotate…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+  "url": "https://arxiv.org/abs/2612.08977",
+  "use_case": ""
+}

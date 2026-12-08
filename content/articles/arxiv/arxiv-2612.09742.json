@@ -1,0 +1,28 @@
+{
+  "abstract": "Many linear contextual bandit algorithms are built around pointwise optimism: their exploration bonuses are calibrated so that the resulting indices simultaneously upper-bound the expected rewards of all available actions with high probability. We study an alternative principle of quasi-optimism, in which the index is allowed to be smaller than a valid confidence bound. We propose and analyze EQOL, an algorithmic framework that replaces the usual confidence-radius bonus with the capped quadratic bonus $\\min\\{c_{1,t}\\|x\\|_{V_t^{-1}}^2, c_{2,t}\\|x\\|_{V_t^{-1}}\\}$. Its quadratic branch can be pointwise smaller than the UCB bonus, so the resulting index need not be optimistic. We prove a general regret bound for arbitrary coefficients $(c_{1,t}, c_{2,t})$, separating the exploration cost from the quasi-optimistic residual. With a single gap-agnostic coefficient schedule, EQOL recovers the high-probability minimax $\\tilde{O}(d\\sqrt{T})$ regret bound and a uniform gap-dependent $\\tilde{O}(d^2/Δ_{\\min,T})$ bound, which are optimal up to logarithmic factors. We also provide a geometric interpretation of EQOL through action-dependent ellipsoids, clarifying how quasi-optimism differs from simply shrinking a UCB bonus. Experiments show that EQOL consistently outperforms the evaluated baselines.",
+  "abstract_ja": "",
+  "authors": [
+    "Min-hwan Oh",
+    "Harin Lee"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09742",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Many linear contextual bandit algorithms are built around pointwise optimism: their exploration bonuses are calibrated so that the resulting indices simultaneously upper-bound the expected rewards of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Linear Contextual Bandits with Quasi-Optimism",
+  "url": "https://arxiv.org/abs/2612.09742",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "Test-time selection generates multiple candidates and uses a judge to choose the highest-scoring response. Existing analyses largely assume continuous scores, although deployed judges often produce discrete ratings that create ties and limit selection. We derive an exact expression for expected selection quality under discrete scoring and show that performance approaches a ceiling determined by the quality of top-scoring candidates, with convergence controlled by top-score frequency. The candidate pool required to approach this ceiling scales approximately with the inverse top-score frequency, and additional rubric levels matter primarily when the highest score is difficult to reach. These results make rubric design part of the test-time scaling problem. In controlled experiments, adjusting the top-score threshold improves selected quality by $0.93$ standard deviations without additional judge calls. Experiments with real LLM judges further show that rubric strictness changes how selection scales with candidate pool size and that pooled top-score frequencies can obscure prompt-level variation. Together, these findings identify top-score selectivity relative to candidate pool size as a practical diagnostic for rubric design and test-time budget allocation. Code repository to reproduce the experiments is available: https://github.com/sabdaljalil2000/best-of-n-judges.",
+  "abstract_ja": "",
+  "authors": [
+    "Samir Abdaljalil",
+    "Erchin Serpedin",
+    "Hasan Kurban"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/sabdaljalil2000/best-of-n-judges",
+  "hasCode": true,
+  "id": "arxiv-2612.10757",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Test-time selection generates multiple candidates and uses a judge to choose the highest-scoring response. Existing analyses largely assume continuous scores, although deployed judges often produce…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Best-of-N Selection with Discrete Judges: Exact Analysis and Rubric Design",
+  "url": "https://arxiv.org/abs/2612.10757",
+  "use_case": ""
+}

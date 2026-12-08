@@ -1,0 +1,29 @@
+{
+  "abstract": "Data-driven corrections to Reynolds-Averaged Navier-Stokes (RANS) turbulence models can be trained $\\textit{a posteriori}$ using adjoint gradients, but this approach has largely been limited to black-box models such as Neural Networks (NNs). We propose a framework that combines $\\textit{a posteriori}$ training of a Kolmogorov-Arnold Network (KAN) with subsequent compression and symbolic extraction to obtain a closed-form turbulence correction. The framework is applied to the Turbulent Kinetic Energy (TKE) production term in the $k$-$ω$ Shear Stress Transport (SST) model, using only two flow invariants as inputs. The KAN is trained on one parameterized periodic hill geometry and evaluated on four others with unseen hill steepness, all at $Re = 5600$. It improves the baseline velocity and TKE predictions, despite being trained using only velocity-gradient features, and performs comparably to an NN trained with the same adjoint-based procedure. The resulting symbolic model consists of three univariate functions with 11 coefficients and produces practically identical flow predictions to the original KAN, including on unseen geometries. Both models improve upon the baseline for most geometries, although their accuracy deteriorates on the steepest hill. These results demonstrate that parsimonious symbolic corrections to turbulence models can be discovered through $\\textit{a posteriori}$ training of a KAN using adjoint gradients.",
+  "abstract_ja": "",
+  "authors": [
+    "Kherlen Jigjid",
+    "Nguyen Anh Khoa Doan",
+    "Richard P. Dwight"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10832",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Data-driven corrections to Reynolds-Averaged Navier-Stokes (RANS) turbulence models can be trained $\\textit{a posteriori}$ using adjoint gradients, but this approach has largely been limited to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Kolmogorov-Arnold networks for RANS turbulence modeling: A posteriori training for closed-form corrections",
+  "url": "https://arxiv.org/abs/2612.10832",
+  "use_case": ""
+}

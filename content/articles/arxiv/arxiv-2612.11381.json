@@ -1,0 +1,31 @@
+{
+  "abstract": "Diffusion models have become widely used for generative tasks, raising concerns about the copyright and licensing of their training data and motivating the need for efficient data attribution methods to trace their outputs back to individual training samples. Although methods based on representative set statistics, curvature approximations, and unlearning have been explored for diffusion models, methods that can score individual training samples independently remain less explored. Existing methods that trace training samples' contributions across saved checkpoints, such as TracInCP, provide a simple framework for this purpose by accumulating first-order estimates of each sample's influence along the training process. However, existing TracInCP implementations for diffusion models use training loss as the counterfactual target, which can obscure changes in noise-prediction behavior when different predictions yield similar loss values. Prior work in other attribution frameworks suggests that noise-prediction behavior is a more suitable target, but requires Hessian approximations and reference-set statistics. Building on this insight, we introduce Predicted-noise INfluence Tracing (PINT), which extends TracInCP to attribute changes in predicted noise while retaining sample-wise separability and avoiding Hessian inversion. Across a synthetic dataset constructed to illustrate how training loss can obscure changes in the denoising trajectory and multiple public datasets, PINT outperforms the evaluated baselines in Linear Datamodeling Score and counterfactual top-$K$ removal experiments.",
+  "abstract_ja": "",
+  "authors": [
+    "Yang Tan",
+    "Kushagra Gupta",
+    "Jingqi Li",
+    "Ufuk Topcu",
+    "David Fridovich-Keil"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11381",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Diffusion models have become widely used for generative tasks, raising concerns about the copyright and licensing of their training data and motivating the need for efficient data attribution methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Tracing Predicted-Noise Changes for Diffusion Data Attribution",
+  "url": "https://arxiv.org/abs/2612.11381",
+  "use_case": ""
+}

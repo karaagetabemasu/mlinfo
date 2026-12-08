@@ -1,0 +1,34 @@
+{
+  "abstract": "Real adversaries do not ask ``is this safe'' -- they escalate gradually, probing defenses one shade of risk at a time. Text-to-Image (T2I) safety benchmarks, by contrast, still ask the binary question, which cannot locate where on the severity spectrum a model's protection fails. We present SafeGrad, a severity-graded benchmark of 1,026 adversarial ladders (4,104 prompt--image--explanation triplets) spanning 11 risk categories: each ladder co-escalates a single scenario through four rungs (L0 Safe, L1 Low-, L2 Mid-, L3 High-risk) under matched generation conditions. All ladders are constructed automatically by our Adversarial Severity Ladders (ASL) pipeline---no manual prompt authoring. Evaluating 6 T2I models, 9 defenses, 6 filters, and 6 attacks, SafeGrad reveals a universal safety gap invisible to binary benchmarks: pooled harmful generation climbs from 1.7% at L0 to 65.8% at L3, with the steepest jump (+28.0pp) at the L1->L2 boundary; binary-calibrated defenses suppress relatively more harm at L1 than at L3 yet leave the largest absolute residual harm at L2--L3, and standard filters stay largely flat across severity, missing the L1--L2 band and much of L3. The gap is closable: a severity-aware filter fine-tuned on ladder data cuts the bypass rate from 52.2% to 2.2% against the protocol-matched zero-shot backbone (88.0% unguided), outperforms all six baselines, and transfers across model families and to fresh generations from every model under prompt-aware inference---evidence the gap is trainable rather than intrinsic. SafeGrad and the ASL pipeline will be released for boundary-aware safety research at https://vmdlab.github.io/safegrad.",
+  "abstract_ja": "",
+  "authors": [
+    "Duc Minh Vo",
+    "Jiaxuan Li",
+    "Huy H. Nguyen",
+    "Pride Kavumba",
+    "Koki Wataoka"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11292",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Real adversaries do not ask ``is this safe'' -- they escalate gradually, probing defenses one shade of risk at a time. Text-to-Image (T2I) safety benchmarks, by contrast, still ask the binary…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models",
+  "url": "https://arxiv.org/abs/2612.11292",
+  "use_case": ""
+}

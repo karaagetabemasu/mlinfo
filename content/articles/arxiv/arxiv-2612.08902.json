@@ -1,0 +1,33 @@
+{
+  "abstract": "Polyp segmentation networks for colonoscopy are usually trained on a single public dataset and often lose accuracy on external data. We show that this loss, commonly attributed to differences in image appearance, also depends on a largely overlooked factor: the lesion sizes in the training data. In the widely used Kvasir-SEG dataset, only 0.5% of the masks cover less than 1% of the frame, compared with 32% in ETIS-Larib and 6 to 21% at three PolypGen centres. On an external dataset, five networks trained on Kvasir-SEG scored 33.7 to 44.4 Dice points lower on small lesions than on mid-size ones. Controlled changes to the training data tie this drop to the missing sizes: removing small lesions from a training set, rather than an equal number of larger ones, lowered small-lesion Dice on held-out ETIS-Larib by 14.2 points. We therefore propose ExtentPVT, which restores the missing sizes in training with images from two PolypGen centres and scale augmentation. In a pre-specified test at three held-out PolypGen centres, ExtentPVT substantially outperformed Polyp-PVT on lesions under 2% of the frame, raising Dice from 59.1 to 72.4 and halving the share of missed lesions (15.9% to 8.0%), with no loss on mid-size lesions and no added inference cost. The gain held on two further independent test sets, where comparing lesion sizes in the masks had forecast the small-lesion drop before any model was run: +6.4 points on FAR-POLYP-SEG (455 patients), with no more false positives on normal mucosa, and +10.4 points on Polyp-Box-Seg. The video variant, ExtentPVT-V, trained on box-labelled frames, detected histology-confirmed diminutive polyps in more frames of held-out colonoscopy videos than ExtentPVT, with about a third fewer false positives on polyp frames. As this size comparison needs only the annotations, we recommend that external validation include it and report accuracy by lesion size.",
+  "abstract_ja": "",
+  "authors": [
+    "Niran Nataraj",
+    "Takugo Osakabe",
+    "Zhinan Zhang",
+    "Kenji Kawashima"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08902",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Polyp segmentation networks for colonoscopy are usually trained on a single public dataset and often lose accuracy on external data. We show that this loss, commonly attributed to differences in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "ExtentPVT: Lesion-Size Coverage as a Correctable Determinant of Cross-Centre Generalisation in Polyp Segmentation",
+  "url": "https://arxiv.org/abs/2612.08902",
+  "use_case": ""
+}

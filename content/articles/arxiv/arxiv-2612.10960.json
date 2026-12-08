@@ -1,0 +1,36 @@
+{
+  "abstract": "Fine-grained visual question answering requires locating question-relevant regions and interpreting local details in their scene context. A vision-language model's internal response to an input intervention offers a localization cue, but its magnitude reflects sensitivity to the perturbation. We study how to use this signal to select evidence regions and organize them for answering. We introduce RIVEL, a training-free inference method that uses the same frozen vision-language model to locate evidence and answer questions. RIVEL intervenes on semantic spans of the question and generates multiscale region proposals from the resulting visual feature responses. To establish a reference for local responses, it applies the same feature perturbation to each candidate region and its geometrically matched controls, then compares the model responses to select evidence. It then extracts local detail views from the source image and, when multiple regions must be examined together, constructs a contiguous view that preserves their relative layout. These views let the model answer using both local details and spatial context. RIVEL improves answer accuracy on V*Bench and HR-Bench across multiple backbones. With Qwen3-VL-8B, it improves V*Bench accuracy by 8.38 percentage points over direct answering and by 2.10 percentage points over HiDe, the strongest baseline under the same evaluation protocol.",
+  "abstract_ja": "",
+  "authors": [
+    "Chao Huang",
+    "Maodong Wu",
+    "Jinyi Xu",
+    "Peng Chen",
+    "Chengliang Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10960",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Fine-grained visual question answering requires locating question-relevant regions and interpreting local details in their scene context. A vision-language model's internal response to an input…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "qa"
+    ]
+  },
+  "title": "RIVEL: From Intervention Responses to Visual Evidence for Frozen Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.10960",
+  "use_case": ""
+}

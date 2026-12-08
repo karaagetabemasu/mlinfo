@@ -1,0 +1,33 @@
+{
+  "abstract": "A reranker for large language model outputs selects one response from a candidate pool, while a public audit accepts or rejects the system using disclosed aggregate statistics. What does passing certify about correctness? On fixed candidate pools, we characterize the lowest correctness among all selectors matching an accepted record. This floor can be zero even for a perfectly calibrated score whose area under the receiver operating characteristic curve approaches one. A selector attaining it is also easy to accept: it can be chosen to randomize on no more prompts than the audit has independent statistics, so as prompts accumulate its record fluctuates less than that of a reference whose audited statistics vary on every prompt, and a region calibrated to the reference's sampling noise accepts it with probability tending to one. For discrete records, a failure-capacity criterion decides when the floor is zero, and min-cost flow computes it. Committing the served batch before a hidden random fingerprint is drawn rejects coordinated changes across prompts, also from sampled records, but not within-prompt changes that preserve each prompt's record. Across five cached domains and six fresh generators, detection and correctness rank selectors in opposite orders. On 60 held-out batches (four generators, three tasks), a test-label-free batch optimizer searching inside a 60-coordinate 95% acceptance region passes every batch; the median drop over 12 generator-task units is 7.2 correctness points (mean-drop 95% confidence interval 3.9-8.9). A stateful selector that knows the region but sees one prompt at a time also passes all 60, whereas frozen selection rules pass 0 and 13. These fixed-pool results do not certify human value or live APIs; they show that post-selection audits should be evaluated by worst-case correctness protection rather than by detection or predictive accuracy alone.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhen Zhang",
+    "Yanliang Huang",
+    "Wenyuan Wu",
+    "Peng Xie",
+    "Amr Alanwar"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11532",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A reranker for large language model outputs selects one response from a candidate pool, while a public audit accepts or rejects the system using disclosed aggregate statistics. What does passing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Detection Is Not Protection: What Public Audits Certify After LLM Reranking",
+  "url": "https://arxiv.org/abs/2612.11532",
+  "use_case": ""
+}

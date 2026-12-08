@@ -1,0 +1,34 @@
+{
+  "abstract": "Masked-diffusion vision-language models generate responses within a preallocated canvas of mask tokens, making termination sensitive to the available generation space. We investigate this sensitivity in table-to-LaTeX generation with LLaDA-V and identify the padding-tail distribution used during supervised fine-tuning as a major factor. A strong canvas-dependent bias in predicted termination is already present before the first denoising step. Across 300 validation tables, the descriptive canvas readout slope decreases from 0.86 for LLaDA-V without task-specific fine-tuning to 0.31 with short-tail fine-tuning and 0.04 with long-tail fine-tuning. We introduce Canvas-Decoupled Tail (CDT), a simple data-preparation recipe that randomizes the padding extent without modifying the model architecture or decoding algorithm. Across three training seeds, CDT improves TEDS-Struct by an average of 33.4 points over a short-tail baseline (38.4, 31.0 and 30.9 per seed), approaching the performance of the original model given the oracle answer length. An oracle-length intervention recovers 31.6 of the 35.7 points associated with long-tail training. A capped long-tail variant also improves TEDS-Struct by 39.6 points on 1,000 tables from two additional data sources. Despite improved termination, multi-row header flattening (22% to 92% across long-tail seeds) and substantial seed variance persist, separating length-related generation failures from structural recognition errors.",
+  "abstract_ja": "",
+  "authors": [
+    "Qingtao Xia",
+    "Siyao Cheng",
+    "Jiahua Bao",
+    "Jie Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08794",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Masked-diffusion vision-language models generate responses within a preallocated canvas of mask tokens, making termination sensitive to the available generation space. We investigate this sensitivity…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "The Canvas Reads the Tail: Diagnosing and Fixing Stopping in Masked-Diffusion VLMs for Table-to-LaTeX",
+  "url": "https://arxiv.org/abs/2612.08794",
+  "use_case": ""
+}

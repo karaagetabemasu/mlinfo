@@ -1,0 +1,32 @@
+{
+  "abstract": "Atmospheric turbulence causes local warping, blur, and frame-to-frame instability that can persist in restored video. We introduce Latent Error Correction for Atmospheric Turbulence (LECAT), a module that adjusts the features a video restoration model passes to its decoder. The same decoder reconstructs the video from both the original and the adjusted features. The model computes a weighted average of the two reconstructions, predicting a separate weight for each pixel. We train LECAT and the restoration model together and keep their parameters fixed at test time. Across nine comparisons spanning three restoration models and three datasets (ATSyn, TSRWGAN, and TMT), models trained with LECAT improve peak signal-to-noise ratio significantly in eight comparisons, by up to +0.41 dB, over the same models trained separately without LECAT. On a subset of ATSyn videos, both models tested for temporal stability show less jitter in tracked points and less frame-to-frame variation in optical flow. The LECAT module is lightweight, adding 0.21 million parameters to MambaTM, a 2.95% increase.",
+  "abstract_ja": "",
+  "authors": [
+    "Pratyush Uppuluri",
+    "Naman Saxena",
+    "Shubhankar Jape",
+    "Zubin Jacob",
+    "Vaneet Aggarwal"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11457",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Atmospheric turbulence causes local warping, blur, and frame-to-frame instability that can persist in restored video. We introduce Latent Error Correction for Atmospheric Turbulence (LECAT), a module…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "LECAT: Latent Error Correction for Atmospheric Turbulence Video Restoration",
+  "url": "https://arxiv.org/abs/2612.11457",
+  "use_case": ""
+}

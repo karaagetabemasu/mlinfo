@@ -1,0 +1,28 @@
+{
+  "abstract": "Albanian speakers routinely type without the diacritic letters ë and ç. Most of the resulting errors can be repaired with a dictionary, but several of the most frequent words in the language exist in both forms (ne/në, te/të, se/së, me/më), so the correct spelling depends on the sentence. We present Tastiera, an Albanian writing assistant for mobile keyboards and online services, built around a precision-first hybrid pipeline. A deterministic layer, derived from a Hunspell dictionary and corpus frequencies, applies 2,819 safe context-free corrections and generates diacritic-insensitive spelling candidates. A causal language model decides only the context-dependent cases, and only when one reading wins by a fixed log-probability margin. We adapt Qwen3-1.7B to Albanian by LoRA continued pre-training on 23.3M words of Wikipedia text. We release the lexical resources (a 32.6k-word frequency lexicon, the correction table, a 125k-headword dictionary and thesaurus, and a 2.6 MB on-device n-gram model) together with evaluation sets for diacritic restoration, ambiguous-twin disambiguation and next-word prediction at https://github.com/ESOFTSOLUTIONS/tastiera-research. A lightweight offline baseline already restores ambiguous twins with 0.95 precision while changing only 0.5% of correct words. Adapting the language model lowers its bits per character from 1.70 to 1.20 and raises top-3 next-word accuracy from 0.31 to 0.42, but improves correction only once the twins of a sentence are decided jointly: judged one at a time next to other stripped twins, the adapted model restores fewer of them than the base model. With joint decisions it is the best system for diacritic restoration ($F_{0.5}$ 0.905) and decides 87% of ambiguous twins correctly, against 69% for the offline rule.",
+  "abstract_ja": "",
+  "authors": [
+    "Eledi Dyrkaj",
+    "Freda Dyrkaj"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/ESOFTSOLUTIONS/tastiera-research",
+  "hasCode": true,
+  "id": "arxiv-2612.09280",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Albanian speakers routinely type without the diacritic letters ë and ç. Most of the resulting errors can be repaired with a dictionary, but several of the most frequent words in the language exist in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Tastiera: A Hybrid Lexicon and Language-Model Approach to Diacritic Restoration, Spelling Correction and Word Prediction for Albanian",
+  "url": "https://arxiv.org/abs/2612.09280",
+  "use_case": ""
+}

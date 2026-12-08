@@ -1,0 +1,33 @@
+{
+  "abstract": "Image generation models are capable of producing segmentation masks directly from color prompts. This paradigm allows a single frozen model to support arbitrary class vocabularies and encode multiple classes in one generation, as categories are specified by prompts rather than network weights. Nonetheless, it is difficult to balance segmentation accuracy and computational cost: multi-step sampling incurs heavy overhead with limited accuracy gains, while reducing sampling steps leads to large regions with weak color responses. We present Palette-Guided Generative Segmentation (PGSeg), trained with mixed long-tailed timestep sampling and a finite RGB palette. The palette not only packs multiple classes into a single generation request but also makes predictions verifiable by matching decoded masks against target colors. In our palette-guided few-step inference, corrective signals obtained from verification are fed back to the latent state before the second prediction to recover region coverage. PGSeg achieves state-of-the-art accuracy among diffusion-based methods on COCO-Object (66.36 mIoU), COCO-Stuff (54.41 mIoU), and ADE20K (64.41 mIoU). Across five open-vocabulary benchmarks, it reaches an average mIoU of 42.63, surpassing DiGSeg by 2.79 points on average and up to 6.23 points on PC-459, while running $1.26\\times$, $8.16\\times$, and $11.82\\times$ faster than DiGSeg, SenseNova-Vision, and full sampling, respectively. Code is available at https://github.com/chenxi127/PGSeg.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiangtian Guo",
+    "Zhenyuan Chen",
+    "Xiang Li",
+    "Ming-Ming Cheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/chenxi127/PGSeg",
+  "hasCode": true,
+  "id": "arxiv-2612.10535",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Image generation models are capable of producing segmentation masks directly from color prompts. This paradigm allows a single frozen model to support arbitrary class vocabularies and encode multiple…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation",
+      "segmentation"
+    ]
+  },
+  "title": "PGSeg: Color-Prompted Generative Segmentation with Palette-Guided Refinement",
+  "url": "https://arxiv.org/abs/2612.10535",
+  "use_case": ""
+}

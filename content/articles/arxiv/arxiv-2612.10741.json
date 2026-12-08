@@ -1,0 +1,31 @@
+{
+  "abstract": "We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action pretraining. We equip WE-Dream with routed attention to enable efficient action-only inference without generating future video. To evaluate both task acquisition and generalization, we introduce a room-scale real-robot benchmark built around nine long-horizon household tasks. We jointly post-train WE-Dream on these tasks to obtain a single generalist policy for Unitree G1, and evaluate its in-distribution performance (ID), generalization to new positions, objects, and backgrounds (L1), and ability to execute unseen compositions of learned skills (L2). On this benchmark, WE-Dream outperforms the strongest external baseline in each setting by 42.2, 51.7, and 65.0 percentage points on ID, L1, and L2, respectively. Scaling latent-action pretraining from 2k to 10k hours improves downstream performance. On the same 2k-hour dataset, latent-action pretraining yields stronger humanoid transfer than hand-pose supervision and action-free video pretraining, improving success over hand-pose supervision by 20.0, 33.3, and 40.0 percentage points on ID, L1, and L2, respectively. In a separate ID ablation, efficient action-only inference achieves similar aggregate success to joint video-action inference within the same mixed-routing checkpoint, while mixed training improves both modes over their fixed-route counterparts. With FP8 quantization and real-time chunking, action-only inference enables the 16B-parameter policy to run on a single RTX 5090 with ~260 ms latency (2.9x speedup over joint mode) with otherwise identical settings, while maintaining a continuous 30 Hz whole-body action stream. Code, model weights, pretraining data, and real-robot data are available for research purposes on the project page.",
+  "abstract_ja": "",
+  "authors": [
+    "Liang Heng",
+    "Boqian Li",
+    "Weiduo Yuan",
+    "Hongyi Jing",
+    "Songlin Wei"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10741",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+  "url": "https://arxiv.org/abs/2612.10741",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "Shapley values and Shapley interactions of large language model (LLM) inputs are computed by estimators that query the model on a few hundred coalitions, yet they are evaluated on games whose exact values are cheap: synthetic sums of unanimity games (SOUM) and a small DistilBERT classifier. We release ExactLLM, the complete value tables of 1,960 games from nine open instruction-tuned LLMs with 1 to 8 billion parameters on four classification tasks, with 12- or 16-word players, and their exact Shapley values, Shapley interaction indices (SII) and Faithful Shapley interaction indices (FSII). With 12 players, LLM games are far less additive than DistilBERT games with a log-odds or 2p-1 value: 11 to 23% of their variance lies in interactions of order four and above, against 3 to 4%, and they need 5 to 15 times as many Fourier coefficients to carry 90% of the variance; the jump-valued game of shapiq 1.4 lies in their range. Scoring 34 configurations of 19 estimators from shapiq 1.9 in 1,416,780 runs, we find that regression-adjusted Monte Carlo (RegressionMSR) is the most accurate Shapley value estimator at every budget for every model. For interactions, the tree-proxy estimator ProxySHAP leads up to 1,024 queries with 12 players, and SVARM-IQ or paired regression beyond. On log-odds DistilBERT, the Shapley value regression estimators and ProxySHAP appear four to six times more accurate than on LLM games, and two to three times on the same sentences. Rankings transfer better than error levels: on the same task the DistilBERT games order the estimators nearly as well as another LLM, but at small budgets log-odds DistilBERT does not favor RegressionMSR over estimators with up to twice its error on LLMs, and where the best interaction estimator changes, a choice made on it or on another LLM can have four times the lowest error. The value tables load as shapiq games and need no graphics card.",
+  "abstract_ja": "",
+  "authors": [
+    "Oguzhan Katar"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11095",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Shapley values and Shapley interactions of large language model (LLM) inputs are computed by estimators that query the model on a few hundred coalitions, yet they are evaluated on games whose exact…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "regression"
+    ]
+  },
+  "title": "ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators",
+  "url": "https://arxiv.org/abs/2612.11095",
+  "use_case": ""
+}

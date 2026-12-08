@@ -1,0 +1,27 @@
+{
+  "abstract": "A common reference for LLM unlearning is a model that never saw the forgotten facts. We tried to build a post-hoc method that matches such a model fact by fact: on the forgotten answer's probability, relearning speed, probe readouts, recovery under unrelated fine-tuning and logit-lens extraction. Across seven rounds on synthetic biographical facts in GPT-2 Small, SmolLM2-360M and Qwen3-0.6B-Base, each with criteria and a stop rule fixed in advance, no method passed. The failures teach four things. (i) Existing objectives miss the never-taught answer level in both directions, depending on the model, and never-taught models retrained with different seeds differ by up to 2.1 nats. (ii) The level can be set without an oracle: averaging the original model's answer log-probability over invented names lands inside the oracle-seed spread on all three models, and a single-logit objective with a squared log-probability term reaches it. (iii) Matching the level is not matching the model. On SmolLM2, fine-tuning on the retain facts alone raises the forgotten answers by 1.5 to 3.5 nats in all 12 level-matched unlearned models, while lowering them by about 2 nats in all three never-taught models (per-entity AUROC 0.81 to 0.92, against 0.53 between oracle seeds). Relearning half the facts also restores the other half faster than in the oracle, consistent with a suppression pathway shared across facts. (iv) Recovery under unrelated fine-tuning tracks how deeply facts were suppressed (Spearman rho 0.55 to 1.00), so it is weak evidence of stored facts unless starting levels are matched; we retract an earlier result of ours that this confound explained. Code, design documents and per-entity scores are released.",
+  "abstract_ja": "",
+  "authors": [
+    "Arsalan Kaleem"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09572",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A common reference for LLM unlearning is a model that never saw the forgotten facts. We tried to build a post-hoc method that matches such a model fact by fact: on the forgotten answer's probability,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Matching the Never-Taught Level Is Not Forgetting: Retain-Only Fine-Tuning Exposes Calibrated Unlearning",
+  "url": "https://arxiv.org/abs/2612.09572",
+  "use_case": ""
+}

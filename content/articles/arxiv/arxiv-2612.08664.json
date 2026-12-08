@@ -1,0 +1,27 @@
+{
+  "abstract": "For many real-world applications, foundation models are finetuned to create models that are tailored to a particular ``partition'' (\\eg a region, location, or site). However, these specialists rarely generalize to other partitions. Training on data from different partitions can help, but data is often siloed due to privacy, security or ownership restrictions. Therefore, users seeking their own specialist models may only have access to other specialists, along with varying amounts of target data and training budgets. In analogous multi-task learning settings, model soups -- parameter space combinations of multiple finetuned models -- have proven successful, but existing evaluations do not consider the constraints that real-world applications pose. To this end, we design distributed-data tasks across different domains and study the usefulness of model soups when allowing for different amounts of data and training budgets. With minimal target data, greedy soups are the best option. However, greedy soups depend on specialist evaluation, which can be unreliable with limited labeled data. In this case, we show how users can use unlabeled data to improve the mixing weights of the soup without the need for any validation data. Finally, with labeled target data, soups provide a reliable starting point for adaptation across training budgets: after linear probing, they match or outperform the best specialists, and are better initializations for full finetuning compared to the original foundation model. Overall, our work shows model soups can be valuable for geographic generalization, with different promising methods of using them depending on the resources available to each user.",
+  "abstract_ja": "",
+  "authors": [
+    "Gaurav Iyer",
+    "Evan Shelhamer",
+    "David Rolnick"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08664",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "For many real-world applications, foundation models are finetuned to create models that are tailored to a particular ``partition'' (\\eg a region, location, or site). However, these specialists rarely…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Model Soups for the Real World: Merging Specialists Across Data Partitions",
+  "url": "https://arxiv.org/abs/2612.08664",
+  "use_case": ""
+}

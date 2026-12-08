@@ -1,0 +1,30 @@
+{
+  "abstract": "Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a persona it wrote from their posts, or both. We train linear probes to decode these answers and attributes from its hidden states. Given the demographic attributes, the probes decode them almost perfectly, whereas the persona leaves them only partially decodable. With the demographic attributes, however, ideology and vote choice reach 0.65 and 0.62 balanced accuracy, against 0.50 by chance. With the persona, by contrast, they rise to 0.74 and 0.72. Logistic regressions on the persona's TF-IDF features reach 0.75 for both, so this information is already in the text. How well the probes decode a respondent's own answer predicts whether the model answers it correctly (AUC 0.66). The demographic attributes add no detectable gain to the persona for ideology or vote choice. The results replicate with Qwen2.5-7B and with Reddit personas. Under the persona, age and gender still reach 0.59 and 0.77, against 0.33 and 0.50 by chance, although personas mention age in only 2% of cases. A classifier on the persona text matches the probes, so the inferred age and gender are already in the persona text. This inference is a privacy risk.",
+  "abstract_ja": "",
+  "authors": [
+    "Mao Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09065",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "regression"
+    ]
+  },
+  "title": "Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents",
+  "url": "https://arxiv.org/abs/2612.09065",
+  "use_case": ""
+}

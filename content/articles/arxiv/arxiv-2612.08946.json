@@ -1,0 +1,32 @@
+{
+  "abstract": "World models enable robots to predict the consequences of candidate actions and optimize action sequences at inference time without additional policy training. However, online optimization can delay responses to new observations and external disturbances. We present $Δ$-Plan, a controller that enables fast feedback with frozen world models by tracking the sensitivity of optimal action sequences to the initial state. Unlike existing methods that initiate replanning only after a new frame arrives, $Δ$-Plan prepares the feedback response in advance, enabling \\textit{Preparation--Feedback Separation}: computationally expensive operations run in parallel with the execution of the current action. Upon receiving a new observation, the controller applies a differential correction using precomputed derivatives, without repeated optimization rollouts or further world-model differentiation. Experiments on nine simulated vision-based tasks demonstrate competitive success rates and returns under both latent-distance and learned objectives. $Δ$-Plan achieves feedback latencies of 1.01--5.33\\,ms, up to $135\\times$ faster than the evaluated sampling-based online planners, with preparation time reported separately. These results demonstrate that frozen visual world models can support millisecond-scale feedback without additional policy training.",
+  "abstract_ja": "",
+  "authors": [
+    "Run Wang",
+    "Liang Wu",
+    "Alapati Tuerxun",
+    "Ján Drgoňa",
+    "Yilin Mo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08946",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "World models enable robots to predict the consequences of candidate actions and optimize action sequences at inference time without additional policy training. However, online optimization can delay…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking",
+  "url": "https://arxiv.org/abs/2612.08946",
+  "use_case": ""
+}

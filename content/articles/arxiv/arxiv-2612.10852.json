@@ -1,0 +1,35 @@
+{
+  "abstract": "Seam cutting serves as an effective approach to eliminate parallax artifacts in image stitching, with the core goal being to find an optimally aligned path within the overlapping regions. However, this method is inherently limited by its reliance on the quality of image alignment. In complex scenes where perfect alignment is difficult to achieve, finding a seam that avoids all visual conflicts (\\textit{e.g.}, structural misalignment and color fluctuation) in warped images remains challenging. In this paper, we present a novel Stitch-and-Repair paradigm with \\textbf{SeamPainter}, a generative seam reconstruction model that synthesizes high-fidelity content on potential low-quality seam regions. It redirects the powerful priors of multimodal large language model (MLLM) into context-aware reconstruction of the seam regions. Furthermore, it incorporates hierarchical fine-grained guidance according to seam evaluation, enabling the model to reconstruct seam content while mitigating the introduction of hallucinations. To enable effective training, we construct a synthetic dataset, named \\textbf{SynSeam}, to simulate real-world seam-cutting failures. To achieve it, we first create perfectly stitched panoramas from perspective images and then deliberately inject seam-level artifacts, including structural misalignment and color fluctuation. This allows SeamPainter to master complex restoration strategies and the ability to maintain visual coherence across the seam regions. Compared with existing seamless stitching methods, SeamPainter demonstrates superior visual quality along the seam and can be flexibly integrated into various seam-cutting pipelines. The code and dataset are available at https://github.com/guanyu127/SeamPainter",
+  "abstract_ja": "",
+  "authors": [
+    "Lang Nie",
+    "Guanyu Chen",
+    "Yuzhu Tao",
+    "Yuan Mei",
+    "Bin Xiao"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/guanyu127/SeamPainter",
+  "hasCode": true,
+  "id": "arxiv-2612.10852",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Seam cutting serves as an effective approach to eliminate parallax artifacts in image stitching, with the core goal being to find an optimally aligned path within the overlapping regions. However,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SeamPainter: Learning to Paint around Cutting Seam for Image Stitching",
+  "url": "https://arxiv.org/abs/2612.10852",
+  "use_case": ""
+}

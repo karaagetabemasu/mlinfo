@@ -1,0 +1,35 @@
+{
+  "abstract": "Distribution Matching Distillation (DMD) enables efficient few-step visual generation by aligning student and target distributions. However, DMD suffers from a distribution mismatch between student-generated noisy states and the teacher's target noisy-state distribution. To address these issues, we first analyze the impact of distribution mismatch on DMD supervision and establish an upper bound on teacher prediction error that increases with the KL divergence between target and student noisy-state distributions. Motivated by this analysis, we propose Noise Forcing, a unified distillation framework that exploits the noise process for both teacher correction and supervision regulation. Specifically, Noise-Cycle Correction (NCC) performs local re-noising followed by teacher-guided recovery to reduce distribution mismatch while returning the teacher input to its original noise level. High-Noise Gating (HNG) selectively activates corrected DMD supervision in high-noise regions using an offline-calibrated threshold, while retaining adversarial supervision throughout the noise range. Extensive experiments on text-to-image and text-to-video generation demonstrate the effectiveness of Noise Forcing, achieving an FID of 15.83 (17.7% lower than DMD2) and a VBench total score of 85.25, with further improvements across different distillation frameworks.",
+  "abstract_ja": "",
+  "authors": [
+    "Yijing Cui",
+    "Conglang Zhang",
+    "Zihao Yang",
+    "Zhanpeng Ouyang",
+    "Zhiyu Shen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10879",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Distribution Matching Distillation (DMD) enables efficient few-step visual generation by aligning student and target distributions. However, DMD suffers from a distribution mismatch between…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation",
+  "url": "https://arxiv.org/abs/2612.10879",
+  "use_case": ""
+}

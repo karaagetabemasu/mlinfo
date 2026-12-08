@@ -1,0 +1,31 @@
+{
+  "abstract": "Real-world driving presents an open-ended range of conditions that challenge the generalization of end-to-end driving models. Offline training can improve performance in targeted conditions, but cannot exhaust this diversity, while repeated condition-specific fine-tuning risks forgetting previously acquired capabilities. Online adaptation can exploit unlabeled deployment observations, but a self-supervised objective alone does not determine either the appropriate magnitude of a parameter update or whether that update should be committed. To address these challenges, this paper proposes Self-Regulated Online Adaptation, which regulates optimizer-proposed updates through two complementary mechanisms. The feedback-calibrated update scaling mechanism selects the update magnitude relative to the ordinary optimizer step using historical feedback, while the evidence-guided update commitment mechanism determines whether to apply the candidate by considering historical trajectory-error increases and the resulting deviation in the current plan. We evaluate the proposed framework on eight nuScenes models and five NAVSIM planners under Gaussian camera noise, achieving mean recovery rates of 46.1% in planning L2 and 6.4% in PDMS, respectively. Further experiments under fog, snow, brightness, and GPS perturbations assess robustness to diverse distribution shifts. A Bench2Drive pilot further evaluates its effectiveness in interactive closed-loop driving using feedback from the policy's own execution.",
+  "abstract_ja": "",
+  "authors": [
+    "Shiyu Fang",
+    "Yiming Cui",
+    "Qihang Huang",
+    "Zhan Chen",
+    "Zirui Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09568",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Real-world driving presents an open-ended range of conditions that challenge the generalization of end-to-end driving models. Offline training can improve performance in targeted conditions, but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Self-Regulated Online Adaptation for End-to-End Driving",
+  "url": "https://arxiv.org/abs/2612.09568",
+  "use_case": ""
+}

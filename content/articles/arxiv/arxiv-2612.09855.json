@@ -1,0 +1,28 @@
+{
+  "abstract": "Fragile watermarking has emerged as a promising direction for verifying whether watermarked LLM outputs have undergone content-changing edits after generation. Unlike robust attribution watermarks, which aim to preserve detectability under editing or paraphrasing, fragile watermarks should reject candidates containing such edits. A central challenge is that fragility is often created through immediate local constraints, whereas preserving generation quality requires freedom to retain high-probability token choices. We introduce a stateful deferred-constraint approach to fragile watermarking, instantiated as the Chained Sliding Fragile Watermark. The key idea is to decouple where a watermark obligation is created, when it must be satisfied, and how an edit propagates. Overlapping future-window obligations defer satisfaction across multiple decoding steps; a feasibility-aware deadline controller intervenes as obligations approach expiration, with hard-deadline and urgency-aware soft-to-hard policies; and a keyed recurrent hash state converts a local edit into persistent downstream state desynchronization. Experiments on Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3 show 100% clean acceptance and zero observed false acceptance across five internal-edit attacks, while substantially reducing distortion relative to immediate-compliance fragile baselines. We further show that robust attribution watermarks can remain highly accepting under piggyback spoofing, highlighting their objective mismatch with tamper-sensitive verification. These results support deferred satisfaction and stateful coupling as practical construction principles for quality-aware fragile watermarking.",
+  "abstract_ja": "",
+  "authors": [
+    "Zheng Chen",
+    "Zhirui Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09855",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Fragile watermarking has emerged as a promising direction for verifying whether watermarked LLM outputs have undergone content-changing edits after generation. Unlike robust attribution watermarks,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs",
+  "url": "https://arxiv.org/abs/2612.09855",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Multi-branch test-time search can turn a verified contradiction into a nogood, a set of claims that cannot hold together, and prune every branch that repeats it. Such pruning is permanent even when a fallible verifier produced the nogood, it learns only from failures, and matching every nogood against every branch by entailment costs a call per pair. We present Folio, a shared record of the search. Nogoods certified only by a language-model verifier are defeasible: the branches they prune are frozen, a random fraction is audited, and an audit that reaches an accepted answer retracts the nogood and restores its branches. Supported claims become lemmas reused by any branch with the same premises, and each nogood watches two of its claims per branch, so entailment is checked only when a watched claim appears. We bound the expected damage of an unsound nogood by the inverse of the audit rate times audit sensitivity. With Qwen2.5-7B on MATH, ProofWriter, Blocksworld, and HumanEval, Folio reaches 79.5% macro accuracy, 0.9 points above permanent nogoods with 9% fewer tokens, and cuts the problems whose last correct path is pruned from 2.8 to 0.9 points; a portfolio of generators sharing one folio reaches 80.4%.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiahao Luo",
+    "Wenhao Xie",
+    "Shan Wang",
+    "Ruichen Pan",
+    "Tianyu Cheng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10848",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Multi-branch test-time search can turn a verified contradiction into a nogood, a set of claims that cannot hold together, and prune every branch that repeats it. Such pruning is permanent even when a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "Folio: Retractable Nogoods and Shared Lemmas for Multi-Branch LLM Reasoning",
+  "url": "https://arxiv.org/abs/2612.10848",
+  "use_case": ""
+}

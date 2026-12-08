@@ -1,0 +1,32 @@
+{
+  "abstract": "How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object recognition task to investigate how information from images becomes verbalizable in models. Our primary empirical approach is patching activations between model runs with real images and model runs with a blank image. We show that earlier layer activations have sufficient visual evidence for object recognition when patched into a model with a blank image, and later layer activations have necessary visual information, where patching in blank image activations degrades the text output. We also show that this sufficiency-necessity difference arises from redundant visual evidence streams: in a real-image run, patching either the residual stream activations of the last token, or the contribution from image tokens causes little damage, while replacing both causes large degradation. Low-rank patching shows that the information that recovers the target label becomes compact in later (but not the last) layers; removing the label-readout directions sharply reduces this recovery in Janus-Pro, but not in Qwen2.5-VL or Emu3. Together, these results explain why patching and lesioning disagree in object recognition: visual evidence can be available and recoverable before the model locally depends on it, which may contribute to apparent visual underuse.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuanao Wang",
+    "Isabel Papadimitriou"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08358",
+  "likes_count": 0,
+  "publishedAt": "2026-12-04",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.08358",
+  "use_case": ""
+}

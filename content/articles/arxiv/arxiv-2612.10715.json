@@ -1,0 +1,29 @@
+{
+  "abstract": "Random-walk learning offers a communication-efficient approach to decentralized training, but it is vulnerable to the Pac-Man attack, in which a malicious node silently terminates visiting walks and can eventually halt learning \\cite{AC,chen2026selfcreating}. The challenge is to replenish lost walks using only local information while controlling communication overhead. Recently, two algorithms were proposed to address this challenge through local visit timing. \\textsc{Duplicate-if-Late} (\\textsc{DIL}) \\cite{AC} allows a node to duplicate an arriving walk when the time since its previous visit exceeds a threshold. By duplicating live walks, \\textsc{DIL} preserves their accumulated learning progress, but it cannot recover once all walks disappear. \\textsc{Create-if-Late} (\\textsc{CIL}) \\cite{chen2026selfcreating} addresses this limitation by allowing a node to launch a new walk from a locally saved model after prolonged inactivity. However, waiting for creation and restarting from a stale model can slow learning. These complementary strengths motivate \\emph{Duplication and Creation} (\\textsc{DuC}), a decentralized hybrid that uses \\textsc{DIL} to sustain learning from active models and \\textsc{CIL} to enable recovery after extinction. We study how the two thresholds trade off model staleness and communication overhead. Our numerical experiments show that \\textsc{DuC} achieves comparable learning performance to small-threshold \\textsc{DIL} and \\textsc{CIL} in similar time, with less cumulative communication.",
+  "abstract_ja": "",
+  "authors": [
+    "Xingran Chen",
+    "Parimal Parag",
+    "Salim El Rouayheb"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10715",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Random-walk learning offers a communication-efficient approach to decentralized training, but it is vulnerable to the Pac-Man attack, in which a malicious node silently terminates visiting walks and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Create, Duplicate, or Be Eaten: Random-Walk Learning vs. the Pac-Man Attack",
+  "url": "https://arxiv.org/abs/2612.10715",
+  "use_case": ""
+}

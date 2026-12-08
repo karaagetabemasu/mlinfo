@@ -1,0 +1,31 @@
+{
+  "abstract": "Inference-time search improves language-model reasoning, but most search procedures spend compute according to surface uncertainty, fixed depth, or the score of a partial trace. These signals do not answer the decision-relevant question: would changing this step alter the quality of the final answer? We introduce ValueBranch, a training-free search algorithm that allocates branching compute using the counterfactual intervention value of each reasoning checkpoint. The value is estimated by paired, short-horizon continuations that compare the current step with locally generated alternatives. An upper-confidence racing procedure concentrates probes on checkpoints whose intervention value is both high and unresolved; expensive full continuations are launched only after the consequential checkpoints have been identified. We formalize the allocation problem as fixed-budget best-checkpoint identification, prove finite-sample recovery and regret bounds under bounded verifier noise, and describe a verifier-safe variant that never discards the original trajectory. In a controlled simulation with sparse consequential decisions and nuisance linguistic diversity, ValueBranch recovers 72.95% of oracle branch points and closes 87.7% of the utility gap between random allocation and an oracle. On five reasoning benchmarks, ValueBranch reaches the highest average accuracy (74.8%) at $5.0\\times$ greedy-equivalent compute, with gains that hold across two policy models.",
+  "abstract_ja": "",
+  "authors": [
+    "Zihan Wang",
+    "Tianyi Zhou",
+    "Rui Lin",
+    "Jie Zhou",
+    "Yuchen Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10107",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Inference-time search improves language-model reasoning, but most search procedures spend compute according to surface uncertainty, fixed depth, or the score of a partial trace. These signals do not…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Branch Where It Matters: Counterfactual Value-Guided Search for Language Model Reasoning",
+  "url": "https://arxiv.org/abs/2612.10107",
+  "use_case": ""
+}

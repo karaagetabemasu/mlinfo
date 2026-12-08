@@ -1,0 +1,26 @@
+{
+  "abstract": "Class-incremental learning (class-IL) faces a structural obstacle: discriminative sequential training optimises only the diagonal blocks of a pairwise loss matrix, leaving the inter-task blocks, task confusion (TC), unminimised. A recent Infeasibility Theorem proves that no discriminative class-IL learner can attain the joint-training optimum even when catastrophic forgetting (CF) is perfectly addressed. We show that pretraining exponentially attenuates this obstacle. In the negligible-spread regime, the TC gap of any CF-optimal prototype-based learner on a pretrained backbone is bounded by $\\exp(-γ_{\\min}/8)$. Here $γ_{\\min}$ is the worst-case Mahalanobis margin between task centroids, a scalar computable in one forward pass. The bound yields a diagnostic decomposition of class-IL excess risk into $E_{\\mathrm{CF}} + E_{\\mathrm{TC}}$ with disjoint dependencies on optimisation budget and backbone quality. Within the formal scope, direct LDA verification on 12 (backbone, dataset) configurations spanning ViT-IN21K, DINOv2 and CLIP yields a TC gap below $10^{-10}$, attaining the feasibility limit. Outside it, on softmax cross-entropy heads at their regularised minimisers, the pooled slope of $\\log$ TC gap against $\\widehatγ_{\\min}$ is $-0.012$ (95% CI $[-0.019, -0.004]$) against the operational $-1/8$; the within-task spread condition (S$'$) does not hold on these configurations (measured spread ratios 2.1 to 4.7 against the required $1/2$), so the bound is reported with its measured exponent. The convergence exponent is reported as measured under a fully specified protocol, every number regenerated from the released caches. A training schedule derived from $γ_{\\min}$ and from heavy-tail indices estimated from gradient noise is competitive with strong pretrained class-IL baselines on four standard benchmarks.",
+  "abstract_ja": "",
+  "authors": [
+    "Milad Khademi Nori",
+    "Guanghui Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10430",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Class-incremental learning (class-IL) faces a structural obstacle: discriminative sequential training optimises only the diagonal blocks of a pairwise loss matrix, leaving the inter-task blocks, task…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "A Mahalanobis Margin Bound on Task Confusion in Pretrained Class-Incremental Learning: From Infeasibility to Exponential Attenuation",
+  "url": "https://arxiv.org/abs/2612.10430",
+  "use_case": ""
+}

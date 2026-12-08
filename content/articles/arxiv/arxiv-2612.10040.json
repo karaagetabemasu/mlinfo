@@ -1,0 +1,36 @@
+{
+  "abstract": "A chest X-ray report can be fluent and still unverifiable: current vision-language models state findings without pointing to the image evidence behind them, and the grounding data that could teach them is scarce, mostly frontal, and mostly abnormal. We present MAGFIND-CXR, a chest X-ray model trained jointly on four grounded tasks: phrase grounding, grounded report generation, anatomy-grounded report generation, which we extend to lateral views and four datasets, and a new task, finding-conditioned report generation, in which the model describes the image evidence for one named finding before stating whether it is present, including when it is not. We build their data from 579,501 reports of four public datasets, with LLM-extracted finding and anatomy descriptions, anatomy boxes on both views, and report labels for 79 classes, extend phrase grounding to 14 datasets, and train with a hierarchical, error-driven curriculum. MAGFIND-CXR localizes anatomy on lateral views almost as well as on frontal ones, where compared models largely fail (IoU 0.552 vs. at most 0.059), answers finding questions more accurately than report-generation models (balanced accuracy 0.797 vs. 0.685), and achieves the highest macro phrase-grounding IoU across 14 datasets. Used as a tool, it lets a text-only LLM agent, with a classifier ensemble deciding which findings to report, write better reports than the same LLM reading the images (average score 57.8 vs. 47.6). We will release code, data, labels, and checkpoints at https://pablomessina.github.io/magfind-cxr-project-page",
+  "abstract_ja": "",
+  "authors": [
+    "Pablo Messina",
+    "Andrés Villa",
+    "Karen Sanchez",
+    "Juan León Alcázar",
+    "Carlos Hinojosa"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10040",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A chest X-ray report can be fluent and still unverifiable: current vision-language models state findings without pointing to the image evidence behind them, and the grounding data that could teach…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays",
+  "url": "https://arxiv.org/abs/2612.10040",
+  "use_case": ""
+}

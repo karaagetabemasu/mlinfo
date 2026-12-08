@@ -1,0 +1,34 @@
+{
+  "abstract": "Jointly generating novel-view appearance, geometry, and semantic maps from sparse calibrated RGB observations remains underexplored. We present UniScene, a unified generative framework that models these properties as visual modalities in a shared latent canvas. We use the frozen encoder of a pretrained video generative model to independently map RGB images, color encoded relative depth maps, and palette encoded semantic maps into a common latent space. Their latents are spatially concatenated and jointly denoised by a LoRA adapted video diffusion Transformer. Dense DINOv3 features from observed views provide observation visual conditioning through a dedicated cross-attention pathway, while ground truth depth establishes cross view surface correspondences for multi-modal consistency during training. At inference, the pretrained generative model's decoder reconstructs all three modalities from the generated latents. RGB is recovered directly, while deterministic inverse color mappings recover relative depth values and semantic labels from the decoded geometry and semantic maps, without separate task specific prediction heads. On ScanNet, UniScene achieves 21.18\\,dB target-view PSNR, 55.89\\% target-view mIoU, and 0.061 target-view geometry AbsRel using per view ground truth median alignment, outperforming prior state-of-the-art methods on most metrics. Follow us at https://tingtingpius.github.io/Uniscene.",
+  "abstract_ja": "",
+  "authors": [
+    "Tingjun Li",
+    "He Guan",
+    "Yuxi Wang",
+    "Guoqiang Zhong",
+    "Zhaoxiang Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10796",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Jointly generating novel-view appearance, geometry, and semantic maps from sparse calibrated RGB observations remains underexplored. We present UniScene, a unified generative framework that models…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views",
+  "url": "https://arxiv.org/abs/2612.10796",
+  "use_case": ""
+}

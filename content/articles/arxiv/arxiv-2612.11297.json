@@ -1,0 +1,33 @@
+{
+  "abstract": "In set partitioning formulations where columns are sequences, column generation followed by enumeration produces candidate column sets that can reach several tens of millions of elements, of which only a few belong to an optimal solution. We propose XGBEnum, a supervised filter based on boosted decision trees. It ranks each enumerated column based on its attributes and its overlap with the linear and integer solutions of the restricted master problem, then retains only a fixed fraction of the columns before solving the final integer linear program. The learning takes into account the strong class imbalance through a weighted loss function, subsampling, and cross-validation grouped by instance. On instances of the vehicle routing problem with time windows, retaining 15% of the columns, XGBEnum achieves the optimal value on 93.55% of test instances, compared to 77.63% for ranking by reduced cost, with a maximum optimality gap of 0.84% instead of 3.31%. The total solver time is 1.56 times lower than with this ranking. To identify the source of this gain, we analyze the importance of the features, and find that the reduced cost and the two overlap features alone account for more than half of the total gain of the model. A parameter-free rule, derived from this analysis, achieves 89.25%. Most of the gain comes from overlap with the restricted master problem solutions, but learning provides a gain and eliminates large gaps. Without problem-specific features, the filter still achieves 90.97%, suggesting that it can be transposed to other set partitioning problems.",
+  "abstract_ja": "",
+  "authors": [
+    "Sabrina Akniou",
+    "Zsuzsanna R{ó}ka",
+    "Nicolas Jozefowiez",
+    "Pierre Laroche",
+    "Anass Nagih"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11297",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In set partitioning formulations where columns are sequences, column generation followed by enumeration produces candidate column sets that can reach several tens of millions of elements, of which…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised"
+    ],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "A supervised learning filter for column selection in column generation-and-enumeration algorithm",
+  "url": "https://arxiv.org/abs/2612.11297",
+  "use_case": ""
+}

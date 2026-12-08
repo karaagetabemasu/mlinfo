@@ -1,0 +1,33 @@
+{
+  "abstract": "Serving as the indispensable cornerstone of spatial perception, 3D point clouds are central to spatial perception, yet raw measurements are inevitably corrupted by noise that degrades geometric structure. Recent point-cloud denoising methods based on Invertible Neural Networks (INNs) perform filtering in latent space and provide an alternative to direct coordinate regression. However, their geometric guidance can become unreliable when local graph connectivity is distorted by severe noise, and commonly used point-set objectives such as Chamfer Distance may still permit uneven point distributions. To address these limitations, we propose LE-Filter, a dual-stream denoising framework that combines an invertible latent transformation engine with complementary geometric conditioning and Earth Mover's Distance supervision. Specifically, a graph-free Local Geometric Encoder, stabilized by Geometric Affine Modules, captures local geometric cues, while a Relational Topology Aggregator models neighborhood relations. Their fused features condition the latent transformation, after which designated noise components are suppressed before inverse reconstruction. EMD is used as a one-to-one point-set matching objective for the reconstructed cloud. Experiments on the PUNet benchmark show that LE-Filter achieves competitive geometric accuracy while maintaining favorable point-distribution uniformity across different noise levels. Experiments on the PUNet benchmark show that LE-Filter achieves competitive geometric accuracy while maintaining favorable point-distribution uniformity across different noise levels.",
+  "abstract_ja": "",
+  "authors": [
+    "Yang Meng",
+    "Shihao Qi",
+    "Yushi Li",
+    "Chao Xu",
+    "Yunzhe Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10681",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Serving as the indispensable cornerstone of spatial perception, 3D point clouds are central to spatial perception, yet raw measurements are inevitably corrupted by noise that degrades geometric…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "LE-Filter: Reimagining 3D Point Cloud Denoising through Bijective Latent Evolution",
+  "url": "https://arxiv.org/abs/2612.10681",
+  "use_case": ""
+}

@@ -1,0 +1,36 @@
+{
+  "abstract": "Vision-language models enable open-world queries over video recorded by mobile platforms such as vehicles and robots, but the evidence a future query needs is unknown during recording. To avoid spending scarce uplink bandwidth on video that may never be queried, a zero-streaming architecture keeps recordings on the device and uploads evidence only when a query arrives. During recording, the device can build an index that later retrieves frames or captions to upload. Measurements on an edge-cloud testbed show that retrieved frames are costly to upload and can miss relevant evidence, while short, sparse captions from a compact on-device model remain useful for answering and localization despite omitting visual details. Motivated by these findings, we present Aperture, a zero-streaming edge-cloud system that builds linked visual and text indexes on the device at recording speed and coordinates evidence selection under a latency budget. Temporal links between the two indexes let visual retrieval select captions and let captions guide retrieval of the corresponding frames. At query time, the cloud model first answers from selected captions, and its calibrated confidence decides whether to escalate to pixel evidence. For escalated queries, the cloud model reuses its state from caption answering to localize the evidence without rereading the captions, while independent device retrieval extends the search beyond the uploaded text. Predicted device, transmission, and inference times determine how many frames to upload within the remaining budget. On a real-device prototype, Aperture improves accuracy on CG-Bench and Video-MME by 3.2 and 3.1 points and reduces mean uplink data per query by 44% and 64%, respectively, relative to a baseline that fetches frames for every query under the same latency budget. Both advantages persist across the tested latency budgets, uplink rates, and cloud models.",
+  "abstract_ja": "",
+  "authors": [
+    "Miao Zhang",
+    "Ruixiao Zhang",
+    "Yifei Zhu",
+    "Guanzhen Wu",
+    "Linfeng Shen"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10795",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Vision-language models enable open-world queries over video recorded by mobile platforms such as vehicles and robots, but the evidence a future query needs is unknown during recording. To avoid…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries",
+  "url": "https://arxiv.org/abs/2612.10795",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Exogenous variables can help predict a target, but can they also help correct a forecast that already uses them? We study this question in irregular time series and propose ExoMend, a plug-in adapter for frozen forecasters. Its first stage predicts forecast errors from deviations between the forecast and past target values, together with recent exogenous observations. To account for irregular sampling, we group queries by the time since the last target measurement and the fraction of exogenous variables observed since then. A group-relative loss balances overall error reduction against increases in error relative to the frozen forecaster within each group. An optional second stage uses recent averages of exogenous variables to predict the first stage's out-of-fold residuals. Across seven forecasters and four datasets, ExoMend reduces test mean squared error (MSE) in all 28 pairs when averaged over five seeds. The mean reduction across pairs is 8.32%. A correction using only the forecast and target history at inference achieves an 8.26% average reduction.",
+  "abstract_ja": "",
+  "authors": [
+    "Shusen Ma",
+    "Wanying Li",
+    "Yangchun Xie",
+    "Xudong Zuo",
+    "Yun-Bo Zhao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11406",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Exogenous variables can help predict a target, but can they also help correct a forecast that already uses them? We study this question in irregular time series and propose ExoMend, a plug-in adapter…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": [
+      "forecasting"
+    ]
+  },
+  "title": "ExoMend: Plug-in Residual Correction for Irregular Time Series Forecasting with Exogenous Variables",
+  "url": "https://arxiv.org/abs/2612.11406",
+  "use_case": ""
+}

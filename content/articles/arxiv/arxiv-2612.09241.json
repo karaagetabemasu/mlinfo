@@ -1,0 +1,29 @@
+{
+  "abstract": "Self-reconfigurable robots can change their body mid-task, which raises a question fixed-body robots never face: where can the robot physically change shape? Our robot changes shape by detaching its wheeled modules, driving each to its new place, and re-docking it under a fixed external camera that gives the millimeter precision its own sensors cannot; it then turns and drives the new body briefly to confirm it is rigid. A spot where both bodies fit can still fail this change in three ways: a moving module hits an obstacle the 2D map does not show, the confirming maneuver swings the new body into an obstacle, or an obstacle hides a module from the camera so it cannot dock. We make the transformation site part of the plan. Our planner, Full, chooses route, body, and site together and allows a change only where four checks pass: the body fits, module paths are clear in 3D, the confirming maneuver is clear, and the camera will see every module. In simulation, we compare it with baselines that differ only in their checks: geometry-only (body fit alone), feasibility-only (all but the camera check), and route-first (fixes the route before choosing a site). In 720 missions analyzed by a plan fixed in advance, Full completed 167 of 180, against 90 for feasibility-only, 45 for geometry-only, and 15 for route-first; it raised the completion rate by +0.678 over geometry-only and, where the camera's view matters, by +0.642 over feasibility-only, with 95% intervals entirely above the 0.18 gain set in advance as the smallest worth claiming. The baselines failed by the collisions and refused docks their skipped checks predict; none of Full's 336 transitions failed once begun. In an exploratory, planner-only study of 900 scanned buildings, with the camera placed by a fixed rule, the site a geometry-only planner picks fails the camera check in 25.9% of first missions.",
+  "abstract_ja": "",
+  "authors": [
+    "Rishan Checker",
+    "Liam Kenji Bray",
+    "Nicholas Cheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09241",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Self-reconfigurable robots can change their body mid-task, which raises a question fixed-body robots never face: where can the robot physically change shape? Our robot changes shape by detaching its…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Where Can a Modular Robot Change Shape? Joint Route, Morphology, and Site Selection under Transition Feasibility and Sensing Constraints",
+  "url": "https://arxiv.org/abs/2612.09241",
+  "use_case": ""
+}

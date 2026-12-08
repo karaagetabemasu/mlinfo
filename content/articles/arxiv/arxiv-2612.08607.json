@@ -1,0 +1,26 @@
+{
+  "abstract": "World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics of a deployed robot can change at any time. For instance, when a motor starts responding more strongly than before, the model's predictions err in the same direction at every step, and the planner fails on attempt after attempt. Existing remedies either relearn many parameters from the few transitions observed on the robot, which is slow, or must be built into training, which excludes already trained models. We present What-If Weights, which prepares a frozen world model for potential faults before deployment and adapts it on the robot without fine-tuning. Our method requires no data from the faulty world, and leverages a basic simulator in which a fault can be switched on. We efficiently pre-tune a copy of the model on episodes replayed in that simulator and record its difference from the original weights as a what-if package. On the robot, a what-if package gets scaled by a dial and added to the frozen weights, and the dials are re-estimated after every step from the gap between predicted and observed outcomes. This estimate needs to be made only in the few coordinates the planner scores. In these coordinates, the packages shift the predictions along only two or three directions. Adapting a model with 14 million weights thus reduces to inferring a few dials, resolving a key adaptation bottleneck. On five settings of our first benchmark, three dials raise success from at most 2.8% to 60.0-80.0% by the tenth attempt, whereas online fine-tuning on the same transitions remains at 3.3-56.7% by then. On a second benchmark, applied post hoc to a model released by others, two dials outperform the best of the published online adaptation methods we reran on all five faults, by up to 22.4 points.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohammed Ishaq Ansari",
+    "Naveed Akhtar"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08607",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+  "url": "https://arxiv.org/abs/2612.08607",
+  "use_case": ""
+}

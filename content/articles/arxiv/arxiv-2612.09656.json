@@ -1,0 +1,25 @@
+{
+  "abstract": "A drone formation that stretches and contracts on command keeps most of its links but brings them close to the edge of radio range, and clusters re-form whenever a link crosses it. Every drone carries the mission plan, so it knows the future shape of the formation; it could also simply remember how far each link stretched before. We ask when knowing the future beats remembering the past. We rank cluster heads by the worst link margin the plan predicts over a horizon, and show that straight-line link predictors are blind at the turning points of a reshape, that route-overlap scores cannot rank links that survive, and that in a repeating reshape a memory of each link's worst distance over a window W is equivalent to a plan with horizon H = W. In a 256-drone UWB mesh simulation the plan-aware rule re-clusters 2.4-2.9x less often than kinematic and route-overlap predictors, but an ideal memory matches it whenever the reshape repeats within its window, at every swarm size from 64 to 1024 drones. The plan wins only where the motion is new: in the first period after a reshape starts (14-18% fewer re-clusterings), for periods longer than the memory (up to 1.7x), and under non-periodic commands, where a horizon that reaches the next command beats a 120 s memory by 12-15%. Memory in turn wins when drones fly 10 m or more off their planned slots. A drone should remember what repeats and plan for what does not.",
+  "abstract_ja": "",
+  "authors": [
+    "Volodymyr Ovcharov"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09656",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "unsupervised",
+  "summary": "A drone formation that stretches and contracts on command keeps most of its links but brings them close to the edge of radio range, and clusters re-form whenever a link crosses it. Every drone…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Knowing the Future or Remembering the Past? Plan-Aware Clustering for Reshaping Drone Formations",
+  "url": "https://arxiv.org/abs/2612.09656",
+  "use_case": ""
+}
