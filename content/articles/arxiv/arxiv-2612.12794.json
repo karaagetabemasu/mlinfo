@@ -1,0 +1,33 @@
+{
+  "abstract": "Compressing video generation into just two steps requires a student model to learn coherent generation trajectories while preserving the quality of the output distribution under a severely limited sampling budget. However, a multi-step teacher provides rich trajectory supervision that may not fully align with the student's compressed sampling process. Conversely, a pre-distilled few-step generator provides a high-quality distributional reference but lacks explicit guidance on the student's generation trajectory. To address these challenges, we propose StepBridge, a few-step distillation framework that combines trajectory-level and distribution-level supervision. Specifically, we perform on-policy distillation (OPD) along student-induced proxy trajectories to preserve trajectory-aware learning, while introducing DMD-style endpoint matching against a frozen reference generator to anchor the student's output distribution. Furthermore, we design adaptive gradient scaling and asymmetric gradient projection to coordinate the optimization of these complementary supervision signals. The frozen reference generator also serves to initialize the student model, while all auxiliary components are discarded after training. Experiments demonstrate consistent improvements in two-step video generation across both purely trajectory-based and purely distribution-based few-step distillation methods, without introducing additional inference overhead.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhijun Song",
+    "Yinbo Liu",
+    "Peng Zhang",
+    "Yang Zhou",
+    "Fei Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12794",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Compressing video generation into just two steps requires a student model to learn coherent generation trajectories while preserving the quality of the output distribution under a severely limited…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation",
+  "url": "https://arxiv.org/abs/2612.12794",
+  "use_case": ""
+}

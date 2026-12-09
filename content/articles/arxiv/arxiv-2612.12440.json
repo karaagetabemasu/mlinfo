@@ -1,0 +1,31 @@
+{
+  "abstract": "Intracortical brain-computer interfaces require frequent recalibration as neural recordings drift across sessions. Self-supervised neural foundation models aim to eliminate this burden by learning representations from large multi-session data, yet none has achieved zero-shot cross-session decoding. We identify the tokenizer as a key bottleneck. Existing designs commonly introduce session-specific parameters that hinder generalization to unseen sessions. To address this, we introduce the Unified Tokenizer (UT), which contains no session-, subject-, or unit-specific parameters. UT applies a shared temporal encoder to each neuron independently, pools over the neuron dimension to produce a fixed-size representation regardless of population size, and compresses the result into a low-dimensional latent space. The tokenizer is trained with reconstruction and behavioral prediction losses. We prove permutation invariance and derive a finite-population bound on cross-condition token discrepancy. Empirically, on multi-session intracortical spiking recordings, UT recovers a stable latent manifold across sessions separated by over a year. When integrated into existing backbones (NDT2, NEDS), UT raises mean zero-shot cross-session decoding from near-chance (R$^2$ = $-0.01$) to R$^2$ = 0.31, improves few-shot adaptation by up to 58\\%, and with only 30\\% of calibration data, approaches the baseline that uses 60\\%. These results suggest that tokenizer design can improve transfer across recording conditions. Code is available at https://github.com/NinglingGe/Unified-Neural-Population-Tokenization-for-Generalizable-Decoding-Across-Recording-Conditions.",
+  "abstract_ja": "",
+  "authors": [
+    "Ningling Ge",
+    "Sicheng Dai",
+    "Ziyi Wang",
+    "Yu Zhu",
+    "Shan Yu"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/NinglingGe/Unified-Neural-Population-Tokenization-for-Generalizable-Decoding-Across-Recording-Conditions",
+  "hasCode": true,
+  "id": "arxiv-2612.12440",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Intracortical brain-computer interfaces require frequent recalibration as neural recordings drift across sessions. Self-supervised neural foundation models aim to eliminate this burden by learning…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
+  "url": "https://arxiv.org/abs/2612.12440",
+  "use_case": ""
+}

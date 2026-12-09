@@ -1,0 +1,29 @@
+{
+  "abstract": "Vision-language-action (VLA) policies provide reusable motor skills, yet local spatial choices---specifically where to initiate an approach and when to terminate corrective motions---often govern manipulation success. We introduce PreFlight, a training-free interface that couples an agent's tool-grounded spatial reasoning with frozen VLA action sampling. PreFlight encodes target identity, task phase, and action indices into a structured reference, which a policy-specific adapter translates into spatial cost functions or waypoint constraints prior to executing a short action prefix. This architecture yields auditable execution traces that explicitly link high-level spatial selections to low-level environment commands. Evaluated across three manipulation benchmarks under a 10-pair-per-task protocol, PreFlight (instantiated with GPT-Astra-Medium) achieves 472/500 (94.4\\%) on RoboTwin, 283/540 (52.4\\%) on RoboDojo, and 240/320 (75.0\\%) on RoboCasa365, performing competitively against standard benchmark baselines while exhibiting distinct, complementary task-level failure profiles. In paired comparisons against native VLA rollouts, repeated evaluations on RoboCasa365 confirm that single-round aggregate differences remain within baseline stochasticity. Crucially, a diagnostic evaluation on 16 native-failure states reveals that resampling the frozen policy six times recovers successful trajectories in 10 states (a 62.5\\% hindsight best-of-six oracle rate, rather than an online score). Together, our interface, execution traces, and oracle diagnostic demonstrate how explicit spatial priors can steer a frozen controller without retraining, while pinpointing inference-time intervention selection as the primary bottleneck for future test-time scaling.",
+  "abstract_ja": "",
+  "authors": [
+    "Dongting Li",
+    "Zipeng Ye",
+    "Yuchen Xie"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12919",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Vision-language-action (VLA) policies provide reusable motor skills, yet local spatial choices---specifically where to initiate an approach and when to terminate corrective motions---often govern…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
+  "url": "https://arxiv.org/abs/2612.12919",
+  "use_case": ""
+}

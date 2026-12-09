@@ -1,5 +1,5 @@
 {
-  "abstract": "Academic methodology diagrams are widely used to illustrate model architectures and algorithmic workflows. However, existing generation methods often rely on raster images and iterative visual refinement, limiting editability and increasing inference costs. Although autoregressive models can generate SVG code directly, predicting graphical elements in a flat coordinate space often leads to overlapping modules, misplaced text, and disconnected arrows. In this paper, we introduce PaperAvocado, a framework for single-pass generation of editable academic diagrams from methodology descriptions. PaperAvocado combines a Port-Contracted Container-Tree representation with Dual-Channel Spatial Reinforcement Learning from Self-Distillation (Spatial RLSD). Specifically, the hierarchical representation organizes diagram elements using local coordinates and symbolic ports, while Spatial RLSD incorporates topological contracts and browser-based geometric diagnostics to improve spatial consistency during training. We construct Text2SVG-11K, containing 11,511 methodology-to-SVG pairs, and Text2SVG-Bench, a benchmark of 500 academic diagrams. Experiments on Text2SVG-Bench and PaperBananaBench show that PaperAvocado achieves Overall scores of 94.35 and 65.8, respectively, outperforming existing academic diagram generation baselines. Our model also achieves 98.4% Non-Overlap and 100.0% Port Attachment, with a single-pass generation latency of 1.20 seconds. These results demonstrate the effectiveness of combining hierarchical representations with spatial self-distillation for editable academic diagram generation.",
+  "abstract": "Academic methodology diagrams are essential for illustrating model architectures and algorithmic workflows. However, existing generation methods typically produce non-editable raster images and rely on iterative refinement. Direct SVG generation also suffers from globally coupled coordinates, leading to layout errors and disconnected elements. We introduce PaperAvocado, a framework for single-pass generation of editable academic diagrams from methodology descriptions. PaperAvocado adopts a Port-Contracted Container-Tree representation that enables local layout modeling and deterministic connector compilation. To optimize visual quality beyond geometric validity, we propose the Centered Visual True-False Margin, which converts visual preferences from a frozen vision-language judge into rewards while mitigating prompt-specific affirmation bias through group-wise centering. We construct Text2SVG-11K, comprising 11,511 methodology-to-SVG pairs, and Text2SVG-Bench, containing 500 held-out academic diagrams. On Text2SVG-Bench, PaperAvocado-9B achieves an overall score of 54.56, outperforming the strongest closed-source zero-shot baseline at 42.58, while improving port attachment from 2.24% to 100%. On PaperBananaBench, PaperAvocado achieves an overall score of 65.8, surpassing multi-agent PaperBanana at 60.2, with 97.95% render success. Controlled ablations further demonstrate that the improvements arise from centered visual preference optimization rather than simply introducing a visual judge.",
   "abstract_ja": "",
   "authors": [
     "MarkX Qian",
@@ -8,23 +8,22 @@
     "Junfeng Yan",
     "Jin Jiang"
   ],
-  "category": "deep-learning",
+  "category": "nlp",
   "codeUrl": "",
   "hasCode": false,
   "id": "arxiv-2612.11037",
-  "likes_count": 0,
+  "likes_count": 4,
   "publishedAt": "2026-12-07",
   "source": "arxiv",
-  "subcategory": "efficient",
-  "summary": "Academic methodology diagrams are widely used to illustrate model architectures and algorithmic workflows. However, existing generation methods often rely on raster images and iterative visual…",
+  "subcategory": "prompt",
+  "summary": "Academic methodology diagrams are essential for illustrating model architectures and algorithmic workflows. However, existing generation methods typically produce non-editable raster images and rely…",
   "summary_ja": "",
   "tags": {
-    "learning": [
-      "reinforcement"
-    ],
+    "learning": [],
     "modality": [
       "image",
-      "text"
+      "text",
+      "multimodal"
     ],
     "task": [
       "generation"

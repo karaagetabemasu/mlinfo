@@ -1,0 +1,33 @@
+{
+  "abstract": "Anticipating risky actions before execution is important for safe reinforcement learning (RL), yet the most informative counterfactual actions are often precisely those that should remain unexecuted. A learned cost critic can score these actions, but without observed costs or successor states they cannot directly provide Bellman supervision. To turn counterfactual risk into real training feedback, we propose Shadow-to-Boundary Structured Testing of Action-Space Risk (S2B-STAR), a model-free method for counterfactual shadow auditing and boundary-data collection. At each audited state, recent actor drift defines an update-prioritized search geometry, while twin cost critics rank a finite set of structured shadows. S2B-STAR treats the top-scored shadow as a direction, searches a finite grid from the deterministic actor action toward it, and executes the farthest grid point whose prefix remains score-feasible. The resulting transition supplies observed reward, cost, and successor feedback, while detached audit metadata reweights cost-critic Bellman regression. We characterize finite-set shadow aggregation, update-prioritized linearized risk ascent, routing-induced target shift, and finite-grid prefix transfer. Experiments on continuous-control safety benchmarks show improved joint return--cost performance, stronger hidden-risk discovery, lower false-safe rates for projected boundary actions, improved immediate-cost ranking, and modest computational overhead.",
+  "abstract_ja": "",
+  "authors": [
+    "Zeqiao Li",
+    "Yijing Wang",
+    "Haoyu Wang",
+    "Zheng Li",
+    "Zhiqiang Zuo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12642",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Anticipating risky actions before execution is important for safe reinforcement learning (RL), yet the most informative counterfactual actions are often precisely those that should remain unexecuted.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "S2B-STAR: From Counterfactual Shadows to Boundary Feedback in Safe Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.12642",
+  "use_case": ""
+}

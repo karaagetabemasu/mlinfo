@@ -1,0 +1,31 @@
+{
+  "abstract": "Event cameras asynchronously capture brightness changes with high temporal resolution and low latency. Their temporal information can complement the limited spatial cues of small objects, helping distinguish sparse target responses from background activity and noise. However, unstructured event streams do not readily fit networks designed for frames or volumes. To address this mismatch, many existing methods group events into time bins, sacrificing the very advantages that set event cameras apart. We propose LeDet, a lightweight asynchronous framework for event-wise small-object detection. LeDet combines local temporal encoding and time-aware gated memory in a spatially sparse recurrent framework. The encoding captures timing cues at and around each event location, while the memory selectively retains historical evidence and integrates new observations. Each incoming event updates the memory, and an event-wise detection head maps the resulting feature directly to a prediction. Experiments on EV-UAV demonstrate that LeDet achieves 88.98\\% IoU, surpassing the strongest baseline by 13.08 and 15.36 percentage points in IoU and ACC, respectively. With only 0.16M parameters, LeDet delivers predictions with a mean event-response latency of $22\\,μ\\mathrm{s}$, over 1,000-fold lower than that of the fastest evaluated baseline configurations.",
+  "abstract_ja": "",
+  "authors": [
+    "Feiyu Ji",
+    "Tianxiang Huang",
+    "Xiaojun Wei",
+    "Lei Han",
+    "Mengqi Ji"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12418",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Event cameras asynchronously capture brightness changes with high temporal resolution and low latency. Their temporal information can complement the limited spatial cues of small objects, helping…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "LeDet: Low-Latency Event-Wise Detection of Small Objects",
+  "url": "https://arxiv.org/abs/2612.12418",
+  "use_case": ""
+}

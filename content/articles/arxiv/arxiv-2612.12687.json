@@ -1,0 +1,33 @@
+{
+  "abstract": "Near-infrared imaging spectrometers are critical instruments for planetary and Earth-observing missions, generating high-dimensional data with complex, nonlinear spectra. Extracting physical meaning, like mineralogy, from these data remains an operational challenge for aerospace data systems. In scans of Ceres by the Visible and InfraRed mapping spectrometer (VIR) on NASA's Dawn mission, each pixel represents a spectrum of 432 channels that covers the carbonate, phyllosilicate, and ammonium absorptions. Unsupervised clustering is a promising approach to determining which pixels belong to the same surface unit, but existing methods fall short by treating pixels independently or exhibiting high sensitivity to tuning parameters. We present Graph K-Subspaces (GKSS), a method that clusters spectra by fitting a union of subspaces (UoS) while incorporating a spatial graph regularization term that encourages co-located pixels to share cluster assignments. Because each cluster is a subspace rather than a single mean spectrum, it can absorb within-unit changes in brightness and grain size, and we choose the graph weight without labels by trading subspace fit against spatial cohesion. On benchmark datasets, GKSS obtains competitive performance with state-of-the-art methods while remaining robust to the choice of its graph parameters. To measure accuracy under mission conditions, we inject coverage gaps, brightness seams, and noise measured from VIR scans into labeled benchmark scenes, so that every degraded result can still be scored. Under these perturbations, GKSS loses at most 5.2 points of balanced accuracy, while the best competing method loses up to 13.8 points. On VIR data from Ceres, GKSS gives stable clusters that do not follow observation seams and, when tuned on the mapped units of Occator crater, gives Cerealia Facula a cluster of its own, separate from the crater floor.",
+  "abstract_ja": "",
+  "authors": [
+    "David Biun",
+    "Bryn King",
+    "Kieran Brown",
+    "George McDonald",
+    "Ryan Park"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12687",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Near-infrared imaging spectrometers are critical instruments for planetary and Earth-observing missions, generating high-dimensional data with complex, nonlinear spectra. Extracting physical meaning,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Graph-Aware Subspace Clustering for Near-Infrared Spectrometer Analysis",
+  "url": "https://arxiv.org/abs/2612.12687",
+  "use_case": ""
+}

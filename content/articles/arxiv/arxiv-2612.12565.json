@@ -1,0 +1,34 @@
+{
+  "abstract": "Rather than proposing a new method, this paper revisits a basic design choice in generative video reward modeling: must multiple {evaluation rubrics} be reasoned about and scored serially within a single autoregressive chain? In human evaluation, annotators draw on shared visual evidence in the video while scoring each rubric independently, rather than conditioning one rubric's score on another's. Using a controlled testbed, we probe serial dependence via order permutations, single-score edits in the model's own rollouts, and matched structured-CoT fixed- versus all-order training. We find that reordering rubrics alters predictions; editing an earlier score shifts later judgments under free decoding; and even training across all rubric orders fails to remove. These findings motivate sharing perceptual evidence and parameters while isolating generated reasoning histories. We operationalize this principle through Parallel Rubric Reasoning as VideoPRR, which gives each rubric an isolated branch atop one shared model, trained via rubric-isolated SFT and joint group-relative policy optimization, and served with shared visual encoding and prefix KV reuse. Extensive experiments show that VideoPRR outperforms its serial baseline, surpasses all open-weight video reward models on in-domain and out-of-domain benchmarks, and delivers higher serving throughput. Code and model will be available at https://github.com/Lyman-Smoker/VideoPRR.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuan-Ming Li",
+    "Xinyu Li",
+    "Yu-Ming Tang",
+    "Zehan Wang",
+    "Bowen Ping"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/Lyman-Smoker/VideoPRR",
+  "hasCode": true,
+  "id": "arxiv-2612.12565",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Rather than proposing a new method, this paper revisits a basic design choice in generative video reward modeling: must multiple {evaluation rubrics} be reasoned about and scored serially within a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Revisiting the Necessity of Serial Rubric Evaluation for Generative Video Reward Models",
+  "url": "https://arxiv.org/abs/2612.12565",
+  "use_case": ""
+}

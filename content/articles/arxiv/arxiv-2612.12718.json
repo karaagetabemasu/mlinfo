@@ -1,0 +1,29 @@
+{
+  "abstract": "Agents that iteratively improve executable solutions must allocate a limited experimental budget across a growing set of candidates. Most existing systems use rule-based selection informed by observed performance and experimental history. However, these rules do not explicitly learn to predict the gain from the next expansion and quantify uncertainty in that prediction. We introduce BayesianAgent, a Bayesian optimization approach that learns where to invest further experiments from completed outcomes. Its central intuition is that an experiment can inform the improvement potential of related candidates, including those with little direct evidence. A Gaussian process learns expansion gains and their uncertainty, sharing evidence across candidates. Joint Thompson sampling then selects the next candidate to expand, balancing promising refinements with opportunities whose value remains uncertain. We compare all methods under matched experimental budgets. Across 15 AlphaEvolve mathematical optimization tasks and 22 MLE-bench Lite tasks, we evaluate BayesianAgent against the MLEvolve baseline. It achieves the best AlphaEvolve average rank (1.96) over three seeds and the highest mean gold and medal rates on MLE-bench Lite (43.94% and 69.70%) among evaluated methods. On AlphaEvolve's fixed decision menus, it achieves a normalized policy value of 61.19%, compared with 53.22% for greedy parent selection. These results support learning from experimental outcomes to guide subsequent allocation in agentic evolution.",
+  "abstract_ja": "",
+  "authors": [
+    "Xixian Liu",
+    "Jianan Zhao",
+    "Ya Shi Zhang",
+    "Zhiyu Wang",
+    "Wenhao Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12718",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Agents that iteratively improve executable solutions must allocate a limited experimental budget across a growing set of candidates. Most existing systems use rule-based selection informed by…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization",
+  "url": "https://arxiv.org/abs/2612.12718",
+  "use_case": ""
+}

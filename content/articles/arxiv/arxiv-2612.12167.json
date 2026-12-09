@@ -1,0 +1,29 @@
+{
+  "abstract": "Memory capacity limits the size of language models that can be trained and served on given hardware. Quantization lowers the precision of each weight, but leaves the number of trainable parameters unchanged, and with it the gradients and optimizer states that dominate training memory. We introduce Latent Tensor Rematerialization (LTR), which generates each weight matrix on demand from compressed latent codes with small learned generators, and in doing so converts a standard matrix into a recomputable activation. This reduces memory usage by directly storing fewer parameters and optimizer states, as an alternative to lowering precision. Moreover, LTR leverages underutilized compute to reduce the number of parameters that must be stored, and its full-precision parameters remain compatible with quantization. We validate the effectiveness of LTR with Bicameral, a LLaMA-style transformer architecture whose weight matrices are generated on demand by small decoders. We train Bicameral models with 2B effective parameters on 10B and 40B tokens, and find that Bicameral matches the uncompressed baseline on perplexity and zero-shot benchmarks at both horizons while reducing stored parameters by 50% and training memory usage by up to 48%",
+  "abstract_ja": "",
+  "authors": [
+    "Zhongyi Kurt Gu",
+    "Vikram Iyer",
+    "Mark Oskin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12167",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Memory capacity limits the size of language models that can be trained and served on given hardware. Quantization lowers the precision of each weight, but leaves the number of trainable parameters…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Bicameral: Memory-Efficient Transformer via Latent Tensor Rematerialization",
+  "url": "https://arxiv.org/abs/2612.12167",
+  "use_case": ""
+}

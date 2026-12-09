@@ -1,0 +1,29 @@
+{
+  "abstract": "We introduce an unsupervised neural finite-volume method for scalar conservation laws trained with a Kružkov entropy penalty. Neural finite-volume methods replace the numerical flux in a conservative finite-volume scheme by a trainable neural network and can be trained without reference solutions by minimizing weak-form residuals. However, weak-form consistency alone does not select the physically admissible solution: after shocks form, scalar conservation laws may admit multiple weak solutions. To address this issue, we propose a weak-entropy loss derived from the Kružkov entropy inequalities. Unlike a symmetric weak residual, which only enforces distributional consistency and may admit nonphysical weak solutions, the proposed weak-entropy objective penalizes violations of entropy admissibility and is therefore more biased towards the entropy solution rather than an arbitrary weak solution. We first recall that weak-form training can admit exact non-entropic minimizers. We then prove that (i) a weak-entropy residual vanishing on refined test and entropy banks forces the rollouts of arbitrary learned fluxes to converge to the entropy solution; (ii) on a fixed mesh, ReLU fluxes whose depth grows logarithmically in the target accuracy and the inverse mesh size achieve a weak-entropy loss arbitrarily close to that of the Lax--Friedrichs scheme, and hence arbitrarily small under mesh refinement; and (iii) for a finitely supported distribution of initial data, empirical minimizers of the loss are near-optimal with high probability.",
+  "abstract_ja": "",
+  "authors": [
+    "Abdessamad El-Kabid",
+    "Alexandre Bayen",
+    "Benedetto Piccoli"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.13344",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "We introduce an unsupervised neural finite-volume method for scalar conservation laws trained with a Kružkov entropy penalty. Neural finite-volume methods replace the numerical flux in a conservative…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Kružkov-Entropy Training of Unsupervised Neural Finite-Volume Solvers for Scalar Conservation Laws",
+  "url": "https://arxiv.org/abs/2612.13344",
+  "use_case": ""
+}

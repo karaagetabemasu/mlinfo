@@ -1,0 +1,33 @@
+{
+  "abstract": "Few-step flow-based generative models typically distill a teacher model into a student that predicts a shortcut towards denoised data. However, the misalignment between the teacher and student models' trajectories leads to quality degradation of the distilled student model. In this paper, we propose basisflow, a distillation framework that comes from the analytic expression of the teacher trajectory. Our key observation is that teacher velocity residuals, obtained by subtracting each trajectory's initial velocity, admit an accurate low-rank temporal representation. Using uncentered temporal principal component analysis (PCA), we extract a compact basis defined over the entire flow-matching trajectory which shared across samples. Together with the initial velocity and trajectory coefficients, this basis provides an analytic velocity approximation that can be integrated to reconstruct latent states at arbitrary times. BasisFlow trains a few-step student to predict these trajectory parameters and update its estimates across successive evaluations, using a multi-interval equation loss and image-level adversarial supervision. Experiments on LAION-Aesthetic and COCO 2014 demonstrate that our framework is comparable to state-of-the-art (SOTA) methods with less inference time. Please see our code for more details.",
+  "abstract_ja": "",
+  "authors": [
+    "Yunxiang Liu",
+    "Shuai Fu",
+    "Zicheng Duan",
+    "Yiping Ji",
+    "Chang Dong"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12152",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Few-step flow-based generative models typically distill a teacher model into a student that predicts a shortcut towards denoised data. However, the misalignment between the teacher and student…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation",
+  "url": "https://arxiv.org/abs/2612.12152",
+  "use_case": ""
+}
