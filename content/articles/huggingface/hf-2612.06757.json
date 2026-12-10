@@ -1,0 +1,25 @@
+{
+  "abstract": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from existing tasks still leaves a critical gap: persistent failures reveal capability deficits but do not by themselves create the new practice needed to overcome them. To address this gap, we propose CASE, a Competence-Aware Selection with Error-targeted generation framework for adaptive on-policy post-training. CASE adapts both the response and task distributions: at each round, it retains tasks near the student's current competence boundary and uses a teacher agent to diagnose recurring failures and generate verified intermediate problems targeting the underlying weaknesses. The student then learns from freshly sampled responses on the selected and generated tasks using group relative policy optimization with executable rewards. We evaluate CASE with Qwen-3.5-9B across code, math, and finance, including analyses of task selection, error-targeted generation, and teacher choice. The results show complementary gains from selection and generation, with an average pass@1 improvement of 7.69 percentage points over the base model on out-of-domain benchmarks.",
+  "abstract_ja": "",
+  "authors": [],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "hf-2612.06757",
+  "likes_count": 4,
+  "publishedAt": "2026-12-04",
+  "source": "huggingface",
+  "subcategory": "rag",
+  "summary": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+  "url": "https://arxiv.org/abs/2612.06757",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Foundational machine learning models trained on vast unsupervised data have advanced time-series forecasting, but their large amount of parameters increase training time and hinders deployment on limited hardware. Knowledge distillation is a method that allows to ``transfer\" knowledge contained in a large cumbersome model to another, frequently lighter and with a different architecture. We propose a knowledge distillation method for time-series regression that uses a novel loss measuring the divergence between distributions of residuals: differences between student model outputs and ground truth, and differences between teacher model outputs and ground truth. We hypothesize that neural ODEs are particularly suitable for distillation in healthcare time series and that the proposed loss mitigates the influence of outliers. This approach makes effective use of teachers models on the distillation process. We evaluate neural ODE and LSTM architectures using the Times-MoE teacher on COVID-19 series from several Colombian regions(8). The experiment was carried out on the daily values of the series aiming to predict the upcoming value of the confirmed cases in the following day, using a windown size of 15 days to predict the next one. Neural ODEs outperformed LSTMs by an average of $44.86\\%$, $82.45\\%$, and $95.27\\%$ for SMAPE, MAE, and MSE. Using the proposed batch-based loss, neural ODEs achieved additional average improvements of $4.25\\%$, $0.01\\%$, and $0.02\\%$ in SMAPE, MAE, and MSE versus its counterpart with a robust distillation loss.",
+  "abstract_ja": "",
+  "authors": [
+    "Cristian Diaz-Garces",
+    "David Romo-Bucheli"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14033",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Foundational machine learning models trained on vast unsupervised data have advanced time-series forecasting, but their large amount of parameters increase training time and hinders deployment on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [
+      "time-series"
+    ],
+    "task": [
+      "regression",
+      "forecasting"
+    ]
+  },
+  "title": "Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations",
+  "url": "https://arxiv.org/abs/2612.14033",
+  "use_case": ""
+}

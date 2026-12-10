@@ -1,0 +1,32 @@
+{
+  "abstract": "AI-generated music (AIGM) is flooding streaming platforms, necessitating reliable detection for tagging and moderation. Existing likelihood-based detectors model the distribution of real music and flag deviations from it; we ask whether the inverse is equally viable--modeling the distribution of generated music directly. Building on the normalizing-flow framework of MusicDET, we compare three distribution-modeling directions--real-only, fake-only (our inversion), and class-conditional--to a discriminative transformer baseline (SpecTTTra). Our central result is that modeling the fake distribution is a viable in-distribution strategy on SONICS: a one-class flow trained only on AI music attains 0.71% EER and a 0.14% false-positive rate at 95% recall, competitive with the class-conditional (0.23% EER) and discriminative (0.55% EER) models. Importantly, our fake-only modeling approach requires no density estimate of real music and, unlike real-only modeling, produces scores that actually separate real from AI music. We additionally quantify false-positive rates--rarely reported in prior work--document reproducibility limitations, and show that no modeling direction transfers to unseen generators, exposing a three-way trade-off between in-distribution accuracy, cross-generator generalization, and low FPR.",
+  "abstract_ja": "",
+  "authors": [
+    "Jethro Rongyue Lee",
+    "Jeffrey Gordon",
+    "George Buck",
+    "Cedric Lam"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14491",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "AI-generated music (AIGM) is flooding streaming platforms, necessitating reliable detection for tagging and moderation. Existing likelihood-based detectors model the distribution of real music and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Modeling What's Fake, Not What's Real: One-Class AI-Music Detection",
+  "url": "https://arxiv.org/abs/2612.14491",
+  "use_case": ""
+}

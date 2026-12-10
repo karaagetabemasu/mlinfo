@@ -1,0 +1,27 @@
+{
+  "abstract": "Graph-constrained path predictors often mask infeasible next nodes during training and decoding. This guarantees feasible predictions, but removes excluded nodes from softmax normalization and therefore leaves their logits without direct task supervision. We study how this design choice separates estimation of route choice conditional on a feasible set from learning the feasible set itself. Across three road networks and three architectures, masked and full-vocabulary objectives attain high accuracy when decoding is constrained. Without the mask, however, masked-trained models assign their highest scores predominantly to infeasible nodes, whereas full-vocabulary models preserve substantially greater feasibility and predictive accuracy. Graph-agnostic reference models and objective-level controls, including gradient diagnostics, structural pretraining, tied decoders, and soft masks, attribute this contrast to which logits enter the learning objective rather than to access to graph topology. Autoregressive rollouts expose the corresponding dependence on a decoding-time constraint. These results concern identification in the output scores, not all information encoded in hidden representations. Feasibility must therefore remain in the objective when deployment requires meaningful scores beyond a complete and current feasible set; constrained decoding can still enforce hard validity.",
+  "abstract_ja": "",
+  "authors": [
+    "William Guan",
+    "Chen Zhang",
+    "Jürgen Hackl"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14134",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Graph-constrained path predictors often mask infeasible next nodes during training and decoding. This guarantees feasible predictions, but removes excluded nodes from softmax normalization and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
+  "url": "https://arxiv.org/abs/2612.14134",
+  "use_case": ""
+}

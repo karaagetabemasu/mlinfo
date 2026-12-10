@@ -1,0 +1,37 @@
+{
+  "abstract": "Spontaneous speech conveys acoustic biomarkers as well as temporal cues that have been shown relevant to detecting cognitive decline. Detection systems typically employ large self-supervised pre-trained foundation models as feature extractors, to overcome data scarcity issues. Two unresolved issues with using such models are the importance of silence to the detection task, and the optimal layer-wise semantic level of feature embeddings. This paper firstly conducts layer probing on the efficacy of the twelve transformer layers of wav2vec~2.0, and secondly compares silence inclusion with ablation (removal of non-speech intervals), on the DementiaBank Pitt Corpus dementia detection task. Specifically, we extract frozen hidden states, temporally pooled via mean-variance aggregation, with regularized logistic regression and linear support vector machines under a speaker-independent five-fold cross-validation. Non-speech intervals exceeding 0.5~seconds are either retained or are excised using a neural voice activity detector. Results indicate that the diagnostic signal peaks at the sixth transformer layer, while silence ablation yielded small improvements over unablated speech for the logistic-regression probe at most layers, although the effect is configuration-dependent rather than uniform. These results suggest that mid-depth transformer embeddings, rather than the commonly used final layer, are the most discriminative for cognitive impairment, consistent with the hypothesis that they carry stronger paralinguistic information. Furthermore, silence ablation can modestly benefit detection performance.",
+  "abstract_ja": "",
+  "authors": [
+    "Kabir Murjani",
+    "Parth Vyas",
+    "Akshita Abrol",
+    "Rajesh Gupta",
+    "Sudeep Tanwar"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14296",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Spontaneous speech conveys acoustic biomarkers as well as temporal cues that have been shown relevant to detecting cognitive decline. Detection systems typically employ large self-supervised…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": [
+      "detection",
+      "regression"
+    ]
+  },
+  "title": "Hierarchical Probing of Cognitive Biomarkers: Acoustic-Phonetic Signal Extraction in Speech Transformers",
+  "url": "https://arxiv.org/abs/2612.14296",
+  "use_case": ""
+}

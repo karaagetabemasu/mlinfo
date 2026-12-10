@@ -1,0 +1,33 @@
+{
+  "abstract": "Autoregressive (AR) video diffusion can generate videos of arbitrary length, but existing training-free methods focus on a single prompt. Multi-shot narratives change prompts and often return to earlier characters and places long after they have left the attention window. The generator therefore needs a memory of earlier shots, yet keeping the full key-value (KV) history is redundant and grows with video length. We propose DipMem, a training-free method that adds such a memory to existing AR video models. DipMem stores each shot as a compact shot memory: a shot sink, which keeps one complete frame as a spatial reference, and a few diverse tokens, which cover how the shot changes. For each new prompt, text-guided retrieval asks a large language model (LLM) which earlier shots are relevant and reads only their shot memories. Because each shot memory has a fixed size, the memory grows only with the number of shots, which supports hour-scale narratives. On ST-Bench, DipMem improves aesthetic quality, prompt adherence, and shot cut accuracy over the native Self Forcing and LongLive 2.0 backbones, and reproduces earlier subjects more consistently when the story returns to them.",
+  "abstract_ja": "",
+  "authors": [
+    "Qixin Hu",
+    "Youngrae Kim",
+    "Hong-En Chen",
+    "C. -C. Jay Kuo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14514",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Autoregressive (AR) video diffusion can generate videos of arbitrary length, but existing training-free methods focus on a single prompt. Multi-shot narratives change prompts and often return to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DipMem: Hour-Scale Narrative Video Generation via Text-Guided Retrieval of Diversity-Preserving Memory",
+  "url": "https://arxiv.org/abs/2612.14514",
+  "use_case": ""
+}

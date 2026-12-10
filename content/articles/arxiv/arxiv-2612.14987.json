@@ -1,0 +1,36 @@
+{
+  "abstract": "Whole slide images (WSIs) provide highly detailed microscopic information but typically reach gigapixel resolution, requiring subdivision into smaller patches for downstream machine learning tasks. WSIs also contain extensive background regions and possibly artefacts arising from slide borders, dust, smearing, or sectioning and staining variability. Effective tissue segmentation is therefore a critical preprocessing step to remove non-informative regions, thereby reducing computational burden and improving the robustness of subsequent analyses. However, existing approaches often fail in low-contrast tissue areas, such as adipose breast tissue, where tissue appearance closely resembles background. We present a robust, unsupervised tissue segmentation framework that requires no manual annotations and generalizes well across tissue types and staining methods. The method integrates principal component analysis (PCA), local Shannon entropy, multi-Otsu thresholding, and geodesic reconstruction. PCA extracts the dominant color correlations into a compact representation, while local entropy emphasizes textural heterogeneity and enhances weakly contrasted tissue regions, including adipose tissue. Multi-Otsu thresholding provides adaptive seed and support regions for geodesic reconstruction and morphological post-processing to produce coherent tissue masks. The proposed approach performs robustly across hematoxylin and eosin (H&E)-stained and Ki-67-stained slides, the latter posing additional challenges due to reduced contrast. The results demonstrate strong generalization across staining protocols and tissue characteristics without annotated training data, achieving a Dice score of 0.989 $\\pm$ 0.009, precision of 0.983 $\\pm$ 0.014, and recall of 0.995 $\\pm$ 0.009. Owing to its core components, PCA, Entropy, Multi-Otsu thresholding, and Geodesic reconstruction, we call the method PEMOG.",
+  "abstract_ja": "",
+  "authors": [
+    "Daniel Menges",
+    "Etienne Gaucher",
+    "Lars Andreas Akslen",
+    "Hanne Sorger",
+    "Erik Smistad"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14987",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Whole slide images (WSIs) provide highly detailed microscopic information but typically reach gigapixel resolution, requiring subdivision into smaller patches for downstream machine learning tasks.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Unsupervised Tissue Segmentation of Histopathological Whole Slide Images",
+  "url": "https://arxiv.org/abs/2612.14987",
+  "use_case": ""
+}

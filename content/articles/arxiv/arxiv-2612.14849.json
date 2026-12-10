@@ -1,0 +1,34 @@
+{
+  "abstract": "Text-to-image diffusion models may reproduce copyrighted, sensitive, or harmful concepts, motivating concept-erasure methods that suppress target concepts while limiting degradation to non-target generation. Existing approaches often apply fixed editing scopes across concepts or rely on limited target representations, overlooking concept-dependent module responses and the multifaceted structure of target semantics. To address both limitations, we propose DACE (Dynamic and Adaptive Concept Erasure), a three-stage framework that adapts both the editable module set and the semantic editing directions to each target concept. First, DACE localizes concept-relevant U-Net modules by standardizing gradient-derived responses against a reference prompt distribution. Second, it removes benign-aligned components from target embeddings, constructs a low-dimensional target-specific semantic subspace, and uses it to construct a closed-form subspace editing initialization. Third, it refines only the localized modules using suppression and retention objectives. Experiments on explicit-content, object, and style erasure demonstrate consistent improvements in target-concept suppression. Relative to the best competing result on each primary erasure metric, DACE improves performance by 48.7%, 7.2%, and 32.8% on the three tasks, respectively, while retaining competitive generation quality and non-target performance.",
+  "abstract_ja": "",
+  "authors": [
+    "Renyang Liu",
+    "Shenyang Wei",
+    "Yongliang Wu",
+    "Wenbin Guo",
+    "Li Tang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14849",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Text-to-image diffusion models may reproduce copyrighted, sensitive, or harmful concepts, motivating concept-erasure methods that suppress target concepts while limiting degradation to non-target…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DACE: Dynamic and Adaptive Concept Erasure for Text-to-Image Diffusion Models",
+  "url": "https://arxiv.org/abs/2612.14849",
+  "use_case": ""
+}

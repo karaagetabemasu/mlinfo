@@ -1,0 +1,32 @@
+{
+  "abstract": "Overlapping satellite maps capture buildings from different viewing directions, offering a source of observations for urban 3D reconstruction. Their geometry, however, differs from that of raw satellite images: terrain orthorectification aligns the ground while leaving elevated structures displaced in each view. We present MapLift, which reconstructs dense building surfaces from overlapping map images. The key is to model the residual displacement through building height and an image-wide projection vector. MapLift jointly estimates these quantities and relative registration translations across views, combining them with the map grid and a shared scale to produce metric pointmaps in a common coordinate frame. We construct Sat3D, a dataset of real and simulated maps with dense geometric labels, and train MapLift with this dataset and terrain-orthorectified US3D observations. On held-out Seattle and US3D test locations, MapLift outperforms seven publicly released reconstruction models transferred to this task. Increasing the input from one to four observations reduces building point error by 28.8% and 33.4%, respectively. Controlled comparisons show that distinct source images improve reconstruction and that joint prediction produces more accurate pointmaps and higher fused-surface F1 than independent prediction with the same model. We further demonstrate reconstruction over a 4.43 km$^2$ area of London. The code and model are available at https://github.com/duetfinder/MapLift.",
+  "abstract_ja": "",
+  "authors": [
+    "Jingfeng Wang",
+    "Ganchao Liu",
+    "Yichen Yang",
+    "Cheng Bi",
+    "Yang Zhao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/duetfinder/MapLift",
+  "hasCode": true,
+  "id": "arxiv-2612.14409",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Overlapping satellite maps capture buildings from different viewing directions, offering a source of observations for urban 3D reconstruction. Their geometry, however, differs from that of raw…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery",
+  "url": "https://arxiv.org/abs/2612.14409",
+  "use_case": ""
+}

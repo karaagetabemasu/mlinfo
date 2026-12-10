@@ -1,0 +1,30 @@
+{
+  "abstract": "Accurate segmentation of pavement cracks in unmanned aerial vehicle (UAV) imagery is difficult because cracks are thin, fragmented and visually similar to background textures. This report presents NEST-CRACK, a benchmark-oriented framework combining heterogeneous segmentation models, native resolution residual refinement and topology-aware supervision. The released model uses a MiT-B0 encoder with stride-2 initial embedding, a UPer decoder and an optional residual head that jointly processes RGB information and segmentation logits. Training combines binary cross-entropy, Dice and a centreline loss. An ensemble-aware objective additionally optimizes one member against ground-truth masks through a fixed probability mixture of the other models. The complete seven-member system uses weighted probability fusion and four-view flip augmentation. On the hidden 300-image UAV-CrackX test set, the system achieved 82.83% mean intersection over union (mIoU), 68.00% crack IoU and 80.96% crack F1, recording the highest displayed mIoU. The released standalone model achieved 81.73% mIoU. Earlier ensemble members used unlabelled submission images, making the full system transductive. The public release includes two checkpoints and a supervised reference implementation, but not the complete historical ensemble pipeline.",
+  "abstract_ja": "",
+  "authors": [
+    "Dejene Mengistu Sime"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14325",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Accurate segmentation of pavement cracks in unmanned aerial vehicle (UAV) imagery is difficult because cracks are thin, fragmented and visually similar to background textures. This report presents…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Topology-Aware Ensemble Learning with Native-Resolution Refinement for UAV Pavement Crack Segmentation",
+  "url": "https://arxiv.org/abs/2612.14325",
+  "use_case": ""
+}

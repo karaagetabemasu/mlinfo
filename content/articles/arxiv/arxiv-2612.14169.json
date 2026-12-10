@@ -1,0 +1,36 @@
+{
+  "abstract": "Foundation models (FMs) for volumetric medical imaging exist as two-dimensional (2D) image encoders that process slices and three-dimensional (3D) volume encoders that process voxel data directly. Pretraining directly on 3D volumes is computationally demanding, and differences in anisotropy and resolution between pretraining and downstream data can complicate transfer. Many pretrained 2D FMs already provide informative slice features, but choosing which encoder to use for a given diagnostic task remains challenging. We introduce MedSliM, a self-supervised framework that learns volume representations from precomputed slice features of multiple frozen 2D FMs. MedSliM adaptively weights features from different FM subsets at each slice, models the slice sequence, and aligns representations of the same volume through contrastive pretraining. At inference, MedSliM can aggregate features from FMs excluded from pretraining. In this study, we pretrain MedSliM separately by modality and evaluate each model within its respective domain on knee MRI (MRNet, kneeMRI, SKM-TEA) and chest CT (CT-RATE, RadChestCT, COVID-CT-MD). On external RadChestCT, classifiers trained on CT-RATE reach a mean macro area under the receiver operating characteristic curve (AUROC) of 0.702 without refitting, above CT-CLIP and 3DINO and comparable to a supervised slice-based baseline (0.694). On kneeMRI and COVID-CT-MD, MedSliM's highest scores are obtained by aggregating features from an FM excluded from pretraining. MedSliM's best observed results by AUROC show nominally higher mean macro AUROC and lower estimated downstream emissions than 3DINO, a 3D FM baseline, on the same hardware. These findings support feature-space pretraining as a way to reuse existing 2D FMs across volumetric diagnostic tasks.",
+  "abstract_ja": "",
+  "authors": [
+    "Chia-Hao Chang",
+    "Patrick Wienholt",
+    "Daniel Truhn",
+    "Dennis Eschweiler"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14169",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Foundation models (FMs) for volumetric medical imaging exist as two-dimensional (2D) image encoders that process slices and three-dimensional (3D) volume encoders that process voxel data directly.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "embedding"
+    ]
+  },
+  "title": "MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine",
+  "url": "https://arxiv.org/abs/2612.14169",
+  "use_case": ""
+}

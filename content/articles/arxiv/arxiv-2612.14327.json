@@ -1,0 +1,36 @@
+{
+  "abstract": "Visual speech recognition (VSR) has advanced rapidly for Latin-script languages with abundant labeled video, yet non-Latin scripts such as Bengali and Arabic remain underserved due to data scarcity and native Unicode labels that inflate the decoder output space and couple visual learning to script-specific tokenization rather than articulatory content. We present a systematic, reproducible study of cross-lingual VSR transfer with script-aware transliteration, adapting a Visual Efficient Conformer encoder initialized from an LRS2-trained checkpoint to Arabic (Lip Reading in the Wild-Arabic, LRW-AR) and Bengali (LipBengal) under a single fixed protocol. Native labels are normalized to Latin transliterations via finite-state transducers, aligning the label space so that one pretrained visual encoder transfers across two typologically distinct scripts without architectural change. Across controlled ablations of transfer strategy, encoder freezing, learning rate, and preprocessing, the fully optimized model reaches 79.77% accuracy (20.23% word error rate, WER) on LRWAR and 45.83% accuracy (54.19% WER) on LipBengal; the correct word appears within the top-10 predictions for 94.64% of LRW-AR and 74.73% of LipBengal test clips. Our analysis yields actionable guidelines for lowresource, non-Latin VSR: transfer visual frontends rather than language-specific decoders, prioritize learning-rate tuning over encoder-freezing schedules, and invest in scriptaware preprocessing, which alone reduces Bengali WER by 35 points before any architectural change. We further provide a structured error analysis (viseme ambiguity, shortword CTC segmentation, and recoverable top-K rankings) and real-time inference measurements, establishing, to our knowledge, the first visual-only transfer benchmarks on both datasets and supporting inclusive captioning for underserved language communities.",
+  "abstract_ja": "",
+  "authors": [
+    "Chowdhury Isfatul Karim",
+    "Animesh Bhattacharjee",
+    "Md Golam Tawhid Fahad",
+    "Md Rafid Khan",
+    "Rawhatur Rabbi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14327",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Visual speech recognition (VSR) has advanced rapidly for Latin-script languages with abundant labeled video, yet non-Latin scripts such as Bengali and Arabic remain underserved due to data scarcity…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio",
+      "video"
+    ],
+    "task": [
+      "classification",
+      "segmentation"
+    ]
+  },
+  "title": "A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration",
+  "url": "https://arxiv.org/abs/2612.14327",
+  "use_case": ""
+}

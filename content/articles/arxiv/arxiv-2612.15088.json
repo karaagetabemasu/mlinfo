@@ -1,0 +1,33 @@
+{
+  "abstract": "Cross-view object geo-localization (CVOGL) aims to locate a target in a satellite reference image, as specified by a point prompt in a ground- or drone-view query image. Despite advances in localization accuracy, whether correct predictions genuinely rely on task-required target-defining information remains insufficiently investigated. We find that models can still correctly localize the original target on a substantial subset of originally correct samples even when the query image, point prompt, or both are replaced with constant-valued or mismatched inputs. We refer to this discrepancy between localization correctness and task-consistent input dependencies as task-level reasoning shortcuts. We formally characterize these shortcuts from the task definition, establish an input intervention framework with the standardized one diagnostic protocol, and introduce the Shortcut Retention Rate (SR) to categorize and quantify shortcut behaviors. Evaluations on four benchmarks (CVOGL, CMA-Loc, VIGOR-Building, and CMLocation) confirm their existence and reveal varying severity across models and datasets. We further investigate potential contributing factors from both data and model perspectives. To mitigate these shortcuts, we propose Factual-Counterfactual Differential Learning (FCDL), which strengthens models' reliance on target-defining information by contrasting localization responses at the ground-truth target location between matched and mismatched query-prompt pairs. Experiments show that FCDL substantially reduces shortcut retention while generally maintaining or improving complete-input localization accuracy. Nevertheless, residual shortcuts indicate that this issue remains unresolved. Our findings highlight the need to evaluate not only localization correctness but also whether predictions rely on the target-defining information required by the task.",
+  "abstract_ja": "",
+  "authors": [
+    "Bo Lv",
+    "Qingwang Zhang",
+    "Le Wu",
+    "Guoqi Wang",
+    "Xiaohan Zhang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15088",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Cross-view object geo-localization (CVOGL) aims to locate a target in a satellite reference image, as specified by a point prompt in a ground- or drone-view query image. Despite advances in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Are Cross-View Object Geo-Localization Models Really Grounding the Target?",
+  "url": "https://arxiv.org/abs/2612.15088",
+  "use_case": ""
+}

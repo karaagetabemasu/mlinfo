@@ -1,0 +1,31 @@
+{
+  "abstract": "Autoregressive video diffusion enables continuous generation with a fixed-size key-value (KV) cache, yet long rollouts still suffer from identity drift and quality degradation. Recent sink-based approaches retain opening frames as persistent anchors and remap their temporal positions within a sliding window. However, retaining these frames does not ensure that they are used. At the far end of the window they are attended far less than the frames near the current chunk, and moving them closer affects each temporal Rotary Position Embedding (RoPE) band differently. We introduce RePhase Forcing, a training-free framework for selective temporal rephasing. For a given cache layout, it automatically selects bands for rephasing from frame-wise attention responses, within a range set by the temporal scale of the cache. During denoising, it shifts the encoded sink positions closer to current queries only within these selected bands, strengthening long-range anchoring while preserving relative inter-frame spacing. Requiring no parameter updates or additional KV-cache budget, RePhase Forcing improves subject consistency across minute-long and multi-minute generation while maintaining competitive motion dynamics, and achieves the highest VBench-Long Total score among training-free methods on Self Forcing. Applied without modification to Causal Forcing and LongLive, it brings consistent gains on both. Project page: https://ubinaroy.tech/RePhase-Forcing/",
+  "abstract_ja": "",
+  "authors": [
+    "Taiquan Chen",
+    "Chunshi Wang",
+    "Yawei Luo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15158",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Autoregressive video diffusion enables continuous generation with a fixed-size key-value (KV) cache, yet long rollouts still suffer from identity drift and quality degradation. Recent sink-based…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing",
+  "url": "https://arxiv.org/abs/2612.15158",
+  "use_case": ""
+}

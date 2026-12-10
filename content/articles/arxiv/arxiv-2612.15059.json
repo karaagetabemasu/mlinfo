@@ -1,0 +1,35 @@
+{
+  "abstract": "Visual references provide a natural medium for interactive video generation: a user specifies an object's identity through a reference image, and its subsequent behavior through text. However, integrating these inputs into streaming generation raises two challenges. First, recent history carries the old object's appearance and motion, which can conflict with the new reference and requested motion. Second, across repeated interactions, newly introduced objects must remain faithful to their references while unchanged objects retain identities established earlier. We present Reference Forcing, a framework for reference guided streaming video generation that combines two complementary components without any training. Our first component, reference recache with local refine, incorporates a reference guided image edit into the conditioning cache and attenuates subsequent reads from changed regions of local history, reducing reliance on potentially conflicting visual context. The second, reference sink as memory, retains edited chunks as reference sinks, with per-object versions and spatial read weights. It updates the validity of stored object states after each interaction, suppressing superseded regions while preserving evidence for unchanged objects. To better evaluate reference guided interactive streaming video generation, we also introduce ReferenceStreaming320, a benchmark of 320 scripts and 960 non-reused reference assets spanning four interaction tasks, with object-specific reference lifetimes for evaluating repeated updates and preservation of unchanged objects. Experiments demonstrate that Reference Forcing outperforms competing methods in reference fidelity, interaction success, and overall video quality. These gains include stronger motion adherence and better preservation of unchanged objects across repeated interactions.",
+  "abstract_ja": "",
+  "authors": [
+    "Minghao Yang",
+    "Zechen Bai",
+    "Hao Jiang",
+    "Guorui Song",
+    "Kangjie Chen"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15059",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "video-gen",
+  "summary": "Visual references provide a natural medium for interactive video generation: a user specifies an object's identity through a reference image, and its subsequent behavior through text. However,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Reference Forcing: Multi-Round Interactive Streaming Video Generation with Visual References",
+  "url": "https://arxiv.org/abs/2612.15059",
+  "use_case": ""
+}

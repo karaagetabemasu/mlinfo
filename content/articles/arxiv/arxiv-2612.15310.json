@@ -1,0 +1,30 @@
+{
+  "abstract": "Activation steering modifies a language model's residual stream at inference time to promote a target behavior. A common approach identifies a steering direction from the difference between the latent-space means of contrastive examples, then adds a scaled version of this direction to the residual stream during generation. In this paper, we propose the first theoretical analysis of how steering changes generated text. Representing a sampled document by its empirical token-frequency vector, we show that its evolution is well-approximated by a deterministic Ordinary Differential Equation (ODE). For a one-layer transformer without positional encoding, we derive the ODE explicitly and provide a non-asymptotic bound on the approximation error. We show that the ODE equilibria characterize the limiting token frequencies as the document length grows, and describe how these equilibria change with steering strength. Our analysis explains how large steering strength always degrades the quality of sampled text in the limit. Depending on the steering direction, we nevertheless show the existence of a critical threshold, the effective strength, above which the generated text exhibits the target behavior. We validate these predictions on a one-layer GPT-like model.",
+  "abstract_ja": "",
+  "authors": [
+    "Magamed Taimeskhanov",
+    "Damien Garreau"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15310",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Activation steering modifies a language model's residual stream at inference time to promote a target behavior. A common approach identifies a steering direction from the difference between the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Activation Steering and the Dynamics of Language Model Sampling",
+  "url": "https://arxiv.org/abs/2612.15310",
+  "use_case": ""
+}

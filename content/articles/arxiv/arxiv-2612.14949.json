@@ -1,0 +1,33 @@
+{
+  "abstract": "Artificial intelligence (AI)-native sixth-generation (6G) networks need broad and fast perception of the radio environment. Radio-frequency (RF) language models (RFLMs) cover many perception tasks with one model, but token-by-token generation keeps their latency an order of magnitude above radio-frame timescales and gives no probability per permitted answer. Many RF perception tasks have a finite answer space. We exploit this structure in RFGPT-S1, a system-one RFLM that replaces answer generation with a direct probabilistic decision. A single head shared across tasks maps the model's representation of an RF observation to a distribution over the permitted answers, for global decisions about the observation and local decisions about its signals. A two-stage conversion fine-tunes the backbone to identify the signal of each local decision, then fits the head on observations the backbone never saw, so that its probabilities are calibrated. RFGPT-S1 returns decisions at radio-frame timescales, 9 to 14 times faster than autoregressive generation on an H200 and up to 31 times faster than RF-GPT's original pipeline on a workstation-class graphics processing unit, while matching the accuracy of generation on 14 tasks. System-one decision models let AI-native networks act on foundation-model perception in real time, reserving slower generative reasoning for uncertain cases.",
+  "abstract_ja": "",
+  "authors": [
+    "Hang Zou",
+    "Hao Zhang",
+    "Anis Bara",
+    "Brahim Mefgouda",
+    "Yuhuan Lu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14949",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Artificial intelligence (AI)-native sixth-generation (6G) networks need broad and fast perception of the radio environment. Radio-frequency (RF) language models (RFLMs) cover many perception tasks…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "RFGPT-S1: Toward System-One Radio-Frequency Language Models",
+  "url": "https://arxiv.org/abs/2612.14949",
+  "use_case": ""
+}

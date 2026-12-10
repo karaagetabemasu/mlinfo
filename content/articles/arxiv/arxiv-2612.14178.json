@@ -1,0 +1,32 @@
+{
+  "abstract": "The automatic generation of high-quality vector fonts remains challenging, particularly for Chinese, which contains a large number of structurally complex glyphs. Existing font generation methods mainly fall into two categories: 1) methods that synthesize raster glyph images, and 2) methods that directly generate vector outlines. The former can produce visually pleasing results but cannot provide editable vector glyphs, while the latter often fails to construct complete and correct shapes for complex Chinese characters. One possible reason is that conventional SVG representations describe a glyph as a set of contours without considering the recurring component structures of Chinese characters. In this paper, we propose CompVecFont, a component-aware raster-vector autoregressive framework for high-quality Chinese vector font generation. More specifically, we introduce Component-SVG, a vector representation that organizes a glyph into semantic component instances and their corresponding contours. We also develop an automatic pipeline to convert whole-glyph SVGs into Component-SVGs and construct a large-scale component-structured vector font dataset. Based on this representation, our framework jointly models component image tokens and Component-SVG tokens. The image tokens provide dense visual information for learning glyph appearance from content and style conditions, while the Component-SVG tokens preserve component structures, contour geometry, and editability. Both qualitative and quantitative experiments have been conducted to demonstrate that our method achieves competitive results compared with existing raster and vector font generation methods. Furthermore, it can directly generate complete and editable Component-SVG glyphs, providing a practical solution for large-scale Chinese vector font generation.",
+  "abstract_ja": "",
+  "authors": [
+    "Hao Yuan",
+    "Cheng Xu",
+    "Xing Chen",
+    "Zhouhui Lian"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14178",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "gan",
+  "summary": "The automatic generation of high-quality vector fonts remains challenging, particularly for Chinese, which contains a large number of structurally complex glyphs. Existing font generation methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "CompVecFont: Component-aware Autoregressive Generation for Vector Fonts",
+  "url": "https://arxiv.org/abs/2612.14178",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Generalized piecewise-constant additive models (GPCAMs) represent component effects as piecewise-constant functions and can capture discontinuities that spline-based models struggle with, in both regression and classification. For general smooth convex losses, backfitting updates one component at a time, with the cost of each update depending on the loss. Under independent uniform block selection, $O(1/ε)$ block updates suffice to reduce the expected objective gap to at most $ε$. Existing parallel alternatives lack explicit convergence rates, leaving the time required to reach a prescribed accuracy uncharacterized in this general setting. We develop a parallel algorithm for training GPCAMs based on APPROX (Fercoq and Richtárik, 2015), which uses Nesterov's acceleration to improve the iteration bound to $O(1/\\sqrtε)$ while updating multiple components in parallel. For any smooth convex loss, the algorithm utilizes the same weighted fused-lasso solver for all blocks. By exploiting the additive structure of GPCAMs, we update $τ$ blocks per iteration in $O(n)$ parallel time, where $n$ is the sample size. For models with $d$ components, the resulting optimization loop attains an $ε$-suboptimal solution in expectation within $O(nd/\\sqrt{τε})$ parallel time. We further establish local quadratic growth for squared loss and for logistic loss when both classes are present, which, combined with restart schemes (Fercoq and Qu, 2020), yields stronger iteration bounds. In experiments, each of APPROX and its restarted variants reached a common target suboptimality sooner than the best competing baseline on at least seven of eight datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuma Takeda",
+    "Shin Matsushima"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14468",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Generalized piecewise-constant additive models (GPCAMs) represent component effects as piecewise-constant functions and can capture discontinuities that spline-based models struggle with, in both…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification",
+      "regression"
+    ]
+  },
+  "title": "An Accelerated and Parallelized Algorithm for Generalized Piecewise-Constant Additive Models",
+  "url": "https://arxiv.org/abs/2612.14468",
+  "use_case": ""
+}

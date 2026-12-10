@@ -1,0 +1,35 @@
+{
+  "abstract": "In whole-slide image analysis, users often need to locate, measure and analyse target regions according to a natural-language request, and to obtain the pixel-level evidence behind each answer. In an image of billions of pixels, however, a target region can be only a few hundred micrometres across: vision-language models struggle to localise and measure such regions, while segmentation models cannot respond flexibly to a request. We therefore propose a paradigm for whole-slide visual reasoning that turns a natural-language request into an executable program and runs it on verified pixel-level evidence. Our agent, FociAgent, consists of a vision-language planner and an agent harness, a runtime whose components can be swapped. The planner interprets the request and writes the program; the harness calls vision tools to find candidate regions, inspects the most informative ones first by value of information, makes the segmentation more reliable through evidence verification and decision optimisation, and finally executes the program to return the answer together with its segmentation mask. To evaluate this paradigm, we introduce NodeGround, a whole-slide question-answering benchmark built from pixel-level annotations that scores both the answer and its visual evidence. On NodeGround, FociAgent outperforms existing vision-language models and an agent that uses the same vision tools, and it improves the performance of different segmentation models. It further generalises to unseen phrasings and request types and, with the planner kept frozen, transfers to other organs by adapting its vision tools.",
+  "abstract_ja": "",
+  "authors": [
+    "Runxuan Tang",
+    "Ruiyang Yan",
+    "Zeyu Liu",
+    "Tianyi Zhang",
+    "Xiangyu Zhao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14475",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In whole-slide image analysis, users often need to locate, measure and analyse target regions according to a natural-language request, and to obtain the pixel-level evidence behind each answer. In an…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs",
+  "url": "https://arxiv.org/abs/2612.14475",
+  "use_case": ""
+}

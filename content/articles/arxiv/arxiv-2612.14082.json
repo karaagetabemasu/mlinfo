@@ -1,0 +1,30 @@
+{
+  "abstract": "A landed mission to Europa's chaos terrain must select a safe touchdown site autonomously, using sensors that degrade progressively under one of the most intense radiation environments in the solar system. This paper reports the design, implementation, and preliminary evaluation of a fused LiDAR altimeter hazard segmentation pipeline for this problem. We synthesize landing scale terrain detail on real NASA/USGS Europa Digital Terrain Models via calibrated fractional Brownian motion, simulate a flash-LiDAR and radar altimeter descent sensor rig in a Gazebo/ROS2 environment parameterized to the NASA ELSA instrument, and train two U-Net hazard segmentation models a LiDAR only baseline (Model A) and a LiDAR altimeter fusion model (Model B) on the resulting labelled dataset. We report three findings from building this pipeline: an absolute, physically derived slope/roughness hazard threshold gives a materially different and more physically honest labelling than a relative (rank-based) scheme; an unweighted training loss silently collapses to predicting the training set's class prior on this imbalanced task; and, at clean sensor conditions, Model A and Model B perform near identically (mIoU 0.239 vs. 0.238), consistent with the hypothesis that the altimeter's protective value emerges specifically under radiation degraded LiDAR, not clean conditions. Full scale data collection and the radiation degradation study proper are pending institutional GPU compute access; this paper reports the verified pipeline and preliminary small-scale results while that access is arranged.",
+  "abstract_ja": "",
+  "authors": [
+    "Lachlan Downs",
+    "Mehala Balamurali"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14082",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A landed mission to Europa's chaos terrain must select a safe touchdown site autonomously, using sensors that degrade progressively under one of the most intense radiation environments in the solar…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Fused LiDAR-Altimeter Hazard Segmentation for Europa Landing Under Radiation-Degraded Sensing Conditions",
+  "url": "https://arxiv.org/abs/2612.14082",
+  "use_case": ""
+}

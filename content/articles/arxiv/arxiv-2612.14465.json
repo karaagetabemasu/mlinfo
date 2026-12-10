@@ -1,0 +1,33 @@
+{
+  "abstract": "Visual decision models are increasingly deployed to make discrete, image-grounded choices across interactive and analytical workflows, where predictions should remain consistent when visual presentation changes without altering underlying evidence. However, aggregate accuracy masks opposing correctness changes, while same-image repetition fails to capture sensitivity across visual variants. To bridge this gap, we introduce VisualDecision, a controlled stability benchmark comprising 386 finite-choice questions spanning six visual domains from seven datasets. Using 17 operations across four transformation families, we construct 5561 visual variants of 382 questions under question-specific evidence constraints, each verified for evidence preservation and answer validity by three independent, model-blind annotators. We evaluate 13 native decision and greedy generative deployments with three repeated calls per baseline and variant. We decompose cross-image disagreement into repeat variability and visual shift, estimating the latter without finite-repeat bias under independent sampling from fixed answer distributions. Our evaluation exposes substantial correctness turnover hidden by aggregate accuracy: for GPT-6 Luna (Decisions), 5.32% of valid pairs differ in correctness despite a net accuracy drop of only 0.40 percentage points. Furthermore, seven deployments with unanimous observed valid repeats still change answers under evidence-preserving edits, with six showing their largest source-level shift on Geometry3K. Accounting for repeat variability changes point-estimate orderings among deployments. At equal call budgets, visual probes improve selected repeat-based error rankings, but do not consistently improve voting or outperform native confidence. These results support paired, repeat-aware comparisons alongside aggregate accuracy for evaluating visual decision models.",
+  "abstract_ja": "",
+  "authors": [
+    "Jingqi Tian",
+    "Zixiang Xu",
+    "Yiheng Du",
+    "Xu Jiang",
+    "Junyuan Xiao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14465",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Visual decision models are increasingly deployed to make discrete, image-grounded choices across interactive and analytical workflows, where predictions should remain consistent when visual…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "VisualDecision: Stability of Visual Decision Models",
+  "url": "https://arxiv.org/abs/2612.14465",
+  "use_case": ""
+}

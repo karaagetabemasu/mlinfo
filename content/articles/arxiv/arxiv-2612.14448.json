@@ -1,0 +1,33 @@
+{
+  "abstract": "Universal segmentation models exhibit significant potential for diverse tasks that differ in imaging modality and segmentation objective. Test-time adaptation (TTA) has emerged as a promising solution for adapting a universal model to unseen tasks using unlabeled test data, given high annotation cost. However, existing TTA methods primarily focus on appearance shift under a fixed segmentation objective and assume that data from each task arrive as complete units. We investigate a more practical paradigm termed Task-Interleaved Test-Time Adaptation (TI-TTA), where test data from heterogeneous segmentation tasks arrive as free-form fragments of arbitrary lengths with random arrival order. This setting introduces unforeseen concurrent shifts in image appearance and segmentation objective between task fragments. To mitigate such shifts, we propose Image-specific Joint Adaptation (I-JA), which learns image-specific appearance- and objective-related representations from incoming images. We propose Joint Perturbation Consistency Training (JPCT), which acquires appearance- and objective-related representations via appearance- and objective-aware perturbation consistency, mitigating concurrent appearance and objective shifts. To ensure these representations are tailored to each image, we introduce Image-Specific Prior Adapters (ISPA) to inject appearance and structure priors into the model, enabling it to capture distribution shifts across free-form task fragments and mitigate unforeseen inter-fragment shifts. Experiments on six segmentation tasks show that I-JA improves the overall Dice similarity coefficient of the pre-trained universal model from 73.69% to 85.65% and outperforms existing TTA methods under such concurrent shifts.",
+  "abstract_ja": "",
+  "authors": [
+    "Wei Li",
+    "Hongze Zhu",
+    "Jingyang Zhang",
+    "Junzhi Ning",
+    "Guoan Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14448",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Universal segmentation models exhibit significant potential for diverse tasks that differ in imaging modality and segmentation objective. Test-time adaptation (TTA) has emerged as a promising…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Task-Interleaved Test-Time Adaptation of Universal Segmentation Models via Image-specific Joint Adaptation",
+  "url": "https://arxiv.org/abs/2612.14448",
+  "use_case": ""
+}

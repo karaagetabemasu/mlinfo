@@ -1,0 +1,34 @@
+{
+  "abstract": "Deep image classifiers exploit spurious correlations between objects and their surroundings, reaching high average accuracy while failing on subgroups where the background no longer matches training. We present Mask-Guided Attention (MGA), a training-time intervention that injects an object-centric inductive bias into a CNN without changing its inference path. Given a coarse foreground mask obtained offline from an external pretrained vision prior, using either SAM or Grad-CAM from a fixed ImageNet-pretrained classifier, MGA replaces global average pooling with a mask-weighted variant governed by hyperparameter $γ$. Gradient factorization shows that this weighting concentrates pooled evidence on foreground pixels in the forward pass and gates convolutional updates toward object regions in the backward pass, so the mask shapes what is learned, not merely what is read out. Masks are used only during training: at inference, no mask is generated or provided to the classifier, and MGA reverts to standard global average pooling, requiring no mask-generation model and introducing no additional inference-time computation. On three bias benchmarks, MGA raises average accuracy over a ResNet-50 baseline by 22.7 points on BAR, 6.4 on Waterbirds, and 9.5 on UTKFace, outperforming ten debiasing methods on average accuracy and closing most of the worst-group gap to minority-focused methods. We also analyze the trade-off between class-agnostic (SAM) and class-aware (Grad-CAM) priors, multi-depth guidance, and sensitivity to $γ$. Code is available at https://github.com/Mohammedkaif2004/Mask_guided_attention.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohammedkaif Mohammedrafiq Kalagond",
+    "Niramay M. Patel",
+    "Rajeev Ranjan Dwivedi",
+    "Akshay Agarwal",
+    "Vinod K. Kurmi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/Mohammedkaif2004/Mask_guided_attention",
+  "hasCode": true,
+  "id": "arxiv-2612.14837",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Deep image classifiers exploit spurious correlations between objects and their surroundings, reaching high average accuracy while failing on subgroups where the background no longer matches training.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Mask-Guided Weighted Pooling: Neutralizing Background Shortcuts via External Vision Priors",
+  "url": "https://arxiv.org/abs/2612.14837",
+  "use_case": ""
+}
