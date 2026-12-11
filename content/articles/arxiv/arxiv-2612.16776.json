@@ -1,0 +1,31 @@
+{
+  "abstract": "In many operational problems one action resets a unit. Maintenance renews an asset and a delivery resupplies a cash machine. Acting early is wasteful, while acting late risks a failure. We show that standard deep reinforcement learning falls into a trap here. Exploration resets units before they wear out, so the agent rarely sees a unit near failure, when a reset is beneficial. That benefit, a failure avoided, is rare and delayed, so resets end up badly timed. The trap appears in four domains, three from published datasets, and survives reward shaping, directed exploration and budget-matched tuning. We propose co-optimised action masking. A remaining-life predictor forbids resets while a unit is predicted healthy and forces them when predicted failure is imminent. Both thresholds are tuned on whole-episode cost, and the agent learns timing in between. We prove that the mask bounds the cost of every allowed policy, and that the failure cost enters only through predictor misses, a rate measurable before agent training. On 16-unit fleets the masked agent is cheapest in all four domains, beats tuned PPO's one million-step cost within 25,000 steps, and stays cheaper than unmasked PPO even when the predictor misses 40% of failures.",
+  "abstract_ja": "",
+  "authors": [
+    "Karol Lynch",
+    "Achille Belly Fokoue-Nkoutche",
+    "Anuradha Bhamidipaty",
+    "Bhavna Agrawal",
+    "Elham Khabiri"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16776",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "In many operational problems one action resets a unit. Maintenance renews an asset and a delivery resupplies a cash machine.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "The Reset Trap in Reinforcement Learning for Predictive Maintenance",
+  "url": "https://arxiv.org/abs/2612.16776",
+  "use_case": ""
+}

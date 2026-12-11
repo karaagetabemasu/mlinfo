@@ -1,0 +1,25 @@
+{
+  "abstract": "Frank-Wolfe with exact line search or short steps can exhibit an objective error of $Ω(T^{-2})$ after $T$ iterations, even for a quadratic over the $\\ell_2$-ball in $\\mathbb{R}^2$ (Halbey et al., 2026), matching the short-step upper bound of Garber and Hazan (2015). For methods that may query arbitrary linear directions, Grimmer and Liu (2026) and Pokutta (2026) prove lower bounds of order $LD^2/T^2$, where $D$ is the diameter of their hard set. These sets must shrink with the horizon: at fixed set curvature $α$ their diameter is $Θ(1/(αT))$, which turns the bound into order $T^{-4}$. For any prescribed $α$ and $D$, however, these constructions exist only for horizons $T=O(1/(αD))$ and give no rate as $T\\to\\infty$, so the optimal rate at fixed geometry was open. We fix $α$ and $D$ independently of $T$, with $0<αD<2$, and consider an $L$-smooth and $μ$-strongly convex objective. We give a deterministic algorithm that, in every dimension, attains objective error $O(T^{-4})$ after a total of $T$ gradient evaluations and linear minimizations, only $O(κ\\log T)$ of which are gradient evaluations, where $κ=L/μ$; an accelerated outer loop lowers this to $O(\\sqrtκ\\log T)$ and improves the dependence of the constant on $κ$. We prove a matching lower bound of $Ω(T^{-4})$ on the expected error of every randomized method, on one distribution of instances for each $T$; a mixture over dyadic horizons gives one distribution for all $T$, up to a factor $(\\log T)^2$. Even exact fully corrective Frank-Wolfe can leave error $Ω(T^{-2})$ after $T$ atom additions. Finally, both bounds extend to $(α,q)$-uniformly convex sets with $q\\ge 2$: for $2^qαD^{q-1}\\le 1$ the optimal rate is $T^{-(q+2)/(q-1)}$, which improves the Frank-Wolfe rate $T^{-q/(q-1)}$ by a factor $T^{-2/(q-1)}$.",
+  "abstract_ja": "",
+  "authors": [
+    "Sebastian Pokutta"
+  ],
+  "category": "math-theory",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16902",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "optimization",
+  "summary": "Frank-Wolfe with exact line search or short steps can exhibit an objective error of $Ω(T^{-2})$ after $T$ iterations, even for a quadratic over the $\\ell_2$-ball in $\\mathbb{R}^2$ (Halbey et al.,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "The Optimal $T^{-4}$ Rate for Linear-Oracle Optimization over Strongly Convex Sets",
+  "url": "https://arxiv.org/abs/2612.16902",
+  "use_case": ""
+}

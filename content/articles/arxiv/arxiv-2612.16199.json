@@ -1,0 +1,32 @@
+{
+  "abstract": "Motion transfer extracts a subject's movement from a source video and applies it to a new subject in a different scene. However, raw video captures apparent motion, superimposing subject kinematics onto camera ego-motion and scene geometry. Existing methods derive driving signals directly from this apparent motion, either explicitly via pixel trajectories and optical flow, or implicitly through neural encoders trained with video-reconstruction objectives that incentivize memorizing camera and appearance cues. Consequently, existing methods fail to learn invariant motion representations, entangling kinematics with non-motion cues and generalizing poorly across novel subjects, viewpoints, and visual domains. To prevent this entanglement by design, we replace learned motion encoders with a parameter-free algebraic representation based on Spatial Semantic Pointers (SSPs). After subtracting estimated camera-induced optical flow to decompose video dynamics into foreground entities, camera motion, and background movement, we normalize sample coordinates within semantic body regions and bind local positions with displacements via circular convolution. These decoupled SSP streams are injected into a frozen video generator through spatially-routed low-rank adapters, preventing cross-subject leakage and enabling independent subject and camera control. Despite requiring zero learnable parameters in the motion encoder, FreeMotion is the only evaluated method to form cohesive, identity- and camera-invariant action clusters. Paired with Wan2.2-5B, FreeMotion sets a new state of the art in motion fidelity across DAVIS-30, MTBench-500, and MoveBench, reducing DAVIS-30 trajectory error by 45.1% over DisMo while improving zero-shot cross-subject transfer direction accuracy by 40.6% over DisMo and more than doubling transfer selectivity over What Moves. Project page: https://freemotion-video.github.io/.",
+  "abstract_ja": "",
+  "authors": [
+    "Rajeev Goel",
+    "Utkarsh Nath",
+    "Utkrisht Nath",
+    "Shrinu Kushagra",
+    "Pavan K. Turaga"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16199",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Motion transfer extracts a subject's movement from a source video and applies it to a new subject in a different scene. However, raw video captures apparent motion, superimposing subject kinematics…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Do Motion Representations Actually Capture Motion?",
+  "url": "https://arxiv.org/abs/2612.16199",
+  "use_case": ""
+}

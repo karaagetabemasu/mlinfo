@@ -1,0 +1,35 @@
+{
+  "abstract": "We aim to detect AI-generated videos without assuming knowledge about the generative model that generated the video. Existing approaches typically use global representations for each video-frame and look for patterns in their temporal evolution. Understandably, global representations lose local structural variations, causing detectors to collapse many fine-grained temporal changes into coarse-grained motion. Our idea is to factor out coarse-grained motion and focus on how the relationships between local/neighboring image patches warp between consecutive frames. We call this ''residual'' motion and find that its distribution over the local neighborhoods diverges slowly, smoothly, in AI-generated videos. In comparison, real videos are far less smooth along that same residual divergence metric, offering an imperceptible signature to separate real from fake. Exactly why an AI model learns this smoothness is difficult to tell; we speculate that generative models tend to under-estimate the independence in motion dynamics among real-world objects. We evaluate our proposed detector, Local Evolution of Neighborhood Structures (LENS), across 4 benchmarks covering 37 generator subsets. Extensive evaluation shows that LENS achieves an average AUC of 87.3%, outperforming the strongest SOTA training-free baseline by 12.8%.",
+  "abstract_ja": "",
+  "authors": [
+    "Jianchong Chen",
+    "Debottam Dutta",
+    "Xinzhuo Li",
+    "Yongwei Wang",
+    "Yaqi Xie"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15883",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "We aim to detect AI-generated videos without assuming knowledge about the generative model that generated the video. Existing approaches typically use global representations for each video-frame and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "LENS: Too Much of Hidden ''Smoothness\" in AI-Generated Videos",
+  "url": "https://arxiv.org/abs/2612.15883",
+  "use_case": ""
+}

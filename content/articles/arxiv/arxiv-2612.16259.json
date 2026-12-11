@@ -1,0 +1,35 @@
+{
+  "abstract": "Despite advances in human-centric video generation, fine-grained alignment between facial expressions and textual emotions remains challenging. While RLHF offers a promising approach, existing video reward models primarily target general visual, motion, and text--video quality, leaving emotion-specific reward modeling and fine-grained human preference data limited. To bridge this gap, we introduce EmoPref-12K, a dataset comprising 6.3 k unique prompts and 12 k human-annotated video preference pairs spanning diverse emotion categories, intensities, and temporal dynamics. We further establish EmoPref-Bench for reward model evaluation and train EmoPref-RM on 12,632 comparisons from human annotations, emotion labels, and captions. On held-out, in-domain EmoPref-Bench pairs, EmoPref-RM achieves 80.9% overall accuracy, compared with 67.8% for the strongest baseline. We further post-train a video generator with DiffusionNFT using EmoPref-RM, VideoReward, and HPSv3. Both automated metrics and human evaluations favor the post-trained generator in emotion alignment and video quality, highlighting the value of emotion-specific preference supervision for evaluating and improving text--video emotion alignment. Unlike description-level emotion preferences, EmoPref-12K provides human pairwise preferences between candidate generated videos conditioned on a shared fine-grained emotion description; to our knowledge, it is the first dataset with this specific supervision. The dataset and code are availabel at https://github.com/fudan-generative-vision/EmoPref.",
+  "abstract_ja": "",
+  "authors": [
+    "Haoyuan Xia",
+    "Hui Li",
+    "Chunyu Li",
+    "Chaoyang Zhang",
+    "Hongyan Xiang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/fudan-generative-vision/EmoPref",
+  "hasCode": true,
+  "id": "arxiv-2612.16259",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Despite advances in human-centric video generation, fine-grained alignment between facial expressions and textual emotions remains challenging. While RLHF offers a promising approach, existing video…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
+  "url": "https://arxiv.org/abs/2612.16259",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Improving an already capable robot policy through online interaction is challenging when only a single physical robot is available. While simulation can supply parallel rollouts, physical collection is slow and intermittently interrupted by resets and operator feedback, complicating PPO-style fine-tuning that requires both real-world grounding and fresh on-policy data. We present Asynchronous Sim-Real Co-training (ASRC), a framework that enables continuous, on-policy sim-real learning under limited real hardware. ASRC operates as a three-stage pipeline: asynchronous collection decouples simulated and physical rollouts from optimization so neither domain stalls on the other, availability-aware sampling adapts the real-data fraction within prescribed bounds and uses latest-first eviction to prioritize fresh rollouts, and decoupled PPO optimization accounts for policy lag across asynchronous updates for both direct policy learning and residual adaptation of a frozen $π_{0.5}$ model. Across three physical manipulation tasks, ASRC achieves high final success in every task and policy setting, substantially outperforming real-only, static, and off-policy baselines while executing tasks faster and more consistently and accelerating wall-clock policy improvement.",
+  "abstract_ja": "",
+  "authors": [
+    "Liangzhi Shi",
+    "Yinghan Wang",
+    "Yitao Wang",
+    "Bingwen Wei",
+    "Hongzhi Zang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16584",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Improving an already capable robot policy through online interaction is challenging when only a single physical robot is available. While simulation can supply parallel rollouts, physical collection…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware",
+  "url": "https://arxiv.org/abs/2612.16584",
+  "use_case": ""
+}

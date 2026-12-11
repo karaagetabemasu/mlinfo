@@ -1,0 +1,37 @@
+{
+  "abstract": "Image geolocation infers an image's geographic location via visual and semantic scene cues. Recent large vision-language model (LVLM) advances have enabled generative geolocation through multimodal understanding and textual reasoning. However, existing LVLM-based methods only optimize location predictions at the output level, with no explicit mechanism to align latent representations with geographic space's continuous, hierarchical structure. This leads to geographically inconsistent feature distributions: spatially adjacent locations may not be proximate in latent space. To address this, we propose GeoSACRL, a spatially-aware contrastive representation learning framework that aligns LVLM latent representations with real-world geography for image geolocation. GeoSACRL has two core components: a geographic contrastive learning module and a topology-aware GRPO optimization strategy. The former explicitly structures LVLM representations via distance-aware soft supervision and reward-aware representation weighting, preserving real-world geographic relations in latent space. The latter further optimizes structured localization outputs using a composite reward function integrating format consistency, administrative hierarchy, and continuous spatial distance feedback, providing coarse-to-fine geographic prediction supervision. The two components jointly enhance latent geographic consistency and output-level localization accuracy. Extensive experiments on three benchmarks (IM2GPS3K, YFCC4K, MP16-Reason-Test) show GeoSACRL consistently outperforms retrieval-free and SFT-based baselines. Further analysis verifies learned latent representations align better with real-world geographic distances, confirming the value of explicitly embedding spatial topology into LVLM-based geolocation.",
+  "abstract_ja": "",
+  "authors": [
+    "Chun Liu",
+    "Hao Wei",
+    "Zhengxiang Huo",
+    "Gaoshuang Huang",
+    "Linlin Zhu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16780",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Image geolocation infers an image's geographic location via visual and semantic scene cues. Recent large vision-language model (LVLM) advances have enabled generative geolocation through multimodal…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "generation",
+      "embedding"
+    ]
+  },
+  "title": "Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation",
+  "url": "https://arxiv.org/abs/2612.16780",
+  "use_case": ""
+}

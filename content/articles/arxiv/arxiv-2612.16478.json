@@ -1,0 +1,28 @@
+{
+  "abstract": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework for speculative decoding. OPQSpec combines activation-weighted reconstruction, cosine similarity, and a feature-distribution KL proxy to score mixed-precision candidates against the full-precision draft. The resulting allocation protects sensitive weight sublayers while compressing the draft. An empirical pre-verification window overlaps low-bit drafting with target verification and reduces work discarded after rejection. Experiments across Llama-2, CodeLlama, and Vicuna achieve end-to-end speedups of up to $6.06\\times$ over autoregressive target decoding. With the PEARL pipeline fixed, OPQSpec improves mean accepted tokens from 5.76 to 6.48 for the 7B$\\rightarrow$70B pair. These results demonstrate the value of evaluating draft quantization through both acceptance and execution cost. Code: https://github.com/whucs21Mzy/OPQSpec",
+  "abstract_ja": "",
+  "authors": [
+    "Ziyang Ma",
+    "Zihong Zhang",
+    "Zuchao Li",
+    "Baoyuan Qi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/whucs21Mzy/OPQSpec",
+  "hasCode": true,
+  "id": "arxiv-2612.16478",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Outlier-Preserved Quantization for Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.16478",
+  "use_case": ""
+}

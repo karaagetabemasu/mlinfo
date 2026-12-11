@@ -1,0 +1,26 @@
+{
+  "abstract": "Inference over one-to-one correspondences requires computing matrix permanents and joint matching probabilities. Sequential importance sampling (SIS) provides unbiased permanent estimates, but proposal errors compound across sequential decisions. Belief propagation (BP) captures multi-hop matching constraints, yet repeatedly solving BP after each deletion is computationally expensive. We introduce Wavefront SIS, which reuses cavity messages across decisions and locally repairs them around deleted vertices. To stabilize inference on heterogeneous graph structures, we develop a Bregman-centered fractional Bethe objective with edge-local reweighting and establish its convexity and fixed-point characterization. Defensive importance weighting preserves unbiasedness independently of BP convergence. Wavefront SIS reduces the projected cost of reaching 1% relative standard error by $3.9\\times$ over AWF on 25 SuiteSparse active cores and $11\\times$ on 32 mixed held-out matrices. On a real-world matching task at $n=28$, Wavefront SIS achieves a $16.8\\times$ speedup over exact subset dynamic programming with a log-evidence MAE of 0.0104 nat, and scales to $n=40$, where exact subset dynamic programming becomes impractical.",
+  "abstract_ja": "",
+  "authors": [
+    "Zehao Chen",
+    "Guojun Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.17129",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Inference over one-to-one correspondences requires computing matrix permanents and joint matching probabilities. Sequential importance sampling (SIS) provides unbiased permanent estimates, but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Unbiased Permanent Estimation via Wavefront Belief Propagation",
+  "url": "https://arxiv.org/abs/2612.17129",
+  "use_case": ""
+}

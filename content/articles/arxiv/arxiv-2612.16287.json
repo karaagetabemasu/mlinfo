@@ -1,0 +1,34 @@
+{
+  "abstract": "Decoding perceived visual stimuli from non-invasive brain recordings (e.g., EEG and MEG) via image retrieval and reconstruction has progressed rapidly. However, recent methods increasingly rely on complex, task-specific pipelines---incorporating bespoke neural encoders, intricate feature fusion, multimodal auxiliary supervision, and separately trained generative priors. Noting that a single pretrained visual backbone inherently captures hierarchical representations spanning low-level appearance to high-level semantics, we ask a fundamental question: Can the native multi-stage features of a single frozen visual backbone serve as a unified foundation for both neural retrieval and reconstruction? In this paper, we propose a minimalist framework that unifies both tasks around a single frozen visual backbone without requiring separate neural pretraining. Specifically, lightweight temporal readers map brain signals directly into the backbone's four-stage feature spaces. For retrieval, we uniformly aggregate stage-wise cosine similarities and optimize a single symmetric contrastive loss directly over the joint matching scores. For reconstruction, a compact query bridge and a spatial readout translate these features into semantic conditions and spatial latents for a frozen generator, bypassing any diffusion prior. Extensive experiments across standard EEG and MEG benchmarks show that our approach achieves state-of-the-art retrieval and reconstruction performance, establishing a clean, scalable baseline for visual brain decoding.",
+  "abstract_ja": "",
+  "authors": [
+    "Yimeng Zhang",
+    "Jian Wang",
+    "Bing Zhao",
+    "Yan Cui",
+    "Jianqiang Huang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16287",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Decoding perceived visual stimuli from non-invasive brain recordings (e.g., EEG and MEG) via image retrieval and reconstruction has progressed rapidly. However, recent methods increasingly rely on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline",
+  "url": "https://arxiv.org/abs/2612.16287",
+  "use_case": ""
+}

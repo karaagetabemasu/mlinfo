@@ -1,0 +1,32 @@
+{
+  "abstract": "Recent Unmanned Aerial Vehicle (UAV) Vision-Language Navigation (VLN) methods increasingly rely on complex Vision-Language Model (VLM) reasoning pipelines to improve navigation reliability. However, not every navigation decision requires such extensive reasoning. Applying these pipelines uniformly across all decision steps introduces unnecessary latency and computational overhead. Balancing UAV flight speed and VLM reasoning quality therefore remains a critical yet underexplored challenge in UAV-VLN. To address this, we propose a fast-slow navigation framework that separates high-level waypoint decision-making from low-level flight execution. Specifically, at each navigation decision step, the slow system generates an intermediate waypoint and dynamically adjusts its VLM reasoning budget according to the difficulty of the current navigation state. The fast system then performs waypoint-to-waypoint motion planning, converting the selected waypoint into a safe and executable trajectory. To further coordinate the fast and slow systems, we introduce a scene complexity score that estimates the difficulty of the current navigation decision. Experimental results show that, compared with a conventional slow-system baseline that performs full reasoning at every navigation decision step, our method reduces the average VLM reasoning time by 49.4\\% and the flight time by 65.2\\%. Furthermore, compared with representative state-of-the-art methods, our approach achieves 2.57$\\times$ the flight speed without compromising the navigation success rate.",
+  "abstract_ja": "",
+  "authors": [
+    "Feinan Cheng",
+    "Dongliang Xu",
+    "Tang Xuehan",
+    "Ang Liu",
+    "Tianyu Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16456",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Recent Unmanned Aerial Vehicle (UAV) Vision-Language Navigation (VLN) methods increasingly rely on complex Vision-Language Model (VLM) reasoning pipelines to improve navigation reliability. However,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness",
+  "url": "https://arxiv.org/abs/2612.16456",
+  "use_case": ""
+}
