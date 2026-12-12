@@ -1,0 +1,33 @@
+{
+  "abstract": "In digital pathology, AI models may encounter slides from diseases not represented in their training data. Identifying such cases, known as out-of-distribution (OOD) detection, is challenging because differences in slide preparation and scanning across hospitals can shift slide embeddings and affect OOD scores, even for known diagnoses. Global alignment may help, but differences in disease proportions and the presence of unknown diseases can bias the correction. We introduce CHORD, a training-free alignment method requiring no target labels. CHORD selects target slides resembling known classes, matches them to source neighbors of the same predicted class, and pools estimates from sufficiently supported classes into a shared correction without retraining the classifier or detectors. Using slide representations, we evaluate ten established post-hoc OOD detectors fitted on one cohort and tested on 10,867 slides from three external cohorts containing known and rare cancer types. Compared with no correction, CHORD improves mean near-OOD AUROC by approximately 2.5% on average across the three external cohorts, while also improving far-OOD AUROC and reducing far-OOD FPR95 in each cohort. In contrast, global alignment baselines often degrade detection. These findings support selective alignment as a step toward distinguishing unfamiliar diagnoses from hospital-related variation. Our code is available at https://github.com/samiyavuuz/CHORD.",
+  "abstract_ja": "",
+  "authors": [
+    "Muhammet Sami Yavuz",
+    "Sabri Mustafa Kahya",
+    "Richard R. Chen",
+    "Anke Meyer-Baese",
+    "Jana Lipkova"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/samiyavuuz/CHORD",
+  "hasCode": true,
+  "id": "arxiv-2612.15104",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "In digital pathology, AI models may encounter slides from diseases not represented in their training data. Identifying such cases, known as out-of-distribution (OOD) detection, is challenging because…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification",
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "CHORD: Class-Aware Cohort Alignment for Out-of-Distribution Detection in Digital Pathology",
+  "url": "https://arxiv.org/abs/2612.15104",
+  "use_case": ""
+}

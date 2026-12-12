@@ -1,0 +1,31 @@
+{
+  "abstract": "Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data. Although recent work automates ontology construction with large language models (LLMs), no benchmark evaluates built ontologies against data-verified ground truth or measures their downstream impact. We introduce OntologyBench, a benchmark of 109 enterprise data units from four public sources (Power BI projects, SQLite databases, relational databases, and multi-domain data lakes), each paired with a human-verified, executable gold ontology in the three-layer Apache Ossie format. OntologyBench evaluates a closed loop of three tasks: constructing an ontology from raw data (T1), utilizing it to answer 311 audited analytical questions (T2), and refining it from downstream execution failures (T3). Across 1,308 construction runs, 9,641 downstream attempts, and nine repair configurations spanning four harnesses and four LLMs, we establish four main findings. First, human-verified gold ontologies consistently improve every solver by 8.2 to 13.2 points over raw data at negligible compute overhead. Second, automatically built ontologies reach an objective score of at most 0.59 (0.64 subjectively), yield no significant downstream gain, and cause negative transfer when physical quality or join precision is low, accounting for over one-third of the gap to gold. Third, general-purpose coding agents outperform dedicated builders across all configurations by flexibly writing code to parse raw files, verify data invariants, and self-check outputs. Fourth, in T3, even with unlimited repair time and leakage-free feedback, structural improvements remain localized to seen units: agents recover failed training questions yet fail to generalize significantly on held-out questions.",
+  "abstract_ja": "",
+  "authors": [
+    "Yisen Gao",
+    "Boyi Zhang",
+    "Hong Ting Tsang",
+    "Runyu Zhou",
+    "Qiqi Wu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10226",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",
+  "url": "https://arxiv.org/abs/2612.10226",
+  "use_case": ""
+}

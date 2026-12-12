@@ -1,0 +1,29 @@
+{
+  "abstract": "Assembling two B-Rep parts requires a set of geometric constraint atoms that jointly restrict their relative pose, yet multiple distinct combinations can produce the same assembly. Existing methods predict a single joint per part pair, rely on face features that cannot distinguish faces of identical shape but different absolute size, and score face pairs largely independently. We propose UniCon, which learns from a pool of verified constraint sets via three modules. The Scale-Decoupled B-Rep Encoder factorizes each face into a scale-invariant shape embedding and an explicit metric channel. Metric-Aware Pair Interaction refines all cross-part face pairs jointly with axial attention and a multi-bandwidth size-agreement signal. The Constraint-Set Decoder selects atoms autoregressively and sums each verified set's probability over its insertion orders via a subset-lattice dynamic program. At test time, UniCon returns the top five sets, each verifiable by one solver call. On 2{,}733 held-out part pairs with at most 100 faces per part, UniCon outperforms all 10 baselines at $K\\in\\{1,3,5\\}$, reaching 69.12% Hit@5, 71.13% CoverAcc@5, and 81.63% BestSetF1@5.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhen Xia",
+    "Shuai Zhao",
+    "Zhaorui Xiang",
+    "Ziyue Zhu",
+    "Lin Luo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12676",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Assembling two B-Rep parts requires a set of geometric constraint atoms that jointly restrict their relative pose, yet multiple distinct combinations can produce the same assembly. Existing methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "UniCon: Unified Constraint Set Learning for Parametric CAD Assembly",
+  "url": "https://arxiv.org/abs/2612.12676",
+  "use_case": ""
+}

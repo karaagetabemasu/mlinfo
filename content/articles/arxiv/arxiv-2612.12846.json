@@ -1,0 +1,31 @@
+{
+  "abstract": "Continual fine-tuning requires large language models to acquire new tasks while limiting catastrophic forgetting and training cost. Existing parameter-efficient methods reduce the number of trainable parameters but do not identify which pretrained components should remain stable across tasks. We introduce TopoLearner, a topology-guided continual learning framework that measures structural changes in attention projection matrices and uses them to guide sequential adaptation. TopoLearner represents each projection matrix through its row vectors, summarizes their geometry using persistent homology, and compares successive model states using Wasserstein distance. The resulting task-induced topological profile ranks structurally sensitive projections for selective freezing. We develop policies that reuse, replace, smooth, or conditionally refresh this profile throughout a task sequence. On the standard continual learning benchmark, TopoLearner achieves an average accuracy of 80.2%, improving over sequential full fine-tuning and sequential LoRA by 5.3 and 5.0 percentage points, respectively. On the large number of tasks benchmark, it achieves 72.0% average accuracy, exceeding the same baselines by 2.2 and 9.1 points. Among the evaluated parameter-efficient methods, TopoLearner achieves the highest average accuracy on both benchmarks. Relative to sequential LoRA, the strongest parameter-efficient baseline, TopoLearner reduces total adaptation time, including topological profiling, by 41-58% and changes only 9.1% of the pretrained parameters, 49% fewer than sequential LoRA. These results establish topology as a practical source of model-specific guidance for accurate and efficient continual adaptation.",
+  "abstract_ja": "",
+  "authors": [
+    "Abdulkadir Erol",
+    "Tran Gia Bao Ngo",
+    "Santu Karmaker",
+    "Cuneyt G. Akcora",
+    "Mubarak Shah"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12846",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Continual fine-tuning requires large language models to acquire new tasks while limiting catastrophic forgetting and training cost. Existing parameter-efficient methods reduce the number of trainable…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "TopoLearner: Topological Continual Learning for Large Language Models",
+  "url": "https://arxiv.org/abs/2612.12846",
+  "use_case": ""
+}

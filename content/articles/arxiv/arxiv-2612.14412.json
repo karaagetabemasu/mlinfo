@@ -1,0 +1,37 @@
+{
+  "abstract": "Streaming video LLMs can retain earlier generated text in the running context, allowing previous outputs to influence responses to new visual evidence. Existing evaluations do not isolate this dependence: supplied-history settings omit self-generated context, while end-to-end streaming scores combine visual processing with retained-output effects. We introduce an annotation-grounded protocol for evaluating closed-loop generation against human-annotated step timelines. In-loop probing reads current-step predictions at annotated times and restores the pre-query state before generation resumes. Narration judging evaluates emitted narration against the same timeline. Controlled comparisons on COIN show that retained narration can weaken current-step recognition and updating after step transitions; matched-token comparisons with human speech transcripts show that text amount alone does not explain the recognition differences. Guided by these findings, we introduce Retained-Output Contrastive Decoding (ROCD), a training-free method that contrasts predictions with and without direct access to retained outputs and caps token weights when that access raises their probabilities. Across three streaming video LLMs, ROCD improves Top-1 annotated-step probe accuracy by 5.0-10.2 percentage points and strengthens post-transition probe updating. Narration judging separately shows preferred-direction mean changes across all five criteria.",
+  "abstract_ja": "",
+  "authors": [
+    "Tsz-To Wong",
+    "Tao-Ting Chen",
+    "Shyang-En Weng",
+    "Wen-Wei Tang",
+    "Hong-Han Shuai"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14412",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Streaming video LLMs can retain earlier generated text in the running context, allowing previous outputs to influence responses to new visual evidence. Existing evaluations do not isolate this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "video"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Annotation-Grounded Evaluation of Self-Generated Text Effects in Closed-Loop Streaming Video LLMs",
+  "url": "https://arxiv.org/abs/2612.14412",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a few-step streaming generator under lightweight fine-tuning easily degrades model performance. We present SemWM, which builds first-person and third-person four-step streaming world models on the frozen MiniMax-H3 backbone with roughly 10K labeled clips each. To better use the pretrained text-following prior, we initialize a learnable semantic action bank from motion-descriptive sentences and optimize it jointly with attention LoRA during offline training. We introduce full-clip block-wise causal attention, a sliding-window KV cache, and a first-chunk attention sink in stages to prevent simultaneous changes in causal direction and history truncation from degrading control. We then apply online causal consistency distillation and autoregressive distribution matching distillation to obtain a four-step streaming generator. Action-control and VBench evaluations on held-out test sets show that both models achieve reliable action following, smooth switching, and consistent visual quality at four denoising steps. Ablations confirm that semantic initialization and joint updates are essential for data-efficient control. Under the same training budget, staged streaming adaptation outperforms direct sliding-window training on both interactive control and visual quality. These results suggest that language-guided action conditioning and staged streaming adaptation can effectively turn pretrained video models into streaming world models under low data and parameter budgets. Project page, code, and model weights are available at https://liyuyao1216.github.io/SemWM/.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuyao Li",
+    "Ziyang Zhang",
+    "Yubin Jing",
+    "Haofan Wang",
+    "Yichen Gong"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10366",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+  "url": "https://arxiv.org/abs/2612.10366",
+  "use_case": ""
+}

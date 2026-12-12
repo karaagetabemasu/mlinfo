@@ -1,0 +1,31 @@
+{
+  "abstract": "Predicting petrophysical reservoir properties from wireline logging curves is challenging due to co-existing continuous regression targets, discrete default-state boundaries, and asymmetric operational tolerance metrics where standard squared-error loss diverges from industrial utility. We investigate a modular framework coupling target-specific gradient-boosted trees, whole-well deep sequence networks, conditional distribution estimation, and metric-aligned action decoding. Across two offline benchmarks, the public North Sea Volve/PDDA dataset (9 training, 4 test wells) and an internal industrial dataset (80 training, 10 blind wells), the methods show distinct representation regimes. On Volve, a target-specific tree with a joint water-saturation gate attains a pooled RMSE of 0.10619, outperforming the five-log random-forest baseline (0.11082) and an 18-stage dual-backbone sequence chain trained from scratch (0.14695). On the internal benchmark, hierarchical tree-sequence fusion elevates the five-fold well-grouped composite score from 80.88 to 81.63. Controlled leave-one-module-out ablations, factorial interaction tests, and sensitivity sweeps under frozen base learners confirm that gains are target-dependent: sequence models add vital context across thin beds (below 0.5 m), lithologic transitions, and fluid boundary gates, yet contribute zero gain to continuous porosity regression in homogeneous intervals, while the full sequence pipeline fails to transfer to the small public set. Grounded across 94 boreholes, this study establishes metric-aligned decoding and complementary fusion as conditionally robust strategies while delineating explicit transfer boundaries for deep sequence architectures.",
+  "abstract_ja": "",
+  "authors": [
+    "Minjie Chen",
+    "Jiawei Xin",
+    "Chengfeng Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10411",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Predicting petrophysical reservoir properties from wireline logging curves is challenging due to co-existing continuous regression targets, discrete default-state boundaries, and asymmetric…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Tolerance-Aware Reservoir Property Prediction from Wireline Logs: Representation Complementarity, Decision Sensitivity, and Offline Transfer",
+  "url": "https://arxiv.org/abs/2612.10411",
+  "use_case": ""
+}

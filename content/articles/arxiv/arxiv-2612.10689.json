@@ -1,0 +1,31 @@
+{
+  "abstract": "Standard-cell information is increasingly used by AI-EDA frameworks, yet existing cell representations are tied to the task or the flow that produces them. As libraries evolve through Design-Technology Co-Optimization, updating a flow-supervised or transductive representation requires repeated design-flow execution or another round of training. We present LibEnc, a self-supervised inductive encoder for combinational cells that follows Liberty's structure: the lookup tables of each pin are aggregated into a pin-level vector, and pin vectors are fused with the cell's function and static scalars into a fixed-size embedding. Once pretrained, the encoder remains frozen and embeds unseen cells and libraries through inference alone. On a 28nm library, lightweight probes recover area, leakage, and delay more accurately from its frozen embeddings than from those of LLM baselines and the prior Liberty encoder, and the same encoder transfers without retraining to unseen 14nm and 7nm libraries while embedding a full library over 40$\\times$ faster than the LLM baselines. In netlist-level PPA prediction, LibEnc gives the lowest error on area, arrival time, and total power both before and after a new $V_{th}$ variant enters the library, with neither the encoder nor the predictor retrained. LibEnc therefore supplies cell embeddings that downstream models reuse as libraries evolve.",
+  "abstract_ja": "",
+  "authors": [
+    "Jeongyeol Lee",
+    "Tae-Min Park",
+    "Sung-Hyuk Cho",
+    "Je-Woo Jang",
+    "Junyong Oh"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10689",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Standard-cell information is increasingly used by AI-EDA frameworks, yet existing cell representations are tied to the task or the flow that produces them. As libraries evolve through…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "LibEnc: A Liberty-Native Inductive Encoder for AI-EDA Pipelines",
+  "url": "https://arxiv.org/abs/2612.10689",
+  "use_case": ""
+}

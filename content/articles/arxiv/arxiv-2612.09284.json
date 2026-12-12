@@ -1,0 +1,27 @@
+{
+  "abstract": "We study prompt injections in reasoning language models. From the chain of thought of gpt-oss-20b, we build a decision vector in its states that steers the model's response to an injection. We build the vector from a single injected text; remarkably, it also steers the model's response to other requests and formats. On the banking suite of the AgentDojo benchmark, subtracting the vector from every token a tool returns, without knowing where the injected text is, lowers the attack success rate from 67% to 18%, and the user's task is done as often as before. The vector can change the model's mind after the chain of thought has begun, but only if applied before the model has expressed its decision; after that, it loses most of its effect. The same construction works on three other models, a larger gpt-oss and two from other families. Code: https://github.com/michael-mulligan/whats-in-a-style",
+  "abstract_ja": "",
+  "authors": [
+    "Michael Mulligan"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/michael-mulligan/whats-in-a-style",
+  "hasCode": true,
+  "id": "arxiv-2612.09284",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "We study prompt injections in reasoning language models. From the chain of thought of gpt-oss-20b, we build a decision vector in its states that steers the model's response to an injection.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "What's in a style: steering a reasoning model's response to prompt injections",
+  "url": "https://arxiv.org/abs/2612.09284",
+  "use_case": ""
+}

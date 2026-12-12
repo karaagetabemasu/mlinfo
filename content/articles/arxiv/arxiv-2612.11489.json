@@ -1,0 +1,33 @@
+{
+  "abstract": "Left ventricular ejection fraction (LVEF) is determined by the relative reduction in ventricular volume from end diastole to end systole, requiring both coherent cardiac-cycle evidence and accurate modeling of ventricular volume change. Existing video-based methods commonly predict LVEF directly from fixed-length clips, while unanchored sampling may inadequately capture the contraction-relaxation process and scalar regression provides limited support for scale-aware case comparison. To address these limitations, we propose CyclePair-EF, which estimates LVEF over residual-volume ratios by combining Cardiac Cycle View Construction (CCVC) and Ventricular Volume-Conditioned Prototype Pair Regression (VPPR). CCVC estimates a cardiac period from complementary appearance and motion signals and uses recurrent motion landmarks to position fixed-length cycle views, preserving coherent contraction-relaxation evidence. Based on the resulting cycle representations, VPPR constructs real-case prototype pairs from training data with comparable end-diastolic volumes but different residual-volume ratios, derives local predictions through pairwise interpolation, and aggregates them using volume-conditioned soft routing based on feature similarity and ventricular-scale consistency. Experiments on EchoNet-Dynamic and EchoNet-Pediatric demonstrate that CyclePair-EF achieves state-of-the-art performance while providing interpretable predictions through ventricular-scale-compatible prototype pairs. Our code is available at https://github.com/inhaowu/CyclePair-EF.",
+  "abstract_ja": "",
+  "authors": [
+    "Yinhao Wu",
+    "Chu Chen",
+    "Sheng Zhou",
+    "Haiqing Li",
+    "Jian Xu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/inhaowu/CyclePair-EF",
+  "hasCode": true,
+  "id": "arxiv-2612.11489",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Left ventricular ejection fraction (LVEF) is determined by the relative reduction in ventricular volume from end diastole to end systole, requiring both coherent cardiac-cycle evidence and accurate…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation",
+  "url": "https://arxiv.org/abs/2612.11489",
+  "use_case": ""
+}

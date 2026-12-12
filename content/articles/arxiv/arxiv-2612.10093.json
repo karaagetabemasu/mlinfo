@@ -1,0 +1,29 @@
+{
+  "abstract": "The order in which n training updates are applied can substantially change the final loss of a model. We efficiently certify terminal training-order regret, the difference between the final loss of a chosen order and the best of all n! orders. Using Bellman inequalities, our certificates provide a lower bound on the best terminal loss achievable from each training history. These histories are defined by the updates applied thus far, distinguishing their order only when different sequences of the same updates diverge. For affine updates, we prove that polynomial certificates are exact under strict first-order margins, but leave a gap under ties. Using affine updates on protein-stability and gene-regulatory sequence activity data, where regret reaches 3.2% and 32.8% of the final loss, respectively, we obtain certified optimality gaps below 0.0001% after enumerating only 11% and 1.8% of the orders at n=8. For neural networks, bounds for each update certify the optimal loss to within 0.0017% on a breast-cancer classification task and 0.0031% on a protein-engineering task where order effects reach 108% of the final loss. Finally, we order updates by the exact effect of swapping each pair on the training loss, recomputed after each update. Across new starting checkpoints of both networks, our proposed selector achieves lower mean regret than random, greedy, and Lie-bracket ordering at every n.",
+  "abstract_ja": "",
+  "authors": [
+    "Frederik Kelbel",
+    "Denali Archer",
+    "Alessandra Russo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10093",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "The order in which n training updates are applied can substantially change the final loss of a model. We efficiently certify terminal training-order regret, the difference between the final loss of a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Regret-Me-Not: Certifying Training Order via Subset-Bellman Inequalities",
+  "url": "https://arxiv.org/abs/2612.10093",
+  "use_case": ""
+}

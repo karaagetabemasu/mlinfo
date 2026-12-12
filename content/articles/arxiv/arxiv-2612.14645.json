@@ -1,0 +1,33 @@
+{
+  "abstract": "Mining structured urban assets (windows, doors, roof surfaces, facades) from a handful of aerial photographs is a foundational data-mining task for automated digital-twin construction, yet existing pipelines either solve geometry without semantics (sparse-view reconstruction systems) or require per-scene semantic optimisation on dense captures (open-vocabulary Gaussian-splatting systems). We introduce PIGS, a zero-shot semantic mining pipeline that handles both constraints simultaneously by combining a pretrained visual-geometry transformer, a promptable instance segmentor, and a 2D Gaussian-Splatting substrate, with no semantic parameters trained. A depth-tested footprint lift attributes per-image instance masks to per-disk semantic entries, and a spatial-semantic octree exposes the resulting attributes through four mining operators (retrieval, counting, clustering, anomaly detection) on a single shared substrate. On a 40-view urban aerial scene anchored against CityGML LoD3 ground truth, PIGS delivers a +13.83 dB PSNR improvement over the strongest sparse-view geometry baseline in the strict 12-view input regime, and retrieves 15-28x more ground-truth structured disks than the strongest semantic-Gaussian baselines across four out of five evaluated prompts. End-to-end inference on an unseen scene completes in under one hour on a single NVIDIA RTX 4090.",
+  "abstract_ja": "",
+  "authors": [
+    "Zuan Gu",
+    "Boyang Li",
+    "Tianhan Gao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14645",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Mining structured urban assets (windows, doors, roof surfaces, facades) from a handful of aerial photographs is a foundational data-mining task for automated digital-twin construction, yet existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "segmentation",
+      "anomaly-detection"
+    ]
+  },
+  "title": "PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation",
+  "url": "https://arxiv.org/abs/2612.14645",
+  "use_case": ""
+}

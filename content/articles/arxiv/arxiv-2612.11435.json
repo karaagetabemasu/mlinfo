@@ -1,0 +1,34 @@
+{
+  "abstract": "Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. Prior methods exploit this recursive structure at inference time, either by searching for the right block to repeat or by training a router to select one. These evaluations target pretrained or instruction-tuned LLMs, whereas deployed models undergo a longer training pipeline that adds multimodal continual pretraining, supervised fine-tuning, and reinforcement learning. We investigate whether the recursive structure that these methods rely on survives this pipeline. We measure a recursion budget, the fraction of instances that the default forward pass gets wrong but some recursion route gets right, by exhaustively evaluating every route in a small, closed recursion family. Tracking it across the training stages of several LLM and multimodal LLM (MLLM) families, we find that the budget is large in pretrained models and shrinks along the pipeline, and what remains becomes harder to reach. Test-time routing methods that improve the pretrained LLM give little or no gain after post-training. One reason is that post-training has already internalized part of the recursive structure into the default forward pass. On instances it newly solves, we find its hidden-state updates align with the best recursion route more than with null routes. Instead of recovering recursion at test time, we thus propose recursion-aware post-training, which adds a fixed per-category recursion route to the training forward pass as an inductive bias. At the same parameter count, it outperforms standard GSPO in reasoning and perception categories, though it requires one model per category and the category at inference.",
+  "abstract_ja": "",
+  "authors": [
+    "Sanghwan Kim",
+    "Kristiyan Sakalyan",
+    "Leo Schwinn",
+    "Quentin Bouniot",
+    "Zeynep Akata"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11435",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. Prior methods exploit this recursive structure at…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+  "url": "https://arxiv.org/abs/2612.11435",
+  "use_case": ""
+}

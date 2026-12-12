@@ -1,0 +1,29 @@
+{
+  "abstract": "Accurate crowd simulation is crucial for public safety management and emergency evacuation planning. Physics-based models such as the Social Force Model characterize pedestrian interactions through interpretable, hand-crafted rules. Recent physics-guided deep learning frameworks learn interaction dynamics from data and support long-term autoregressive simulation. Despite advances in social, environmental, and macroscopic dynamics modeling, these recent physics-guided frameworks map current and historical crowd states directly to the interaction force, leaving anticipated neighbor motion implicit in their learned representations. Pedestrian decision-making, however, is inherently anticipatory: individuals modulate their motion based on anticipated encounters beyond the instantaneous proximity available at the current step. We propose ForCrowd, a crowd simulation framework that uses trajectory forecasts as internal interaction signals to produce forecast-guided interaction forces. ForCrowd forecasts neighboring trajectories, estimates first-contact time-to-collision (TTC), maps this first-contact TTC to risk energy using an empirically grounded law of pedestrian interactions, and differentiates this energy to obtain an anticipatory force for autoregressive rollout. Extensive experiments on real-world crowd datasets show that ForCrowd achieves state-of-the-art long-term simulation performance. It attains the lowest mean absolute error on UCY, GC, and HOTEL and ties with STDDN on ETH at the reported precision, while matching real-crowd collision levels most closely. Beyond the comparison with prior methods, our ablations attribute these gains to the forecast-to-force mechanism, demonstrating the benefit of explicitly modeling anticipation through trajectory forecasts as internal interaction signals.",
+  "abstract_ja": "",
+  "authors": [
+    "Tengfeng Lin",
+    "Donghyun Kwon",
+    "Chuanbo Hua",
+    "Yegi Yoo",
+    "Majid Sarvi"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14383",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Accurate crowd simulation is crucial for public safety management and emergency evacuation planning. Physics-based models such as the Social Force Model characterize pedestrian interactions through…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Forecast-Guided Interaction Forces for Crowd Simulation",
+  "url": "https://arxiv.org/abs/2612.14383",
+  "use_case": ""
+}

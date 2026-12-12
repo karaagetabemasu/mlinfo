@@ -1,0 +1,37 @@
+{
+  "abstract": "Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate target poses one token at a time. These interfaces make it difficult to update motion quickly from visual feedback. We introduce Unified-RUA, a pretrained VLM that combines multimodal reasoning, tool use, and continuous trajectory generation without a separate action head or an external 3D perception or inverse kinematics pipeline. Its unified output interface decodes a trajectory chunk in one forward pass through a dedicated sub-vocabulary of the frozen language head. The model masks these action tokens when generating text or tool calls. In the unified generation stream, greedy decoding of the first token determines whether the model acts immediately or deliberates. When deliberation is needed, the model reuses the cached prefix to reason and call tools before generating the next trajectory. After a single stage of offline supervised fine-tuning, Unified-RUA-4B achieves higher manipulation success and lower latency than the evaluated tool-augmented and text-action RUAs. It also performs interactive pick-and-place zero-shot in unseen scenes and retains visual question answering and tool use across 4,933 evaluation items, with no action-token leakage.",
+  "abstract_ja": "",
+  "authors": [
+    "Dijia Zhan",
+    "Zhuo Li",
+    "Songhua Yang",
+    "Xuemiao Xu",
+    "Jie Tang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16356",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate target poses one token at a time.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "generation",
+      "qa"
+    ]
+  },
+  "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+  "url": "https://arxiv.org/abs/2612.16356",
+  "use_case": ""
+}

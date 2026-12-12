@@ -1,0 +1,34 @@
+{
+  "abstract": "A single driving scene may support multiple feasible maneuvers, yet existing driving datasets typically provide only one expert trajectory per scene. Learning a behavior-agnostic policy from such supervision is therefore ill-posed: deterministic regression averages over plausible modes, while winner-takes-all training requires reliable mode assignment and can suffer from sparse or biased supervision. Precomputed anchors restore explicit multimodality, but fixed path-speed patterns trade scene-specific coverage against online selection cost. To address these challenges, we propose Learning Behavior-Aware Trajectory Priors (BATPriors), an end-to-end planning framework that generates scene-conditioned trajectory priors for distinct driving behaviors. Specifically, each learnable behavior query represents a combination of lateral and longitudinal maneuvers and attends to hidden representations from multiple layers of a vision-language model (VLM). The trajectory decoder transforms the behavior features into trajectory priors corresponding to different driving behaviors. Building on behavior-conditioned trajectory priors, BATPriors generates multiple candidate trajectories for each driving behavior and refines them using local BEV features sampled within vehicle-geometry-aware regions. These features enhance the representation of the vehicle's spatial relationships with the road and surrounding traffic participants at future poses, providing local geometric information to guide trajectory refinement. BATPriors achieves a PDMS of 92.7 on NAVSIM v1 and an EPDMS of 89.3 on NAVSIM v2.",
+  "abstract_ja": "",
+  "authors": [
+    "Haojie Gui",
+    "Kai Yang",
+    "Yuansheng Lian",
+    "Anyou Wang",
+    "Ning Deng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.13257",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A single driving scene may support multiple feasible maneuvers, yet existing driving datasets typically provide only one expert trajectory per scene. Learning a behavior-agnostic policy from such…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.13257",
+  "use_case": ""
+}

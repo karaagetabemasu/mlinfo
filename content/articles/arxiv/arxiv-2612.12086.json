@@ -1,0 +1,29 @@
+{
+  "abstract": "To explore unseen homes effectively, a service robot must reason beyond its current field of view (FoV). Hierarchical scene graphs (HSGs) compactly represent mapped spaces, yet relying only on already observed structure offers no guidance toward undiscovered rooms. Existing methods struggle in closed-loop exploration: dense semantic completion incurs heavy compute, while graph completion via diffusion or LLM queries introduces high latency, making both unsuitable for incremental online embodied exploration. We present \\mbox{HSGC} and \\mbox{HSGC-Explore}, an incremental hierarchical scene graph completion model and belief-guided exploration planner. At each step, \\mbox{HSGC} updates room and furniture beliefs from single-view FoV graphs capturing visible structure, furniture, small objects and relations. Using the number of rooms as a coarse prior helps the model bound how many rooms remain and anticipate plausible furniture, without requiring floor plans or room layouts. By dropping cross-view graph association our approach avoids error-prone matching across frames, while within-view room groupings preserve local context. Our recurrent memory infers room context first and then predicts plausible room furniture. In evaluation, \\mbox{HSGC} runs in 8.36\\,ms per step, improves unseen furniture and room discovery over graph-merging baselines without cross-view tracking, and \\mbox{HSGC-Explore} raises furniture-coverage AUC over observed-only exploration across 100 unseen apartments.",
+  "abstract_ja": "",
+  "authors": [
+    "Rohit Menon",
+    "Saksham Gautam",
+    "Maren Bennewitz"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12086",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "To explore unseen homes effectively, a service robot must reason beyond its current field of view (FoV). Hierarchical scene graphs (HSGs) compactly represent mapped spaces, yet relying only on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration",
+  "url": "https://arxiv.org/abs/2612.12086",
+  "use_case": ""
+}

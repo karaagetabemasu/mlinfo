@@ -1,0 +1,31 @@
+{
+  "abstract": "Computed tomography (CT) acquisition geometries produce projection data with different sampling patterns, hindering information transfer across systems and limiting learning-based reconstruction models tied to specific sinogram structures. Conventional geometry conversion relies on discrete rebinning between prescribed acquisition grids. We propose Generalized Radon Space (GRS), a unified continuous representation for two-dimensional CT projections. Based on the Radon transform's common X-ray line parameterization, GRS represents the object-dependent ray-integral field while preserving geometric neighborhoods among rays with similar orientations and spatial offsets. Parallel-beam, fan-beam, and static CT measurements become different sampling trajectories over the same field, decoupling projection representation from acquisition geometry. An implicit neural representation learns this field to estimate unmeasured projections at arbitrary ray coordinates, enabling intra-geometry projection completion and cross-geometry synthesis. Measurements of the same object from multiple geometries can be jointly incorporated as complementary observations. The learned field can be queried along new target trajectories without target-geometry measurements, paired cross-geometry supervision, or target-specific retraining. Synthesized projections can then be processed by existing reconstruction algorithms without designing geometry-specific methods. Experiments on simulated and real measured CT data show that GRS provides a more favorable domain for continuous projection modeling than conventional sinogram coordinates, improves reconstruction across sampling conditions, and enables robust projection synthesis across heterogeneous CT geometries.",
+  "abstract_ja": "",
+  "authors": [
+    "Hui Lin",
+    "Qi Xie",
+    "Hong Wang",
+    "Dong Zeng",
+    "Kai Ye"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12735",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Computed tomography (CT) acquisition geometries produce projection data with different sampling patterns, hindering information transfer across systems and limiting learning-based reconstruction…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Generalized Radon Space: Unified Projection Representation Across CT Geometries",
+  "url": "https://arxiv.org/abs/2612.12735",
+  "use_case": ""
+}

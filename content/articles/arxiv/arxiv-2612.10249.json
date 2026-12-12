@@ -1,0 +1,31 @@
+{
+  "abstract": "Parameter-Efficient Fine-Tuning (PEFT) methods adapt large language models to downstream tasks by updating only a small number of parameters. Although LoRA is widely adopted for its simplicity and efficiency, its low-rank constraint may limit the expressive capacity of updates, particularly for complex reasoning tasks. Existing high-rank variants alleviate this bottleneck, but often rely on restricted update structures, offer limited adaptability of update directions, or incur increased memory overhead. In this paper, we propose HERA, a novel adaptation method that enables high effective rank updates while maintaining a low parameter count. Viewing the update weight through the lens of Singular Value Decomposition (SVD), we decouple the delta weight into an input basis, spectral scaling, and an output basis. To reduce parameter counts and keep the computational overhead moderate, we parameterize the input and output basis with Kronecker products of smaller matrices, while freezing the input module during training. Furthermore, to avoid concentration on only a few dominant directions, we introduce a regularization constraint on the spectral coefficients to explicitly enhance the effective rank. Experiments on mathematical and commonsense reasoning tasks across Gemma-7B, LLaMA-3-8B, and Qwen2.5-14B demonstrate the effectiveness of HERA.",
+  "abstract_ja": "",
+  "authors": [
+    "Changya Li",
+    "Xiaotong Zhang",
+    "Haotian Gao",
+    "Feng Zhang",
+    "Hongjian Gan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10249",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Parameter-Efficient Fine-Tuning (PEFT) methods adapt large language models to downstream tasks by updating only a small number of parameters. Although LoRA is widely adopted for its simplicity and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning",
+  "url": "https://arxiv.org/abs/2612.10249",
+  "use_case": ""
+}

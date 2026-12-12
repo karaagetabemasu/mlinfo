@@ -1,0 +1,33 @@
+{
+  "abstract": "Video large language models (Video-LLMs) turn every sampled frame into hundreds of visual tokens, which the language model must prefill before it answers, with an attention cost that grows quadratically with their number. Training-free token compression reduces them to a fixed budget without touching any model weight. Existing methods differ mainly in how they choose the tokens that represent the rest, yet every delivered token still counts as one token in attention, so the language model cannot tell how much of the video each one stands for. We start from a simple identity: $m$ tokens that share a key and value are attended exactly as one of them with its attention score raised by $\\log m$, for any query, including question tokens the compressor never sees. On this identity we build MassVID, a training-free compressor in which every visual token is counted. MassVID measures distances in the first-layer key/value space of the language model and splits the budget across frames with Curve-based Budget Allocation (CBA). It quantizes each frame into groups, each delivered as one token at its centroid, and Mass-Preserving Delivery (MPD) adds the log of each group's size to its attention scores. Experiments with Qwen2.5-VL-7B and Qwen3-VL-8B on four video benchmarks show that MassVID achieves the best average score at every retention ratio from 10% to 25%. With only 10% of the visual tokens, MassVID preserves 97.6% and 97.5% of the vanilla model's performance on Qwen2.5-VL-7B and Qwen3-VL-8B, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Huacong Tang",
+    "Fang Sun",
+    "Zhou Ziheng",
+    "Ying Nian Wu",
+    "Demetri Terzopoulos"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10261",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Video large language models (Video-LLMs) turn every sampled frame into hundreds of visual tokens, which the language model must prefill before it answers, with an attention cost that grows…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Every Token Counts: Mass-Preserving Visual Token Compression for Video LLMs",
+  "url": "https://arxiv.org/abs/2612.10261",
+  "use_case": ""
+}

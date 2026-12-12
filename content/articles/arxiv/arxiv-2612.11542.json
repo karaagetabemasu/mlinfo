@@ -1,0 +1,31 @@
+{
+  "abstract": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffusion training, the error also depends on the sampled noise level, so a high loss may reflect a challenging noise condition rather than a difficult sample. We find that, under matched noise conditions, relative differences in prompt or sample difficulty provide a clearer and more fine-grained training signal. Motivated by this observation, we introduce Relative Pairwise Bradley-Terry (RPBT), which adds a relative pairwise loss to the standard objective. We randomly pair samples within each minibatch, assigning both samples the same timestep but independent noise. For each pair, we compute the difference between their flow matching errors and normalize it by their average. The lower-error sample serves as a detached reference, while a Bradley-Terry-inspired logistic comparison emphasizes pairs with similar errors and gradually saturates as their gap grows, preventing large differences from dominating training. A single mixing coefficient balances the absolute and relative terms. Since RPBT operates directly on per-sample scalar losses, it can be applied to different prediction targets, architectures, and timestep-weighting schemes without changing the model or training pipeline. The proposed method adds only O(n) overhead and requires no additional forward passes. Experiments across 3 models and 5 datasets show that RPBT consistently improves FID, CLIP score and LPIPS over standard absolute-loss training.",
+  "abstract_ja": "",
+  "authors": [
+    "Aryan Das",
+    "Surjo Dey",
+    "Koushik Biswas",
+    "Shubham Kumar Nigam",
+    "Arnab Bhattacharya"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11542",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
+  "url": "https://arxiv.org/abs/2612.11542",
+  "use_case": ""
+}

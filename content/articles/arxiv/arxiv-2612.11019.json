@@ -1,0 +1,29 @@
+{
+  "abstract": "Standard LLM agent evaluation relies on costly live rollouts that primarily capture coarse-grained agentic capabilities and are impractical for unadapted base models. Recent work replaces rollouts with static trajectory scoring via next-token prediction, yet still struggles with fine-grained capability diagnosis and evaluation efficiency. To bridge this gap, we introduce Capability-Aware Trajectory Scoring (CATS), a zero-rollout framework for efficient, fine-grained capability diagnosis across both instruction-tuned and base models. CATS localizes distinct capability spans offline in verified teacher trajectories, projects them onto each candidate model's tokens, and aggregates their next-token rank signals to quantify each capability. To bound prefill cost and improve efficiency, CATS employs span-anchored \\emph{First-$k$} selection to evaluate the union of each capability's earliest $k$ evidence turns, scoring roughly one-tenth of turns while preserving diagnostic fidelity. On multi-turn agent tasks, CATS recovers the exact rollout ranking of seven cross-family instruction-tuned models and aligns closely across ten capabilities (macro Spearman $ρ= 0.975$), cutting total evaluation compute by over $30\\times$. Across pre-training base checkpoints, it tracks capability-specific emergence and predicts downstream agentic potential, supporting practical pre-rollout screening.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenkai Chen",
+    "Tianshu Li",
+    "Wenyong Huang",
+    "Yichun Yin",
+    "Lifeng Shang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11019",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Standard LLM agent evaluation relies on costly live rollouts that primarily capture coarse-grained agentic capabilities and are impractical for unadapted base models. Recent work replaces rollouts…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+  "url": "https://arxiv.org/abs/2612.11019",
+  "use_case": ""
+}

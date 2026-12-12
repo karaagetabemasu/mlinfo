@@ -1,0 +1,31 @@
+{
+  "abstract": "One-step generative models map noise to data with a single network evaluation, avoiding the iterative sampling of multi-step models such as diffusion models. In this paper, we present a novel one-step generative model based on the nonparametric kernel score matching estimator (NKSME). The generator is trained from scratch by directly minimizing the Kullback--Leibler (KL) divergence between the generated and target distributions, where the gradient of this objective with respect to each generated sample is the difference between their scores. To estimate the gradient, we exploit NKSME, a closed-form score estimator obtained by regularized score matching in a reproducing kernel Hilbert space. Each training step thus reduces to two score estimates on a mini-batch, without auxiliary networks. Our NKSME-based model descends the unsmoothed KL divergence, unlike the recent drifting model and its variants, which rely on kernel-smoothed score estimates. Moreover, NKSME approximates the scores in a flexible small space, spanned by kernels centered at a few random samples, which reduces the computational cost to nearly linear in the number of samples. Our NKSME-based generative model performs comparably to drifting models on CIFAR-10 image generation, and is more flexible and scalable.",
+  "abstract_ja": "",
+  "authors": [
+    "Deheng Yuan",
+    "Zhongjian Wang",
+    "Zhongyi Huang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11087",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "One-step generative models map noise to data with a single network evaluation, avoiding the iterative sampling of multi-step models such as diffusion models. In this paper, we present a novel…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Generative Modeling via Nonparametric Kernel Score Matching",
+  "url": "https://arxiv.org/abs/2612.11087",
+  "use_case": ""
+}

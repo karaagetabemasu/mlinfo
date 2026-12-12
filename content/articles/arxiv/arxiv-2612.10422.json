@@ -1,0 +1,31 @@
+{
+  "abstract": "Multi-agent systems arise in many real-world applications, including connected vehicles, robot teams, and wireless networks. Distributed reinforcement learning enables agents in these systems to learn coordinated policies using local observations and communication with their neighbors. In many applications, however, agents must also satisfy safety or resource constraints defined at the system level. Enforcing such constraints is challenging because no agent can evaluate the global cost from its local observations alone. Existing natural policy gradient primal-dual methods provide convergence guarantees for single-agent constrained Markov decision processes, whereas existing decentralized learning methods primarily address unconstrained objectives or agent-specific constraints. In this paper, we develop a distributed natural policy gradient primal-dual method for learning decentralized policies under a global cost constraint. Each agent updates its policy using the conditional advantages of the reward and constraint components affected by its actions and coordinates a Lagrange multiplier with its neighbors, without exchanging policy parameters or using gradient tracking. We further introduce an efficient event-triggered communication mechanism to reduce multiplier broadcasts. Under tabular softmax policies, self-local costs, and strict feasibility of a product policy, we establish $O(M^{-1/5})$ bounds for both the average squared primal Lagrangian stationarity residual and the constraint violation of the output mixture policy. Here, $M$ counts all rollouts under the specified conditional sampling oracle with a fixed batch size, excluding the cost of acquiring conditional initial states. Experiments on a cognitive-radio network illustrate the learning performance and communication savings of the proposed approach.",
+  "abstract_ja": "",
+  "authors": [
+    "Chenhua Fan",
+    "Xuanyu Cao",
+    "Honghao Wei"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10422",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multi-agent systems arise in many real-world applications, including connected vehicles, robot teams, and wireless networks. Distributed reinforcement learning enables agents in these systems to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "tabular"
+    ],
+    "task": []
+  },
+  "title": "Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.10422",
+  "use_case": ""
+}

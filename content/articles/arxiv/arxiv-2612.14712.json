@@ -1,0 +1,33 @@
+{
+  "abstract": "Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly defines a distribution over depths, and each depth provides its own next-token distribution; together, they define the model's next-token distribution as a finite mixture. However, the commonly used expected-CE objectives under the exit distribution can be misaligned with this mixture's negative log-likelihood. We introduce Direct Mixture Optimization (DMO), which directly minimizes this mixture's negative log-likelihood. Across 80M-parameter models trained on WikiText-103 and 135M-parameter models trained on FineWeb-Edu, DMO alone improves language-modeling and downstream benchmark performance over expected-CE training with and without exit-distribution entropy regularization. DMO-trained models also exhibit more adaptive depth allocation and sometimes look ahead: after a correct next-token prediction at exit, additional loops can shift their top prediction to the second future token. Finally, we accelerate adaptive decoding through asynchronous exact KV cache completion, preserving the sampling distribution. With exit-depth KV cache reuse, models trained with DMO retain high fidelity to their generations with exact KV caches across both architectures, whereas this robustness is not consistently observed under entropy-regularized expected CE.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziqi Wei",
+    "Kexin Huang",
+    "Leheng Sheng",
+    "Junkang Wu",
+    "Jiancan Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14712",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
+  "url": "https://arxiv.org/abs/2612.14712",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Hierarchical sparse attention computes a few chunks exactly and discards the rest, so a routing miss removes evidence. Representing each skipped chunk by its mean key and value keeps it visible, but a mean is a poor summary: it underestimates the chunk's attention mass, because the exponential of an average is smaller than the average of exponentials, and it absorbs the rare outlier key that often carries the answer. We present Tilt, which replaces mean summaries with tilted summaries from the Gaussian moment-generating function: a low-rank key covariance corrects the mass, and the key-value cross-covariance corrects the value, both in closed form and per query. The few keys that lie farthest from each chunk's mean are kept as exact outliers, which also tightens a computable bracket on every summary. One online softmax combines all terms, and a decomposable error bound selects chunks to refine. During decoding, cold chunks release their tokens but stay in attention through their summaries. At a 12.5% exact-token budget, Tilt is the best sparse method on LongBench and RULER for Llama-3.1-8B and Qwen2.5-3B and on needle retrieval, improving RULER-48K by 2.6 points over DHSA at a lower speedup (1.42$\\times$ versus 1.74$\\times$); mean summaries fall below DHSA.",
+  "abstract_ja": "",
+  "authors": [
+    "Jianping Hao",
+    "Ming Song",
+    "Qin Wang",
+    "Si Lin",
+    "Jian Sun"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09983",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Hierarchical sparse attention computes a few chunks exactly and discards the rest, so a routing miss removes evidence. Representing each skipped chunk by its mean key and value keeps it visible, but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention",
+  "url": "https://arxiv.org/abs/2612.09983",
+  "use_case": ""
+}

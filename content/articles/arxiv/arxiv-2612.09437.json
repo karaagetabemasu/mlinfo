@@ -1,0 +1,28 @@
+{
+  "abstract": "Manipulation research asks robots to move objects. In skills such as the tapping, knocking and scratching of ASMR, the object stays in place and the outcome is the sound the hand makes on it. Retargeting such a skill to a robot hand by motion alone fails: a robot hand of different size moves like the human hand but touches with the wrong part, at the wrong time, or not at all, and the stationary object reveals none of it. The missing contact information is in the sound. Every contact makes the object vibrate, so one microphone captures contact information from anywhere on the hand, including the nails and the finger joints, where tactile sensors do not reach and cameras blur the contact. We propose to retarget with two references at once, the motion of the human hand and the sound it made: the robot hand moves as the human hand does and must produce the same sound, so the sound corrects the contacts that motion alone gets wrong. To predict the sound of a robot contact, we learn an acoustic world model from human demonstrations. It takes a hand-independent description of the contact and a short sound signature of the object, so it transfers to the robot hand, and to a new object after a few taps. A planner then finds arm and hand motion that follows the demonstration and whose predicted sound matches the recording, first by gradient-based planning, then by MPPI. In simulation, on 630 clicks and taps of test demonstrations, a robot that follows the hand motion alone touches the object in time for 13% of them; with the recorded sound as a second reference it does so for 91%, and its contacts sound like the demonstration. In a hardware experiment involving 48 nail clicks across three objects, following the hand motion alone produces only 2 clicks, whereas the gradient-based plan produces 40. After MPPI refinement, the robot produces all 48 clicks, 47 of them with the correct nail contact.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruochen Hou",
+    "Dennis W. Hong"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09437",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Manipulation research asks robots to move objects. In skills such as the tapping, knocking and scratching of ASMR, the object stays in place and the outcome is the sound the hand makes on it.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model",
+  "url": "https://arxiv.org/abs/2612.09437",
+  "use_case": ""
+}

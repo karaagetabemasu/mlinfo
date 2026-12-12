@@ -1,0 +1,31 @@
+{
+  "abstract": "Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow. Mortgage-Bench is a synthetic benchmark of 150 cases across FHA, VA, USDA, jumbo, and DSCR loans at three difficulty levels. The agent completes and cites an application, reconciles conflicts, flags risks, assesses readiness, and recommends Approve, Suspend, or Deny. Six weighted components give a score from 0 to 1; a wrong decision caps the score at 0.50, and a case passes at 0.80. With three tries per case and the standard prompt, which states few of the synthetic program thresholds that set the gold decisions and asks agents to prefer Suspend, Claude Sonnet 5.5 and GPT-5.6 Luna passed about 38% of attempts and Gemini 3.8 Flash passed none. A document heuristic with no language model, which applies those thresholds, chose the right decision in 97 of 150 cases, more than any model under that prompt, yet passed none. With the thresholds and decision policy in the prompt, Sonnet 5.5 and Luna passed 74.7% and 70.7% of attempts and chose the right decision in 87-88%, above the heuristic; Gemini 3.8 Flash reached 91% decision accuracy but still passed none. In every run, agents were better at extraction and citation than at readiness. We report pass rate and decision accuracy as the primary metrics.",
+  "abstract_ja": "",
+  "authors": [
+    "Nathan Sekar",
+    "João Aires de Matos",
+    "Michael Vandi"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11965",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "qa"
+    ]
+  },
+  "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+  "url": "https://arxiv.org/abs/2612.11965",
+  "use_case": ""
+}

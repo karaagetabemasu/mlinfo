@@ -1,0 +1,25 @@
+{
+  "abstract": "Predictive simulations generate human movement from a model of the body and a rule for how it is controlled. They can be used to study how humans would walk after a change in the body or in the neural control. Current frameworks generate gait in two ways. The first is optimisation, in which gait is the solution that minimises a cost such as metabolic energy. The second is imitation, in which a neural network learns to reproduce recorded movement. Optimisation produces a gait that is plausible but generic, and does not yet reproduce the walking of a specific person. Imitation reproduces the person, but stores control in network weights that cannot be changed to simulate an impairment or a recovery. Here we propose to infer, from a person's gait, the parameters of a physiologically constrained controller made of central pattern generators and spinal reflexes. We trained body-aware conditional variational autoencoders on large databases of simulated walking. One network used joint kinematics only, and the other also used EMG. We tested both on healthy adults who were not used for training. The inferred controllers walked on the models of almost all participants. Their accuracy was close to that of tracking each person, at a small fraction of the computational cost. Participants who walked alike received similar controllers. We then used the latent space as the space in which a person's controller can change. In three participants, a search in this space, with walking as the only criterion, predicted gaits with weak plantarflexors, with altered stretch reflexes and with merged CPG bursts. A search on energy cost found cheaper gaits at the same speed. This methodology represents a new framework for predictive simulation where a person's gait is first mapped to a space of physiological controllers, and changes are then predicted by searching that space, without assuming a cost.",
+  "abstract_ja": "",
+  "authors": [
+    "Giacomo Severini"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10739",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Predictive simulations generate human movement from a model of the body and a rule for how it is controlled. They can be used to study how humans would walk after a change in the body or in the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE",
+  "url": "https://arxiv.org/abs/2612.10739",
+  "use_case": ""
+}

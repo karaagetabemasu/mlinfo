@@ -1,0 +1,32 @@
+{
+  "abstract": "Most general-purpose Audio Large Language Models (Audio LLMs) accept only single-channel audio and therefore cannot use inter-channel spatial cues. Existing approaches to spatial audio understanding internalize these cues by feeding dense features extracted from multichannel First-Order Ambisonics (FOA) recordings into the model, at a potential cost to general audio understanding. Spatial measurement can instead be externalized: signal-processing estimators compute quantities such as sound direction directly from FOA recordings and provide their outputs to an unchanged Audio LLM. To reliably measure the queried target, however, such an estimator must operate on a target-informative window in which the queried sound is clear and overlap is limited. We introduce SONATINE, a tool-integrated reasoning framework in which spatial estimators act as tools and the Audio LLM, which receives only the question and the mono channel, specifies a time window as an argument to each tool call. To teach this adaptive window selection and general spatial tool use, we construct SONATINE-15k, a dataset of 14,990 tool-use trajectories, and use it for Supervised Fine-Tuning (SFT), followed by Group Relative Policy Optimization (GRPO). On SO-Bench, our 7B model surpasses all evaluated internalized spatial baselines while using far fewer spatial QA examples, with its largest advantage under heavy source overlap. By externalizing spatial measurement, SONATINE also enables spatial audio understanding in closed-source models through prompting alone, helps retain general audio understanding, and supports transfer from FOA to a six-channel format without further training by changing only the tool implementations.",
+  "abstract_ja": "",
+  "authors": [
+    "Donghun Kang",
+    "Che Hyun Lee",
+    "Sangkwon Park",
+    "Youngho Cho",
+    "Jiheum Yeom"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10637",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Most general-purpose Audio Large Language Models (Audio LLMs) accept only single-channel audio and therefore cannot use inter-channel spatial cues. Existing approaches to spatial audio understanding…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs",
+  "url": "https://arxiv.org/abs/2612.10637",
+  "use_case": ""
+}

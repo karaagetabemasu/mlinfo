@@ -1,0 +1,32 @@
+{
+  "abstract": "Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks continuously. Recent advances in large Vision-Language Models (VLMs) have revolutionized high-level task planning for embodied agents through rich semantic priors and zero-shot reasoning, but ensuring physical safety remains a critical challenge. Existing methods primarily treat safety as an instantaneous judgment based on the current observation, leaving agents with no persistent awareness of potential hazards encountered previously. Especially in lifelong scenarios, an agent continuously faces new safety hazards that are never reset. To bridge this gap, this paper proposes a novel spatially-grounded lifelong memory to achieve safe VLM-driven task planning. Specifically, we introduce a hierarchical graph memory that decouples coarse-grained topological landmarks from fine-grained objects spatially anchored to the coarse-grained objects. To prevent graph-based reasoning from becoming computationally intractable as the memory scales linearly with experience, we design an iterative retrieval-and-reasoning mechanism based on the hierarchical structure to predict risks. This mechanism progressively expands its search neighborhood to extract subgraphs, enabling precise and efficient risk prediction. When a potential hazard is detected, the generated risk signals and justifications are passed back to the VLM planner to trigger replanning before action execution. We evaluate the proposed framework across both simulated environments and real-world robotic platforms involving various hazards. The results demonstrate that our method has achieved higher lifelong success and safe success rates with lower safety violation rates than existing methods, highlighting the benefits of efficiently retaining safety-critical knowledge across tasks.",
+  "abstract_ja": "",
+  "authors": [
+    "Siyuan Li",
+    "Zhiyong Lu",
+    "Taiyan Lang",
+    "Yichao Zhu",
+    "Jing He"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16165",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks continuously. Recent advances in large…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
+  "url": "https://arxiv.org/abs/2612.16165",
+  "use_case": ""
+}

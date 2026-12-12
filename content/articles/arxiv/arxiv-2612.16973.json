@@ -1,0 +1,30 @@
+{
+  "abstract": "Equivalence checking is a critical component of quantum computing toolchains, ensuring that compilation and optimization transformations preserve the functionality of quantum circuits. Although such transformations may substantially modify the circuit structure, the implemented unitary operation must remain unchanged. A state-of-the-art approach to equivalence checking propagates gates from two circuits toward a central identity representation using decision diagrams. While benefiting from potentially compact intermediate representations, the performance is highly dependent on the selection of the gates during the propagation. That approach selects the gates based on simple greedy heuristics, which may be suboptimal and eventually lead to representation blow-up. Moreover, to avoid combinatorial explosion, the choice is limited to the selection between only two gates at a time. In this work, we propose a general gate-selection framework that replaces the greedy heuristics with a reinforcement-learned policy and allows to select from more than two gates. The agent learns a policy that minimizes the growth of intermediate representations, thereby mitigating the representation blow-up that commonly limits scalability. Furthermore, we introduce a preprocessing technique that eliminates locally equivalent circuit regions in simple cases prior to invoking our more expensive global approach. Experimental results on a diverse set of quantum circuit benchmarks demonstrate that the proposed method allows to overcome memory bottlenecks.",
+  "abstract_ja": "",
+  "authors": [
+    "Suhaib Al-Rousan",
+    "Christian Schilling",
+    "Max Tschaikowski",
+    "Kim Guldstrand Larsen"
+  ],
+  "category": "math-theory",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16973",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "optimization",
+  "summary": "Equivalence checking is a critical component of quantum computing toolchains, ensuring that compilation and optimization transformations preserve the functionality of quantum circuits. Although such…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits",
+  "url": "https://arxiv.org/abs/2612.16973",
+  "use_case": ""
+}

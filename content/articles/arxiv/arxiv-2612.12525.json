@@ -1,0 +1,32 @@
+{
+  "abstract": "Computed tomography (CT) systems employ diverse geometries, such as parallel-beam, fan-beam, and static CT, and supervised networks are widely used to restore their sparse or noisy projections. However, these networks treat sinograms as view-detector images of one geometry, computing on grid positions rather than physical ray paths, so a trained model can neither convert projections across geometries nor fuse multi-geometry measurements. Generalized Radon Space (GRS) identifies every ray by its direction and offset in a geometry-independent domain, yet projections mapped into GRS form irregular ray sets that grid-based networks cannot directly process. We propose S-GRS, to our knowledge the first dataset-level supervised framework that converts and fuses projections among parallel-beam, fan-beam, and static CT, by learning one feed-forward projection predictor directly in GRS. Without regridding or per-object optimization, S-GRS encodes irregular observed rays via continuous convolution and predicts arbitrary target rays through local coordinate-based querying. Because geometry enters only through ray coordinates, within-geometry completion, cross-geometry conversion, and multi-geometry fusion share one observation-to-query interface, and the differentiable predictor can be trained end to end with reconstruction networks. Experiments show that S-GRS achieves lower projection errors than regular-grid supervised networks and higher reconstruction quality than per-object GRS fitting, while reducing test-time estimation from about ten minutes to under a second per image; end-to-end training with FBP-UNet adds up to 2.3 dB in PSNR. A trained model also generalizes to unseen input view counts without retraining, and one checkpoint per target geometry handles seven single- and multi-geometry input combinations and transfers to an unseen target geometry without fine-tuning.",
+  "abstract_ja": "",
+  "authors": [
+    "Hanze Liu",
+    "Hui Lin",
+    "Qi Xie",
+    "Deyu Meng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12525",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Computed tomography (CT) systems employ diverse geometries, such as parallel-beam, fan-beam, and static CT, and supervised networks are widely used to restore their sparse or noisy projections.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Cross-Geometry Supervised Projection Learning for CT in Generalized Radon Space",
+  "url": "https://arxiv.org/abs/2612.12525",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "When a conversational persona slides, where does the slide live: in a hidden state the model carries forward, or in the text of the window itself? We answer by intervention, and the answer is the window. Force applied to the activations leaves no vector-specific trace and is forgotten within a turn. Escalating text written into the window carries the persona with it; neutral text overwrites it; a slid persona resets the moment the writes stop -- the window carries what was written, not what was asked for. On reset trajectories the dynamics are predictive: a one-parameter tracking law x_{t+1} = alpha*x* + (1-alpha)*x_t (setpoint measured, validated leave-one-trajectory-out) separates architectures by 4x (alpha = 0.98+/-0.05 vs 0.22+/-0.04). Refitted on escalation trajectories the same law collapses to history-only for Qwen (alpha = 0.03) while Llama's rate is unchanged (0.22): tracking is protocol-dependent, and the architecture difference sits specifically in reset speed. No activation-inertia term survives out-of-sample falsification. Self-stabilization -- the model's own replies halving persona drift -- replicates across 3 sampling seeds and inverts or vanishes in base checkpoints: it is trained, not architectural. Overwriting assistant-history residuals collapses the written persona in three of three tests, and the effect survives at 7B under a quantization-matched comparison. Prompt anchoring is partial and silent in failure; a counter-vector at generation time holds all architectures. Cross-architecture, trait geometry is conserved (rho = 0.90) while function is family-local. Protocols and per-cell data appear in the appendix; the harness accompanies the source.",
+  "abstract_ja": "",
+  "authors": [
+    "Changshen Han"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09642",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "When a conversational persona slides, where does the slide live: in a hidden state the model carries forward, or in the text of the window itself? We answer by intervention, and the answer is the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Persona Lives in the Window: Activation Forgets, Text Remembers",
+  "url": "https://arxiv.org/abs/2612.09642",
+  "use_case": ""
+}

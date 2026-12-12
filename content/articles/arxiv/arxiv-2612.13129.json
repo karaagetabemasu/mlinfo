@@ -1,0 +1,29 @@
+{
+  "abstract": "Large Neighborhood Search (LNS) improves mixed-integer programming (MIP) solutions by unfixing binary variables and repairing the induced subproblem. Neural LNS methods learn this destroy policy from solver trajectories, but typically rely on bounded-hop graph neural networks (GNNs) and uniform imitation losses, overlooking global graph dependencies and the unequal repair consequences of variable-selection errors. Thus, we propose TRAIL-LNS, a Topology- and Repair-Aware Imitation Learning framework for LNS. TRAIL-LNS complements local GNN message passing with learnable, variable-level persistent-homology descriptors derived from the variable--constraint graph, enabling the destroy policy to capture long-range connectivity and component-merging patterns beyond bounded-hop aggregation. It further learns repair-aware scores that quantify the structural tightening caused by changing each candidate binary variable from its incumbent value. These scores reweight per-variable imitation errors, guiding the destroy policy away from mistakes that are likely to create hard-to-repair neighborhoods. Across Set Covering, CFLP, and MIPLIB, TRAIL-LNS achieves the lowest mean final gap among the evaluated methods. On MIPLIB, a structurally diverse real-world benchmark, it reduces the gap from 3.62% to 1.82% and cuts the mean time to a 1% gap by 17.9% relative to LNS-GNN. These results show that global topology and repair-aware supervision provide complementary signals for learning solver-compatible destroy policies.",
+  "abstract_ja": "",
+  "authors": [
+    "Bojun Du",
+    "Dailin Wu",
+    "Hongyang Jia",
+    "Qingchun Hou",
+    "Ning Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.13129",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Large Neighborhood Search (LNS) improves mixed-integer programming (MIP) solutions by unfixing binary variables and repairing the induced subproblem. Neural LNS methods learn this destroy policy from…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming",
+  "url": "https://arxiv.org/abs/2612.13129",
+  "use_case": ""
+}

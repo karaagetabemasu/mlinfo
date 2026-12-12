@@ -1,0 +1,27 @@
+{
+  "abstract": "A recurring situation in production NLP is a prompt that is already strong, written by domain experts and hardened through search-based optimizers until further manual effort stops paying off. We present an empirical study of late-stage prompt optimization, asking whether a lightweight, offline-trained model can extract additional gains from an already-strong prompt cheaply enough to be practical. We study this on two public benchmarks (GSM8K, IFBench), using public data, task-standard metrics, and a specified train/validation/test protocol, and validate it on a proprietary legal citation-verification task derived from a deployed product workflow and an expert-refined prompt, for which we report relative gains only. We find that (i) measurable gains remain past the plateau, including on top of a strong search optimizer it composes with; (ii) the gains come from systematic, bidirectional calibration rather than blunt strictness, and require a learned preference model, since naively sampling and selecting variants does not suffice in the near-ceiling regime; and (iii) how much it helps depends on how much headroom remains, an empirical pattern that can help indicate when to apply it. The method is inexpensive to apply within a task/prompt family: after a one-time offline data-construction and training cost, it produces a candidate static prompt in a single reformulator pass, with no live search loop. This makes it feasible for the late-stage problem rather than cheaper than search at the same task.",
+  "abstract_ja": "",
+  "authors": [
+    "Pan Du",
+    "Yuyang Liu",
+    "Omar Bari"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09781",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "A recurring situation in production NLP is a prompt that is already strong, written by domain experts and hardened through search-based optimizers until further manual effort stops paying off. We…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Past the Plateau: Offline Optimization of Already-Strong Prompts",
+  "url": "https://arxiv.org/abs/2612.09781",
+  "use_case": ""
+}

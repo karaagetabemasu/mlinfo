@@ -1,0 +1,31 @@
+{
+  "abstract": "We propose a synergistic lidar-visual-inertial state estimation system, LIVIO, which achieves high-accuracy and robust localization results. LIVIO is composed of two sub-systems: a lidar-inertial system (LIS) based on Iterated Error-State Kalman Filter and a visual-inertial system (VIS) based on nonlinear optimization. In the prediction stage of LIS, a midpoint integration approach is used to obtain the discrete states and covariance propagation, significantly enhancing pose estimation accuracy. For the update stage, LIS employs normal distribution transform registration coupled with sub-maps for efficient map matching, resulting in lower time consumption. On the other hand, to improve the localization accuracy, VIS strategically integrates LIS odometry as a prior constraint in its factor graph. Another key innovation of ours lies in the novel feature velocity factor, establishing a geometric constraint between the 3D velocity in the camera frame and its corresponding projected 2D velocity on the normalized image plane. This formulation effectively bounds localization drift through physical motion consistency. Finally, we validate our proposed LIVIO on both public and collected datasets. Our method achieves relative pose errors below 0.253 m and time consumption under 60 ms across all datasets, outperforming state-of-the-art localization systems in nearly all evaluated scenarios. The experimental results demonstrate that LIVIO is accurate, robust, real-time, and highly applicable.",
+  "abstract_ja": "",
+  "authors": [
+    "Bo Dong",
+    "Xu Chang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08793",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "We propose a synergistic lidar-visual-inertial state estimation system, LIVIO, which achieves high-accuracy and robust localization results. LIVIO is composed of two sub-systems: a lidar-inertial…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization",
+  "url": "https://arxiv.org/abs/2612.08793",
+  "use_case": ""
+}

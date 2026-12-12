@@ -1,0 +1,28 @@
+{
+  "abstract": "AI model benchmarking and the leaderboards built from it are how regulators, customers, and the public learn the performance and the safety of a model. Ideally, the process of benchmarking should avoid contamination (keep the benchmark out of the model's training data), ensure the benchmark ran as described, record every benchmark tested, and allow the public to confirm all scores (without relying on the evaluator's word). Current practice does not achieve all four properties at once. We design and implement BenchCT using confidential VMs to enable all four properties. Our work introduces the concept of a model authority, similar to a certificate authority. The model authority's goal is to evaluate models against benchmarks and produce a publicly verifiable certificate of the model's performance, without violating the confidentiality of the model weights or of the benchmark. BenchCT goes a step further than traditional certification authorities and provides accountability for the model authority itself, which is required to pre-register every analysis before benchmarking begins. In addition, every certificate it issues enters an append-only log, to enable the public to detect cherry-picking as well as other benchmark gaming practices. We evaluate BenchCT on Qwen2.5-7B, Llama-3.1-8B, and Mistral-7B over MMLU, HumanEval, and SWE-bench Lite. We ran each evaluation on the same hardware inside and outside the confidential VM. The runtime overhead is 7.9-32.1%, most likely due to our CPU-only inference. We observed no change in benchmarking scores.",
+  "abstract_ja": "",
+  "authors": [
+    "Tianyi Shan",
+    "Deepak Sirone Jegan",
+    "Kristen Vaccaro",
+    "Earlence Fernandes"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10314",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "AI model benchmarking and the leaderboards built from it are how regulators, customers, and the public learn the performance and the safety of a model. Ideally, the process of benchmarking should…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Certificate Transparency for ML Benchmarks",
+  "url": "https://arxiv.org/abs/2612.10314",
+  "use_case": ""
+}

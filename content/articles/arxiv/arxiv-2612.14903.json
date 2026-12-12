@@ -1,0 +1,31 @@
+{
+  "abstract": "Super-resolution (SR) turns a fast, low-resolution MRI scan into a sharper image that can be used for diagnosis. However, an SR model has to predict fine detail that the scanner did not measure. This prediction can be wrong while the image still looks normal, for example when a lesion is erased, and such an error can change the diagnosis (impactful hallucination). These errors are difficult to detect, because the true high-resolution image is not available and the diagnostic model is often confident about its wrong answer. In this work, we propose PCD, a detector that checks whether the diagnosis on an SR image is supported by the measured data. We train a diffusion model that generates several alternative high-resolution images, all of which agree exactly with the measured data. We then pass the SR image and these alternatives to the diagnostic model. If the diagnoses differ, the SR image is flagged. PCD was developed on a brain tumour dataset and then tested on two further datasets, with analysis plans fixed in advance: brain tumours from the Medical Segmentation Decathlon (MSD), and meniscus tears from the fastMRI knee dataset, which provides raw scanner data. On both test datasets, PCD detected diagnostic errors caused by SR better than confidence, test-time augmentation, ensemble and conformal baselines. Compared with the strongest of these, the area under the ROC curve (AUROC) increased by 0.057 on MSD and by 0.053 on the knee. The gain came mainly from errors that the diagnostic model was confident about and from erased lesions. For erased meniscus tears, for example, PCD reached an AUROC above 0.94, while the best baseline stayed below 0.69. Used as an alarm with a 10% false-alarm rate, PCD caught more than half of the SR-caused errors on MSD and 85-88% on the knee.",
+  "abstract_ja": "",
+  "authors": [
+    "Jaivardhan Biyani",
+    "Vadivu G"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14903",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Super-resolution (SR) turns a fast, low-resolution MRI scan into a sharper image that can be used for diagnosis. However, an SR model has to predict fine detail that the scanner did not measure.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "PCD: Reference-Free Detection of Impactful Hallucinations in Super-Resolved MRI",
+  "url": "https://arxiv.org/abs/2612.14903",
+  "use_case": ""
+}

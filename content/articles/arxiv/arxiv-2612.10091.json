@@ -1,0 +1,29 @@
+{
+  "abstract": "Chunked prefill lets a serving system mix prompt processing into decoding iterations, and deadline-aware schedulers size each chunk so that the iteration finishes before the earliest next-token deadline. Measuring that deadline from the last emitted token discards the slack a request accumulates when earlier iterations run fast, and filling the budget exactly leaves no room for mispredictions. We present Reservoir, which uses cumulative token deadlines, so that the $m$-th token after the first is due at $mD$, with a jitter cap on single gaps. Slack banked by fast iterations funds larger chunks and a reserve, sized by an online quantile of prediction residuals, that absorbs mispredictions. For time to first token (TTFT), Reservoir orders waiting prefills by laxity, packs several per iteration, and stops spending work on requests that provably cannot meet their deadline. Serving Qwen2.5-7B with vLLM at 85% load, Reservoir raises goodput by 19.9% over per-token deadlines and TTFT attainment from 69.6% to 82.7%, with the largest gains at 85--100% load. Its reserve adds up to 9.8 points of mean-SLO attainment under host stalls, although rare long stalls still exceed its target miss rate.",
+  "abstract_ja": "",
+  "authors": [
+    "Chao Wang",
+    "Ye Liu",
+    "Siyu Li",
+    "Qing Yang",
+    "Jin Wei"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10091",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Chunked prefill lets a serving system mix prompt processing into decoding iterations, and deadline-aware schedulers size each chunk so that the iteration finishes before the earliest next-token…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving",
+  "url": "https://arxiv.org/abs/2612.10091",
+  "use_case": ""
+}

@@ -1,0 +1,32 @@
+{
+  "abstract": "Multimodal open-set test-time adaptation must adapt to distribution shifts while detecting unknown classes. We propose PANDA (Probabilistic multimodAl opeN-set test-time aDaptAtion), a generalized-Bayes method that constrains adaptation through an approximation to the source posterior. PANDA estimates a diagonal Laplace approximation during a source-side warm-up phase and retains its coordinate-wise precision at the source-data scale. We assume that these statistics are available alongside the pretrained model, enabling source-free test-time adaptation (TTA). The resulting source-posterior anchor complements the multimodal adaptation objective and extends to other test-time adaptation methods. When source precision estimates are unavailable, an isotropic variant enables adaptation with a source anchor using only the pretrained checkpoint. Experiments on multimodal action recognition show that the source posterior is particularly useful over extended adaptation. Across four modality configurations on the Human-Animal-Cartoon (HAC) benchmark, PANDA improves the round-ten H-score over the matched unanchored control in three and performs comparably in the fourth. With video+flow, its mean is 51.88, compared with 50.23 without anchoring and 49.09 for the isotropic variant, with rankings that vary across seeds. On Kinetics-100-C, adding the source-posterior anchor to Tent improves the round-ten H-score from 11.52 to 14.24, while isotropic anchoring gives 5.57. Comparisons with established TTA methods and analyses of the posterior approximation show improvements over several long-term and continual streams, with rankings that depend on the objective and adaptation horizon.",
+  "abstract_ja": "",
+  "authors": [
+    "Dhanajit Brahma",
+    "Hongye Liu",
+    "Ricardo Henao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08759",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Multimodal open-set test-time adaptation must adapt to distribution shifts while detecting unknown classes. We propose PANDA (Probabilistic multimodAl opeN-set test-time aDaptAtion), a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "A Probabilistic Framework for Multimodal Open-Set Test-Time Adaptation",
+  "url": "https://arxiv.org/abs/2612.08759",
+  "use_case": ""
+}

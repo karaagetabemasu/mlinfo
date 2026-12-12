@@ -1,0 +1,28 @@
+{
+  "abstract": "Local differential privacy (LDP) provides a formal $(\\varepsilon,δ)$-guarantee. Under pure LDP ($δ=0$), mechanisms with the same $\\varepsilon$ satisfy the same worst-case indistinguishability bound, yet this does not imply the same empirical re-identification risk. We design two $\\varepsilon$-LDP randomised-response mechanisms for melodies that act independently on each note (per-note $\\varepsilon$-LDP over pitch classes): with probability $p(\\varepsilon)$ the note is kept, otherwise it is replaced by a note drawn from a replacement set. The mechanisms differ only in this set: a structure-agnostic one uses a random set of seven pitch classes drawn per melody, while a structure-aware one uses the C-major scale. Using a 1-nearest-neighbour retrieval attack with a length-normalised melodic distance on 200 Essen folksongs, we show that the structure-aware mechanism leaks up to 2.9x more melodic identity at $\\varepsilon=\\ln 4$ (572 vs. 195 correct retrievals of 6,000 queries; non-monotonic in $\\varepsilon$). A naive mechanism-agnostic evaluator would overstate this gap (up to 4.8x). On Meertens 500 (Dutch folk, $χ=8.8\\%$, where $χ$ is the fraction of notes outside C major) and SymbTr 200 (Turkish makam, $χ=21.5\\%$), the gap varies with chromaticity, reaching 3.4x and 2.1x respectively, with the SymbTr gap shrinking to parity or a slight reversal at high $\\varepsilon$. On the highly chromatic Weimar Jazz Database ($χ=37.9\\%$), the effect reverses under our retrieval-based attackers (ratio $<1$ for all $\\varepsilon$), although a likelihood-based attacker restores a modest ratio $>1$, so the direction depends on the attacker as well as the corpus. Equal $\\varepsilon$ therefore does not ensure equal privacy exposure: risk also depends on the structural relationship between the corpus and the replacement set, which practitioners must audit independently of $\\varepsilon$.",
+  "abstract_ja": "",
+  "authors": [
+    "Najla Sadek",
+    "Razane Tajeddine"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11144",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Local differential privacy (LDP) provides a formal $(\\varepsilon,δ)$-guarantee. Under pure LDP ($δ=0$), mechanisms with the same $\\varepsilon$ satisfy the same worst-case indistinguishability bound,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Equal ε, Unequal Exposure: Re-identification Disparities in LDP for Music",
+  "url": "https://arxiv.org/abs/2612.11144",
+  "use_case": ""
+}

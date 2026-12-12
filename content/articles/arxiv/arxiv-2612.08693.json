@@ -1,0 +1,36 @@
+{
+  "abstract": "Generating articulated 3D objects from a single image requires recovering complete rigid parts, including occluded components, and accurately estimating their kinematic relationships. However, existing methods struggle to retain the geometric knowledge of pretrained generative models and translate functional knowledge into accurate articulation. Direct joint regression also overlooks how joint errors affect articulated motion. To address these limitations, we propose a two-phase framework that preserves pretrained geometric priors while grounding functional knowledge in precise articulation. First, a kinematics-aware verifier refines and selects among multiple candidate part decompositions from a frozen 3D generator to obtain geometrically complete, kinematically meaningful parts. Second, given the selected part decomposition, explicit--latent kinematic modeling incorporates a 3D MLLM's functional knowledge into precise joint estimation through kinematically contextualized hidden states and geometric cues. We further introduce latent motion grounding to supervise joint estimation through part transformations across articulated states, considering motion limits imposed by geometric interference and mechanical constraints. Experiments on PartNet-Mobility, Artiverse, and Lightwheel demonstrate superior part-level geometric accuracy in rest and articulated states. These improvements extend to categories unseen during articulation training.",
+  "abstract_ja": "",
+  "authors": [
+    "Suin Lee",
+    "Jiho Choi",
+    "Seojeong Park",
+    "Inha Kang",
+    "Hyunjung Shim"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08693",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Generating articulated 3D objects from a single image requires recovering complete rigid parts, including occluded components, and accurately estimating their kinematic relationships. However,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation",
+      "regression"
+    ]
+  },
+  "title": "Rigging Verified Rigid Units via Latent Motion-Grounded Kinematics for Single-Image Articulated Object Generation",
+  "url": "https://arxiv.org/abs/2612.08693",
+  "use_case": ""
+}

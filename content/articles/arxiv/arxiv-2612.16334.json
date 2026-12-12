@@ -1,0 +1,35 @@
+{
+  "abstract": "We introduce STARFlow Policy, a generative model that uses autoregressive normalizing flows to learn the joint distribution of a robot's next several continuous actions given its observations and task. Building on recent advances in TARFlow-based image generation, we model each action chunk with invertible Transformer blocks that alternate between forward and reverse temporal order. The flow evaluates the exact log-likelihood of a chunk in one pass. We maximize this likelihood end to end on noise-smoothed demonstrations and invert the flow to sample action chunks at inference. With a pretrained vision--language backbone, the model can state its next subtask in words and then sample continuous actions conditioned on that plan within a single autoregressive sequence. For reinforcement learning, we use the plan probability and the conditional density of the chunk as originally sampled to compute a joint policy ratio. On bimanual block handover, fine-tuning with binary rewards improves test success both with and without plans. The same formulation controls a physical arm during drawer manipulation and a simulated humanoid that replans whole-body joint targets from proprioceptive feedback and either a language instruction or sparse motion targets.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruichen Deng",
+    "Mutian Tong",
+    "Qinyu Zhao",
+    "Wanxi Dong",
+    "Yong-Hyun Park"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16334",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "We introduce STARFlow Policy, a generative model that uses autoregressive normalizing flows to learn the joint distribution of a robot's next several continuous actions given its observations and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "STARFlow Policy: Learning Robot Actions with Normalizing Flows",
+  "url": "https://arxiv.org/abs/2612.16334",
+  "use_case": ""
+}

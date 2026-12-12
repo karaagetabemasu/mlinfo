@@ -1,0 +1,28 @@
+{
+  "abstract": "Geometric controllers for pendulums, spacecraft and aerial vehicles use models on the two-sphere and the rotation group, whose derivation by hand is lengthy and prone to errors. However, existing symbolic tools either describe the configuration in local coordinates or stop at the equations of motion. We present geomech, an open-source Python library that turns a Lagrangian and its virtual work into equations of motion, simulation code and a linear controller. The configuration space is any product of $\\mathbb{R}$, $\\mathbb{R}^3$, the circle $S^1$, $S^2$ and $SO(3)$. We apply the Lagrange-d'Alembert principle symbolically, with the variations taken on the manifold, and obtain one coordinate-free equation per configuration variable. On $S^2$, we vary the angular velocity with its full variation, including the part normal to the sphere that the equations need when the Lagrangian is written in the angular velocity. The derivation extends to a symbolic number of bodies, such as chains of $n$ links and teams of $n$ quadrotors. We compute the variation-based linearization of the derived equations and generate NumPy and CasADi code. We verify the equations with a finite-difference Euler-Lagrange check, the models with an independent model of each system, and both against published equations where they exist. Finally, we present a catalog of the 38 library systems, from the planar pendulum to a floating humanoid, a hand and a six-joint arm; five of its models are also derived with a symbolic number of bodies. We design a linear-quadratic regulator (LQR) from the variation-based linearization of 34 systems, all but the three robots and a walker in flight: 30 linearizations are stabilizable and their closed loops converge on the nonlinear model, three spacecraft are stabilized on their controllable subspace and converge, and a cart with a spherical pendulum has an unstable uncontrollable mode.",
+  "abstract_ja": "",
+  "authors": [
+    "Prasanth Kotaru",
+    "Avinash Siravuru",
+    "Ayush Agrawal",
+    "Koushil Sreenath"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14156",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Geometric controllers for pendulums, spacecraft and aerial vehicles use models on the two-sphere and the rotation group, whose derivation by hand is lengthy and prone to errors. However, existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "geomech: Symbolic Dynamics and Control on Configuration Manifolds",
+  "url": "https://arxiv.org/abs/2612.14156",
+  "use_case": ""
+}

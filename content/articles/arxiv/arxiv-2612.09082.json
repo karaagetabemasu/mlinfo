@@ -1,0 +1,31 @@
+{
+  "abstract": "Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers. We show that the surviving human/LLM signal on short open-ends is largely respondent effort. Real respondents satisfice, giving short, low-effort answers under time pressure, so an LLM answer is caught for being richer and more on-topic than human answers. The detector measures effort through surface features such as punctuation, casing and stopword rate. A model given only these surface features nearly matches the full detector, so the detector's false positives fall on genuine humans by writing style, unequally, and for reasons unrelated to deception. An adaptive LLM evades this detector by satisficing; its answers, written by no respondent, are worthless as data, and usually less informative as well. In our red-team framework, an offender trained by reinforcement learning evades the detector, which we retrain each round, and a held-out judge evaluates informativeness, i.e., how specifically an answer addresses its question. At a 1% false-positive rate, a fixed detector trained on ordinary LLM text catches about 1% of offender answers, so at 10% bot prevalence over 90% of its accusations are wrong. However, evasion lowers informativeness in all 6 trajectories and three model families, and only one of 88 rounds meets both the evasion and the informativeness cutoff. After retraining on an offender rewarded for informativeness too, the detector's recall on answers of at most ten words rises from 4% to 40%; separately, an informativeness screen discards about a quarter of genuine answers. A text-only authenticity score on a short open-end should therefore trigger human review and never a verdict, and survey researchers can use the framework to test any future detector against an adaptive offender.",
+  "abstract_ja": "",
+  "authors": [
+    "Mao Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09082",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing",
+  "url": "https://arxiv.org/abs/2612.09082",
+  "use_case": ""
+}

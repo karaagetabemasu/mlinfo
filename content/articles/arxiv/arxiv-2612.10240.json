@@ -1,0 +1,33 @@
+{
+  "abstract": "Scaling real-world robot manipulation is limited by manual resets: between trials, a human must return every manipulated object to its place. We present Sisyphus, a task-agnostic object reset framework for physical robots. Our key observation is that reset takes only a few types of motion, dominated by pick-and-place (P&P), and that within a motion type an object's category identifies which object to move but not how to move it. A multimodal large language model (MLLM) therefore selects and grounds each object and describes it by visual attributes instead of its name, and Outis-VLA, a semantics-decoupled vision-language-action policy, executes these attribute instructions. P&P is learned once from block demonstrations and transfers to unseen everyday objects, so a new P&P reset in the same workspace needs no task-specific demonstrations; extraction from a fixture is learned on one object and applied to others. A training-free initial-noise search and a hierarchical closed-loop reset then reduce and recover from failed attempts. We also build Sisyphus-Bench, a real-robot benchmark, and propose Tries-to-Reset (TTR), the mean number of attempts per object, in which a reset that needs a human is charged the maximum. On five block scenes, Sisyphus needs 1.29 attempts per object against 2.95 for the strongest baseline, extracts two objects that Outis-VLA has never extracted with a TTR of 1.16 and 1.00, and completes 80% of the resets with unseen everyday objects on the first pass. Project page: https://zhaooo1166.github.io/Sisyphus/",
+  "abstract_ja": "",
+  "authors": [
+    "Jiahui Zhao",
+    "Yueyao Si",
+    "Yeying Jin",
+    "Mengxuan Tian",
+    "Haoran Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10240",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Scaling real-world robot manipulation is limited by manual resets: between trials, a human must return every manipulated object to its place. We present Sisyphus, a task-agnostic object reset…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.10240",
+  "use_case": ""
+}

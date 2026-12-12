@@ -1,0 +1,28 @@
+{
+  "abstract": "In some large-language-model advertising systems, advertisers submit both a monetary bid and natural-language context hints that influence retrieval and ranking. Truthfulness in the bid alone leaves an incentive to manipulate these hints. In a quality-weighted second-price auction, raising predicted relevance without changing true click probability can increase an advertiser's chance of winning and lower its critical price. We call this \\emph{semantic bidding}. We formalize the problem and identify a failure of semantic strategyproofness when equivalent descriptions of the same type yield different payoffs. We then propose \\emph{Proof-Carrying Context Auctions} (\\PCCA), in which advertisers link targeting claims to a precommitted product corpus. The platform verifies and canonicalizes the claims independently of bids, ranks ads using lower-confidence relevance scores, charges critical prices, and audits accepted claims at random. We establish scalar-bid truthfulness conditional on this processing, an audit deterrence condition, and a welfare bound under calibrated scores. A stress test on 1,548 comparison records from public LLMAdBench data illustrates the incentive to manipulate hints. At equal card/hint weights, copying the user query raises target win rate from 12.5\\% to 95.5\\% for word TF--IDF, from 12.2\\% to 91.9\\% for character TF--IDF, and from 7.7\\% to 18.7\\% for BGE-small. Scoring only committed evidence removes this wording-based gain by construction. We also describe \\textsc{CHO-Guard}, a benchmark for evaluating grounded hints under competition. These results show why auction design must account for advertiser control over language as well as price.",
+  "abstract_ja": "",
+  "authors": [
+    "Arden Vale",
+    "Mira Hollis"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12337",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "In some large-language-model advertising systems, advertisers submit both a monetary bid and natural-language context hints that influence retrieval and ranking. Truthfulness in the bid alone leaves…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Truthful in Price, Grounded in Words: Proof-Carrying Context Auctions for LLM Advertising",
+  "url": "https://arxiv.org/abs/2612.12337",
+  "use_case": ""
+}

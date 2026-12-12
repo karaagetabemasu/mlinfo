@@ -1,0 +1,29 @@
+{
+  "abstract": "Whole-body controllers keep humanoids balanced, but adapting them to precision manipulation typically requires retraining. Retraining lower bodies or learning task-specific residuals is costly and range-limited, whereas directly overriding arm joints alters encoder feedback to the base policy and triggers arm-body conflict. We present OnCue, a deployment-time method that reuses a fixed whole-body policy alongside an independent arm controller and optional torso support. OnCue predicts the command-induced joint motion with a causal joint-response model and subtracts it from measured joint positions and velocities, leaving physical IMU feedback untouched. To catch unstable response times before deployment, we also introduce a local stability screen. Without retraining the base policy, OnCue enables a physical humanoid to pocket 18 of 24 long cut shots using only onboard sensing; across three additional simulated tasks, it completes every trial reliably where naive overriding routinely fails and matches lower-body retraining on drawing. These results enable practical policy reuse for precision tasks.",
+  "abstract_ja": "",
+  "authors": [
+    "Keqi Zhu",
+    "Zhengyao Wang",
+    "Zixuan Li",
+    "Chenhan Xiong",
+    "Haoyang Li"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16075",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Whole-body controllers keep humanoids balanced, but adapting them to precision manipulation typically requires retraining. Retraining lower bodies or learning task-specific residuals is costly and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation",
+  "url": "https://arxiv.org/abs/2612.16075",
+  "use_case": ""
+}

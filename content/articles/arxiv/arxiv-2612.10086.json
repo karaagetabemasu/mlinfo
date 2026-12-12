@@ -1,0 +1,30 @@
+{
+  "abstract": "As large language models exhaust high-quality human text, post-training increasingly depends on self-training, self-play, and reinforcement learning with verifiable rewards. Yet scaling these methods exposes a central paradox: synthetic reasoning traces are cheap to generate, while useful learning signal is scarce. Most training compute goes to decoding long rollouts, even as a growing share of trajectories yields zero or misleading gradient updates. We present a unifying algorithmic and systems framework that shifts optimization from raw rollout volume to capability gain per generated token. Tracing prompts across the full self-training lifecycle, our framework decomposes sample efficiency into multiplicative bottlenecks spanning task selection, rollout pruning, dense credit assignment, asynchronous decoding, and verification, and connects seemingly disparate methods under shared mathematical principles. We then test the framework's core curriculum and verification assumptions across nearly 600 competition math and coding problems. Easy prompts cost 1.5x to 2.6x fewer tokens than mixed prompts, so skipping mastered prompts saves less compute than prompt counts suggest, while medium-difficulty prompts remain near-optimal under variance-per-token curricula. Meanwhile, reference-free same-family neural judges share correlated false positives even within the same problem, challenging the independent-error premise of the group mean-centering noise-robustness argument on this pool. We close by analyzing cross-stage composition and distilling a practical design playbook.",
+  "abstract_ja": "",
+  "authors": [
+    "Deep Shah",
+    "Nehal Kathrotia"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10086",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "As large language models exhaust high-quality human text, post-training increasingly depends on self-training, self-play, and reinforcement learning with verifiable rewards. Yet scaling these methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Sample-Efficient Self-Training and Self-Play for Large Language Models",
+  "url": "https://arxiv.org/abs/2612.10086",
+  "use_case": ""
+}

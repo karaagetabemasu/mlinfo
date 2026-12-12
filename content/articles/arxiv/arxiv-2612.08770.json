@@ -1,0 +1,35 @@
+{
+  "abstract": "Vision-language-action (VLA) models for dexterous manipulation must translate visual and linguistic intent into coordinated palm and multi-finger motion. However, many dexterous VLAs predict robot-native action vectors without explicitly incorporating hand topology. Differences between human and robot action interfaces further complicate the reuse of human motion supervision. We present TopoDex, a topology-structured action framework for dexterous-hand VLAs. TopoDex uses TopoHand-21 as a shared geometric interface for human and robot hands. The Global Expert predicts palm trajectories, while the Local Topology Expert conditions finger articulation on these trajectories using skeletal connectivity, temporal context, and finger interactions. Bone-chain forward kinematics reconstructs desired hand trajectories from both motions and observed hand morphology. An embodiment-specific Command Adapter maps the reconstructed trajectories and execution state to native commands. TopoDex adopts a modular design that supports different VLA backbones and action heads, with shared human pretraining and robot post-training. With robot-only training, TopoDex reaches 68.08% and 72.33% success rates on RoboCasa and DexMimicGen, improving over StarVLA by 12.00 and 4.33 percentage points (pp), respectively. TopoDex averages a 69.5% category-macro success rate across three robot platforms, improving over StarVLA by 10.7 pp. Human pretraining further improves performance in both simulation and real-world experiments. These results support hand topology as a reusable structural prior for dexterous VLA action generation across the evaluated robot embodiments.",
+  "abstract_ja": "",
+  "authors": [
+    "Mengzhe Wang",
+    "Jiayi Li",
+    "Yibo Bai",
+    "Rui Zhang",
+    "Yuhong Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08770",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Vision-language-action (VLA) models for dexterous manipulation must translate visual and linguistic intent into coordinated palm and multi-finger motion. However, many dexterous VLAs predict…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.08770",
+  "use_case": ""
+}

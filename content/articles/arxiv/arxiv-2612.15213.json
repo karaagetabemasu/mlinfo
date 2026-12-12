@@ -1,0 +1,33 @@
+{
+  "abstract": "After a disaster, drones help search for survivors, and finding someone quickly can save their life. But state-of-the-art detectors are trained on upright people. Seen from above, a person can lie at any angle, and be missed. Running the detector on rotated copies multiplies inference time. Retraining on rotated images does not fix the problem: a rotated pixel grid never lines up with the original, and the description the network computes moves. We propose a training procedure instead. It takes a trained detector and returns one with the same architecture, size and speed; only its weights change. We leave the detector frozen and add six corrections, one for each orientation, twenty degrees apart. Slowly updated copies of the detector describe the rotated views, and the description of the original image is pulled towards theirs. We also estimate each annotated persons orientation, so every training image can be rotated to put that person exactly at the desired angle. Finally, we average the corrections and fold them into the detector, and nothing extra remains at inference. On CIFAR-10 and an aerial subset of DOTA the movement is cut by more than half. On NOMAD it gains 1.2 mAP@50 over the base detector.",
+  "abstract_ja": "",
+  "authors": [
+    "Aglind Reka",
+    "Benoit Lagadec",
+    "Matthieu Saumard",
+    "Isabelle Manighetti",
+    "Eric Granger"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15213",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "After a disaster, drones help search for survivors, and finding someone quickly can save their life. But state-of-the-art detectors are trained on upright people.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Rotation-Robust Aerial Person Detection with Merged Per-Angle Adapters",
+  "url": "https://arxiv.org/abs/2612.15213",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Of the English conversations in Dolci-Instruct-SFT, the supervised fine-tuning data of OLMo 3, we translate the 1.5 million whose first prompt is not repeated into Icelandic with an open-weight model, and release the result. Icelandic coins its own technical terms rather than borrowing English ones. Large language models write fluent Icelandic, but a model that does not know a field's term coins one that looks established. Before each conversation is translated, our harness finds every term that Íðorðabankinn, the Icelandic term bank, lists, guesses the conversation's fields and gives the model a glossary of the bank's entries; the model is told to keep a term in English when the bank has it only in another sense. The run translated 1,510,036 conversations (99.84%) in 1,236 node-hours on H100 GPUs, and a random 100,000 were translated a second time without the glossary, so the two translations of each can be compared. On these pairs the glossary raises the share of specialised terms written with the bank's word from 51% to 70%, at the price of prompts 2.4 times as long; the translations keep their length, and the model reasons 29% less. An LLM judge that is shown the bank's entries scores the two arms the same overall. With the glossary, the translations have 90% fewer non-standard terms, but a quarter of them use a term in the wrong sense, against 5% without it. By the same judge, about a third of the translations in each arm have at least one major or critical error, so we release the data as unchecked machine translation, with the judge's annotations and the code to reproduce our numbers.",
+  "abstract_ja": "",
+  "authors": [
+    "Hafsteinn Einarsson"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09840",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Of the English conversations in Dolci-Instruct-SFT, the supervised fine-tuning data of OLMo 3, we translate the 1.5 million whose first prompt is not repeated into Icelandic with an open-weight…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "translation"
+    ]
+  },
+  "title": "Grounding the Translation of Instruction Data in a Term Bank: 1.5 Million Icelandic Conversations",
+  "url": "https://arxiv.org/abs/2612.09840",
+  "use_case": ""
+}

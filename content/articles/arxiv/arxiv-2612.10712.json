@@ -1,0 +1,36 @@
+{
+  "abstract": "Open-loop sketch animation pipelines synthesize vivid animations from sketch and text prompts. However, conflicting text-sketch guidance and imbalanced sketch conditioning can impair motion coherence and introduce visual noise, while output defects persist without corrective feedback. Therefore, we propose AniHarness, an agentic, closed-loop inference framework for sparse-sketch animation generation with a vision-language model as director. To reconcile conflicting guidance, the director revises prompts using temporally indexed sketches and the colored first frame. To mitigate visual noise, video review and inspection near sketch keyframes guide parameter adjustments and optional non-local means filtering. To provide corrective feedback, the director diagnoses defects and compares each candidate video with the current best video, weighing defect reduction against motion coherence and visual detail. This feedback guides selection, corrections, and stopping under a fixed review budget. Across development clips, an outer loop uses feedback from completed runs to refine condition-action rules without modifying model weights. Experiments show improved perceptual fidelity on OpenAnimate, while PKBench comparisons illustrate coherent transitions from the colored first frame to hand-drawn endpoint poses with reduced visual noise.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuxiao Huang",
+    "Yewei Wu",
+    "Jirui Dai",
+    "Yongyong Chen",
+    "Haijin Zeng"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10712",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Open-loop sketch animation pipelines synthesize vivid animations from sketch and text prompts. However, conflicting text-sketch guidance and imbalanced sketch conditioning can impair motion coherence…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "AniHarness: Closed-Loop Refinement for Sparse-Sketch Animation Generation",
+  "url": "https://arxiv.org/abs/2612.10712",
+  "use_case": ""
+}

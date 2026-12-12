@@ -1,0 +1,27 @@
+{
+  "abstract": "Ranking commenters puts someone first even when no name in the discussion matches the credit for the work. The Heterogeneous Dialogue Author Ranker (HDAGR) ranks local names and separately decides whether to recommend one. It uses comment text, order, names and metadata, but sees neither the work nor its credit. We studied 125,000 online discussions from one private corpus. We trained the rankers from scratch; text vectors, where used, came from a frozen pretrained encoder. For each ensemble, we chose a threshold to admit at most 20% of validation discussions without a matching name and applied it unchanged to test. HDAGR returned the matching name in 6,438 of the 8,301 test discussions that contained one (77.56%), with abstentions included in the denominator. Among discussions without a match, 786 of 4,199 passed the threshold (18.72%). Among the 88 such discussions with at least 101 comments, 47 passed (53.41%). In comparisons designed after the HDAGR test result was known, adding pretrained text vectors and their projection improved identification in a model that pooled comments by name. Retraining HDAGR without four terms that adjust attention for names and positions yielded one fewer correct match on the same test. The test set was enriched for matches and overlapped earlier datasets. It does not independently validate the design or establish performance on previously unseen creators.",
+  "abstract_ja": "",
+  "authors": [
+    "Maksim Irgiznov"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09667",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Ranking commenters puts someone first even when no name in the discussion matches the credit for the work. The Heterogeneous Dialogue Author Ranker (HDAGR) ranks local names and separately decides…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Is the creator among the commenters? Selective identification with HDAGR",
+  "url": "https://arxiv.org/abs/2612.09667",
+  "use_case": ""
+}

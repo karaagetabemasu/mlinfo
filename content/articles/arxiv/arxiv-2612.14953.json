@@ -1,0 +1,33 @@
+{
+  "abstract": "Vision-language models such as CLIP recognize unseen categories zero-shot, yet small adversarial perturbations of the input image can break the image-text match and alter their predictions. Adversarial fine-tuning improves CLIP's robustness by training its image encoder on perturbed images, but often compromises clean accuracy and zero-shot generalization. We find that resolution plays two distinct roles in adversarial fine-tuning: low-resolution views benefit robustness learning, whereas full-resolution images provide more reliable semantic targets. However, most existing methods use a single resolution for both the training inputs and the semantic targets. We therefore propose LoViS, which separates the resolutions used for adversarial view construction and semantic supervision. LoViS randomly down-samples training images with probability 0.5, generates adversarial examples on the resulting views, and aligns the student's class- and word-level predictions with those of a frozen CLIP teacher on the original full-resolution images. Experiments on 14 datasets show that LoViS achieves state-of-the-art clean accuracy and robust accuracy under PGD, CW, and AutoAttack.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenxuan Wang",
+    "Chenglei Wang",
+    "Hanjie Wang",
+    "Chenhao Pang",
+    "Xuelin Qian"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14953",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Vision-language models such as CLIP recognize unseen categories zero-shot, yet small adversarial perturbations of the input image can break the image-text match and alter their predictions.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "LoViS: Low-Resolution Adversarial Views with Full-Resolution Semantics for Robust CLIP",
+  "url": "https://arxiv.org/abs/2612.14953",
+  "use_case": ""
+}

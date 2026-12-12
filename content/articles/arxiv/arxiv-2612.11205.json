@@ -1,0 +1,35 @@
+{
+  "abstract": "Diffusion reinforcement learning (RL) improves image generation during post-training by using reward feedback to correct generation errors and enhance visual quality. Prior work has largely focused on reward models and optimization algorithms, while often relying on fixed, handcrafted training prompts and scoring criteria. Static supervision falls behind when training tasks no longer expose the model's errors or rubrics fail to distinguish them. To bridge this gap, we introduce SAIL-RL, a training-time harness for diffusion RL that uses rollout feedback to adapt training prompts and rubrics to the model's evolving weaknesses. To achieve this, SAIL-RL co-evolves Prompt Skills and Rubric Skills, reusable strategies for task construction and evaluation. The agent reviews groups of generated images alongside their question-level scores to decide which requirements future prompts should emphasize and which errors their rubrics should penalize. Experiments on FLUX.2 and Z-Image show that SAIL-RL consistently outperforms RL with fixed, handcrafted prompts and rubrics throughout training. With the same RL optimization algorithm, SAIL-RL achieves higher final scores on FLUX.2 than fixed supervision on both CVTG word accuracy (59.53 vs. 41.73) and GenEval2 GM (39.92 vs. 36.10), highlighting the potential of incorporating agents into the RL post-training loop.",
+  "abstract_ja": "",
+  "authors": [
+    "Junyi Wu",
+    "Yuchao Gu",
+    "Junyu Chen",
+    "Wenhang Ge",
+    "Song Han"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11205",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Diffusion reinforcement learning (RL) improves image generation during post-training by using reward feedback to correct generation errors and enhance visual quality. Prior work has largely focused…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SAIL-RL: Supervising Diffusion Reinforcement Learning with Agents in the Loop",
+  "url": "https://arxiv.org/abs/2612.11205",
+  "use_case": ""
+}

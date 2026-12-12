@@ -1,0 +1,29 @@
+{
+  "abstract": "Learning-based visual-inertial odometry (VIO) achieves high accuracy, but its neural visual front-end is costly for resource-constrained platforms. Binary neural networks can reduce this cost with 1-bit weights, activations, and bitwise operations. However, naive binarization loses visual information and leaves the match confidences poorly adjusted to the inertial constraints, causing scale drift. We first build a fully differentiable patch-based VIO that couples learned visual and inertial front-ends through a visual-inertial bundle adjustment (BA). On top of it, we propose PokeVIO, the first monocular VIO framework with a 1-bit visual front-end. A hierarchical binary residual block preserves visual information through learnable real-valued bypasses at the convolution and block levels. A confidence calibration head uses visual and inertial cues to rescale the weight of all visual matches before each BA update. PokeVIO is trained in two stages with a training-only real-valued teacher. PokeVIO achieves accuracy comparable to real-valued learning-based VIO methods at 16\\,Hz on an NVIDIA Jetson Orin, 4.0\\(\\times\\) faster than its real-valued counterpart with 4.5\\(\\times\\) lower energy per frame.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaijie Yin",
+    "Yuantai Zhang",
+    "Xingxing Zuo"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12970",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Learning-based visual-inertial odometry (VIO) achieves high accuracy, but its neural visual front-end is costly for resource-constrained platforms. Binary neural networks can reduce this cost with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry",
+  "url": "https://arxiv.org/abs/2612.12970",
+  "use_case": ""
+}

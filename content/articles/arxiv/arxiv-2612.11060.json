@@ -1,0 +1,33 @@
+{
+  "abstract": "Predicting human gaze scanpaths is essential for understanding visual attention and building interactive systems that can anticipate human behavior in target-driven visual search. Recent object-level scanpath models predict fixation sequences as ordered selections among candidate objects in a visual display. However, most existing methods select the next fixation by directly mapping decoder representations to object-wise probabilities, which leaves the latent representation of the intended next fixation implicit. This direct prediction paradigm leads to limited consideration of how each candidate object aligns with the current search context and spatial transition cues. To address this limitation, we propose a predictive latent matching framework for object-level scanpath prediction. Instead of directly predicting object probabilities, our method first generates candidate-wise latent fixation representations conditioned on the current scanpath context and positional feature queries. Each candidate is therefore explicitly represented as a possible future fixation before final object selection. A dedicated Reference Encoder provides stable candidate features as consistent anchors, and the next fixation is subsequently selected via feature matching between the predicted candidate representations and their corresponding reference features. To improve feature-space compatibility before matching, we further integrate a lightweight latent alignment module that refines the predicted representations with residual corrections. This formulation reframes scanpath prediction as a candidate-wise feature matching problem rather than a direct classification task. Extensive experiments on the Amazon Book Cover and Wine/Yogurt product-search benchmarks demonstrate that our method consistently achieves state-of-the-art results, validating the effectiveness of the proposed architecture.",
+  "abstract_ja": "",
+  "authors": [
+    "Shih-Yao Su",
+    "I-Han Cho",
+    "Ting-Wei Lai",
+    "Jhih-Ciang Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11060",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Predicting human gaze scanpaths is essential for understanding visual attention and building interactive systems that can anticipate human behavior in target-driven visual search. Recent object-level…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Learning to Match Latent Features for Object-Level Scanpath Prediction",
+  "url": "https://arxiv.org/abs/2612.11060",
+  "use_case": ""
+}

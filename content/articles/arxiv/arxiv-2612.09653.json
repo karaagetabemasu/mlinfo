@@ -1,0 +1,33 @@
+{
+  "abstract": "Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation. Scaling tactile dexterous manipulation, however, faces a compounded bottleneck: real-robot dexterous and tactile data are costly and scarce, while existing datasets are fragmented across robot embodiments, multi-fingered hands and incompatible tactile sensors. We introduce TouchWAM, a predictive-and-reactive tactile dexterous world action model built on unified cross-embodiment protocols and visual tactile estimation from egocentric human video. Three unified formats standardize the data: a unified tactile latent over tactile images, deformation maps and force signals on shared regions; unified hand slots aligning diverse hands with those regions; and a unified arm frame for delta end-effector motion. A visual tactile estimator predicts palmar contact and intensity from sensorless human video in the same latent, so touch scales with video volume. TouchWAM adds a tactile flow stream to a video-action diffusion backbone to predict future video, actions and tactile latents; a tactile reflex corrects ongoing actions and replans early when measured and predicted touch differ. Pre-trained on 8,048 hours of unified data, TouchWAM outperforms the strongest vision-language-action and world action model baselines on four simulation benchmarks: HandsOn Core-50 (43.0% vs. 29.1%), Bench2Dex (69.3% vs. 65.4%), UniVTAC (93.0% vs. 90.3%) and DexJoCo (80.4% vs. 65.3%). On HandsOn Core-50 and Bench2Dex, it also surpasses robot-use agents based on frontier foundation models. On ten real-world tasks, it reaches 60.1% success (vs. 45.8%). Ablations confirm data scaling, cross-hand/sensor transfer, and gains from touch and the reflex. We release data, checkpoints, infrastructure, format specifications and the encoder.",
+  "abstract_ja": "",
+  "authors": [
+    "Jianyi Zhou",
+    "Yunhao Li",
+    "Jiangbo Pei",
+    "Feiyang Hong",
+    "Maosheng Sun"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09653",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation. Scaling…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+  "url": "https://arxiv.org/abs/2612.09653",
+  "use_case": ""
+}

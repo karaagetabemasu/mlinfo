@@ -1,0 +1,35 @@
+{
+  "abstract": "Vision language models and video large language models can generate descriptions and answer questions for natural videos, but their performance degrades substantially when reasoning about a specified target in satellite videos. This limitation arises from two major challenges. First, target confusion occurs because satellite targets are extremely small, occupying less than 0.2% of a frame on average, and are often surrounded by visually similar instances, causing the query to be incorrectly associated with a neighboring target. Second, trajectory confusion arises because target motion is subtle under the overhead view, while clouds, shadows, and imaging noise further hinder the understanding of motion direction, trajectory attributes, and future trends. To facilitate systematic research on these challenges, we construct SatMind-Bench, the first large-scale benchmark for target-centric satellite video understanding. It contains 455 satellite videos and 48.83K instructions, covering four target categories and five complementary tasks that test target correspondence, trajectory reasoning, and future motion prediction. We further propose SatMind, a unified baseline that anchors the specified target using its initial region and multiple identity prototypes, propagates target information across frames to construct a visual trajectory tube, and incorporates explicit geometric trajectory prompts to condition language generation on the specified target and its estimated motion. Together with a three-stage training strategy progressing from regional semantics to trajectory reasoning, SatMind attains the highest aggregate scores, with a 4.95-point lead in TE and an estimated 6.41-point lead in QA accuracy over the strongest competing model.",
+  "abstract_ja": "",
+  "authors": [
+    "Luxiao Xu",
+    "Enze Zhu",
+    "Zhan Chen",
+    "Kan Wei",
+    "Peirong Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11058",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Vision language models and video large language models can generate descriptions and answer questions for natural videos, but their performance degrades substantially when reasoning about a specified…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SatMind: A Benchmark and Baseline for Target-Centric Satellite Video Understanding",
+  "url": "https://arxiv.org/abs/2612.11058",
+  "use_case": ""
+}

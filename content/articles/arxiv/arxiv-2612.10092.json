@@ -1,0 +1,31 @@
+{
+  "abstract": "Dynamic sparse attention accelerates long-context prefilling by assigning each head one structured pattern and estimating its indices online. This is a coarse decision: attention topology changes along prompts that mix prose, code, and retrieved evidence, and heuristic budgets do not control how much attention mass is lost. We present Tessera, which treats a sparse mask as a composition of structured primitives (sink and local bands, vertical lines, diagonals, and key blocks) chosen per head and per prefill chunk. A shared probe estimates the attention mass each primitive covers, and mask construction becomes a budgeted coverage problem that a cost-aware greedy algorithm solves with a constant-factor guarantee. A stopping threshold calibrated by conformal risk control bounds the probability that the true retained mass falls below a target, and a dual price allocates targets across layers under a global latency budget. A single kernel executes any composition, and an output-error bound from key-block value statistics is never looser than the value-norm bound. On RULER and LongBench-64K, Tessera is the strongest sparse method (85.8 and 44.3 versus 85.0 and 44.0) at a $2.10\\times$ TTFT speedup, and the only one whose under-coverage rate (4.6%) stays within the 5% risk level.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoze Li",
+    "Sanye Liu",
+    "Ziyan Zhang",
+    "Zhi Yang",
+    "Yang Wei"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10092",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Dynamic sparse attention accelerates long-context prefilling by assigning each head one structured pattern and estimating its indices online. This is a coarse decision: attention topology changes…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling",
+  "url": "https://arxiv.org/abs/2612.10092",
+  "use_case": ""
+}

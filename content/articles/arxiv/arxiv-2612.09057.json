@@ -1,0 +1,35 @@
+{
+  "abstract": "Temporal video grounding requires identifying the boundaries of events described by natural-language queries, including multiple occurrences of the same event. Existing approaches either predict structured intervals from separately extracted video and language features or leverage pretrained vision-language models (VLMs) to generate timestamps autoregressively. Neither fully combines joint multimodal understanding with explicit temporal localization. We introduce GAM (Ground Any Moment), a framework that turns pretrained VLMs into structured temporal grounders through three technical innovations. First, learnable moment slots are jointly contextualized with video and language tokens within the pretrained backbone, enabling parallel prediction of event boundaries and frame-level membership. Second, an IoU-aware training objective combines boundary, membership, and localization-quality supervision, while multi-scale anchor-guided assignment supports events of different durations and repeated occurrences. Third, we investigate high-resolution video encoding that preserves spatial information. Across nine benchmarks and 27 baselines, GAM 0.8B achieves 44.4 average mIoU, outperforming Qwen3.6-27B with 33X fewer parameters and 11.5X fewer inference FLOPs. IoU-aware supervision improves average mIoU by 9.1 points, while preserving spatial information enables GAM-High 0.8B to reach 47.9 mIoU, matching our 4B model with one-fifth of its parameters. Code is available at https://groundanymoment.github.io/",
+  "abstract_ja": "",
+  "authors": [
+    "Zhengyu Hu",
+    "Jieyu Zhang",
+    "Ziqi Gao",
+    "Ranjay Krishna",
+    "Radha Poovendran"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09057",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Temporal video grounding requires identifying the boundaries of events described by natural-language queries, including multiple occurrences of the same event. Existing approaches either predict…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.09057",
+  "use_case": ""
+}

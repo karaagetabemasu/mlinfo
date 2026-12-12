@@ -1,0 +1,25 @@
+{
+  "abstract": "We audit EdgeRock-4B, a hybrid reasoning model with bounded per-sequence history. We account for $372{,}310{,}272$ RMA parameters and $97.76$ MiB of persistent history under the audited 16-bit recurrent-state configuration. For immutable scores we derive a top-$K$ merge invariant and a nondecreasing full-bank threshold. We characterize null-slot mass and the absence of an LM gradient through discrete index selection alone. In five paired CPU runs on synthetic labels, auxiliary ranking improved held-out ranking accuracy by a mean of $47.17$ percentage points after 25 updates. We provide intervention probes for variable binding. Reanalysis of 29 published benchmarks yields eight gains and 21 declines, without isolating the effect of RMA. On one H100, median output rates were $205.04$ and $8{,}026.03$ tokens/s at batch sizes 1 and 512 for the $4\\mathrm{K}+2\\mathrm{K}$ workload. One HTTP comparison gave a cold-to-warm latency ratio of $1.26$. In a separate unequal-length trial, speculative decoding had higher observed decode cost per emitted token. Full-scale retraining and mechanism attribution on the published binding set remain open.",
+  "abstract_ja": "",
+  "authors": [
+    "Yang Xiao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10981",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "We audit EdgeRock-4B, a hybrid reasoning model with bounded per-sequence history. We account for $372{,}310{,}272$ RMA parameters and $97.76$ MiB of persistent history under the audited 16-bit…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B",
+  "url": "https://arxiv.org/abs/2612.10981",
+  "use_case": ""
+}

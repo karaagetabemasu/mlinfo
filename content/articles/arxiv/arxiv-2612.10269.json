@@ -1,0 +1,29 @@
+{
+  "abstract": "Model routing aims to deliver frontier agent quality at lower inference cost, yet routers calibrated on list prices and static single-turn benchmarks falter in real-world workflows. In practice, task bottlenecks often surface only after environment interaction, making upfront dispatch unreliable; meanwhile, frequent mid-task switching triggers costly prefix-cache rewrites, and weaker models inflate both step counts and multi-turn rework. We present Relay-Router, which jointly models prefix-cache billing and usage inflation offline to select partner models by actual cost under quality constraints. At runtime, a fine-tuned 4B discriminative router leverages paired model cards and retrieved same-pair outcomes for two-stage relay routing: clear routine requests go directly to the weak model, while remaining tasks run on the strong model for the first three working steps before a single optional handoff. This bounds cache-rewrite overhead while adapting to recurring tasks without retraining. We also build a controlled user simulator grounded in large-scale real session statistics for fair, closed-loop multi-turn evaluation of task quality and actual cost. Across three model pairs in single-turn, multi-turn, and cross-harness multi-agent evaluations on TwinRouterBench*, Relay-Router matches strong-model pass rates (-0.5% on average, -2.1% at worst) while cutting mean actual cost by about 42% (up to 62%). At matched cost, it outperforms random routing by 3.0% on average, surpassing eight mainstream baselines (vs. 2.4% for the runner-up, R2-Router).",
+  "abstract_ja": "",
+  "authors": [
+    "Pengfei Yao",
+    "Junhao Yu",
+    "Chuanrui Hu",
+    "Yunyun Han",
+    "Yafeng Deng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10269",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Model routing aims to deliver frontier agent quality at lower inference cost, yet routers calibrated on list prices and static single-turn benchmarks falter in real-world workflows. In practice, task…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Relay-Router: A Model Routing System for Real-World Agents",
+  "url": "https://arxiv.org/abs/2612.10269",
+  "use_case": ""
+}

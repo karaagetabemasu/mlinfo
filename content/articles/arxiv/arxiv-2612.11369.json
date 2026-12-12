@@ -1,0 +1,31 @@
+{
+  "abstract": "Online, world-grounded human mesh recovery (HMR) from monocular video needs a metric camera trajectory, yet the online state of the art, OnlineHMR, fixes the SLAM scale at initialization, so early errors persist. We observe that gait provides a scale reference such that during stance, the heel and forefoot are briefly stationary, so the foot's predicted metric motion relative to the camera must cancel the camera's displacement. We introduce FootAnchor, a training-free module that turns this constraint into closed-form scale estimates over short causal windows and fuses them online, without rerunning depth or revising past outputs. To provide temporally coherent body and foot geometry, we further develop MotionAdapter, which refines per-frame poses using pose-conditioned image features and compact recurrent part states with constant memory. On EMDB-2, FootAnchor reduces world-frame joint error by 31% and trajectory error by 41%, with consistent gains across pipelines, cameras, and quadrupeds. Our full method outperforms OnlineHMR on 3DPW, EMDB-1, and EMDB-2. The code is available at https://github.com/AdaptiveMotorControlLab/FootAnchor.",
+  "abstract_ja": "",
+  "authors": [
+    "Ti Wang",
+    "Xiaohang Yu",
+    "Mackenzie Weygandt Mathis"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/AdaptiveMotorControlLab/FootAnchor",
+  "hasCode": true,
+  "id": "arxiv-2612.11369",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Online, world-grounded human mesh recovery (HMR) from monocular video needs a metric camera trajectory, yet the online state of the art, OnlineHMR, fixes the SLAM scale at initialization, so early…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery",
+  "url": "https://arxiv.org/abs/2612.11369",
+  "use_case": ""
+}

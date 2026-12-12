@@ -1,0 +1,33 @@
+{
+  "abstract": "Despite inheriting safety mechanisms from their language backbones, VLMs remain vulnerable to harmful visual inputs due to the modality mismatch between the textual and multimodal activations. To mitigate this mismatch, most existing inference-time steering methods rely on full-space additive translations or subspace projections. However, applying translations across the full activation space may affect safety-irrelevant components, inducing over-refusal or utility degradation. Moreover, additive translations and projections may fail to capture more complex geometric relationships between textual and multimodal representations. We therefore introduce TransSpec, to our knowledge the \\emph{first} framework that systematically formulates and optimizes a subspace transformation family to enhance inference-time VLM safety, spanning from translation to diverse linear transformations and nonlinear mappings. Specifically, we formulate a first-order objective under a fixed-dimensionality constraint to extract a provably optimal safety-relevant subspace via spectral decomposition. Within this subspace, TransSpec formulates a least-squares problem to derive the optimal subspace linear transformations, including translation, rotation, and anisotropic scaling. We further observe that the residuals after linear transformations exhibit locally coherent nonlinear structures. Thus, TransSpec employs kernel-based nonlinear functions to model the residuals, leveraging kernel similarity to capture the nonlinear local coherence. Extensive experiments across multiple VLMs and benchmarks demonstrate that \\method{} reduces the average ASR from 35.7% to 7.0% with only 0.4% utility degradation, outperforming the strongest baseline by 12.9%.",
+  "abstract_ja": "",
+  "authors": [
+    "Kedong Xiu",
+    "Weiwei Qi",
+    "Tianhang Zheng",
+    "Dongrui Liu",
+    "Xiang Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10652",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Despite inheriting safety mechanisms from their language backbones, VLMs remain vulnerable to harmful visual inputs due to the modality mismatch between the textual and multimodal activations. To…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety",
+  "url": "https://arxiv.org/abs/2612.10652",
+  "use_case": ""
+}

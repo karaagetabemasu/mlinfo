@@ -1,0 +1,36 @@
+{
+  "abstract": "Joint audio-video generators can produce coherent conversations while assigning lines to the wrong people, even when the script explicitly specifies which person in the input image should speak each line. We address this gap by grounding the same speaker assignments in both visual states and textual contrasts. Visual references derived from the first frame depict the designated characters speaking while the others listen. Contrastive script guidance reinforces these roles by comparing the requested script with a counter-script that reallocates the same lines. Together, these conditions redirect a pretrained generator during sampling, without task-specific training, supplied speech, or a driving video. We apply references locally in space and time, and on LTX use audio-to-text attention to place them within the ongoing generation. We construct a benchmark with paired scripts that keep the input image and spoken words fixed while changing speaker assignments. On LTX, joint conditioning improves whole-script adherence by 75\\% and increases the rate of satisfying both assignments by a factor of 3.3 relative to native generation. It also follows scripts for which both individual components misassign the same line, while retaining comparable measured motion and audiovisual synchronization. On the MOVA model, the method improves per-line speaker adherence by 13.2\\% relative to native generation, extending speaker control to a second backbone.",
+  "abstract_ja": "",
+  "authors": [
+    "Yu Wang",
+    "Juhyung Ha",
+    "Frangil M Ramirez",
+    "Chaoqi Zhang",
+    "Manikya Venkata Gnaneswar Villuri"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14429",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Joint audio-video generators can produce coherent conversations while assigning lines to the wrong people, even when the script explicitly specifies which person in the input image should speak each…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Who Says What? Controlling Speaker Assignment in Joint Audio-Video Generation",
+  "url": "https://arxiv.org/abs/2612.14429",
+  "use_case": ""
+}

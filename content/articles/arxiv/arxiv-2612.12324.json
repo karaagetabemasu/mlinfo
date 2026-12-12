@@ -1,0 +1,32 @@
+{
+  "abstract": "Active 3D mapping aims to reconstruct an unknown environment efficiently within a limited movement budget. Existing methods rely on deterministic occupancy predictors that smooth over ambiguous unseen geometry, requiring slow and exhaustive trajectory search to compensate for imprecise predictions during early exploration. We present Seen2Map, a framework that improves both exploration performance and efficiency by leveraging generative 3D scene priors for viewpoint selection. Instead of decoding dense 3D volumes for every candidate action, Seen2Map encodes the partial 3D map into a shared 3D latent representation and projects these features along candidate viewing frustums to generate only the visible surfaces relevant to coverage evaluation. By conditioning a rectified-flow model on current map visibility, our approach preserves verified free space and known surfaces while generating plausible 3D surfaces strictly within unobserved regions. Using these generated surfaces, our planner scores consecutive candidate viewpoints by their combined new coverage, selecting complementary moves without costly search. Experiments on indoor and outdoor benchmarks show that Seen2Map outperforms state-of-the-art methods with large gains in early exploration, higher final coverage, and substantially faster online planning.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiahui Zhang",
+    "Feng Qiao",
+    "M. Usman Rafique",
+    "Yu Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12324",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Active 3D mapping aims to reconstruct an unknown environment efficiently within a limited movement budget. Existing methods rely on deterministic occupancy predictors that smooth over ambiguous…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Seen2Map: Generative 3D Scene Priors for Active Mapping",
+  "url": "https://arxiv.org/abs/2612.12324",
+  "use_case": ""
+}

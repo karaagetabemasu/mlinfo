@@ -1,0 +1,29 @@
+{
+  "abstract": "Shape abstraction methods face a trade-off between compactness and accuracy. Primitive-based abstraction methods use a few hundred parameters, but their accuracy is limited by the expressiveness of each primitive. Convex decomposition methods achieve high accuracy but require tens of thousands of parameters because concave regions must be approximated by many convex pieces. Moreover, both families represent a shape as a union of primitives or convex pieces, which limits their structural expressiveness. To overcome these limitations, we present DASH (Differentiable Assembly of Smooth Half-spaces), a Constructive Solid Geometry (CSG) representation that combines convex bodies of learnable half-spaces with smooth Boolean operators. Unlike conventional parametric primitives, each convex body is not restricted to a fixed number of parameters, and concave regions are represented by subtracting a few convex bodies. The resulting tree defines a single closed-form signed distance field (SDF) and can therefore be fitted to a target shape by gradient-based optimization. We initialize the tree by convex decomposition-based Alternating Sum of Volumes (CD-ASV), which recursively decomposes the target shape into convex bodies combined by alternating difference and union operations. After fitting, a coarse-to-fine pruning procedure removes redundant hyperplanes through a differentiable parsimony loss, greedy removal, and shared-hyperplane factorization. On four benchmarks, our method achieves the highest accuracy among the compared methods, with a parameter count of the same order of magnitude as that of primitive-based abstraction methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiyeop Kim",
+    "Byeonggyeol Choi",
+    "Jongwoo Lim"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10607",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Shape abstraction methods face a trade-off between compactness and accuracy. Primitive-based abstraction methods use a few hundred parameters, but their accuracy is limited by the expressiveness of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Compact CSG Abstraction of 3D Shapes with Differentiable Half-Space Primitives",
+  "url": "https://arxiv.org/abs/2612.10607",
+  "use_case": ""
+}

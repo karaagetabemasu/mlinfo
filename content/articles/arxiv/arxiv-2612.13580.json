@@ -1,0 +1,30 @@
+{
+  "abstract": "Robot-Use Agents (RUAs) enable coding models to control robots without Vision-Language-Action (VLA) training, yet coupling motion code with visual termination forces either slow step-by-step regeneration or brittle open-loop scripts. We introduce FlashRUA, a training-free slow-early, fast-late framework built around Amortized Action Queues and Quick Preemption. Externalizing stopping to a 1-token ternary Quick Spotter (GO/PASS/ABORT) and 0 ms proprioceptive reflexes strips perception out of skills into 3-10 line blindfolded micro-actions, allowing automatic Abstract Syntax Tree (AST) Parameter Lifting to consolidate code generation into a compact Action Library. After front-loaded spatial calibration (landmarks.json), the Slow Planner dispatches multi-stage Action Queues in one wakeup while PASS auto-advances and ABORT triggers single-step braking with cascade repair. FlashRUA compresses physical 3-disk Tower of Hanoi from 82 to 5 wakeups (5.60x faster with visual monitoring), cuts wakeups by 2.77x and wall time by 2.13x across libero_10 and RoboSuite 1.4.1 against Step-Wise RUA, and reaches 60.0% (3.0x Step-Wise RUA) in a single-action binary-stop study on libero_spatial.",
+  "abstract_ja": "",
+  "authors": [
+    "Lin Yao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.13580",
+  "likes_count": 0,
+  "publishedAt": "2026-12-08",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Robot-Use Agents (RUAs) enable coding models to control robots without Vision-Language-Action (VLA) training, yet coupling motion code with visual termination forces either slow step-by-step…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption",
+  "url": "https://arxiv.org/abs/2612.13580",
+  "use_case": ""
+}

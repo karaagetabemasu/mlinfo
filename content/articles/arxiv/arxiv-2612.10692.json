@@ -1,0 +1,33 @@
+{
+  "abstract": "In digital pathology, hematoxylin and eosin (H&E) images reveal the shapes and positions of individual nuclei, yet nuclei from different cell subtypes can look alike. Spatial transcriptomics helps distinguish these subtypes by measuring gene expression at spots, each covering a small group of cells at a known location. However, dense spot profiling is costly, so some studies collect a single pooled RNA profile per region of interest (ROI). This profile can indicate which subtypes are present but cannot locate their nuclei. Using RNA only to label existing masks leaves segmentation dependent on visual morphology. A subtype that dominates an individual ROI may still be omitted from the prompt list if it rarely dominates during training. We present Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images (PRESS). PRESS uses each ROI's pooled RNA profile and a labeled single-cell reference to select subtype prompts that guide the segmentation and labeling of individual nuclei in the paired H&E image. Its minority-aware adapter gives the dominant subtype in a training ROI extra weight when that subtype seldom dominates other ROIs. We evaluate PRESS by pooling Xenium RNA counts per ROI while retaining individual nuclear annotations. Across five inference runs, PRESS achieves mean subtype macro-F1 scores of 31.51% in breast, 29.60% in ovary, and 23.84% in pancreas. With visual weights and candidate boxes fixed, regional guidance improves macro-F1 over image-only inference in all three organs. For the three ovarian subtypes with the fewest annotated training nuclei, minority-aware training and checkpoint selection raise macro-F1 from 9.48% with composition-only training to 21.15%.",
+  "abstract_ja": "",
+  "authors": [
+    "Yi Tian",
+    "Ruiyang Yan",
+    "Ruochen Liu",
+    "Wen Yuxin",
+    "Jingxin Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10692",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In digital pathology, hematoxylin and eosin (H&E) images reveal the shapes and positions of individual nuclei, yet nuclei from different cell subtypes can look alike. Spatial transcriptomics helps…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images",
+  "url": "https://arxiv.org/abs/2612.10692",
+  "use_case": ""
+}

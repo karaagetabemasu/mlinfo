@@ -1,0 +1,29 @@
+{
+  "abstract": "We recover the attention and feed-forward projection matrices of a deep causal Transformer, up to the transformations that leave its function unchanged, from chosen post-embedding inputs and final residual vectors. Previous work recovered one block and shallow stacks, the deepest with six layers. We separate attention heads from short sequences by exploiting the low rank of their value-output maps, and identify SwiGLU neurons from the first- or second-order variation of the leading response. The components are then fitted together, and the layer order follows from head-neuron interactions with one unknown per pair, which permits a matrix-free solve. Several steps are nonlinear searches whose success we verify numerically rather than prove. Under the separation conditions stated in the paper, binary64 forward evaluations recovered every projection in every layer and assigned every head and neuron to its layer, for randomly initialized pre-RMSNorm Transformers with rotary position encoding from 12 to 24 layers at hidden width 32 and from 8 to 12 layers at hidden width 128, the largest with 1.97 million weights. The largest errors were 8.10e-6 in the aligned weights and 1.04e-6 in held-out outputs.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoen Lin",
+    "Ruijie Ma",
+    "Jiaming Liu",
+    "Yi Chen",
+    "Hongbo Yu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10685",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "We recover the attention and feed-forward projection matrices of a deep causal Transformer, up to the transformations that leave its function unchanged, from chosen post-embedding inputs and final…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Extracting Parameters from Deep Transformers",
+  "url": "https://arxiv.org/abs/2612.10685",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "Recurrent networks equipped with a differentiable stack are designed to learn algorithms that use a stack. It has been observed that the accuracy of these networks degrades on inputs longer than those seen in training and here we show that part of this failure comes from accumulated variance or uncertainty in the differentiable stack itself. Differentiable stacks store the expected state of a randomised discrete stack, in which one action is sampled at each step from the action distribution of the controller. Using this equivalence, we show that the probability of retrieving a token pushed $n$ steps prior is at most $2 C_{\\mathrm{KR}}/\\sqrt{\\mathcal{V}_n}$, where $\\mathcal{V}_n$ is the total variance of the stack actions over these $n$ steps and $C_{\\mathrm{KR}}$ is the constant of the Kolmogorov-Rogozin inequality. For a controller with bounded action logits, which includes every such network with finite weights and bounded controller state, this probability is $\\mathcal{O}(n^{-1/2})$ on every input. For binary sequence reversal with a constant action error $ε$, we compute the retrieval probability exactly with a ballot-counting argument and bound it by $η/\\sqrt{nε(1-ε)}$ for a token output $2n$ steps after it is pushed, where $η\\approx 0.4688$. We train StackRNNs with affine and MLP controllers on sequence reversal, Dyck-2 and stack manipulation. Beyond the training lengths, their accuracy decreases with the cumulative variance of the token to be output. For affine controllers it is the same function of $\\mathcal{V}_n$ for all three tasks and at three stages of training, and the errors begin where the retrieval probability falls below $1/2$.",
+  "abstract_ja": "",
+  "authors": [
+    "Bence Kaszás",
+    "Sandipan Roy",
+    "Michael Murray"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16736",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Recurrent networks equipped with a differentiable stack are designed to learn algorithms that use a stack. It has been observed that the accuracy of these networks degrades on inputs longer than…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Length Generalisation Failure in Differentiable Stacks",
+  "url": "https://arxiv.org/abs/2612.16736",
+  "use_case": ""
+}

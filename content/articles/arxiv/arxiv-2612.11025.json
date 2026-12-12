@@ -1,0 +1,33 @@
+{
+  "abstract": "Quadrotor teleoperation in dense, unstructured environments is challenging because pilots must issue velocity commands while continuously managing local collision risk. Shared control can reduce this burden where control authority is distributed between a pilot and an autonomous system to achieve safer execution. Existing methods, like shared control in navigation or landing, often rely on predefined goals or task signals, leaving open how to learn local obstacle avoidance when the pilot continuously determines the desired motion. We present SPARE, a shared control method for quadrotor obstacle avoidance assistance using end-to-end residual reinforcement learning. Given local LiDAR observations and proprioceptive state, SPARE directly predicts a velocity correction and adds it to the original pilot command to form the assisted command. SPARE therefore requires no intent inference, global goal, or reference path. SPARE augments PPO with a risk estimator to evaluate both the pilot and assisted commands, using them to regularize the actor update and shape the reward respectively. This allows the policy to better balance fidelity to the pilot with collision avoidance. We train SPARE in Isaac Sim and evaluate it with a lightweight deployment velocity guard in Gazebo and on a physical quadrotor. Across 600 simulation trials, SPARE achieves 88.0% success (68.3% without the guard), compared with 65.7% for a standard PPO policy that directly predicts velocity, 58.8% for a guarded control barrier function (CBF) filter, and 41.8% for local MPC planning. It also lowers proximity exposure, preserves pilot intent more faithfully, and transfers directly to physical flight under LiDAR-equivalent perception, while outperforming CBF and MPC in a user study.",
+  "abstract_ja": "",
+  "authors": [
+    "Haotian Wang",
+    "Zhonghan Tang",
+    "Chenhui Li",
+    "Yubo Dong",
+    "Yuyang Tian"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11025",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Quadrotor teleoperation in dense, unstructured environments is challenging because pilots must issue velocity commands while continuously managing local collision risk. Shared control can reduce this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors",
+  "url": "https://arxiv.org/abs/2612.11025",
+  "use_case": ""
+}

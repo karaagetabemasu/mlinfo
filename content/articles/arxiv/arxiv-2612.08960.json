@@ -1,0 +1,31 @@
+{
+  "abstract": "When a wheel-legged robot loses a wheel, a calf, or an entire leg, its dynamics, ground contacts, and motor feedback change abruptly. We test the hypothesis that when the motor bus flags the motors that have gone silent, recovery needs no long-context adaptation: a single policy observing only the last 0.1 s of proprioception keeps the robot moving on command through such damage, switching from rolling to stepping when necessary. To build this policy, ReLimb, we enforce exact left-right equivariance by averaging the policy output with its reflection under mirrored inputs, which transfers single-leg recovery trained only on the left directly to the unseen right side. For the hardest cases, a privileged teacher shares control early in training and withdraws as the policy succeeds, so even from random initialization it learns gaits an intact robot never uses. Finally, training directly on raw motor-bus readings with per-motor online flags as the only fault input keeps the robot under control through the moment a part fails. Across 448 simulated conditions covering 56 one- and two-leg damage classes and their mirrors, policies from five training seeds keep moving along the command in 95.8 +/- 1.4% of episodes (97.3% for the deployed policy, whose median surviving episode travels 0.92 of the commanded distance). A 1-s recurrent policy in the full training setup and MLP histories of up to 2 s in a controlled setup do no better. On six bodies with altered left legs, five beyond the training randomization, the class-averaged gap between the trained and held-out sides stays within 0.3 percentage points. Removing privileged guidance lowers success on the hardest cases in both seeds tested. In 22 hardware trials the robot never fell, including held-out right-leg damage, a leg cut with a grinder, and eight mid-drive cable pulls in which it held 0.88-1.14 of the commanded speed.",
+  "abstract_ja": "",
+  "authors": [
+    "Zong Chen",
+    "Fei Pan",
+    "Xuebin Li",
+    "Xiang Zou",
+    "Yifei Jiang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.08960",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "When a wheel-legged robot loses a wheel, a calf, or an entire leg, its dynamics, ground contacts, and motor feedback change abruptly. We test the hypothesis that when the motor bus flags the motors…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "ReLimb: Recovering Locomotion After Limb Loss with One Policy on a Wheel-Legged Robot",
+  "url": "https://arxiv.org/abs/2612.08960",
+  "use_case": ""
+}

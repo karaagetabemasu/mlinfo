@@ -1,0 +1,31 @@
+{
+  "abstract": "Large Vision--Language Models (LVLMs) are increasingly deployed in embodied AI and robotic systems, where compromised visual perception can propagate to unsafe downstream decisions. LVLMs remain vulnerable to adversarial visual manipulations such as typographic attacks, visual jailbreaks, and backdoor triggers. However, existing defenses typically require white-box access, adversarial retraining, or large labeled datasets, which excludes proprietary LVLMs and resource-limited robots. We propose VLMPurifier, a black-box, training-free, inference-time defense that requires no access to model parameters, gradients, logits, or internal representations. VLMPurifier detects compromised inputs through a dual-anchor contrastive score that measures visual--language inconsistency against the original LVLM response and a minimally crafted textual variant. It then localizes suspicious regions via semantic segmentation and applies counterfactual inpainting to suppress adversarial content while preserving task-relevant scene semantics. This detect--localize--purify design intervenes selectively rather than globally and therefore avoids unnecessary distortion of benign content. Across MM SafetyBench, FigStep, JailBreakV-28K, SCAM, and embodied robotic scenarios, VLMPurifier achieves up to 0.95 AUROC with about 2.2 s defense overhead, reducing attack success rates to as low as 0% while keeping clean accuracy above 96%.",
+  "abstract_ja": "",
+  "authors": [
+    "Ahmed Abdelnaby",
+    "Mohamed Elmahallawy"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14241",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Large Vision--Language Models (LVLMs) are increasingly deployed in embodied AI and robotic systems, where compromised visual perception can propagate to unsafe downstream decisions. LVLMs remain…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs",
+  "url": "https://arxiv.org/abs/2612.14241",
+  "use_case": ""
+}

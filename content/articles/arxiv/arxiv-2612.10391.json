@@ -1,0 +1,29 @@
+{
+  "abstract": "Power Foam fits a scene by rasterizing textured power cells and can render it by tracing their shared faces. FlashVoro exploits different forms of reuse in the two operations. Training kernels recompute directional weights at each texture site and sum geometry derivatives within each cell. At inference, a packed face walk fetches the neighbor only after choosing an exit, and one RTX ray-sphere query skips empty cells before the walk begins. With a fixed eye-cell start, the new implementation reduces mean tracing time from 5.541 to 1.627 ms on Kitchen and Garden. Sphere entry reduces it further to 1.254 ms. Eight-lobe directional appearance occupies 66 rather than 112 bytes per site. The training kernels reduce late-stage tensor allocation, although peak device memory over the full training command can increase. Across 11 scenes on one RTX PRO 6000 Blackwell, FlashVoro averages 11.93 minutes to train and 943 frames/s. VoroTracing takes 3.59 times as long to train and released Power Foam takes 2.74 times as long. FlashVoro renders at 1.41 times and 5.41 times their native frame rates, respectively. Mean held-out LPIPS is 0.266 for FlashVoro, 0.256 for VoroTracing, and 0.295 for Power Foam.",
+  "abstract_ja": "",
+  "authors": [
+    "Tianyu Xiong",
+    "Rui Li",
+    "Jiaqi Yang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10391",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Power Foam fits a scene by rasterizing textured power cells and can render it by tracing their shared faces. FlashVoro exploits different forms of reuse in the two operations.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "FlashVoro: Fast and Memory-Efficient Training and Inference for Power Foam",
+  "url": "https://arxiv.org/abs/2612.10391",
+  "use_case": ""
+}

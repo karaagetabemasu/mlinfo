@@ -1,0 +1,31 @@
+{
+  "abstract": "Large language models have demonstrated strong reasoning capabilities through Reinforcement Learning with Verifiable Rewards (RLVR). However, RLVR typically uses outcome correctness as a binary reward and lacks a strict check on the logical validity of intermediate steps, which matters more in logical reasoning. In this paper, we propose VERST (VErifiable Reasoning Structure Training), a training framework that obtains a process supervision signal from a symbolic solver's formal verification. The framework introduces VERS, a verifiable reasoning structure of atomic facts and explicit inferences, which can be easily translated into SMT-LIB format and verified by a symbolic solver. Based on this, our two-stage training applies: In Reasoning Structure Learning stage, the model is trained to generate VERS at each step by supervised fine-tuning. In the Process-supervised RLVR stage, reinforcement learning is performed with a reward computed from the formal verification results of the VERS. On five logical reasoning benchmarks, VERST improves Qwen3-4B-Instruct-2507 from 75.2% to 86.5%, outperforming Qwen3-235B-A22B (84.2%) and becoming competitive with DeepSeek-V4-Pro-0813 (86.8%) and GPT-5.6-sol (87.8%). Further analysis shows that it improves reasoning quality and brings the impact to other reasoning domains. Our code is available at https://github.com/NJUNLP/VERST.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhening Li",
+    "Renfei Dang",
+    "Shujian Huang"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/NJUNLP/VERST",
+  "hasCode": true,
+  "id": "arxiv-2612.10679",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Large language models have demonstrated strong reasoning capabilities through Reinforcement Learning with Verifiable Rewards (RLVR). However, RLVR typically uses outcome correctness as a binary…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure",
+  "url": "https://arxiv.org/abs/2612.10679",
+  "use_case": ""
+}

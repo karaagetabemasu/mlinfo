@@ -1,0 +1,30 @@
+{
+  "abstract": "CAD assembly requires identifying which faces or edges mate and determining how to position one part relative to the other. We introduce BRepAssemblyLLM, to our knowledge the first geometry-conditioned large language model (LLM) framework to predict both the mating-entity indices and the rigid transform from two native boundary representations (BReps). Our Topology-Aware BRep Encoder aggregates features from incident faces and edges, allowing the LLM to distinguish similar mating candidates by their surrounding geometry. The LLM selects one entity from each part, and their local frames provide the reference for predicting the relative pose. Our three-stage training strategy combines BRep--text alignment, supervised mating-entity selection, and CAD-guided group relative policy optimization (GRPO) over complete assembly actions, rewarding surface contact and penalizing interpenetration for valid placements of correctly matched entities. On the Fusion360 Gallery benchmark, BRepAssemblyLLM achieves state-of-the-art performance in pairwise CAD assembly, with 89.61% top-1 connectivity accuracy and a mean pose Chamfer distance of 0.0321. The code will be released.",
+  "abstract_ja": "",
+  "authors": [
+    "Haopeng Sun",
+    "Sheng Jin",
+    "Wentao Liu",
+    "Chen Qian"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16240",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "CAD assembly requires identifying which faces or edges mate and determining how to position one part relative to the other. We introduce BRepAssemblyLLM, to our knowledge the first…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "BRepAssemblyLLM: Reasoning over BReps for Executable CAD Assembly",
+  "url": "https://arxiv.org/abs/2612.16240",
+  "use_case": ""
+}

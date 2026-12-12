@@ -1,0 +1,32 @@
+{
+  "abstract": "Graphs encountered in practice rarely arrive as a single static snapshot. Instead, they are observed as a stream of tasks whose distributions drift over time, and a deployed model is expected to integrate each new task while preserving what it has already learned. A common remedy is to attach a separate classification head to every incoming task. Such a remedy is wasteful in computation and leaves cross-task regularities unexploited. We propose Graph2Hyper, a lean framework that replaces the per-task head paradigm with a single hypernetwork that synthesizes task-conditioned predictors on the fly, conditioned on the current graph alone. The hypernetwork pairs a frozen, task-shared layer that retains cross-task knowledge with a lightweight task-conditioned layer that captures task-dependent variation. To condition this synthesis, we summarize each task into a task signature obtained by pooling propagated node representations, and accumulate signatures into a compact signature bank that supports rehearsal-free signature matching at inference. To further sharpen within-task discrimination, we introduce class anchors that act as dynamic, task-aware biases on node representations through a learnable mapping. We theoretically show that hypernetwork-mediated parameter sharing is functionally equivalent to interpolating across per-task heads, and that this interpolation tightens the continual generalization bound. Extensive experiments demonstrate that Graph2Hyper attains state-of-the-art accuracy while keeping the trainable parameter budget nearly constant as the task stream grows.",
+  "abstract_ja": "",
+  "authors": [
+    "Yue Hou",
+    "Shangzhe Li",
+    "Junran Wu",
+    "Yingke Su",
+    "Ke Xu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10231",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Graphs encountered in practice rarely arrive as a single static snapshot. Instead, they are observed as a stream of tasks whose distributions drift over time, and a deployed model is expected to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Graph2Hyper: On-the-Fly Predictor Synthesis with One Hypernetwork for Drifting Graph Streams",
+  "url": "https://arxiv.org/abs/2612.10231",
+  "use_case": ""
+}

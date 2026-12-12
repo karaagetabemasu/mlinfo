@@ -1,0 +1,31 @@
+{
+  "abstract": "Deep neural networks exhibit a strong inductive bias towards simplicity, often latching onto spurious correlations such as background texture or color that act as confounding cues during prediction. This reliance is particularly acute in datasets dominated by bias-aligned samples, where such shortcuts minimize training error efficiently but severely hamper generalization to bias-conflicting instances where the correlations break down. Traditional mitigation strategies typically employ a dual-model framework where a biased model passively identifies difficult samples to guide the training of a debiased classification model. However, this passive approach often fails to fully isolate the bias, as the biased model is not explicitly penalized for learning task-relevant features. In this work, we introduce Bias Enforcement (BEN), a novel training paradigm that actively amplifies the inductive bias of the biased model to enforce a cleaner separation of features. Unlike methods that rely on rigid architectural pruning or expensive contrastive negative mining, BEN employs a Relative Bias Score (RBS) to modify the optimization trajectory of the biased model. This score dynamically upweights samples that are statistically distinguishable via spurious cues but challenging for the target task, compelling the biased model to specialize intensely in spurious patterns. By transforming the biased model into a highly specialized shortcut expert, we effectively immunize the debiased model against confounding features, allowing it to focus exclusively on invariant representations. The proposed approach seamlessly augments existing reweighting frameworks. Empirical evaluations demonstrate that BEN significantly improves the performance of state-of-the-art techniques, highlighting the untapped potential of optimizing the biased branch itself.",
+  "abstract_ja": "",
+  "authors": [
+    "Divyaansh Mertia",
+    "Pratik Mazumder"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16263",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Deep neural networks exhibit a strong inductive bias towards simplicity, often latching onto spurious correlations such as background texture or color that act as confounding cues during prediction.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
+  "url": "https://arxiv.org/abs/2612.16263",
+  "use_case": ""
+}

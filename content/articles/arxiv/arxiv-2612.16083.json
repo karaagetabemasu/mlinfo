@@ -1,0 +1,34 @@
+{
+  "abstract": "Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are omitted, actions are left incomplete, and characters drift from their reference images. The same failure in the clip generated for a shot may stem from different inputs, such as the prompt, the reference images, or the keyframe, and the clip alone does not reveal which input is responsible. Existing approaches to correcting these failures either resample without revising the inputs, or revise the inputs but carry a single candidate from one round to the next. Since it is unknown in advance which correction will resolve a failure, several corrections have to be tried and their results kept. We present ShotFix, a training-free multi-agent framework that corrects each shot by a tree search over corrections. The search is carried out by four VLM-based agents, which evaluate clips, propose corrections, select which corrections to run, and connect the finalized shots. In specific, an Evaluator reports the failures of each clip. A Proposer expands a failed clip into several corrections, each revising a different input that may be at fault. Instead of running every correction, a Selector reasons over the global record of the tree to decide which ones to run. Finally, a Connector carries newly introduced objects, places, and lasting state changes to the following shots. Experiments on 30 multi-shot scripts show that ShotFix outperforms existing video generation agents in script following, cross-shot consistency, and motion quality.",
+  "abstract_ja": "",
+  "authors": [
+    "Hyomin Kim",
+    "Seohwan Yun",
+    "Ye Rin Kim",
+    "Donghwan Chi",
+    "Yongjin Kim"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16083",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+  "url": "https://arxiv.org/abs/2612.16083",
+  "use_case": ""
+}

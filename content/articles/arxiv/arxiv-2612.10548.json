@@ -1,0 +1,26 @@
+{
+  "abstract": "Mean-field models of self-attention treat tokens as particles on a sphere that move under each other's influence. When the query-key interaction matrix is symmetric, this motion typically lowers an energy and the tokens come to rest, often in clusters. Trained interaction matrices, however, are far from symmetric, and we ask what the antisymmetric part does in unmasked self-attention. We show that the antisymmetric part leaves the energy unchanged at first order but changes the motion: it adds a rotation that no energy can produce, with any mobility, so resting states give way to rotating ones. When the value matrix pushes tokens apart, we describe these states explicitly: a rotating uniform distribution, and a metastable rotating ring that breaks up into a locally attracting rotating triangle of three clusters. When the value matrix pulls, or is matched to the interaction matrix, these rotating states do not form, and the tokens collapse into clusters or come to rest. In trained GPT-2 and BERT heads, the antisymmetric part accounts for about half of the instantaneous token velocity (0.43 under GPT-2's causal mask), and removing it from all heads of the full GPT-2 network raises the next-token loss by 1.7 nats on average, seven times the effect of a random antisymmetric part of the same size. Most heads also pull and eventually collapse the tokens, which is why clustering theory still applies to them, while the few heads that only push keep their tokens moving.",
+  "abstract_ja": "",
+  "authors": [
+    "Muyi Lin",
+    "William Chang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10548",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Mean-field models of self-attention treat tokens as particles on a sphere that move under each other's influence. When the query-key interaction matrix is symmetric, this motion typically lowers an…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "From Rest to Rotation: Antisymmetric Attention Creates Rotating Steady States in Mean-Field Transformer Dynamics",
+  "url": "https://arxiv.org/abs/2612.10548",
+  "use_case": ""
+}

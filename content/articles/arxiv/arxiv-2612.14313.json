@@ -1,0 +1,35 @@
+{
+  "abstract": "Subject-to-video (S2V) generation requires preserving a reference subject's identity while synthesizing text-guided actions in new contexts. Existing training pipelines commonly learn reference conditioning from image-video pairs, tying the scale and diversity of subject supervision to the availability of suitable target videos. We observe that image pairs depicting the same subject across poses, viewpoints, or scenes already reveal which appearance cues should persist through visual changes, while pretrained video models provide a prior for temporal dynamics. Motivated by this complementarity, we introduce Decoupling of Subject and Motion (DeSMo), a novel S2V framework that learns reference conditioning from large-scale image pairs while preserving pretrained motion generation capabilities. DeSMo first trains a motion controller on static clips and ordinary dynamic videos to establish static and dynamic generation modes. It then freezes the controller and pretrained backbone and learns reference conditioning from image pairs under static supervision. An independent reference correction branch decouples reference computation from the controller's intermediate representations, while a learnable aggregation head fuses their velocity predictions with that of the unmodified backbone. This design enables dedicated subject adaptation without paired target videos and supports dynamic video synthesis by switching the controller to its dynamic mode at inference. Built on Wan2.1-1.3B and trained with 1.4M image pairs for reference adaptation, DeSMo outperforms the evaluated 1.3B baselines on six of seven metrics on the Single-Domain split of OpenS2V-Eval.",
+  "abstract_ja": "",
+  "authors": [
+    "Jie Qin",
+    "Yiming Hao",
+    "Jiayi Zhu",
+    "Zhongjin Luo",
+    "Xiaoguang Han"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14313",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Subject-to-video (S2V) generation requires preserving a reference subject's identity while synthesizing text-guided actions in new contexts. Existing training pipelines commonly learn reference…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DeSMo: Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion",
+  "url": "https://arxiv.org/abs/2612.14313",
+  "use_case": ""
+}

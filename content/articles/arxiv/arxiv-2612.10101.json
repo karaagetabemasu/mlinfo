@@ -1,0 +1,31 @@
+{
+  "abstract": "Random forests (RF) are among the most popular off-the-shelf machine learning algorithms for tabular data, with wide applications in fields such as neuroscience and finance. However, they can be computationally expensive for massive datasets. Existing works such as ranger have improved the speed of RF by compactly representing the data, but its advantage remains somewhat limited to cases where the features have low cardinality. For RF with high cardinality and continuous features, the computational bottleneck remains an open problem. Building on a premise that the split criterion for classification and regression trees (CART) can be approximated well by a smooth function for very large data sets, we propose lightRF, an algorithm that replaces the exhaustive search by a fast gradient descent optimization for large nodes. Our core premise of local smoothness of CART split criterion in massive data enables integrating ideas from optimization literature into building fast RF and may be applicable to other tree ensembles such as gradient boosting. We provide a statistical guarantee for an asymptotic version of our algorithm by observing that optimizing the CART split criterion is equivalent to estimating a single change point in mean using a cumulative sum (CUSUM) statistic. We show that the split fraction found by this search for a given node and feature is a consistent estimator of the true change fraction and that in large samples its normalized gain approaches that of exhaustive search used in CART. We compare lightRF against ranger and randomForest for classification and regression tasks on both synthetic and OpenML data sets, showing 45-82% and 64-98% reduction in runtime relative to ranger and randomForest, respectively, with broadly comparable aggregate predictive performance. Our implementation is open-sourced at https://github.com/skswaminathan/lightRF/.",
+  "abstract_ja": "",
+  "authors": [
+    "Shreyas Swaminathan",
+    "Sumanta Basu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/skswaminathan/lightRF",
+  "hasCode": true,
+  "id": "arxiv-2612.10101",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Random forests (RF) are among the most popular off-the-shelf machine learning algorithms for tabular data, with wide applications in fields such as neuroscience and finance. However, they can be…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "tabular"
+    ],
+    "task": [
+      "classification",
+      "regression"
+    ]
+  },
+  "title": "lightRF: Accelerating Random Forests with Continuous Optimization",
+  "url": "https://arxiv.org/abs/2612.10101",
+  "use_case": ""
+}

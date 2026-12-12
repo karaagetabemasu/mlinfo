@@ -1,0 +1,36 @@
+{
+  "abstract": "Understanding object position and image scale is fundamental to object localization in Large Vision-Language Models (LVLMs). Yet, how they encode such spatial information is still not well understood. In this paper, we uncover two distinct mechanisms underlying these spatial attributes. We show that object position is encoded by a sparse subset of visual tokens. Through theoretical analysis of Rotary Position Embeddings (RoPE), we identify an implicit coordinate system whose real- and imaginary-axis references can be determined in closed form. The corresponding visual tokens, termed Implicit Visual Coordinates (IVC), play a crucial role in localization: removing background tokens substantially degrades grounding accuracy, while reinstating only the 10% of IVC tokens largely recovers the performance. In contrast, image scale is encoded through the absolute position embeddings (abs-PE) of the vision encoder rather than a specific subset of tokens. Padding the input image systematically contracts predicted bounding boxes. This effect persists even after padding tokens are removed. Remapping the abs-PE of retained tokens to the original unpadded grid restores the correct scale. Based on these findings, we develop IVC-Prune, a training-free, prompt-aware token pruning method that preserves both semantically relevant foreground and IVC tokens. Across five representative LVLMs and twenty benchmarks, IVC-Prune removes 50% of visual tokens while retaining over 99% of vanilla performance. We further extend the approach to video with IVC-Prune+, which adaptively allocates the token budget across frames and achieves vanilla accuracy using only 10% of the visual tokens. The source code is available at https://github.com/sunzc-sunny/IVC-Prune-Plus.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhichao Sun",
+    "Yidong Ma",
+    "Gang Liu",
+    "Feilong Chen",
+    "Fenglong Xie"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/sunzc-sunny/IVC-Prune-Plus",
+  "hasCode": true,
+  "id": "arxiv-2612.10504",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Understanding object position and image scale is fundamental to object localization in Large Vision-Language Models (LVLMs). Yet, how they encode such spatial information is still not well understood.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Revealing Object Localization Mechanisms via Implicit Coordinates and Scale in LVLMs",
+  "url": "https://arxiv.org/abs/2612.10504",
+  "use_case": ""
+}

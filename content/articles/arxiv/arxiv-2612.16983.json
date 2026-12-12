@@ -1,0 +1,27 @@
+{
+  "abstract": "Spacecraft attitude control traditionally requires extensive per-mission engineering---hand-tuned gains, mission-specific mode logic, and conservative operating envelopes---that breaks down when on-orbit conditions deviate from ground assumptions. We present a feasibility-aware attitude trajectory planner that replaces this hand-engineered stack with continuous planning from a digital twin. Built on the ALTRO trajectory optimization algorithm, the planner accepts high-level pointing goals and reasons over future time-varying control authority, respecting the full nonlinear dynamics and actuator constraints directly---without collocation or slack variables. Because trajectories are produced by forward integration, every returned trajectory is dynamically consistent with the modeled spacecraft. When a goal cannot be met within the modeled constraints, the planner returns a bounded, best-effort trajectory rather than exceeding actuator authority or diverging. It also emits time-varying LQR gains for closed-loop tracking, providing robustness to unmodeled disturbances, estimation error, and sensor noise without anticipating them at the planning stage. Monte Carlo simulations (100 runs, 1000 s, randomized orientation, goal, rate, and orbit, under disturbances excluded from the planner's model) show 84% of reduced-attitude slews converging ($<5^\\circ$, mean 3.8 degrees) for a magnetorquer-only spacecraft versus 27% (mean 21.5 degrees) for PD control, and 94% for full-attitude slews (mean 1.2 degrees) versus 90% (mean 9.1 degrees) with a single reaction wheel added. The same framework spans magnetorquer-only, hybrid, and full reaction-wheel configurations with minimal reconfiguration, handling momentum management and desaturation implicitly within slews and pointing. Implemented in C++ for embedded-class processors, it replans continuously on overlapping horizons.",
+  "abstract_ja": "",
+  "authors": [
+    "Patrick McKeen",
+    "Niclas Scheuer",
+    "Kerri Cahoy"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16983",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Spacecraft attitude control traditionally requires extensive per-mission engineering---hand-tuned gains, mission-specific mode logic, and conservative operating envelopes---that breaks down when…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "A Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
+  "url": "https://arxiv.org/abs/2612.16983",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "To extend a Tajik text embedder to Kazakh, Uzbek and Kyrgyz, one can continue training the Tajik model on the new languages, or train the released base model on all four languages at once. We compare the two on multilingual-e5-large-instruct (560M), starting from our Saidzoda-Tajik-E5-Large: arm A continues the Tajik model on 135,000 Kazakh, Uzbek and Kyrgyz pairs with a quarter of the Tajik pairs and half of the English and Russian replay (214,904 pairs, 430 steps), and arm B trains the base model on the same new pairs with all the Tajik and replay pairs (370,140 pairs, 732 steps). Apart from our own earlier EmbeddingGemma model, we know of no retrieval embedder trained and evaluated for Tajik, Kazakh, Uzbek and Kyrgyz together. We could not distinguish the two arms: their recall@10 intervals overlap on all 14 test sets and differ by at most 0.9 points, and both keep the Tajik scores of the Tajik model; so arm A reaches the same place in fewer steps when a Tajik model already exists. Both arms gain on Uzbek and Kyrgyz Wikipedia test sets built like their training questions, but on Belebele their recall@1 is below that of the Tajik model in Uzbek (86.6 to 83.3) and Kyrgyz (85.7 to 80.6 for arm A), while recall@10 stays within its intervals. Possible causes, none tested, are the title-style Uzbek and Kyrgyz training questions, the smaller Tajik share and the shift to Belebele's news and travel passages. At recall@1 the released BGE-M3 is ahead of both arms on Uzbek and Kyrgyz Belebele by 1.4 to 4.5 points. Of the 194 models with a published MTEB score on these tests, 10 (Kazakh) to 21 (Kyrgyz) score higher than the better arm, and our same-size Tajik E5 model is above both arms in all four. Of 6 Kazakh and 7 Uzbek embedders shared on Hugging Face that we scored, one per language scores higher at recall@1, by 0.3 to 1.6 points, within overlapping recall@10 intervals.",
+  "abstract_ja": "",
+  "authors": [
+    "Tohir Saidzoda",
+    "Madina Abdusalomzoda",
+    "Nekruz Maxudov",
+    "Bedil Karimov",
+    "Abubakr Abdullozoda"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09054",
+  "likes_count": 0,
+  "publishedAt": "2026-12-05",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "To extend a Tajik text embedder to Kazakh, Uzbek and Kyrgyz, one can continue training the Tajik model on the new languages, or train the released base model on all four languages at once. We compare…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Saidzoda-CA-E5-Large: Two Ways to Add Kazakh, Uzbek and Kyrgyz to a Tajik Embedder",
+  "url": "https://arxiv.org/abs/2612.09054",
+  "use_case": ""
+}

@@ -1,0 +1,35 @@
+{
+  "abstract": "Longitudinal retinal monitoring requires identifying where pathological changes occur and how they evolve across visits. Existing approaches either rely on costly pixel-level lesion annotations or formulate change detection as a pair-level classification task. The latter uses only coarse labels as supervision, while the underlying progression is driven by fine-grained spatial lesion changes, creating a supervision gap. Moreover, post-hoc explanations of such models provide limited insight into which lesions persist, resolve, or newly appear between visits. We propose LesionTrace, a weakly supervised framework for lesion-guided change detection in longitudinal retinal optical coherence tomography(OCT). LesionTrace predicts the direction of disease activity change while providing clinically meaningful maps that visualize lesion evolution. By combining pseudo-lesion supervision with a directional learning objective, LesionTrace encourages the model to focus on disease-related structural changes rather than clinically irrelevant image differences. These components enable LesionTrace to localize lesion regions at each visit and decompose lesion evolution into content changes within persistent lesions and extent changes corresponding to newly appearing or resolving lesions. LesionTrace is trained on longitudinal neovascular age-related macular degeneration(nAMD) data using pair-level change labels. For spatial evaluation, LesionTrace is assessed on per-visit lesion localization and pair-level lesion-change localization, demonstrating generalization to an unseen nAMD patient population and an unseen retinal disease. Compared with post-hoc explanations, LesionTrace improved change-localization AUPRC by 12.4 percentage points and visit-level lesion-localisation AUPRC by 37.3 percentage points.",
+  "abstract_ja": "",
+  "authors": [
+    "Marzieh Oghbaie",
+    "José Morano",
+    "Taha Emre",
+    "Botond Fazekas",
+    "Günther Weigert"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15021",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Longitudinal retinal monitoring requires identifying where pathological changes occur and how they evolve across visits. Existing approaches either rely on costly pixel-level lesion annotations or…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "LesionTrace: A Weakly-Supervised Lesion-Grounded Change Detection for Disease Activity Monitoring in Longitudinal Retinal Imaging",
+  "url": "https://arxiv.org/abs/2612.15021",
+  "use_case": ""
+}

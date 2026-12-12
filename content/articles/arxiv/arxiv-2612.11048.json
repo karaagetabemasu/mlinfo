@@ -1,0 +1,34 @@
+{
+  "abstract": "Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference gradient on high-quality held-out data. Applying this approach to multimodal midtraining raises two challenges: reference gradients are biased by side information such as media, prompts and answer formats, and score levels differ across task categories, so global ranking distorts the data composition. We address these challenges with contrastive influence scoring and bucketed filtering. For each reference sample, we construct a corrupted answer with the same media, prompt and format. Subtracting the corrupted-answer gradient from the correct-answer gradient cancels their shared bias. Under the paper's assumptions, this contrastive reference is proportional to the negative gradient of the two-answer Group Relative Policy Optimization (GRPO) objective, so high-scoring training samples imitate a GRPO update. Bucketed filtering ranks samples within each task category and retains the same share of each bucket's model-input tokens. The contrastive reference changes score correlations with judged correctness from negative to positive across all six multimodal domains; ranking within buckets further improves agreement while preserving the data composition. We apply the filter to image data during midtraining of the mixture-of-experts model MM-35B-A3B. Across 20 image benchmarks, the fitted unfiltered learning curve requires about 1.7 times as many updates to match the filtered run's performance at 60 updates. On the dense model MM-8B, keeping the top half and top quarter yields about 4% and 9% lower image benchmark perplexity, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Siyu Chen",
+    "James",
+    "Auden",
+    "Steveyves",
+    "Yonglong Tian"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11048",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Contrastive Influence Score for Improving Midtraining on Multimodal Understanding",
+  "url": "https://arxiv.org/abs/2612.11048",
+  "use_case": ""
+}

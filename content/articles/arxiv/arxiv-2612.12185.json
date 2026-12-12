@@ -1,0 +1,31 @@
+{
+  "abstract": "We introduce Tokenized Neural Fields (TNF), a unified framework for representing continuous signals through a compact set of learnable tokens. The tokens are optimized against a shared coordinate-conditioned decoder. Unlike encoder-based pipelines or global latent codes, TNF provides a structured tokenization in which tokens interact with coordinate queries via cross-attention. By learning tokens directly through gradient-based optimization rather than from fixed grids or patches, TNF naturally handles the sparse, scattered, non-uniform observation regimes that are characteristic of scientific data. We validate TNF across 1D functions, 2D physical fields (Navier-Stokes fluid dynamics and simulated black-hole imaging), ERA5 weather reanalysis, 2D natural images, and 3D scenes. We show that TNF reconstructs signals more accurately than grid-based and image encoders whose representations are the same size or up to an order of magnitude larger, when trained on the same data. This comes at the cost of test-time optimization of the tokens. With a learned prior over the tokens, posterior sampling reaches a lower CRPS and posterior-mean error than Gaussian and neural processes when observations are sparse. TNF tokens further develop content-adaptive attention without supervision, support interpolation between signals, and support downstream generative modeling. Together these results position learned tokenization as a flexible primitive for representing and reasoning about continuous scientific signals.",
+  "abstract_ja": "",
+  "authors": [
+    "Azmi Haider",
+    "Dan Rosenbaum"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.12185",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "attention",
+  "summary": "We introduce Tokenized Neural Fields (TNF), a unified framework for representing continuous signals through a compact set of learnable tokens. The tokens are optimized against a shared…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Tokenized Neural Fields: Structured Representations of Continuous Signals",
+  "url": "https://arxiv.org/abs/2612.12185",
+  "use_case": ""
+}

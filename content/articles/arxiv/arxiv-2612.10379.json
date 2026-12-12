@@ -1,0 +1,36 @@
+{
+  "abstract": "Long video comprehension has emerged as a vital frontier in multimodal intelligence, yet existing Large Multimodal Models (LMMs) face severe scalability bottlenecks in high-throughput scenarios with massive concurrent queries. Conventional paradigms redundantly re-encode lengthy visual-audio streams for every incoming request or rely on fragile, fragmented pipelines across disparate models. In this paper, we propose the Reflective Memory-Augmented Video Agent (ReMAVA), an end-to-end framework enabling synergistic visual-audio reasoning within a unified model architecture. ReMAVA introduces a decoupled dual-level memory: an asynchronous recorder pre-builds a query-agnostic persistent memory as a reusable chronological index across queries, while the unified agent maintains a query-specific working memory online to track dynamic reasoning traces and cross-step evidence. By seamlessly toggling between structured memory retrieval and selective fine-grained inspection over raw multimodal streams, ReMAVA effectively resolves the trade-off between perception efficiency and fine-grained localization. To train the agent over extensive temporal horizons, we introduce a Proximity-aware Localization Reward under reinforced learning. Compared to conventional IoU-based reward, our reward provides dense, scale-invariant distance guidance, steering the agent toward precise evidence localization. Extensive experiments across four challenging long video benchmarks demonstrate that ReMAVA consistently outperforms competitive baselines. Further analysis confirms its strong reflective reasoning capability, exhibiting notable robustness against corrupted persistent memories while maintaining superior efficiency-accuracy trade-offs.",
+  "abstract_ja": "",
+  "authors": [
+    "Chulun Zhou",
+    "Chunkang Zhang",
+    "Xingjie Zhuang",
+    "Jialong Tang",
+    "Baosong Yang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10379",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Long video comprehension has emerged as a vital frontier in multimodal intelligence, yet existing Large Multimodal Models (LMMs) face severe scalability bottlenecks in high-throughput scenarios with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Reflective Dual-level Memory-augmented Agent for Long Video Comprehension",
+  "url": "https://arxiv.org/abs/2612.10379",
+  "use_case": ""
+}

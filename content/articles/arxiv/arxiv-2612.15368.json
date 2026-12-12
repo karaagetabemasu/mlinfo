@@ -1,0 +1,27 @@
+{
+  "abstract": "Research-level Lean 4 formalizations require locating and composing paper-local definitions and helper lemmas across hundreds of thousands of files, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated documents. We introduce HyperLean, a unified 72-build Lean 4 AND-OR proof hypergraph (17.24M declarations and 164.3M proof-premise records) with frozen whole-paper splits, transitive sorry/axiom taint tags, dual leak-free and complete graph releases, and two 1,000-theorem 10-domain kernel-verified evaluation benchmarks (val_balanced_1000 and test_balanced_1000). To train provers that retrieve and compose lemmas without oracle premise lists, we propose 50/50 Unified Random-Hypergraph Continual Pretraining (CPT), which mixes plain whole-file Lean 4 sequences with static zero-leakage hypergraph-search trajectories whose tool-response tokens are masked from the loss, paired with controlled dependency-cone supervision and a four-stage canonical Lean 4 kernel gate. After only 18.6% of one CPT epoch on Qwen3.5-9B (without SFT or RL), a single checkpoint lifts test_balanced_1000 greedy pass@1 from 0.20% (2/1,000) to 6.60% (66/1,000) in bare proving (10.80% hybrid@8) and 12.30% (123/1,000, 61.5x) under autonomous hypergraph search with zero oracle premises, reaching 20.10% (201/1,000, p = 3.8e-20) at hybrid@8 across all 10 domains.",
+  "abstract_ja": "",
+  "authors": [
+    "Lin Yao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15368",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Research-level Lean 4 formalizations require locating and composing paper-local definitions and helper lemmas across hundreds of thousands of files, yet raw repositories remain unstratified,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs",
+  "url": "https://arxiv.org/abs/2612.15368",
+  "use_case": ""
+}

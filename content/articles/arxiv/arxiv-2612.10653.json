@@ -1,0 +1,34 @@
+{
+  "abstract": "Concept erasure in single-stream diffusion transformers is challenging because text and image tokens share attention projections, making parameter-level modification prone to cross-modal interference. While recent efforts like Z-Erase address this coupling through stream-disentangled parameter optimization, they still rely on training additional adapters with limited effectiveness. We introduce TRACE (Training-Free Activation-Steered Concept Erasure), a framework that selectively intervenes on text-token activations entering shared Key and Value projections, without updating pretrained weights. TRACE extracts layer-specific concept directions from contrastive prompts and regulates their application through bounded token-wise alignment gating and a sampling-step schedule. A Top-1 direction bank further enables simultaneous multi-concept erasure. Experiments on Z-Image Turbo show effective concept erasure while faithfully preserving benign generation across diverse scenarios. Specifically, TRACE reduces the I2P nudity detection rate from 9.21% to 1.00% with negligible distributional drift. Under Qwen evaluation, TRACE achieves 97.50%-100% clean-conditioned erasure success across five diverse concept targets alongside 96.95% clean-conditioned joint erasure success for three targets. TRACE also shows improved resistance under the evaluated adversarial prompting protocols, with only 1.64% additional inference latency.",
+  "abstract_ja": "",
+  "authors": [
+    "Wancheng Zhang",
+    "Juan Wen",
+    "Wanli Peng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10653",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Concept erasure in single-stream diffusion transformers is challenging because text and image tokens share attention projections, making parameter-level modification prone to cross-modal…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "TRACE: Training-Free Activation-Steered Concept Erasure for Single-Stream Diffusion Transformers",
+  "url": "https://arxiv.org/abs/2612.10653",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "In embodied human-robot interaction, people often refer to objects with underspecified language and behavioral cues such as gaze, for example saying \"clean that\" while looking at a vase. Vision-language models (VLMs) can read such behavior from images but cannot directly use the precise gaze direction a robot's sensors record. We study how to feed gaze directly into a VLM's input for object grounding, in three stages. Because the source interaction data contain no images, we first reconstruct the scenes in a virtual environment and render them from user, robot, and distributed viewpoints, and we train a gaze-alignment model that predicts when the user is attending to the target. Stage 1 then compares design choices in a fully crossed experiment: which camera view to use, whether to keep all frames or only the single predicted target-attended frame, and how to inject gaze (none, a visible marker on the frame, or patch-level feature weighting). Task-specific adaptation mattered most: the fine-tuned model outperformed both its untuned base and GPT-4o on target-related questions, and keeping the whole frame sequence beat using one frame. Gaze was not uniformly useful, since drawing it on every frame can hide the object and reduce accuracy on object type, color, and shape. Stage 2 therefore adopts a hybrid design that shows the gaze marker only on the predicted target-attended frame and leaves the rest of the clip untouched; it was the most balanced across question types, and no alternative significantly outperformed it. In Stage 3, a model adapted only on the virtual data improved on instructions collected in a real office, most clearly for relative position, which suggests that virtual reconstruction is a practical way to gather behavior-grounded interaction data.",
+  "abstract_ja": "",
+  "authors": [
+    "Kexin Liu",
+    "Makayla Chang",
+    "Yundi Zhang",
+    "Lesong Jia",
+    "Changliu Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14553",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "In embodied human-robot interaction, people often refer to objects with underspecified language and behavioral cues such as gaze, for example saying \"clean that\" while looking at a vase.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction",
+  "url": "https://arxiv.org/abs/2612.14553",
+  "use_case": ""
+}

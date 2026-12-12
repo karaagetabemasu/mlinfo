@@ -1,0 +1,30 @@
+{
+  "abstract": "In long-tailed recognition, the benchmarks Places-LT and ImageNet-LT provide a class-balanced validation split of 20 images per class, 7,300 and 20,000 labels in total. The classifier-stage comparisons we audited use it to select hyperparameters or checkpoints, to estimate the class prior, or to meta-learn example weights or augmentation covariances. However, none reports fitting a classifier on it alone. We audit this label use and compare fourteen classifier-stage mechanisms under one retraining routine, each using the split only for selection (selection-only), and ten of them also in a split-fitting variant that fits the classifier on the split as well. On our checkpoints, classifier retraining (cRT), warm-started from the first-stage classifier, gains 3.67 and 1.40 points in balanced accuracy from fitting on the split. These gains exceed the 2.54 and 0.26 points by which the strongest selection-only mechanism, an oracle comparator selected on test, leads cRT. With the same balanced labels and learning-rate selection, a refit of the checkpoint's classifier on the split alone and cRT trained on the long-tailed set plus the split differ by at most 0.20 points, within class-bootstrap intervals that include zero, and by at most 0.17 points on six released checkpoints. When the same k labels per class must serve fitting and selection alike, both overtake tuned logit adjustment from five to ten labels per class onward, with class-bootstrap support. Comparisons that mix split-fitting and selection-only methods may therefore conflate classifier-stage mechanisms with their balanced-label use. For benchmarks that provide the balanced split, we recommend separate tracks for selection-only and split-fitting methods. In addition, each method should report how it uses the split and be compared with baselines that use the same labels.",
+  "abstract_ja": "",
+  "authors": [
+    "Thomas Gorges",
+    "Vincent Christlein"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15422",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In long-tailed recognition, the benchmarks Places-LT and ImageNet-LT provide a class-balanced validation split of 20 images per class, 7,300 and 20,000 labels in total. The classifier-stage…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition?",
+  "url": "https://arxiv.org/abs/2612.15422",
+  "use_case": ""
+}

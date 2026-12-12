@@ -1,0 +1,35 @@
+{
+  "abstract": "Anomaly detection (AD) identifies departures from normality, while change detection (CD) identifies changes relative to an earlier observation of the same scene. We hypothesize that pretrained vision models encode latent differential knowledge (LDK) that distinguishes these targets from ordinary variation, and ask whether some of the same neurons carry this information in both tasks. To test this hypothesis, DiffNeuron measures differential selectivity by comparing a unit's mean absolute activation difference on labeled targets with its mean on the background. This criterion selects one layer per frozen backbone and ranks the native neurons in that layer separately for each dataset. Calibration determines how many neurons to retain. At each token, the Euclidean distance between the selected activation vectors of the reference and observation gives the detection score. We evaluate three vision models on 14 datasets spanning eight subdomains, including audio and ECG signals represented as images. On all 12 visual datasets, the selected DINOv3-L neurons yield a higher area under the receiver operating characteristic curve (AUROC) at the token level than all neurons in the same layer. On two additional image manipulation localization datasets, 13 neurons that recur across AD and CD transfer without reselection. They achieve pixel AUROCs of $0.675$ on CASIA v1 and $0.695$ on AutoSplice, exceeding both the full readout and the mean of equally sized random subsets. The code is available at https://github.com/hongyi-lab/DiffNeuron",
+  "abstract_ja": "",
+  "authors": [
+    "Hongyi Gao",
+    "Chuancheng Shi",
+    "Hengzhi Chen",
+    "Kun Hu",
+    "Fei Shen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/hongyi-lab/DiffNeuron",
+  "hasCode": true,
+  "id": "arxiv-2612.14741",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Anomaly detection (AD) identifies departures from normality, while change detection (CD) identifies changes relative to an earlier observation of the same scene. We hypothesize that pretrained vision…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "DiffNeuron: Decoding Latent Differential Knowledge in Vision Foundation Models",
+  "url": "https://arxiv.org/abs/2612.14741",
+  "use_case": ""
+}

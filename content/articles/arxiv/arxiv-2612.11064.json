@@ -1,0 +1,30 @@
+{
+  "abstract": "Recent work has found models trained with Reinforcement Learning with Verifiable Rewards (RLVR) forget what they learned during training within the same run. We propose a new measurement that counts this within-task forgetting, while accounting for the sampling error of prompt completions. Our measurement confirms that forgetting occurs when training using Dr.\\ GRPO with the default learning rate of verl. It detects no forgetting while validation accuracy makes the first 90\\% of its gain, and most of the forgetting builds up after accuracy has plateaued. We investigate whether imposing a KL penalty reduces forgetting, and find that holding the policy close to its plateau weights reduces forgetting but reduces further learning just as much. To study the causes of such forgetting, we split each optimizer step into an expected update and update noise. By freezing Adam's second moment and varying the expected update and the update noise independently, we find that forgetting grows in proportion to the update-noise variance. We turn these findings into a fixed-compute method called Adaptive Group Number (AGN). AGN moves answers from prompts that carry no gradient to prompts that still carry learning signal to reduce the update noise, and estimates the change in Adam's second moment to prevent Adam's renormalization from scaling the update noise back up. At three times the default learning rate, AGN removes two thirds of the forgetting on Qwen3-0.6B and achieves 2.4 points higher accuracy on the validation set under Dr.~GRPO. AGN also forgets less on Qwen3-1.7B and Llama-3.2-1B-Instruct, and under PPO and~DAPO.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhijie Xia",
+    "Samuel Oliveira",
+    "Haruto Tanaka",
+    "A. Rupam Mahmood"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11064",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Recent work has found models trained with Reinforcement Learning with Verifiable Rewards (RLVR) forget what they learned during training within the same run. We propose a new measurement that counts…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR",
+  "url": "https://arxiv.org/abs/2612.11064",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "Most 3D registration methods assume observations of the same underlying geometry. Aligning different instances, both within and across object categories, is particularly challenging: geometry varies, and partial observations may share little or no visible structure. We tackle cross-instance and cross-category point-cloud alignment over the full SO(3) rotation space, using only geometry coordinates and without requiring overlapping regions or explicit point correspondences. Our key insight is that successful alignment requires understanding both what structures are observed and how they are oriented. We learn to infer semantic features directly from geometry, even for partial observations containing spatially disconnected regions, and combine them with SO(3)-equivariant geometric features through novel semantically guided pooling. The resulting representations enable correspondence-free, feed-forward pairwise alignment via closed-form Procrustes. For single-object canonicalization, we introduce a learnable canonical feature reference, jointly optimized with the equivariant representation, enabling independent alignment to a shared canonical frame through the same mechanism. On ShapeNetCore, our pairwise approach reduces partial-to-partial macro median rotation error from 123.5$^\\circ$ to 8.2$^\\circ$ and improves Acc@15$^\\circ$ from 0.7% to 70.4%. Our canonicalization approach achieves 3.4$^\\circ$ median error and 82.9% Acc@15$^\\circ$. A single pairwise model trained on mixed-category pairs enables direct alignment across 55 cross-category combinations, achieving 2.4$^\\circ$ median error and 90.3% Acc@15$^\\circ$ on complete objects, and 9.9$^\\circ$ and 66.8% on partial observations, without independent canonicalization. We further demonstrate robustness to near-opposite viewpoints and zero-shot transfer to real scans. Project page: https://royamoyal.github.io/SamePoseDifferentPieces",
+  "abstract_ja": "",
+  "authors": [
+    "Roy Amoyal",
+    "Ianir Ideses",
+    "Sagie Benaim",
+    "Tal Darom"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14494",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Most 3D registration methods assume observations of the same underlying geometry. Aligning different instances, both within and across object categories, is particularly challenging: geometry varies,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling",
+  "url": "https://arxiv.org/abs/2612.14494",
+  "use_case": ""
+}

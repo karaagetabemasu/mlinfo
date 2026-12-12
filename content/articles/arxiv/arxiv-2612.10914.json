@@ -1,0 +1,30 @@
+{
+  "abstract": "Existing Shapley value-based Federated Learning (FL) methods assign each client a single contribution score, yet a client with limited individual utility can become highly valuable when paired with a complementary partner. We propose FedInteract, to our knowledge the first FL method to form coalitions from Shapley Interaction Indices between clients. FedInteract approximates n-th order Shapley Interaction Indices to quantify synergies and redundancies among subsets of up to n clients, groups clients with strong positive interactions into learning coalitions, and aggregates updates hierarchically, first within coalitions to exploit complementarity, then across coalitions to preserve diversity. Because it operates solely on the server-side aggregation step, it wraps any communicate-then-aggregate FL method at no additional communication cost. Two server-side optimization routines, gradient pre-caching and client drift detection, reduce repeated interaction estimation to a fraction of its naive cost. We formulate coalition formation for arbitrary-order interactions and instantiate and evaluate it at the 2nd (pairwise) order. Experimental results across vision and language benchmarks under non-IID partitions show that FedInteract can accelerate model convergence and improve per-class performance balance, particularly under severe data heterogeneity, while reducing to the underlying server aggregation method when no positive interactions are found.",
+  "abstract_ja": "",
+  "authors": [
+    "Manuel Röder",
+    "Frank-Michael Schleif"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10914",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "feature",
+  "summary": "Existing Shapley value-based Federated Learning (FL) methods assign each client a single contribution score, yet a client with limited individual utility can become highly valuable when paired with a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning",
+  "url": "https://arxiv.org/abs/2612.10914",
+  "use_case": ""
+}

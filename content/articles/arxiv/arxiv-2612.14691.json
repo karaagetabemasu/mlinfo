@@ -1,0 +1,31 @@
+{
+  "abstract": "Imitation error detection asks whether an egocentric execution correctly reproduces a standard exocentric demonstration. Existing fusion-based methods directly classify ego steps from aligned cross-view features, leaving the supporting reference relation implicit, while a single similarity score cannot distinguish step correspondence from execution correctness. We introduce PROVE, a structured Parse--Relate--Verify framework. Parse produces localized ego and exo step queries using view-specific encoders, progressive exo-to-ego reference injection, and a shared decoder. Relate separately predicts correspondence and correctness for every retained ego--exo pair, allowing an incorrectly executed step to remain associated with its intended reference. Verify performs order-aware soft reference assignment with a learnable null option and aggregates pairwise correctness into query-level predictions. This factorization exposes localized steps, reference assignments, pairwise execution quality, and null uncertainty, making the decision process inspectable and modular. On EgoMe under the SAVA-X protocol, PROVE achieves a new state of the art with 21.01 test mean error AUPRC and 58.34 tIoU, outperforming SAVA-X by 2.51 AUPRC points (13.6% relative) while preserving temporal localization. Results against a controlled cosine baseline further show that reference-conditioned assessment requires structured correspondence and verification rather than semantic similarity alone.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiang Li",
+    "Heqian Qiu",
+    "Zhaofeng Shi",
+    "Lanxiao Wang",
+    "Linfeng Xu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14691",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Imitation error detection asks whether an egocentric execution correctly reproduces a standard exocentric demonstration. Existing fusion-based methods directly classify ego steps from aligned…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "PROVE: Parsing Cross-View Steps, Relating Correspondence and Correctness, and Order-Aware Verification for Ego-to-Exo Imitation Error Detection",
+  "url": "https://arxiv.org/abs/2612.14691",
+  "use_case": ""
+}

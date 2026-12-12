@@ -1,0 +1,31 @@
+{
+  "abstract": "Selective search branches at the few steps of a reasoning trace where a different choice would change the outcome, found by probing: short continuations from the original step and from alternatives, compared by a verifier. The comparison is noisy, because the two continuations are sampled independently, and biased, because short continuations predict final outcomes imperfectly. We present Twin, which generates the continuations of the original and the alternative step with the same Gumbel noise, so each is an exact sample while the pair differs mainly through the changed step, and estimates the effect of a step from these paired differences. It races checkpoints with empirical-Bernstein bounds, so lower variance becomes fewer probes, and uses short probes only as control variates for complete continuations, which keeps the estimate unbiased. We prove that coupled differences are unbiased and lower in variance when paired outcomes correlate positively, and that racing needs probes in proportion to that variance. With Qwen2.5-7B on MATH, GSM8K, Blocksworld, and HumanEval, Twin reaches 80.4% macro accuracy, 1.1 points above racing with independent probes while using 24.8% fewer tokens, and recovers 82.1% of the most valuable checkpoints against 73.6%; coupling saves tokens only with variance-adaptive bounds.",
+  "abstract_ja": "",
+  "authors": [
+    "Jingyi Li",
+    "Xinyi Chen",
+    "Siyuan Guo",
+    "Yutong Zhang",
+    "Wei Song"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10605",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Selective search branches at the few steps of a reasoning trace where a different choice would change the outcome, found by probing: short continuations from the original step and from alternatives,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Same Noise, Different Step: Coupled Counterfactual Probes for Choosing Where Language Models Branch",
+  "url": "https://arxiv.org/abs/2612.10605",
+  "use_case": ""
+}

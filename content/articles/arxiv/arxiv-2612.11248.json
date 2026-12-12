@@ -1,0 +1,34 @@
+{
+  "abstract": "Autonomous tunnel inspection requires recognizing co-occurring defects, delineating their extent, and reporting the visual evidence for each finding. Uneven lighting and moisture can make cracks resemble construction joints, while rare field examples and fragmented annotations limit supervision. We present TunnelWeave, a vision-language framework for prompt-free inspection across thirteen defect categories. Before Qwen3.5-9B processes the image, a coordinate-aware coupling module aligns high-resolution spatial features from Segment Anything Model 2.1 with visual tokens. Shared class queries predict defect presence and pixel masks. An instruction-conditioned reporting pathway links findings to predicted regions and records out-of-vocabulary observations for human review. We harmonized and manually refined annotations for 8,889 infrastructure images and curated TunnelInstruct, a collection of 1,740 expert-reviewed instruction-response pairs. Category-specific validity maps and primary-target weighting support joint training with full-image and regional annotations. TunnelWeave achieves 91.57% recognition macro-F1 across eleven validation categories and 53.52% mean presence-gated IoU on fully annotated positive image-category pairs, the highest scores among the methods evaluated. On 134 images collected in operating tunnels, the same model achieves 81.86% macro-F1 across seven categories without field-specific fine-tuning or threshold recalibration. In a separate evaluation, 99.61% of image-level reports satisfy the reporting schema and 89.45% pass blinded expert review for visual factuality.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyang Xing",
+    "Zhihui Men",
+    "Sebastian Stichel",
+    "Zhuocheng Yu",
+    "Yuejian Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11248",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Autonomous tunnel inspection requires recognizing co-occurring defects, delineating their extent, and reporting the visual evidence for each finding. Uneven lighting and moisture can make cracks…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "TunnelWeave: Semantic-Spatial Vision-Language Coupling for Prompt-Free Grounding and Reporting of Tunnel Defects",
+  "url": "https://arxiv.org/abs/2612.11248",
+  "use_case": ""
+}

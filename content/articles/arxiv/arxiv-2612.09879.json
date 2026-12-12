@@ -1,0 +1,33 @@
+{
+  "abstract": "False claims about interest rates, growth figures, or listed companies can cause real economic harm, yet evidence-based verification of Vietnamese financial claims remains largely unstudied. We introduce ViFinFactCheck, a benchmark of 10,034 claim-evidence pairs labeled Supported, Refuted, or NEI, with evidence from Vietnamese financial news and official statistical and monetary publications. Claims are produced by label-controlled LLM generation, re-labeled blind by a second LLM, and adjudicated by a human; two blind annotators of 200 test pairs agree at 89.0% (Cohen's kappa = 0.84). We benchmark nine fine-tuned encoders over three seeds, five prompted LLMs, a reasoning LLM, and an open-corpus retrieval-augmented pipeline. With gold evidence, the test split is close to saturated: the strongest encoders reach 92.7-93.6% accuracy, prompted LLMs 92.9-95.2%, and reasoning does not help. A claim-only model reaches 77%, and on the 219 items it misclassifies, encoders drop to 67-81% while the three LLMs that took no part in construction keep 84-87%. On 286 double-annotated, naturally occurring claims, macro-F1 falls to 54-58 for encoders and 61-76 for LLMs, so scores on generated claims do not carry over to real ones. Retrieving evidence from the corpus costs 7-13 accuracy points, NEI is the hardest class, and dense retrieval alone outperforms fusion and reranking. The LLM used for label verification scores highest largely by reproducing its own annotations, and a composite reliability score does not outperform verbalized confidence for selective prediction.",
+  "abstract_ja": "",
+  "authors": [
+    "Tung Minh Tran",
+    "Tin Van Huynh",
+    "Kiet Van Nguyen",
+    "Ngan Luu-Thuy Nguyen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09879",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "False claims about interest rates, growth figures, or listed companies can cause real economic harm, yet evidence-based verification of Vietnamese financial claims remains largely unstudied. We…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation",
+      "retrieval"
+    ]
+  },
+  "title": "The Devil Is in the Digits: Verifying Vietnamese Financial Claims with ViFinFactCheck",
+  "url": "https://arxiv.org/abs/2612.09879",
+  "use_case": ""
+}

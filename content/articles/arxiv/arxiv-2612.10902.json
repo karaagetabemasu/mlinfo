@@ -1,0 +1,36 @@
+{
+  "abstract": "Despite recent advances in audio-visual dense video captioning (DVC), existing benchmarks and methods remain largely restricted to short clips under five minutes. However, real-world videos often last much longer with continuous visual and auditory events, leaving long-form audio-visual DVC systematically unassessed. To bridge this gap, we introduce LongAVCap-Bench, a benchmark comprising 260 long audio-visual videos (154.7 hours total, averaging 35.7 minutes) with human-verified checklists, evaluated by SODA_m for content coverage and multi-scale Fluency for discourse coherence. Beyond evaluation, scaling existing models to long videos faces a fundamental dilemma: full-context processing either exceeds context limits or degrades caption quality due to attention dilution over excessive tokens, whereas sparse sampling inevitably misses events and details. To overcome this challenge, we propose StreamScribe, a streaming framework that processes incoming streams frame by frame and emits segment captions at detected semantic boundaries. StreamScribe couples Streaming DVC Inference to maintain a bounded, reusable KV cache over long streams with Stream-Consistent Training to align training context with streaming inference. Extensive experiments demonstrate that StreamScribe achieves state-of-the-art performance, surpassing Gemini 3.6 Flash, while its generated dense descriptions benefit downstream video question answering and generalize across diverse backbones.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuancheng Wei",
+    "Linli Yao",
+    "Lei Li",
+    "Guanyu Chen",
+    "Haojie Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10902",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Despite recent advances in audio-visual dense video captioning (DVC), existing benchmarks and methods remain largely restricted to short clips under five minutes. However, real-world videos often…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "video"
+    ],
+    "task": [
+      "qa"
+    ]
+  },
+  "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+  "url": "https://arxiv.org/abs/2612.10902",
+  "use_case": ""
+}

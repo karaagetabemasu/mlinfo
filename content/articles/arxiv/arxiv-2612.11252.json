@@ -1,0 +1,25 @@
+{
+  "abstract": "Expectation-maximization (EM) for Gaussian mixtures reads the whole dataset at every iteration, and standard practice needs tens to hundreds of such passes. GPU implementations make each pass faster without reducing their number. However, online EM, the mini-batch alternative, is in no widely used library after a quarter of a century, because its batch and step sizes must be tuned per problem. We propose miniREM (mini-batch revival EM), which fits a diagonal Gaussian mixture in a few passes, whose number is its only setting. miniREM takes its batch and step sizes, unchanged, from the formulas of e-means, a few-pass replacement for k-means. Where e-means removes small clusters and reuses them to split large ones, miniREM removes a component and reuses it to split another only if the estimated gain in log-likelihood of the split exceeds the estimated cost of the removal. Both are computed from the responsibilities at no extra pass. We show that this cost approximates the loss of likelihood when the other components are held fixed and is not determined by the size of the component, so a rare component that alone explains some of the data is kept unless a split elsewhere gains more. We evaluate on embeddings with up to ten million rows and on classical benchmarks, all run only after method and protocol were fixed (one is a new setting of a dataset from the design). On them, miniREM reaches the held-out likelihood of exact EM at scikit-learn's stopping rule in two to five passes by the median over seeds, over ten times fewer than EM takes (up to ten passes when a confidence bound is required). On them, every existing method that we ran, including tuned online EM, is behind miniREM at equal passes. On the datasets used in the design, it needs up to twenty by the same median. miniREM supports diagonal covariances only and has no convergence guarantee. Code, protocol, and run records are public.",
+  "abstract_ja": "",
+  "authors": [
+    "Eyal Weiss"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.11252",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Expectation-maximization (EM) for Gaussian mixtures reads the whole dataset at every iteration, and standard practice needs tens to hundreds of such passes. GPU implementations make each pass faster…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "miniREM: a few-pass EM algorithm for Gaussian mixtures",
+  "url": "https://arxiv.org/abs/2612.11252",
+  "use_case": ""
+}

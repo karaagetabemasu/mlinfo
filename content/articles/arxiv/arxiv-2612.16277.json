@@ -1,0 +1,30 @@
+{
+  "abstract": "Trajectory planning in adversarial environments must account for how other robots choose to respond. Response opportunities depend on prior actions and can change during execution. However, existing methods often neglect dependencies between responses by aggregating changes as a cost, or assume exact execution of the derived trajectory. This paper formulates a bi-level problem in which a robot selects a feasible timed trajectory to minimize the cumulative effectiveness of optimal response schedules. The proposed method embeds response optimization in a batched search over sparse trajectory guides. It finds contact intervals between support points and uses dynamic programming to optimize responses across the full trajectory, allowing many guides to be scored in parallel. The same evaluator reoptimizes responses under expanded detection regions, while an early-passage penalty accounts for execution lag. The resulting score guides the search and the selection of smoothed and retimed trajectories. The batched method takes 55% less time than the fastest baseline. Across 30 environments, spatial and temporal margins reduce closed-loop response effectiveness by up to 16.49% on average and 31.83% in the worst 20% of runs.",
+  "abstract_ja": "",
+  "authors": [
+    "Ying Zhang",
+    "An T. Le",
+    "Lars Lindemann",
+    "Meng Guo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.16277",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Trajectory planning in adversarial environments must account for how other robots choose to respond. Response opportunities depend on prior actions and can change during execution.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Bi-level Trajectory Optimization and Robustness Evaluation",
+  "url": "https://arxiv.org/abs/2612.16277",
+  "use_case": ""
+}

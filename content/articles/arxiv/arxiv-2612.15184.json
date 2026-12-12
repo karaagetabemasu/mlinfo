@@ -1,0 +1,33 @@
+{
+  "abstract": "Breast ultrasound segmentation models based on artificial intelligence systems degrade under scanner shift and can fail silently, producing confident but wrong boundaries. We show that accuracy and reliability are separable: the backbone governs the mean accuracy, while pixel-wise uncertainty from the probabilistic model makes errors reviewable without a detectable change in mean Dice. We developed a probabilistic few-shot framework for lesion segmentation, not malignancy classification, compared it with a deterministic head, and evaluated it in a retrospective, leave-one-domain-out study covering seven datasets, seven backbones, and three heads. The mean Dice depended on the backbone ($p<10^{-9}$); no head effect was detected (Friedman $p=0.65$; average block-level differences below 0.025 Dice). Deferring 21\\% most uncertain pixels raised the retained-pixel Dice from 0.785 to 0.905 and lowered pixel error from 3.95\\% to 0.83\\%, while deferring about 60\\% of lesion pixels, with the largest gains on the weakest datasets. Uncertainty concentrated on lesions, which were deferred 2.9 times faster than under proportional removal, and the lesion calibration error of the predicted-class probability (0.12) far exceeded its overall error (0.02). Therefore, uncertainty is best used to route lesion regions to expert review, with calibration reported separately for lesion pixels.",
+  "abstract_ja": "",
+  "authors": [
+    "Amin Golnari",
+    "Sahar Askari",
+    "Saeid Sanei"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.15184",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Breast ultrasound segmentation models based on artificial intelligence systems degrade under scanner shift and can fail silently, producing confident but wrong boundaries. We show that accuracy and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio"
+    ],
+    "task": [
+      "classification",
+      "segmentation"
+    ]
+  },
+  "title": "Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation",
+  "url": "https://arxiv.org/abs/2612.15184",
+  "use_case": ""
+}

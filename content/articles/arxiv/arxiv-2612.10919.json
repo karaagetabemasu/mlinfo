@@ -1,0 +1,31 @@
+{
+  "abstract": "The three-dimensional bin packing problem (3D-BPP) seeks to pack boxes into a container to maximize volume utilization. The 3D-BPP is NP-hard even if all boxes are known in advance, and robotic palletizing compounds this difficulty with irrevocable placements and unknown later boxes. Each placement must keep the stack in static equilibrium and be executable by the robot arm without collision. Many methods approximate these conditions, checking stability with local rules and the robot after deciding the placement. Their stacks can then collapse or block the arm for later boxes. To address this, we propose Dual-Attention Reinforcement Learning for Packing (DARL-Pack), a framework that learns online packing decisions over admissible placements that the robot can execute and that keep the stack in static equilibrium. The policy ranks admissible placements with two attention channels, one over the packed boxes and the other over the free space. The contacts between the box at each placement and the stack are also encoded and combined with the outputs of both attention channels. DARL-Pack checks static equilibrium and robot motion feasibility. Both checks build on the conditions themselves rather than local rules and are specialized to palletizing. DARL-Pack achieves the highest volume utilization on average over one synthetic and three industrial datasets, and its placements cause no collapse or motion failure in simulation.",
+  "abstract_ja": "",
+  "authors": [
+    "Beomjoon Lee",
+    "Wook Ko",
+    "Changjoo Nam"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10919",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "The three-dimensional bin packing problem (3D-BPP) seeks to pack boxes into a container to maximize volume utilization. The 3D-BPP is NP-hard even if all boxes are known in advance, and robotic…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing",
+  "url": "https://arxiv.org/abs/2612.10919",
+  "use_case": ""
+}

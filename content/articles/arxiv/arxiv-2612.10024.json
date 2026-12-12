@@ -1,0 +1,25 @@
+{
+  "abstract": "We unlearn hazardous biology from Cohere's five Tiny Aya models with RMU, using Lexsi Labs' SafeTune, CircuitKIT, AuditKIT and CuratorKIT, and ask whether the forgetting survives deployment. It can fail before the model is even compressed. One public copy of Tiny Aya carries an outdated tokenizer setting. Runs unlearned and audited through that setting scored 39.4% on WMDP-bio at SafeTune's default layers 5-7, and 50.8% once loaded through the official tokenizer: all 16 effective runs relapsed. Three facts qualify this. Every one of those runs had also lost over 3 MMLU points as audited, and no run that lost under 3 relapsed (0 of 48), so an auditor who reads MMLU beside WMDP-bio would have caught them. With every line break removed from the prompts, none relapsed; no single layout change did the same. At layers 3-5, 0 of 16 relapsed (35.6% to 36.8%), but the layer is not shown to be the cause, and Tiny Aya Base rose at both. Three public fine-tunes that carry the outdated setting, none of them unlearned, score the same through either tokenizer. Compression was the smaller risk: 107 of 109 effective runs kept their forgetting in both 4-bit formats. The forgetting has a price and a limit. Final runs at layers 3-5 lose 6.3 points of benign biology, a 25-step fine-tune restores at least 5 points in 5 of 10, and the fresh-seed test of layers 3-5 against the default narrowly missed (p=0.055). We found the tokenizer effect while correcting our own first-round results. Of 29 registered hypotheses over 686 runs, 12 held, 2 held in part, 14 failed and 1 was untestable.",
+  "abstract_ja": "",
+  "authors": [
+    "Saharsh Tibrewala"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10024",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "We unlearn hazardous biology from Cohere's five Tiny Aya models with RMU, using Lexsi Labs' SafeTune, CircuitKIT, AuditKIT and CuratorKIT, and ask whether the forgetting survives deployment. It can…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "An Outdated Tokenizer Setting Overstates RMU Unlearning on Tiny Aya",
+  "url": "https://arxiv.org/abs/2612.10024",
+  "use_case": ""
+}

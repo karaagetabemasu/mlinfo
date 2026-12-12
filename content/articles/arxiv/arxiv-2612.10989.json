@@ -1,0 +1,32 @@
+{
+  "abstract": "Graphic design generation from text has recently achieved remarkable progress, with various generative models being developed to synthesize visually appealing and editable designs. Existing models rely heavily on design data during training to acquire all the knowledge required for design generation and, therefore, suffer from the scarcity of high-quality layered data in the graphic design domain. In this paper, we present a data-efficient framework for graphic design generation, Prior-informed Design (PriDe), which effectively capitalizes on readily available design-related knowledge from two frozen pre-trained models: a large language model and a text-to-image model, instead of learning all design knowledge from scratch. To fully leverage multimodal priors from the pre-trained models, the proposed framework trains a generative model of residuals in a design latent space, where the residual is defined relative to an encoded prior design directly constructed using the pre-trained models. We condition the model on prior designs by decoupling multimodal design knowledge from them and augmenting the model tokens of a specific type with the most relevant knowledge.Through the effective use of pre-trained multimodal knowledge, our framework reduces the burden on the generator to learn rich design knowledge, thus achieving data efficiency: it allows us to train a strong design generative model using limited data. Our experiments show that our method outperforms existing open approaches and is better than proprietary models, despite being trained on only 10K layered designs. Furthermore, we show that our method can work reasonably well even in low-data regimes, demonstrating its superior data efficiency.",
+  "abstract_ja": "",
+  "authors": [
+    "Shirong Yang",
+    "Ying Cao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10989",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Graphic design generation from text has recently achieved remarkable progress, with various generative models being developed to synthesize visually appealing and editable designs. Existing models…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Prior-informed Design: Text-to-Design Generation with Multimodal Priors",
+  "url": "https://arxiv.org/abs/2612.10989",
+  "use_case": ""
+}

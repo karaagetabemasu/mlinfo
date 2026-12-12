@@ -1,0 +1,35 @@
+{
+  "abstract": "Recent studies use on-policy self-distillation (OPSD) to address the tendency of multimodal large language models (MLLMs) to overlook critical local details by giving teachers privileged inputs via pixel-level operations such as cropping and magnification. However, constructing evidence from contiguous regions includes irrelevant content and does not assess whether evidence improves learning. We propose TROVE, a meta-learning framework for token-level visual evidence selection. A question-conditioned visual evidence router assigns continuous weights to tokens from local views, constructing more targeted privileged evidence for teacher supervision. Since visual relevance does not necessarily imply effective supervision, we introduce bilevel optimization to align evidence selection with gains in student performance. In the inner loop, the evidence-enhanced teacher supervises the student through OPSD along student-generated trajectories. In the outer loop, two virtual distillation updates start from the same student state, with the teacher receiving or withholding selected evidence. A causal contrast loss on correct-answer probabilities and an answer cross-entropy loss, evaluated on a separate batch, jointly optimize Router through virtual updates. Alternating student and router updates progressively refine evidence selection and teacher supervision, helping the student better exploit critical visual details. TROVE achieves average accuracies of 81.49\\% across six visual understanding benchmarks and 88.41\\% across four out-of-distribution (OOD) benchmarks, exceeding the SOTA baseline by 1.81 and 2.31 percentage points, respectively. Ablation studies confirm the effectiveness of core components. Code is available at https://github.com/ECNU-RAIL/TROVE.",
+  "abstract_ja": "",
+  "authors": [
+    "Shouang Wei",
+    "Shuzhen Bi",
+    "Renzhong Li",
+    "Dongming Han",
+    "Sen Cui"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/ECNU-RAIL/TROVE",
+  "hasCode": true,
+  "id": "arxiv-2612.10933",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Recent studies use on-policy self-distillation (OPSD) to address the tendency of multimodal large language models (MLLMs) to overlook critical local details by giving teachers privileged inputs via…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "anomaly-detection"
+    ]
+  },
+  "title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
+  "url": "https://arxiv.org/abs/2612.10933",
+  "use_case": ""
+}

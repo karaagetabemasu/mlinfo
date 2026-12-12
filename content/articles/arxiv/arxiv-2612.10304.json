@@ -1,0 +1,29 @@
+{
+  "abstract": "Riemannian flow matching (RFM) regresses conditional velocities along geodesics, simulates its paths numerically on meshes, and fixes two inputs beyond the network: the coupling that pairs noise with data and the conditional path family. We optimize both, guided by one thesis: few-step generation on a manifold depends on how straight the transport trajectories are, not on how smooth the velocity field is. We prove that the RFM objective splits exactly into a reducible fit term and an irreducible conditional-variance floor set by the coupling. Building on the classical non-crossing property of optimal transport, we show that the floor is zero for every coupling that minimizes the expected squared geodesic distance on a complete manifold, including the optimal plan inside each training batch. On compact manifolds with an absolutely continuous base, optimal couplings also avoid the cut locus, where independent pairing yields discontinuous targets, a failure mode with no Euclidean analogue. For the population optimal map and the exact field, exponential-map Euler sampling is exact at any step count. We then remove RFM's last simulation with spectral chords, closed-form paths that decode straight lines in the Laplace-Beltrami embedding and train 13x faster. Optimal coupling makes these chords viable: independently paired chords teleport across the embedded medial axis (94% on a genus-1 mesh, 11% under optimal coupling), and our endpoint bound separates the fit from this defect, which the coupling shrinks 12x. Across spheres, tori, hyperbolic planes, SPD manifolds, meshes, four earth-science benchmarks, and fire and flood events on a real land mesh, optimal couplings lower irreducible training floors 15-80x and reach converged quality at a shared threshold in 2-8 Euler steps, versus 12-20 for independent pairing.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenjie Cai",
+    "Zhe Zhao",
+    "Nianping Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10304",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Riemannian flow matching (RFM) regresses conditional velocities along geodesics, simulates its paths numerically on meshes, and fixes two inputs beyond the network: the coupling that pairs noise with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching",
+  "url": "https://arxiv.org/abs/2612.10304",
+  "use_case": ""
+}

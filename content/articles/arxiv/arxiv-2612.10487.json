@@ -1,0 +1,29 @@
+{
+  "abstract": "Self-consistency improves language-model reasoning by voting over sampled answers, but uniform sampling spends the same number of samples on every question. We study budgeted self-consistency: a batch of questions shares one token budget, and after every response a controller decides which question receives the next sample. The one-step value of a sample is the signed change in vote correctness, since a new answer can correct the leader or overturn a correct one, and it factors into the probability that the leader changes and the conditional benefit of that change. We predict this gain with a ridge model on three prefix features (sample count, vote margin, and whether the latest answer agrees with the leader), divide it by a running token-cost forecast, and sample greedily. Adding seven further vote and length features does not lower cost: the ten-feature predictor needs more tokens at 20 of 24 transfer targets, and we show that a predictor with lower squared error can be a strictly worse allocator. Across twelve source-to-target transfers over seven answer pools from Qwen2.5-1.5B and Qwen2.5-7B, the policy reaches matched accuracy with 29.8% fewer tokens than uniform sampling and, on average, 12.7% to 24.9% fewer than five adaptive baselines (Blend-ASC and PETS-Online, respectively). At matched accuracy, the ten-feature predictor requires more tokens than the three-feature predictor at 20 of 24 transfer targets.",
+  "abstract_ja": "",
+  "authors": [
+    "Siyang Wang",
+    "Ziwei Wang",
+    "Dongjin Wang",
+    "Honggang Liu",
+    "Ruixun Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10487",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Self-consistency improves language-model reasoning by voting over sampled answers, but uniform sampling spends the same number of samples on every question. We study budgeted self-consistency: a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Where Should the Next Sample Go? A Marginal-Gain Policy for Budgeted Self-Consistency",
+  "url": "https://arxiv.org/abs/2612.10487",
+  "use_case": ""
+}

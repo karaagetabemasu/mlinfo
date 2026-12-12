@@ -1,0 +1,30 @@
+{
+  "abstract": "Learned strand priors drive human hair reconstruction, but they live on a shared scalp map. Animal bodies vary too much for one low-distortion map, and no captured strand data of fur exist, so existing multi-view methods optimize each animal for hours under human-hair priors. PatchLocks instead trains its own fur prior: a patch diffusion model conditioned on multi-view image features and the local skin geometry, trained on a synthetic fur dataset that we generate. Patches fit a furless mesh of any topology, and the prior, sampled at every location, supplies the strand shape and predicts the length inside the silhouette. A lightweight multi-view fit only has to set what the images observe: the flow, the rise of the visible fur, and the length at the silhouette. A groom of 1.2M strands takes 6.6-10.5 min on one GPU, without per-animal training. On held-out synthetic animals with ground-truth strands, skin-geometry conditioning and per-location sampling each lower the strand lift and shape errors, and the full pipeline roughly halves the Chamfer distance relative to growing a single fur swatch over the whole body. On the five NeuralFur animals, our grooms are on par with NeuralFur's in silhouette IoU and, rooted over the whole mesh, leave 14% of the visible paw skin uncovered, against 32%.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziyue Zeng",
+    "Weijing Xie",
+    "Yiyan Wang",
+    "Hiroshi Watanabe"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10527",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Learned strand priors drive human hair reconstruction, but they live on a shared scalp map. Animal bodies vary too much for one low-distortion map, and no captured strand data of fur exist, so…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "PatchLocks: Strand-Based Animal Fur Reconstruction with a Geometry-Conditioned Patch Diffusion Prior",
+  "url": "https://arxiv.org/abs/2612.10527",
+  "use_case": ""
+}

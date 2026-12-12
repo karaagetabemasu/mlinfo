@@ -1,0 +1,30 @@
+{
+  "abstract": "Latent diffusion models produce locally plausible contents while distorting structures that extend across spatial regions, e.g. roads, lanes, and object boundaries. We formulate this as a local-to-global incompatibility problem over the patch states of the predicted clean-latent. Meanwhile, at these structural boundaries or transitions, the target clean-latent exhibits meaningful non-zero relation residuals that can serve as learning targets for addressing the incompatibility problem. To this end, we first construct cellular sheaves with three relations: neighbouring-edge, parent-region, and square-cell; of which residuals quantify the incompatibility between local patch states. We match the relation energies, i.e. the squared norms of residuals, of the predicted to the target clean-latent, while calibrating per-patch incident-energy distributions and weakly preserving their spatial organization, as auxiliary losses for training the diffusion model. The generative loss remains active at all diffusion steps, while the auxiliary losses only operate within an signal-to-noise ratio window; followed by a timestep-conditioned tail calibration. The experiments are conducted on the DeepGlobe Roads, LSUN-Church, and BDD100K datasets, using a diffusion transformer backbone DiT-XL/2. Compared to no-sheaf configurations under same training protocols, our method significantly reduces the mean FID score by 11.8%, 12.9%, and 21.4%, respectively on the three datasets, while consistently improving other metrics such as KID, CMMD, recall, and coverage.",
+  "abstract_ja": "",
+  "authors": [
+    "Tahereh Dehdarirad",
+    "Michael Felsberg",
+    "Bao-Long Tran",
+    "Cuong Le"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.14621",
+  "likes_count": 0,
+  "publishedAt": "2026-12-09",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Latent diffusion models produce locally plausible contents while distorting structures that extend across spatial regions, e.g. roads, lanes, and object boundaries.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Patch-Sheaf Residual Matching for Local-to-Global Coherence in Latent Diffusion Models",
+  "url": "https://arxiv.org/abs/2612.14621",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "Diffusion policies can represent multimodal action distributions, yet they often collapse to a single behavior even when demonstrations contain multiple valid behaviors. One reason is that standard training pairs each observation with only its own action chunk, so alternative behaviors demonstrated under similar conditions are never presented as targets for that observation. Our analysis of diffusion denoising shows that behavioral modes are selected at intermediate noise levels, followed by trajectory refinement at lower noise levels. Building on this finding, we introduce Vicinal Diffusion Policy (VDP), which expands each observation's training targets with actions retrieved from demonstrations at nearby observations. Because neighboring actions do not always match the given observation exactly, VDP employs a noise-aware target gate that selectively uses neighboring actions as additional targets at high noise levels and progressively filters out those far from the original action as the noise level decreases. As a training-time modification independent of the denoiser architecture, VDP can complement other diffusion policy frameworks without additional demonstrations or inference cost. Across six simulated manipulation tasks, VDP recovers demonstrated behaviors that Diffusion Policy fails to reproduce on multimodal tasks, while improving its task success.",
+  "abstract_ja": "",
+  "authors": [
+    "Sumin Shim",
+    "Junseok Kim",
+    "Jiajun Li",
+    "Jae Won Cho"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.09979",
+  "likes_count": 0,
+  "publishedAt": "2026-12-06",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Diffusion policies can represent multimodal action distributions, yet they often collapse to a single behavior even when demonstrations contain multiple valid behaviors. One reason is that standard…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Vicinal Diffusion Policy: Learning Diverse Robot Trajectories with Noise-Gated Action Neighborhoods",
+  "url": "https://arxiv.org/abs/2612.09979",
+  "use_case": ""
+}

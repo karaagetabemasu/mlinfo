@@ -1,0 +1,31 @@
+{
+  "abstract": "Some deployments let clients train independently and coordinate only once: periodically reconnected sensor fleets, for instance, or cross-institution collaborations. They must fuse their knowledge into a single artifact whose integrity cannot be repaired by later rounds. Existing fusion rules give each client a scalar or per-layer trust coefficient, and existing integrity screens compare a submission with its own history; neither represents localized expertise at the level of individual coordinates, nor verifies the fused knowledge itself. We propose WeaveFuse, which treats fusion and integrity as one calibrated procedure: a client-by-coordinate authority matrix calibrated once on trusted pooled data and frozen, an anchored displacement screen with CUSUM, and a functional watchdog that verifies whether the fused model still serves the task. Across three tabular benchmarks, three partitions and three seeds, WeaveFuse wins 199 of 216 evaluation settings against the strongest baseline. A passive per-coordinate Fisher rule of the same granularity stays far behind, which isolates task supervision as the source of the gain. On a CIFAR-10 CNN the fine-grained gain persists, although the useful unit shifts from the coordinate to the neuron, so the best granularity is architecture-dependent. The two signals expose disjoint failure modes. Label inversion evades the displacement threshold in every round and is caught by CUSUM alone in only 33%, yet the deployed two-signal monitor catches it in 96.7% of rounds. A constraint-optimized adversary that evades both public screens by construction is detected and rolled back in every attacked round.",
+  "abstract_ja": "",
+  "authors": [
+    "Bowen Li",
+    "Yu Lu",
+    "Nan Jiang",
+    "Haibing Yin",
+    "Qingrui Deng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.10896",
+  "likes_count": 0,
+  "publishedAt": "2026-12-07",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Some deployments let clients train independently and coordinate only once: periodically reconnected sensor fleets, for instance, or cross-institution collaborations. They must fuse their knowledge…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "tabular"
+    ],
+    "task": []
+  },
+  "title": "WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning",
+  "url": "https://arxiv.org/abs/2612.10896",
+  "use_case": ""
+}
