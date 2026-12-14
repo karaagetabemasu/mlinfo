@@ -1,0 +1,29 @@
+{
+  "abstract": "Look-up table (LUT) methods enable fast image restoration on edge devices, since each precomputed output is retrieved by indexing with the input values. Multidimensional (N-D) LUTs index each entry by N input values together and hold their interaction, but their storage grows exponentially with N. Later methods separate them into 1-D LUTs, each indexed by a single input value, so the storage grows linearly but the interaction between inputs arises only from stacked layers. To take the best of both structures, we propose Difference-Indexed Look-Up Tables (DILUT), a 1-D LUT network that holds this interaction within each block, as 2-D LUTs do. We first show that learned 2-D LUTs, which substantially improve accuracy over 1-D LUTs, are almost entirely expressed by 1-D LUTs of the two input values, their difference, and their sum, with the difference as the key. Our difference-indexed (DI) block sums the 1-D LUTs of the two input values and their difference for the best trade-off between expressiveness and cost, and accumulates its LUT outputs in a halving adder tree that compensates for most of the added inference time. Sensitivity-weighted knot removal (SKR) then stores each LUT as a few knots selected by the sensitivity of the network output, reducing the storage of DILUT-S5 by 6.5x. Across super-resolution, denoising, and JPEG deblocking, DILUT is more accurate than prior 1-D LUT methods with smaller storage at comparable or shorter inference time.",
+  "abstract_ja": "",
+  "authors": [
+    "Jongwon Ko",
+    "Jinook Lee",
+    "Moon Gi Kang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.17971",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Look-up table (LUT) methods enable fast image restoration on edge devices, since each precomputed output is retrieved by indexing with the input values. Multidimensional (N-D) LUTs index each entry…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "DILUT: Difference-Indexed Look-Up Tables for Efficient Image Restoration",
+  "url": "https://arxiv.org/abs/2612.17971",
+  "use_case": ""
+}

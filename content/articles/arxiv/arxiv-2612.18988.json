@@ -1,0 +1,34 @@
+{
+  "abstract": "Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time attention. We ask what it adds once the prompt has been read. In option-based visual question answering, little. Cutting a model's access to the image during generation changes 34% of its answers, yet the changes that alter correctness are nearly as likely to help as to hurt (46% vs. 54%); cutting the same access at the prompt makes 73% of them harmful. Pooled over ten VLMs (2B to 32B), 87% of the image's accuracy gain is already secured when only the prompt can see the image. Generation does integrate what it reads: another image's keys and values hurt more than none. But the content is largely redundant. Answers that need the image survive generation-time blinding as often as they survive a strength-matched knockout of random prompt text. State corruption and a cross-image transplant place the prompt-time encoding in mid-depth question-token states. Blinded models keep describing the image without noticing the loss, and chain-of-thought does not move the depth at which the answer locks in. The redundancy shrinks the more the output must specify. On the same A-OKVQA images, multiple-choice answers keep about 100% of the gain at the prompt, option-free answers 83% in 7-8B models and up to 95% at 14B, and detailed descriptions about a third. In captioning, blinding during generation raises object hallucination fourfold on average. Evicting image keys and values after the prompt frees 69% of the decode-time KV cache at a cost of 2.1 points, and survival under blinding is a training-free confidence signal.",
+  "abstract_ja": "",
+  "authors": [
+    "Mahyar Ghazanfari",
+    "Milad Heidari Sorkhehdizaj",
+    "Peng Wei"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18988",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time attention. We ask what it adds once the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation",
+      "qa"
+    ]
+  },
+  "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.18988",
+  "use_case": ""
+}

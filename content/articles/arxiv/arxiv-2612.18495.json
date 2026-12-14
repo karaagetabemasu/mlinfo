@@ -1,0 +1,30 @@
+{
+  "abstract": "Multi-instance image editing requires a model to execute several local instructions simultaneously while preventing interference between edits and maintaining visual coherence. Existing methods commonly separate edits through independent denoising branches or attention restrictions, but often produce visually incoherent results with visible seams or artifacts. To address this tension, we propose RoSIE, Rotation-based Steering for Instance Editing, a training-free framework that steers residual updates after each transformer block, preserving cross-instance interactions during attention computation. RoSIE derives complementary steering signals from reference-image, instruction, and neighboring-instance tokens within the same forward pass to control source appearance, guide target semantics, and discourage instance fusion. It combines these objectives into a single rotation of each token's residual-update deviation, adjusting its direction while preserving its magnitude. Experiments on multi-instance editing benchmarks demonstrate improved instance disentanglement and edit fidelity with limited perceptual quality degradation, yielding a more favorable trade-off than existing approaches. Further analyses show that rotation-based steering offers a better edit-fidelity--quality trade-off than additive steering under matched average strength. The same steering configuration also transfers from FLUX.2 Klein 4B to the deeper 9B model without retuning.",
+  "abstract_ja": "",
+  "authors": [
+    "Jing-Cheng Yang",
+    "Ling Lo",
+    "Jian-Yu Jiang-Lin",
+    "Wen-Huang Cheng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18495",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Multi-instance image editing requires a model to execute several local instructions simultaneously while preventing interference between edits and maintaining visual coherence. Existing methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing",
+  "url": "https://arxiv.org/abs/2612.18495",
+  "use_case": ""
+}

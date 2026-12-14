@@ -1,0 +1,35 @@
+{
+  "abstract": "Multimodal Large Language Models (MLLMs) struggle to tell whether two images depict the same object, a weakness commonly attributed to limited fine-grained perception. This conflates two abilities: separability, scoring same-object pairs above different-object pairs, and thresholding, placing a decision boundary on that score. We empirically show that fine-tuning MLLMs on image pairs raises accuracy but barely changes AUROC: base MLLMs already separate the two classes well, and most of the fine-tuning gain lies in thresholding. What limits pairwise comparison is therefore largely how the model's decision is read out, rather than what it perceives. To this end, we propose LaRRC (Latent Readout and Reference Calibration), a two-stage training-free approach that addresses both separability and thresholding on a frozen MLLM. The first stage builds a discriminative readout that projects the residual stream onto a difference-of-means direction, taken at a layer where the model already commits to a yes or no answer. This score improves separability where the model's own margin is weak. The second stage addresses thresholding with a reference-based calibration that normalizes each score between two query-conditioned references: the query image paired with its mirrored copy and with fixed unrelated images. LaRRC updates no parameters and requires no target labels, target batches, or test-time optimization. On FGVQA and NearID, LaRRC significantly outperforms the native answer of Qwen2.5-VL-3B, InternVL3.5-1B, and Qwen3-VL-4B/8B. Without training, LaRRC even improves InternVL3.5-1B above its fine-tuned counterpart. Applying LaRRC on top of fine-tuned models yields further improvement in classification accuracy.",
+  "abstract_ja": "",
+  "authors": [
+    "Deepayan Das",
+    "Massimiliano Mancini",
+    "Davide Talon",
+    "Yiming Wang",
+    "Elisa Ricci"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18341",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Multimodal Large Language Models (MLLMs) struggle to tell whether two images depict the same object, a weakness commonly attributed to limited fine-grained perception. This conflates two abilities:…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Separate and Calibrate: Training-Free Same-Object Recognition with MLLMs",
+  "url": "https://arxiv.org/abs/2612.18341",
+  "use_case": ""
+}

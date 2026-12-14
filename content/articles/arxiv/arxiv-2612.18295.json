@@ -1,0 +1,37 @@
+{
+  "abstract": "Out-of-body (OoB) detection identifies frames in which the laparoscopic camera exits the patient. It is a prerequisite for privacypreserving surgical video anonymisation and downstream AI tasks, yet no standardized evaluation protocol exists for the robotic domain under annotation scarcity. We address this gap with three contributions. First, a lightweight timestamp annotation protocol requiring only 15-20 minutes per video, enabling institutions to annotate robotic procedures without per-frame clinical review. Second, a controlled comparative evaluation of 17 da Vinci robotic procedures across 12 procedure types ($\\approx$ 24h 26 min; 5 training, 12 test), on which OoBNet, IODA (zero-shot and supervised), and four ablated variants are all evaluated under identical training conditions. Third, GatedTextFusion-LSTM, a strong baseline that fuses SurgVLP visual embeddings with dynamically gated class-specific text prompts and models the sequence with a stateful LSTM, achieving F1 smooth = 0.9849 and AP = 0.9956 on the held-out test set, outperforming OoBNet supervised (F1 smooth = 0.9390, AP = 0.9572) and IODA supervised (F1 smooth = 0.9663, AP = 0.9883) with 24% fewer parameters compared to IODA. Notably, our model yields only 1 missed (false negative) OoB segment across the 12 test videos, and this residual error occurs at an IB$\\leftrightarrow$OoB transition frame rather than mid-segment inside an out-of-body scene. A semi-supervised extension via LSTM self-training on 15 pseudo-labelled videos further improves AP to 0.9964, demonstrating that the evaluation protocol enables labelefficient research. On the gynaecological procedure, the model achieves perfect segment-level accuracy (zero FP/FN), addressing the heightened privacy sensitivity of such cases for women's health surgery.",
+  "abstract_ja": "",
+  "authors": [
+    "Suyash Kumar",
+    "S{é}bastien Frey",
+    "Ezem Sura Ekmekci",
+    "Duccio Lalli",
+    "Quentin Rudondy"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18295",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Out-of-body (OoB) detection identifies frames in which the laparoscopic camera exits the patient. It is a prerequisite for privacypreserving surgical video anonymisation and downstream AI tasks, yet…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "semi-supervised"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling",
+  "url": "https://arxiv.org/abs/2612.18295",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Recent language models widen the residual connection into parallel streams read through learned gates. A small read gate is easily taken as a sign that a stream matters little. We find the opposite in a production Gated Residual model, Qwen3.8-Flash-Next, where the stream with the lowest read gate is the most costly to stop reading. Removing this stream's mean over tokens, which we call its constant, raises the loss by 4.09 nats, yet replacing it with a fixed vector costs only 0.08, so the constant acts largely as a bias. The gate and write networks have no bias terms and read every stream directly, whereas the read gate limits only the block input, so a small gate does not show that a stream can be dropped. Eight public multi-stream models and a second production model, Raon-1 mini, rely on stream constants as well. Two experiments support this account. In Qwen3.8-Flash-Next, skipping the 18 to 28% of writes that are smallest relative to their stream has no measurable cost, as expected of a stream that serves as a bias and need not be written often. In 12-layer models trained from scratch, a tenfold bias learning rate lowers held-out loss by 0.026 nats and cuts reliance on the constants by about 40%, as expected if explicit biases can take over from the constants.",
+  "abstract_ja": "",
+  "authors": [
+    "Zijing Wu",
+    "Bingchen Yao",
+    "Jing Li"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18878",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Recent language models widen the residual connection into parallel streams read through learned gates. A small read gate is easily taken as a sign that a stream matters little.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Multi-Stream Residuals Carry Their Own Bias",
+  "url": "https://arxiv.org/abs/2612.18878",
+  "use_case": ""
+}

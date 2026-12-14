@@ -1,0 +1,34 @@
+{
+  "abstract": "Long-term action quality assessment (AQA) evaluates the performance of long-term actions that occur in a video. Existing methods typically rely on global temporal modeling or decoupled spatio-temporal processing. However, global modeling approaches often suffer from over-smoothing of fine-grained quality-critical cues, while decoupled methods disrupt the intrinsic spatio-temporal consistency that is essential for capturing coordination dynamics. This work argues that local fine-grained spatio-temporal consistency representation is more effective than global temporal modeling for action quality assessment, since decisive quality cues often manifest in subtle, transient coordination patterns rather than holistic semantics. To this end, we propose H-SynerFlow, a unified spatio-temporal hypergraph framework that explicitly models high-order dependencies across frames and joints within a local observation window. Specifically, the Synergetic Hypergraph Stream (SHS) constructs multi-granularity hyperedges---fine-grained for capturing local rhythmic variations, and coarse-grained for stable execution patterns---to enforce joint-time consistency via semantics-driven rules. Then, a Semantic-Aligned Multi-Kernel Hypergraph Operator (SA-MKHO) mitigates the semantic gap between recognition-based features and the quality assessment target, while the Quality Perceptive Module (QPM) projects these aligned features onto a set of learnable scoring elements that indicate key quality factors. Extensive experiments on RG and Fis-V validate H-SynerFlow, and experiments on FS1000 further demonstrate the effectiveness of SHS. In particular, H-SynerFlow achieves a Spearman's correlation of 0.870 on RG, representing a 7.4% improvement over the previous best result of 0.810. Code is available at https://github.com/zzhenyao/H-SynerFlow.",
+  "abstract_ja": "",
+  "authors": [
+    "Shaowu Yao",
+    "Qing Lei",
+    "Hongbo Zhang",
+    "Jixiang Du",
+    "Jin Gou"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/zzhenyao/H-SynerFlow",
+  "hasCode": true,
+  "id": "arxiv-2612.18182",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Long-term action quality assessment (AQA) evaluates the performance of long-term actions that occur in a video. Existing methods typically rely on global temporal modeling or decoupled…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "3d"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "H-SynerFlow: Learning Synergetic Spatio-Temporal Flows via Hypergraph Structures for Action Quality Assessment",
+  "url": "https://arxiv.org/abs/2612.18182",
+  "use_case": ""
+}

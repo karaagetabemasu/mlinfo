@@ -1,0 +1,36 @@
+{
+  "abstract": "Reinforcement learning-based post-training can improve human preference alignment in text-to-image models but may also concentrate the generation distribution on a narrow set of visual modes. While diversity-aware rewards aim to mitigate this issue, rewards computed from sampled images provide limited learning signals for visual modes that are rarely explored by the current policy. To address this limitation, we propose Coarse-to-Fine GRPO (C2F-GRPO), which expands exploration by replacing selected phrases in the original coarse prompts with more specific descriptions. C2F-GRPO selectively transfers the resulting trajectories to the original-prompt-conditioned policy through reward- and acceptance-rate-weighted forward-KL projection alongside Flow-GRPO updates. To reduce the risk of degrading preference alignment, two reward-based gates retain a fine-grained-prompt trajectory only if its original-prompt reward exceeds both the mean reward of Flow-GRPO rollouts and the reward of its corresponding original-prompt trajectory generated with matched sampling randomness. On Pick-a-Pic, C2F-GRPO improves both generation diversity and human preference alignment over pretrained Stable Diffusion 3.5 Medium. At representative settings, C2F-GRPO outperforms DiverseGRPO in CLIP Vendi (1.849 vs. 1.775), HPSv3 (9.911 vs. 8.852) and PickScore (0.858 vs. 0.854). These results suggest that selectively projecting trajectories discovered through coarse-to-fine prompt exploration can improve generation diversity while preserving human preference alignment without requiring prompt modification at inference time.",
+  "abstract_ja": "",
+  "authors": [
+    "Ren Ohkubo",
+    "Yuto Shibata",
+    "Rintaro Yanagi",
+    "Hirokatsu Kataoka",
+    "Yutaka Satoh"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.17983",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Reinforcement learning-based post-training can improve human preference alignment in text-to-image models but may also concentrate the generation distribution on a narrow set of visual modes. While…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "C2F-GRPO: Coarse-to-Fine Prompt Exploration and Selective Trajectory Projection for Diverse Text-to-Image Generation",
+  "url": "https://arxiv.org/abs/2612.17983",
+  "use_case": ""
+}

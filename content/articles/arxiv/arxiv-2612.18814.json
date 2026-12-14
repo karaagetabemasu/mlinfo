@@ -1,0 +1,31 @@
+{
+  "abstract": "A learned residual in a filter's process model is fitted offline to per-step targets but used online, in closed loop, on the filter's own estimates. We study when such a residual helps an Extended Kalman Filter (EKF): a small neural network inside a universal differential equation (UDE) for a robot's speed, evaluated on all 27 sessions of the NCLT dataset. Every fitted component is fitted only on sessions other than the one it is scored on, in leave-one-session-out (LOSO) and chronological-shift evaluations, and the primary test is fixed before the reported runs. The UDE is worse than its own physics model on all 27 LOSO sessions (mean position RMSE 7.90 m to 12.20 m; nominal exact Wilcoxon $p = 1.5\\times10^{-8}$), although a synthetic positive control shows that the same pipeline recovers a residual when one exists. Diagnoses point to two contributing factors. Ground-truth oracles find little headroom in speed (+3.8%) against +33.7% in heading, and the trained residual weakens the physics model's damping, so the speed estimate drifts into states where the network extrapolates. An out-of-distribution gate brings the UDE back close to the physics model in LOSO evaluation, but it is still worse on all 11 later sessions.",
+  "abstract_ja": "",
+  "authors": [
+    "Vishnu Rudrasamudram",
+    "Prathamesh Dinesh Joshi",
+    "Raj Abhijit Dandekar",
+    "Rajat Dandekar",
+    "Sreedath Panat"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18814",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A learned residual in a filter's process model is fitted offline to per-step targets but used online, in closed loop, on the filter's own estimates. We study when such a residual helps an Extended…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "anomaly-detection"
+    ]
+  },
+  "title": "When Does a Learned Residual Help a Physics-Based EKF? A Leak-Free Study on NCLT",
+  "url": "https://arxiv.org/abs/2612.18814",
+  "use_case": ""
+}

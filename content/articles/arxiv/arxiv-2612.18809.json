@@ -1,0 +1,32 @@
+{
+  "abstract": "When a part's exact geometry is not available, because the file is a mesh, or the user has a photograph, a screenshot or a 3D scan, a CAD library can only be searched by how parts look. We ask how far open image encoders go at this without any training, using a benchmark with known answers built on a 400-part library and on public real data. The retrieval method is deliberately simple and close to OSCAR's: render every library part, embed the renders with a frozen encoder and rank parts by their best-matching view; the contribution is the benchmark and what it shows. Unseen views drawn like the library reach the top five 93--97\\% of the time (chance 1.25%), but pictures from another renderer only 38--63%, and the gap is mostly a viewpoint gap: edge-on views, which the library never shows, score 17--37\\%. Rendering the library from 30 angles in two styles adds 15--22 points for unseen angles, yet a renderer that drew none of the library still costs 25 points on rotated parts. Pictures carry no scale, so size has to come from CAD facts: a rough size of the part lifts pictures from unseen angles to 97\\% top five. Without training, 92% of real T-LESS objects find their part in the top five among the dataset's 30 parts (chance 16.7%) and 81--84% among 430 parts; 84\\% do when an open-vocabulary detector boxes them in cluttered photographs; 90\\% of real Topex photographs find their part, and 29 of 30 real 3D scans do once a size measured on the scan narrows the library, a feasibility test on 30 objects. Saying ``no close match'' remains open: SigLIP~2's top score separates absent parts at an AUROC of 0.90, a learned combination 0.94, and fusing encoders by rank drops it to 0.77. Every number is traceable to a stored run, with paired tests for the main comparisons.",
+  "abstract_ja": "",
+  "authors": [
+    "Vidit Bhatnagar",
+    "Jayanta Basak",
+    "Debashis Guha"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18809",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "When a part's exact geometry is not available, because the file is a mesh, or the user has a photograph, a screenshot or a 3D scan, a CAD library can only be searched by how parts look. We ask how…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files",
+  "url": "https://arxiv.org/abs/2612.18809",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its numerics, or in the host runtime. An end-to-end measurement combines these sources, so the loss is easily attributed to the wrong one. This paper describes a measurement-driven methodology that isolates the three sources in a fixed order. It first replaces unsupported activations, such as SiLU, with hardware-compatible alternatives and rewrites dynamic channel splits, such as the chunk operation of the C2f block, into function-preserving static branches. It then verifies that the exported network computes the trained function before quantization error is assessed, and finally evaluates host-side bottlenecks through staged runtime measurements. The use case is YOLOv8m on an FPGA-based deep-learning processing unit; generality is tested on YOLOv5su, from the same detector family, and on SSDLite320, from a different one. For YOLOv8m, these two graph changes collapse 149 compiler partitions into one accelerator subgraph with no host fallback. An FP32 equivalence check then identified a defect in the earlier graph export, before any quantization, so an accuracy collapse resembling a quantization failure cannot be attributed to quantization alone. After correction, features computed on the accelerator and evaluated with the same FP32 detection head reach 68.19% mAP@0.5 on a fixed 500-image COCO val2017 subset, 0.72 points below the matched FP32 reference. In a separate on-board benchmark, the same compiled model sustains 37.40 frames per second in a video pipeline whose timing ends before output readback, detection decoding, and non-maximum suppression. Across the three detectors, the same sequence leads to different, model-specific interventions.",
+  "abstract_ja": "",
+  "authors": [
+    "Uygar Ege Kocakir",
+    "H. Fatih Ugurdag"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.17629",
+  "likes_count": 0,
+  "publishedAt": "2026-12-10",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Monolithic Graph Optimization and Co-Design for FPGA Vision Inference",
+  "url": "https://arxiv.org/abs/2612.17629",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "A hybrid geometric computed-torque (CT) controller for a custom-built quadrotor with an attached 2-DOF planar manipulator is implemented on an unmodified PX4 autopilot and evaluated in Software-In-The-Loop (SITL)/Gazebo simulations and in outdoor flights. The CT controller is derived from the fully coupled 8-DoF Euler-Lagrange (EL) model, and was tested only in RotorS simulations in prior work. The direct rotor allocation of the RotorS implementation is replaced by the MAVROS AttitudeTarget interface, commanding the attitude setpoint of the geometric law together with the EL model-derived thrust. The thrust and the manipulator joint torques are obtained from the same generalized force vector, with the joint torques bypassing the flight stack. A cross-simulator comparison assesses the cost of the attitude interface, showing that the arm-side advantage is preserved while the base-side improvement is partially absorbed by PX4's inner attitude loop. For the outdoor flights, the joint friction of the geared servos is identified on the bench and compensated in flight. The CT controller is compared against a decoupled geometric PD baseline that shares an identical joint feedback loop and differs only in the model-based terms, namely the EL model-derived thrust and the arm feedforward. Across three scenarios of increasing base excitation, the Joint 2 tracking error (RMSE) is lower in every scenario, by up to 55% in the helix, with comparable base tracking, consistent with the simulation prediction. The individual model terms are analyzed using the recorded flight data; the model-based force in the thrust command follows the commanded base acceleration, the two base-to-arm coupling terms on the proximal joint grow with it but with opposite signs, largely canceling each other, and the friction term removes the deadband in which the baseline stalls on the distal joint.",
+  "abstract_ja": "",
+  "authors": [
+    "Stamatina C. Barakou",
+    "Lorenzo Bonelli",
+    "Omar Manaf Azzawi",
+    "Costas S. Tzafestas",
+    "Kimon P. Valavanis"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18377",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A hybrid geometric computed-torque (CT) controller for a custom-built quadrotor with an attached 2-DOF planar manipulator is implemented on an unmodified PX4 autopilot and evaluated in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Experimental Validation of a Hybrid Geometric Computed Torque Controller for a Quadrotor with an Attached 2-DOF Robot Manipulator",
+  "url": "https://arxiv.org/abs/2612.18377",
+  "use_case": ""
+}

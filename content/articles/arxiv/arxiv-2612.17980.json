@@ -1,0 +1,31 @@
+{
+  "abstract": "Light-field cameras capture both spatial and angular information, allowing images to be refocused and new views to be synthesized after acquisition. However, protecting the ownership of light-field content is challenging because watermarks must remain detectable in 2D renderings produced at different focal depths, even without access to the original multi-view data. This paper presents a refocus-consistent watermarking framework for light-field images based on the property that the DC coefficient of a spatial block is preserved under the shift-and-sum refocusing operation. The method embeds a binary watermark into the luminance DC coefficients of each Sub-Aperture Image (SAI) using Quantization Index Modulation (QIM). This allows the watermark to be recovered from refocused images across different focal depths. Block selection is guided by a joint criterion that considers cross-view consistency and DC stability during refocusing. BCH error correction coding and key-based bit scrambling are used to improve extraction reliability and protect the watermark payload. The framework also supports optional lossless recovery of the original light-field data using stored side information. Experiments on the standard light-field bicycle dataset, comprising a 9 by 9 angular grid with a spatial resolution of 512 by 512 pixels, achieve a PSNR of 40.27 dB and an SSIM of 0.9924. Perfect watermark extraction is obtained from both the original light-field data and an off-grid refocused rendering under attack-free conditions, with a bit correct rate of 1.0 and a bit error rate of 0. The method also maintains watermark robustness under JPEG compression with quality factors of 70 or higher, moderate scaling, and mild noise. Lossless recovery is verified through SHA-256 hash matching against the colour-space round-trip baseline.",
+  "abstract_ja": "",
+  "authors": [
+    "Vishakha Bhandari",
+    "Siba Sundar Panda",
+    "Khushi Dixit",
+    "Vinsha Shaik",
+    "Priyanka Singh"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.17980",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Light-field cameras capture both spatial and angular information, allowing images to be refocused and new views to be synthesized after acquisition. However, protecting the ownership of light-field…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Refocus-Consistent Watermarking for Light-Field Images via DC-QIM Embedding in the Sub-Aperture Image Domain",
+  "url": "https://arxiv.org/abs/2612.17980",
+  "use_case": ""
+}

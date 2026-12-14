@@ -1,0 +1,32 @@
+{
+  "abstract": "Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are difficult to assess reliably from vision alone. To this end, we propose Sound2Place, a framework that uses contact audio as a shared reward interface for learning gentle and stable placement across simulation and the real world. The proposed contact audio reward evaluates complete placement waveforms using impact loudness, the number of valid contact events, and tail acoustic energy. To make this reward available in simulation, we develop ReCAudio, a reward-consistent contact audio generator that preserves reward-relevant timing and loudness through modulation conditioned on contact timing and release height, auxiliary onset supervision, and impact-loudness calibration. Sound2Place further employs gentle-to-stable policy learning, which keeps the reward unchanged while progressively expanding the controllable action dimensions. Generated audio is used only for reward computation in simulation, whereas real microphone recordings provide the same reward during real-world residual adaptation. Experiments in simulation and on a real robot show that the audio-trained policy achieves 95.00% overall success under an independent physics-based criterion in simulation and 91.11-93.33% real-world overall success across four object categories under the audio-based criterion, while remaining robust under visual occlusion.",
+  "abstract_ja": "",
+  "authors": [
+    "Chenyu Wang",
+    "Yidi Li",
+    "Liang Qin",
+    "Yi Shi",
+    "Yanwen Guo"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.18391",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards",
+  "url": "https://arxiv.org/abs/2612.18391",
+  "use_case": ""
+}

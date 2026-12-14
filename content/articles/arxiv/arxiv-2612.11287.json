@@ -1,25 +1,25 @@
 {
-  "abstract": "When predictable actions are confounded with the past, a controller that learns an unknown causal effect while acting on it can identify the effect only through injected random probes, so every probe is itself a control error. In a scalar repeated-decision model with quadratic cost, we derive the sharp constant in the $\\sqrt{T}$ local-minimax regret over all adaptive policies and show that a single fixed-magnitude probe followed by commitment attains it. Under per-round caps on the probe variance, probing at the cap as early as possible and then stopping is exactly Bayes optimal at every horizon in the affine Gaussian model; its core ordering argument is machine-checked in Rocq, and a constant cap adds only a logarithmic term to the Bayes regret. A $1/\\sqrt{t}$ variance taper costs an asymptotic factor $\\sqrt{2}$, Gaussian dither does worse than a fixed-magnitude probe, and in several dimensions the price of confounding depends on how the lost information aligns with the control objective. Because designs with the same $\\sqrt{T}$ rate can differ by such factors, the constant, not the rate, tells a practitioner how to explore; controlled misspecification tests show where front-loading survives, and a pre-registered heat-pump emulator test is inconclusive.",
+  "abstract": "A controller that learns an unknown scalar causal effect while it acts on it may be able to identify the effect only through injected random probes. This happens, for example, when its planned actions are predictable from a history that also confounds the outcome. Every probe is then a control error. We study this trade-off in a repeated decision with quadratic excess cost. Over all adaptive policies, the local-minimax regret is asymptotically at least a constant times $\\sqrt{T}$, as the horizon $T$ and then the scaled neighbourhood radius grow. The constant is twice the product of the loss curvature, the sensitivity of the optimal action and the noise level, divided by the square root of the fraction of probe variance that survives the adjustment for confounding. Under Gaussian noise, explore-then-commit with a single fixed-magnitude probe attains it. When the probe variance is capped in each round, probing at the cap as early as possible and then stopping is exactly Bayes optimal at every horizon in the affine Gaussian model. The ordering argument behind this result is machine-checked in Rocq. In the same model a constant cap adds $O(\\ln T)$ to the Bayes regret and a $1/\\sqrt{t}$ variance taper costs an asymptotic factor $\\sqrt{2}$. Gaussian dither costs more than a fixed-magnitude probe of the same budget, and in several dimensions the per-round regret floor under confounding depends on how the lost information aligns with the control objective. Designs with the same $\\sqrt{T}$ rate can therefore differ by constant factors, so the constant, not the rate, tells a practitioner how to explore. Simulations with controlled misspecification show where front-loading keeps its advantage, and a pre-registered heat-pump emulator test is inconclusive.",
   "abstract_ja": "",
   "authors": [
     "Ilia Gradina"
   ],
-  "category": "nlp",
+  "category": "deep-learning",
   "codeUrl": "",
   "hasCode": false,
   "id": "arxiv-2612.11287",
   "likes_count": 0,
   "publishedAt": "2026-12-07",
   "source": "arxiv",
-  "subcategory": "fine-tuning",
-  "summary": "When predictable actions are confounded with the past, a controller that learns an unknown causal effect while acting on it can identify the effect only through injected random probes, so every probe…",
+  "subcategory": "transformer",
+  "summary": "A controller that learns an unknown scalar causal effect while it acts on it may be able to identify the effect only through injected random probes. This happens, for example, when its planned…",
   "summary_ja": "",
   "tags": {
     "learning": [],
     "modality": [],
     "task": []
   },
-  "title": "Information-Exploration Duality Under Identification: Sharp Regret Constants, Probe-Variance Caps, and the Alignment Price of Confounding",
+  "title": "Information-Exploration Trade-off Under Identification: Sharp Regret Constants and Probe-Variance Caps",
   "url": "https://arxiv.org/abs/2612.11287",
   "use_case": ""
 }

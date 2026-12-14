@@ -1,0 +1,35 @@
+{
+  "abstract": "Vision-language models (VLMs) increasingly draft chest radiograph reports that radiologists then correct. A correction, however, is useful only if it reaches every part of the report that depends on it: the impression, the recommendations and downstream documents. We study this problem, which we term correction propagation, and introduce RadRipple, a benchmark of five types of correction, each instantiated in a correct and an incorrect version from the same template. RadRipple follows every correction through the revised report, three follow-up documents and a final report, and scores each layer against pre-specified, radiologist-reviewed rules, using a large language model (LLM) judge validated per layer or, where it fails validation, blinded human raters. Across 836 held-out corrections and three open-weight VLMs, corrections reach the findings and the impression, but the recommendations miss 35-51% of required updates after management-changing omissions. Corrections that the image contradicts are accepted and propagated almost as readily as correct ones. To close this propagation gap, we propose DARE, a training-free, dependency-aware re-derivation of the dependent sections, which more than halves missed updates in all three models (to 13-25%) and significantly reduces them in four additional models. In contrast, image verification, a recently proposed remedy for sycophancy, raises selectivity to at most 0.10 while increasing missed updates, leaving selective acceptance an open problem. Without per-layer validation, the LLM judge would have overestimated propagation of comparison corrections to the recommendations fourfold. Code is available at https://github.com/meiluzhu/RadRipple.",
+  "abstract_ja": "",
+  "authors": [
+    "Meilu Zhu",
+    "Hang Xu",
+    "Wenbo Lin",
+    "Duanpo Wu",
+    "Yanyu Cheng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/meiluzhu/RadRipple",
+  "hasCode": true,
+  "id": "arxiv-2612.17921",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Vision-language models (VLMs) increasingly draft chest radiograph reports that radiologists then correct. A correction, however, is useful only if it reaches every part of the report that depends on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation",
+  "url": "https://arxiv.org/abs/2612.17921",
+  "use_case": ""
+}
