@@ -1,0 +1,27 @@
+{
+  "abstract": "How often should a dense network recompute the map from its output error to each hidden layer? DenseLocalNetwork periodically constructs these maps from the current weights and the mean activation derivatives of a minibatch. Between refreshes, every hidden layer projects the same output residual through its cached map. We separate the errors due to sharing a map across examples, reusing it over time, and normalizing it. For one hidden layer, refreshing an unnormalized map at every step exactly recovers the backpropagation direction for the same loss. A comparison with the Local Pheromone Network separates feedback accuracy from synapse selection. We give an example in which exact feedback still disrupts a previously learned prediction. Across six small single-threaded CPU benchmarks, momentum SGD took 1.10 to 1.62 times as long per step as direct feedback with a 16-step refresh interval. Five configurations had identical leading matrix operation counts for both methods. At approximately equal training time, mean accuracy over three seeds was 95.76% on downsampled MNIST versus 94.81% for the best recorded backpropagation variant. The corresponding gap on CIFAR-100 with fixed features was +0.03 percentage points with one hidden layer and -0.35 with three. These results identify a practical trade-off between update frequency and accuracy in small dense models.",
+  "abstract_ja": "",
+  "authors": [
+    "Xingcheng Fu",
+    "Xianjun Chen",
+    "Zhihao Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20498",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "How often should a dense network recompute the map from its output error to each hidden layer? DenseLocalNetwork periodically constructs these maps from the current weights and the mean activation…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Periodic Refresh of Direct Feedback in Dense Neural Networks",
+  "url": "https://arxiv.org/abs/2612.20498",
+  "use_case": ""
+}

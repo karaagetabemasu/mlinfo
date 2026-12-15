@@ -1,0 +1,29 @@
+{
+  "abstract": "Kernel fusion merges memory-bound operators into neighboring GEMM and attention kernels so that intermediate tensors stay on chip. These fused kernels are still written by hand for each model and GPU. LLM agents can now write GPU kernels, but handing fusion to them raises two risks. A kernel with correct outputs can still change the parameter updates in training, and a correct kernel can lose to the fastest unfused implementation. We present KernelFuser, which plans fusions on the forward and backward graphs of a PyTorch module and lets LLM agents write the fused kernels. Fixed gates admit a kernel only where it preserves every parameter update and beats the fastest unfused implementation. Before any kernel is written, a cost model predicts whether a fusion pays off by comparing the time of the kernels that it removes with the time that it adds to the GEMM or attention kernel on other models. Several generated kernels raise the training throughput of an industrial ranking model on B200 GPUs by more than 10%. On open-weight LLMs, the gates admit the fused attention kernel in 142 of 216 H200 configurations and agent-written decode steps in 57 of 78 valid A800 configurations.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenbin Wang",
+    "Junqing Zhou",
+    "Ethan Che",
+    "Jason Ansel",
+    "Max Leung"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21258",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Kernel fusion merges memory-bound operators into neighboring GEMM and attention kernels so that intermediate tensors stay on chip. These fused kernels are still written by hand for each model and GPU.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "KernelFuser: Automating Kernel Fusion with LLM Agents",
+  "url": "https://arxiv.org/abs/2612.21258",
+  "use_case": ""
+}

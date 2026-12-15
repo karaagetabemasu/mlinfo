@@ -1,0 +1,31 @@
+{
+  "abstract": "Harm classifiers are machine learning models used to detect harmful text. Their downstream uses include moderating content on online platforms, selecting the most effective alignment interventions for deployed models, and eliciting preferences for model alignment. Prior work has established that popular harm classifiers disagree substantially, but little is known about how these differences affect downstream outcomes. We investigate how differences between 10 harm classifiers propagate across these three applications and find uneven effects. In content moderation, some pairs of harm classifiers assign opposite labels to a majority of texts, and in intervention selection, five of six alignment interventions appear to perform best according to at least one harm classifier. In preference alignment, however, models aligned using different harm classifiers do not differ much in aggregate harm: even when two harm classifiers disagree on 55% of texts, models aligned using their judgments differ in harmful response rates by less than three percentage points. These minimal differences persist across variations in data construction, optimization, and evaluation. However, even when aggregate harm is similar across models, the content they generate may still differ. When models are aligned using harm classifiers that are more likely to flag text containing a particular content feature, such as political content or mentions of identity groups, they generate that feature less frequently. Our findings demonstrate that harm classifier choice substantially affects intended outcomes in content moderation and intervention selection, which use harm classifiers to make decisions. In preference alignment, which instead uses harm classifiers to shift model behavior, classifier choice has a minimal effect on aggregate harmful response rates but affects how often models generate particular content features.",
+  "abstract_ja": "",
+  "authors": [
+    "Vyoma Raman",
+    "Aditya Vashistha",
+    "Angelina Wang"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19448",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Harm classifiers are machine learning models used to detect harmful text. Their downstream uses include moderating content on online platforms, selecting the most effective alignment interventions…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
+  "url": "https://arxiv.org/abs/2612.19448",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Recent advances in large language models (LLMs) capable of structured, deliberative reasoning mark a pivotal step toward human-level intelligence. Yet, fine-tuning LLMs to cultivate reasoning induces significant distributional shifts, causing catastrophic forgetting of previously acquired capabilities, particularly on non-reasoning tasks such as instruction following and safety alignment. Although catastrophic forgetting has been widely studied in continual learning (CL), existing CL methods transfer poorly to LLMs due to two challenges: (i) LLMs operate over enormous language-generation spaces, and (ii) they are evaluated across diverse tasks with heterogeneous criteria. Consequently, standard memory replay, which revisits a single reference output per input, fails to preserve rich behavioral distributions. To address this challenge, we propose Task-Aware Self-Replay (TASR), a principled CL framework in which the original model generates diverse replay responses conditioned on prior task inputs, approximating the full behavioral distribution rather than collapsing it to a single target. Our theoretical analysis shows that performance degradation on any prior task, measured by any bounded reward function, is upper-bounded by the KL divergence between the original and updated model distributions conditioned on that task's inputs. Motivated by this result, we formulate fine-tuning as a constrained optimization problem, where reasoning objectives drive adaptation and per-task KL constraints preserve prior capabilities. Empirically, across eight baselines, TASR achieves a substantially better adaptation-retention tradeoff, improving reasoning performance while preserving instruction following, safety, and other pretrain-aligned behaviors.",
+  "abstract_ja": "",
+  "authors": [
+    "Gang Li",
+    "Yuwen Tan",
+    "Ming Lin",
+    "Boqing Gong",
+    "Tianbao Yang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21572",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Recent advances in large language models (LLMs) capable of structured, deliberative reasoning mark a pivotal step toward human-level intelligence. Yet, fine-tuning LLMs to cultivate reasoning induces…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs",
+  "url": "https://arxiv.org/abs/2612.21572",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "We present N3-266B-Base, a pre-trained mixture-of-experts (MoE) model with 266B total and 13B active parameters, trained from scratch on 15.8T tokens in two months. Human supervision of pre-training data has so far been limited to filters and spot checks. We instead build it into the pipelines that produce the data: researchers define explicit quality standards for each family of pipelines, and agents test every pipeline against these standards and rebuild it wherever it fails. We apply these pipelines across all 4,000+ datasets in our corpus. We systematically evaluate N3-266B-Base using prompted evaluation under both few-shot and zero-shot protocols, the same tiny-SFT applied to every base model, and log perplexity, alongside benchmark test-set contamination detection and anti-hacking evaluation. N3-266B-Base achieves an average score of 80.63 across 17 screened benchmarks, on par with Hy4-Flash-Base (80.47). After the same lightweight SFT, it leads across 18 general benchmarks (76.30 vs. 74.11) and on five of six agentic benchmarks. We release two base checkpoints, before and after annealing, for organizations with and without abundant domain data. 514B tokens of verified pre-training data with processing traces; and the tiny-SFT data. Together with this report documenting the data mixture, processing pipelines, and training recipe, N3-266B-Base is a frontier-scale base model developed through pipeline-level supervision and agentic loops, with a data pipeline that is inspectable end to end.",
+  "abstract_ja": "",
+  "authors": [
+    "Kangjie Bao",
+    "Xiaojie Cai",
+    "Xintong Cai",
+    "Jiayi Chen",
+    "Junwei Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19608",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "We present N3-266B-Base, a pre-trained mixture-of-experts (MoE) model with 266B total and 13B active parameters, trained from scratch on 15.8T tokens in two months. Human supervision of pre-training…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus",
+  "url": "https://arxiv.org/abs/2612.19608",
+  "use_case": ""
+}

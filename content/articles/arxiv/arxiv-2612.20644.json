@@ -1,0 +1,28 @@
+{
+  "abstract": "Computing all inverse kinematics (IK) solutions of a general six-revolute (6R) manipulator is a long-standing problem. The elimination method of Raghavan and Roth solves it in principle, but it has seen limited use for two reasons. Its matrices consist of long symbolic expressions that have to be derived, and they become singular for the intersecting and parallel joint axes found in most practical robots. This paper overcomes both obstacles. First, the matrices need not be derived. Their entries are coefficients of trigonometric polynomials and follow exactly from values of the forward kinematics at a few equally spaced angles. Second, we merge two arrangements of the loop-closure equation that retain the same three joint angles. Together they provide eight independent equations. When the angle of the middle retained joint is fixed, these equations form an 8x8 linear system for the eight products of the sines and cosines of the other two angles. No equation has to be created by multiplication, which is the step that fails in the classical elimination, and the intersecting and parallel axes that cause this failure do not affect the merged system. The solver treats general and special geometry in the same way, with no classification of the robot, no symbolic derivation, and no generated code. It applies to a new robot at once, including a seven-axis arm with any joint held at any angle. A C++ implementation computes all solutions in 23 microseconds for general geometry and 27 to 42 microseconds for commercial six-axis arms. In experiments on 2,000 random manipulators, 1,375 manipulators with special geometry, and 15 commercial arms, it finds every solution of a multistart numerical reference. Project page: https://wanweiwei07.github.io/ufca_ik/",
+  "abstract_ja": "",
+  "authors": [
+    "Weiwei Wan",
+    "Kensuke Harada"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20644",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Computing all inverse kinematics (IK) solutions of a general six-revolute (6R) manipulator is a long-standing problem. The elimination method of Raghavan and Roth solves it in principle, but it has…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Unified, fast, and complete algebraic inverse kinematics for 6R manipulators",
+  "url": "https://arxiv.org/abs/2612.20644",
+  "use_case": ""
+}

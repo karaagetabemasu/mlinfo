@@ -1,0 +1,27 @@
+{
+  "abstract": "Simulation-based neural estimation uses neural networks to learn mappings from datasets to unknown parameters based on simulated parameter--data pairs. A commonly used architecture for exchangeable observations is Deep Sets, where a shared encoder is applied to each observation and the resulting features are averaged to form a summary statistic before being passed to a decoder. An interesting phenomenon known as sample-size transfer has been empirically observed in the literature, where neural estimators based on the Deep Sets architecture can be trained with a relatively small training sample size $m$ and directly applied to datasets with a much larger inference sample size $n$ without retraining while retaining statistical accuracy. We develop a theoretical framework to explain this phenomenon by revealing a connection between neural estimation with Deep Sets and the generalized method of moments (GMM). For a fixed encoder, we show that the optimal decoder under squared-error loss approximates a map from the population moments of the encoder features to the underlying parameter with an error of order $m^{-1}$. Since this map is independent of the sample size and locally equivalent to optimally weighted GMM, applying the decoder trained at sample size $m$ to the averaged encoder features of $n$ observations yields an estimator with the same first-order behavior as the corresponding GMM estimator whenever $n=o(m^2)$. We further show that even in the absence of a sufficient statistic of fixed dimension, the neural estimator can attain the asymptotic efficiency of the maximum likelihood estimator by allowing the dimension of the encoder features to grow. Finally, for jointly learned encoders and decoders, we establish an oracle inequality showing that the neural estimator performs nearly as well as the best GMM estimator based on the summary statistics induced by the encoder class.",
+  "abstract_ja": "",
+  "authors": [
+    "Haoyu Jiang",
+    "Yuexi Wang",
+    "Yun Yang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21119",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Simulation-based neural estimation uses neural networks to learn mappings from datasets to unknown parameters based on simulated parameter--data pairs. A commonly used architecture for exchangeable…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Neural Estimation with Deep Sets: Sample-Size Transfer and Statistical Efficiency",
+  "url": "https://arxiv.org/abs/2612.21119",
+  "use_case": ""
+}

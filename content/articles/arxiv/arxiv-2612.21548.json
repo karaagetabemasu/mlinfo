@@ -1,0 +1,28 @@
+{
+  "abstract": "Hybrid language models interleave linear recurrence with full attention to save memory, yet full attention copies distant facts so effortlessly that recurrent layers stop learning long-range recall--stretching the verbatim KV buffer across the full history with linear cache growth. We ask: can this spoiled recurrent memory actually work, and where is its information-theoretic boundary? Across five frozen Qwen3.5 scales (0.8B--27B), recurrent keys collapse to ~4 effective dimensions out of 128, 767/768 heads on 4B fail a modeled retention screen, and capping attention at $W=256$ drops distant recall to 3.1%--15.6%. Theoretically, we derive exact finite-dimensional interference moments, overwrite failure laws, a non-Gaussian spherical Fano converse bounding any single-read decoder (385 writes vs. 321.6 in simulation), and prove that exact attention copying drives recurrent gradients exponentially to zero. A single-pass fix reverses these memory roles: randomly capping the attention window during training (M1), matching two-pass restricted-attention training in expectation at half the student forward passes. On Qwen3.5-4B and 9B, tuning 0.20%--0.38% recurrent and output-head parameters with frozen attention lifts $W=256$ retrieval on 2K--4K tasks from 10.4% to 99.0% (100% at 4K, beyond eight local attention layers) and doubles a four-sink baseline on a LongBench subset (10.49 to 21.53 F1). Swapping only the 24 recurrent state matrices between paired 600-token prompts flips answers to the donor in 100% of cases on 4B (32/32) and 9B (24/24). Inside this capacity envelope, $W=256$ cuts 64K cache memory 36.5x (2097.5 to 57.5 MiB/seq) for 2.55x H100 decode throughput on the base model; loading 4B from 1 to 16 facts at 4K lowers accuracy from 100% to 66.7%, calibrating the physical wall toward wider pretraining key geometry and on-demand local buffer re-entry.",
+  "abstract_ja": "",
+  "authors": [
+    "Yingming Mao",
+    "Siyuan Feng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21548",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Hybrid language models interleave linear recurrence with full attention to save memory, yet full attention copies distant facts so effortlessly that recurrent layers stop learning long-range…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models",
+  "url": "https://arxiv.org/abs/2612.21548",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "How can we accurately quantize a reusable Vision-Language Encoder (VLE) model? VLEs are image encoders in CLIP-like dual-encoder frameworks trained on paired image-text data, which commonly adopt ViT architectures. Unlike task-specific models, a VLE is reusable across diverse downstream tasks and Vision-Language Models (VLMs), which makes quantization particularly valuable for efficient deployment and end-to-end VLM compression. However, VLE quantization remains under-explored as most prior work considers VLEs only within VLM compression, either directly applying LLM-oriented heuristics or retaining VLEs at full precision. In this paper, we conduct a systematic study of VLE quantization, covering problem definition, evaluation design, calibration dataset selection, and an accurate algorithm. To capture VLEs' reusable role, we evaluate three complementary axes: intra-domain fidelity, cross-domain generalization, and multi-modal integration. We show that VLE quantization is highly sensitive to calibration data and that semantically diverse samples yield stronger performance. Our analysis further indicates that VLE quantization should build upon ViT quantization methods while addressing three additional challenges concerning calibration dataset coverage, cross-modal compatibility, and representation preservation. Based on these observations, we propose VLE-Quant, a two-stage framework that first selects diverse calibration samples and then refines quantization parameters via vision-language alignment and representation distillation. Extensive experiments show that VLE-Quant achieves the state-of-the-art performance outperforming existing methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Minjun Kim",
+    "Jeongin Yun",
+    "Jongjin Kim",
+    "Jaeri Lee",
+    "U Kang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21345",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "How can we accurately quantize a reusable Vision-Language Encoder (VLE) model? VLEs are image encoders in CLIP-like dual-encoder frameworks trained on paired image-text data, which commonly adopt ViT…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation",
+  "url": "https://arxiv.org/abs/2612.21345",
+  "use_case": ""
+}

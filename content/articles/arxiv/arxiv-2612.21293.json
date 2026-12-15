@@ -1,0 +1,35 @@
+{
+  "abstract": "Visual Grounding (VG) aims to localize objects referred to by natural-language expressions. In specialized domains such as autonomous driving and medical imaging, VG provides an efficient way to connect domain-specific descriptions to image regions, supporting expert interpretation and decision-making. However, limited domain knowledge in vision-language models (VLMs) and human annotators usually lead to inaccurate descriptions and bounding boxes (i.e., label noise) in VG training data. To systematically investigate this problem, we characterize label noise according to the visual and linguistic nature of grounding supervision, establishing a VG label noise benchmark across six specialized domains. Our analysis reveals that grounding models can still identify relevant object regions under noisy supervision, but misleading visual and linguistic information often leads to incorrect final predictions. Motivated by this observation, we propose Robust Grounding DINO (RG-DINO), which exploits reliable visual and localization priors to mitigate linguistic and localization noise. Specifically, we extract visual priors from regions with strong responses to rectify corrupted linguistic representations and introduce causal verification to encourage effective use of these priors. Furthermore, we leverage the model's localization predictions to guide multiple-instance learning for refining noisy bounding boxes. Extensive experiments demonstrate the effectiveness and robustness of RG-DINO across six domains and under different noise levels. Moreover, on the naturally noisy RefCOCO/+/g datasets, RG-DINO improves grounding accuracy by up to 2.10% and surpasses the baseline trained with manually reviewed annotations on four out of five test splits. Code and data will be released at https://zhuhaoraneis.github.io/RGDINO/.",
+  "abstract_ja": "",
+  "authors": [
+    "Haoran Zhu",
+    "Wen Yang",
+    "Chang Xu",
+    "Ruixiang Zhang",
+    "Chengfeng Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21293",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Visual Grounding (VG) aims to localize objects referred to by natural-language expressions. In specialized domains such as autonomous driving and medical imaging, VG provides an efficient way to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes",
+  "url": "https://arxiv.org/abs/2612.21293",
+  "use_case": ""
+}

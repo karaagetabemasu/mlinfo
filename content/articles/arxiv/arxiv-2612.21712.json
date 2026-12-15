@@ -1,0 +1,29 @@
+{
+  "abstract": "Dynamic sparse attention routes each query block to a few key chunks, and the router recomputes a full query--chunk score matrix at every layer even though routes change little across layers and adjacent query blocks. Reusing a route is cheap; deciding when it is wrong is not, because the chunk that should replace a route member can be any unscored chunk. We present Baton, which relays routes from the previous layer and the previous query block and finds challengers with sign-random-projection sketches: a norm-augmentation turns the routing score into a cosine, and a threshold set by the exactly scored candidates admits every chunk that could enter the route. The new route is the exact top-$k$ over a small candidate set, and we prove that it equals the full route with probability at least $1-k\\,e^{-2Bt^2}$ for $B$ sketch bits and margin $t$. On Qwen2.5-7B with DHSA routing, Baton matches the full route in 99.998% of cells while scoring 11% of chunks per relayed cell, keeps RULER, needle retrieval, and LongBench scores unchanged, and speeds up routing by $1.86\\times$ and time to first token by 12% at 128K tokens; at 32K and below, sketch construction outweighs the savings.",
+  "abstract_ja": "",
+  "authors": [
+    "Zeyu Zhang",
+    "Wenhao Chen",
+    "Jianping Hao",
+    "Jiacheng Liu",
+    "Yiming Zhao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21712",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Dynamic sparse attention routes each query block to a few key chunks, and the router recomputes a full query--chunk score matrix at every layer even though routes change little across layers and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers",
+  "url": "https://arxiv.org/abs/2612.21712",
+  "use_case": ""
+}

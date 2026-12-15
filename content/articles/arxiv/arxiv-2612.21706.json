@@ -1,0 +1,30 @@
+{
+  "abstract": "Mixed-integer programming (MIP) has become a powerful framework for learning optimal decision trees, yet existing MIP and branch-and-bound (B&B) formulations for regression either restrict features to binary encodings or scale poorly once continuous, large-scale data are introduced. Binarizing the features can sacrifice global optimality, whereas the one-hot encoding, which preserves it, inflates the problem size. Moreover, recent continuous-feature B&B methods remain CPU-bound and underutilize the parallel structure of subtree evaluation. We recast optimal regression-tree training as a branch-and-bound search over continuous features and propose CEDAR (CUDA-Enabled Decision-tree Algorithm for Regression), a GPU-native regression tree solver that evaluates thousands of candidate subtrees in parallel within each branch-and-bound iteration. We extend an interval bound to penalized regression and derive a relaxed MIQP lower bound for further tightening. Combined with massive parallelization across thousands of concurrent CUDA threads, these bounds prune most of the search space before any subtree is enumerated, and the GPU evaluates the survivors at a throughput unattainable by CPU-based MIP or B&B solvers. On continuous-feature benchmarks with up to 7.1 million samples, CEDAR delivers provably optimal depth-2, depth-3, and depth-4 regression trees with order-of-magnitude speedups over state-of-the-art CPU B&B baselines.",
+  "abstract_ja": "",
+  "authors": [
+    "Cristobal Heredia Galleguillos",
+    "Yifan Li",
+    "Pedro Chumpitaz-Flores",
+    "Kaixun Hua"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21706",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Mixed-integer programming (MIP) has become a powerful framework for learning optimal decision trees, yet existing MIP and branch-and-bound (B&B) formulations for regression either restrict features…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "CEDAR: CUDA-Enabled Decision-Tree Algorithm for Regression",
+  "url": "https://arxiv.org/abs/2612.21706",
+  "use_case": ""
+}

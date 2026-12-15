@@ -1,0 +1,30 @@
+{
+  "abstract": "Flat-text PII benchmarks miss three failure classes in Swiss document redaction: checksum identifiers next to legal citations that must stay readable, non-text leaks (QR-bills, scans, embedded images), and spreadsheets. HelveticPII is a versioned benchmark that tests all three, with synthetic, external, and forensic suites and 318 human-verified real Swiss files. I compare six open-source detector configurations and nine local LLMs, including the Swiss Apertus models, with CH-RefStack, a closed-source reference pipeline. In a held-out evaluation, CH-RefStack was frozen and run once on new public documents in five languages, annotated by a frontier language model and verified by the author. On the 80 documents of the main analysis, it masks 99.1% of core PII characters (names, contacts, birth dates, case IDs) and misses 5 of 924 core entities entirely, against 65.1-85.6% and 175-411 for the open detectors; its all-PII F1 is 85.2% against 48.3-64.1%. On the three failure classes: it leaves 0 of 101 AHV numbers exposed in private files and keeps 86.1% of legal-citation characters readable; it passes 98 of 100 preregistered export tests, 68 of which fail without its QR and embedded-media guards; and local LLMs reading spreadsheets as flat text leak 56-88% of entities. On private prose, local LLMs of up to 169 GiB trail the 0.78 GiB pipeline by 14-56 points of recall. On 124 public documents, the two Apertus 8B models (community 8-bit conversions) leak 53.4% and 75.0% of entities against 18.3% for CH-RefStack; the newer one erases only 2.8% of legal citations. The cost is precision: mmBERT-base masks less non-PII text (0.8% vs. 2.6%). In a timed pilot with one reviewer on ten complete municipal documents, correcting the pipeline's marks took 61% less time than marking by hand. Code, scorers, and frozen results are released; version 1.0 is a first release that will grow.",
+  "abstract_ja": "",
+  "authors": [
+    "Fatih Uenal"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20774",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Flat-text PII benchmarks miss three failure classes in Swiss document redaction: checksum identifiers next to legal citations that must stay readable, non-text leaks (QR-bills, scans, embedded…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER",
+  "url": "https://arxiv.org/abs/2612.20774",
+  "use_case": ""
+}

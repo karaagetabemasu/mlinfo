@@ -1,0 +1,31 @@
+{
+  "abstract": "Block diffusion drafters propose several tokens in parallel, but reading the full history on every draft pass becomes expensive as the context grows. Dynamic sparse attention can reduce these reads, yet retrieving history independently for each draft position repeats the search and limits key-value reuse across positions. We find that draft positions can share a dynamically selected set of history tokens and make nearly as many consecutive correct predictions as with full attention. We introduce DSparse, a block diffusion drafter with block-shared sparse attention. For each layer and key-value head, we train an indexer to select one set of history blocks for the entire draft block using the attention weights of its prediction positions. At inference time, the indexer uses features available at the start of the round to batch retrieval across layers, and the attention kernel reuses the selected keys and values across positions. Across three long-context workloads at 32 concurrent requests, DSparse delivers 21-30% higher decode throughput than full-attention DFlash2 on Qwen3.5-4B and 16-24% higher throughput on Qwen3.5-9B.",
+  "abstract_ja": "",
+  "authors": [
+    "Nuo Shen",
+    "Ziyu Zhong",
+    "Yuhuan Zhao",
+    "Zhibin Wang",
+    "Sheng Zhong"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19852",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "diffusion",
+  "summary": "Block diffusion drafters propose several tokens in parallel, but reading the full history on every draft pass becomes expensive as the context grows. Dynamic sparse attention can reduce these reads,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention",
+  "url": "https://arxiv.org/abs/2612.19852",
+  "use_case": ""
+}

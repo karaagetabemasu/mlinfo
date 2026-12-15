@@ -1,0 +1,30 @@
+{
+  "abstract": "Page-level table extraction recovers every table on a document page, together with its grid structure, cell text, caption and footer. On PubTables-v2, our re-run of the previous best model's released weights (POTATR) gets 85% of tables exactly right on pages with up to 20 cells, but only 40% on pages with more than 250 (exact match columns of Table 8, Appendix C). We present AE3-TL, which pairs the D-FINE real-time detection transformer with a relation head for captions and footers. Starting from an ImageNet backbone, it is trained on table crops and then on full pages, in about 200 H100-hours. Under the official scorer (v0.2.0), AE3-TL improves on POTATR on all six table metrics (GriTS, exact match and TEDS, each for structure and content), with paired 95% bootstrap intervals above zero. Exact table match rises from 64.5% to 73.7% overall (+9.2 points, 95% CI [8.4, 10.1]), from 85% to 87% on pages with up to 20 cells, and from 40% to 59% on pages with more than 250 cells. Per-page processing, including post-processing, is 3.0x faster on the same GPU. Code is available at https://github.com/apexe3/ae3-table-extract and weights at https://huggingface.co/APEXE3HQ/ae3-tl.",
+  "abstract_ja": "",
+  "authors": [
+    "Usman Khan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/apexe3/ae3-table-extract",
+  "hasCode": true,
+  "id": "arxiv-2612.22892",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Page-level table extraction recovers every table on a document page, together with its grid structure, cell text, caption and footer. On PubTables-v2, our re-run of the previous best model's released…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer",
+  "url": "https://arxiv.org/abs/2612.22892",
+  "use_case": ""
+}

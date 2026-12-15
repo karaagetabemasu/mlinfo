@@ -1,0 +1,33 @@
+{
+  "abstract": "Spiking neural networks (SNNs) offer a promising paradigm for energy-efficient image generation through binary spikes and event-driven computation. Recent studies have advanced SNNs' generative capabilities through diffusion modeling. However, these models rely on iterative denoising, with each iteration requiring a full network evaluation over multiple internal spiking time steps. This repeated computation incurs substantial inference costs. In this paper, we propose Spike-Drift, the first spike-driven drifting model for direct image generation. Specifically, we first construct a baseline that combines a diffusion transformer-based spiking image generator with a feature-space drifting objective. This baseline maps random noise directly to images in a single forward pass. However, we identify it suffers from an update prediction mismatch: parameter updates predicted to bring generated features closer to the drifting target may instead move them farther away, hindering effective training. To address this mismatch, we propose spike change calibration (SCC), which computes a correction matrix online using changes in input currents and output spikes across parameter updates. SCC calibrates predicted spike changes against actual changes and applies the same correction to modulate gradients during subsequent backpropagation. Experiments across multiple datasets demonstrate the effectiveness of Spike-Drift with SCC. On CelebA, our generator achieves an FID of 14.81 with 5.93M parameters, reducing FID by 23.5% and network evaluations from 1,000 to one compared with an advanced spiking diffusion method. These results position Spike-Drift as a promising step toward energy-efficient generative modeling on resource-constrained devices.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenjie Wei",
+    "Zijian Zhou",
+    "Yu Liang",
+    "Qinru Yang",
+    "Malu Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19206",
+  "likes_count": 0,
+  "publishedAt": "2026-12-11",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Spiking neural networks (SNNs) offer a promising paradigm for energy-efficient image generation through binary spikes and event-driven computation. Recent studies have advanced SNNs' generative…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Spike-driven Drifting Model for Image Generation",
+  "url": "https://arxiv.org/abs/2612.19206",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Robots rely on force feedback for manipulation when contact is hard to observe. Yet policies interpreting force history in isolation overlook end-effector motion under load. Initial resistance buildup and end-travel jams can generate nearly identical short force trajectories despite requiring opposite actions. For a button-pressing robot, releasing before the click fails the press, while pushing a jammed button risks damaging the mechanism. To address this, we develop a vision-language-action (VLA) policy that relates the force a robot feels to the motion it achieves. Starting at contact onset, the policy jointly encodes wrist force and torque with measured end-effector displacement in its first temporal layer, preserving how load and motion evolve together. For contact regimes where passive observations remain ambiguous, the controller triggers a brief, task-specific probe via observable contact rules, such as unloading and reloading along the contact axis. It stores the resulting response in memory so that the policy can use it even after the probe has left the observation window. We evaluate the policy on five simulated manipulation tasks and analyze held-out trajectories from a Flexiv robot. In simulated wiping, first-layer coupling increases the fraction of time within the target force range by over 41 percentage points on both in-distribution and out-of-distribution tests compared with matched separate encoders. On the Flexiv trajectories, coupled pretraining reduces five-step displacement prediction MSE by 48.7% relative to force-only pretraining. When a simulated button is jammed beyond recovery, the policy with active probing and memory achieves a qualified safe exit in 73.3% of trials, compared with 35.6% for its passive counterpart. Code and models will be released to facilitate future work. https://github.com/fanxuyu02/CoFD",
+  "abstract_ja": "",
+  "authors": [
+    "Xuyu Fan",
+    "Jiaqi Fan",
+    "Jiarui Zhang",
+    "Xu Li",
+    "Yili Fu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/fanxuyu02/CoFD",
+  "hasCode": true,
+  "id": "arxiv-2612.21396",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Robots rely on force feedback for manipulation when contact is hard to observe. Yet policies interpreting force history in isolation overlook end-effector motion under load.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "anomaly-detection"
+    ]
+  },
+  "title": "Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs",
+  "url": "https://arxiv.org/abs/2612.21396",
+  "use_case": ""
+}

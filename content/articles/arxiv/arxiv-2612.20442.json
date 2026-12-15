@@ -1,0 +1,27 @@
+{
+  "abstract": "Neural swipe decoders trained on time-resampled touch streams perform well when touch callbacks arrive evenly, yet mobile event delivery can stall during host-app UI work, bunching samples together. Scaling a single keyboard binary across dozens of scripts also strains compact 1-byte tries once Indic abugidas exceed 64 non-ASCII symbols. We describe a zero-copy mmap C++ keyboard engine supporting tap and swipe input across 91 alphabetic and abugida languages (96 language packs, 180 layouts) within 320 KiB of dirty heap. Building on FUTO Swipe's 2D cosine-basis CTC spatial head, we discard touch timestamps and parameterize trajectories by equispaced arc-length differential geometry in a 1.49 MiB FP16 convolutional encoder. In matched-capacity comparisons, temporal resampling retains a 1.25 percentage-point advantage on low-jitter traces with language context, but an injected 80 ms UI stall lowers its Top-1 accuracy by 1.73 percentage points (3.23 percentage points context-free), whereas arc-length features remain unchanged and reach 93.03% Top-1 across 46,204 public English test swipes. Separately, reclaiming 90 UTF-8-disjoint byte codes under a 96-symbol per-pack ceiling preserves 1-byte trie transitions across all packs. On retargeted swipe trajectories for a 48-key Hindi Devanagari layout, the shared encoder achieves 96.01% in-vocabulary Top-3 recall without language-specific retraining.",
+  "abstract_ja": "",
+  "authors": [
+    "Mike Sun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20442",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Neural swipe decoders trained on time-resampled touch streams perform well when touch callbacks arrive evenly, yet mobile event delivery can stall during host-app UI work, bunching samples together.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Arc-Length Neural Swipe and Tap Decoding Across Alphabetic and Brahmic Keyboards",
+  "url": "https://arxiv.org/abs/2612.20442",
+  "use_case": ""
+}

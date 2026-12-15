@@ -1,0 +1,32 @@
+{
+  "abstract": "Recent studies have explored new generative formulations of object detection based on diffusion or Flow Matching (FM), offering notable flexibility during inference. However, when extended to oriented object detection, diffusion- and FM-based detectors exhibit limited performance. We identify two issues arising from the extension. (1) During inference, iterative refinement can reduce coordinate distance yet worsen geometric alignment; (2) During training, coordinate-based losses can produce gradients that conflict with those of IoU-based or Gaussian-based losses. Both issues reflect an inconsistency between box coordinates and geometry, which we term coordinate-geometry inconsistency. In this paper, we introduce the Matrix-Log (MaLo) representation, which encodes the covariance matrices of oriented bounding boxes in log-Euclidean space to mitigate this inconsistency. By incorporating MaLo into an FM-based oriented detector, we propose MaLoFlowDet, with a Gaussian-mixture proposal prior for improved initialization. Experiments on four datasets show that MaLoFlowDet achieves competitive performance against established detectors and outperforms the evaluated diffusion- and FM-based baselines. MaLo also enables the adaptation of existing detectors for oriented object detection, demonstrating its transferability.",
+  "abstract_ja": "",
+  "authors": [
+    "Chengfeng Liu",
+    "Haoran Zhu",
+    "Fang Xu",
+    "Wen Yang",
+    "Guisong Xia"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21767",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "detection",
+  "summary": "Recent studies have explored new generative formulations of object detection based on diffusion or Flow Matching (FM), offering notable flexibility during inference. However, when extended to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Aligning Box Coordinates with Geometry for Generative Oriented Object Detection",
+  "url": "https://arxiv.org/abs/2612.21767",
+  "use_case": ""
+}

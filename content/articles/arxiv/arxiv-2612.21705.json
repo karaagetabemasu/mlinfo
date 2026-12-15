@@ -1,0 +1,33 @@
+{
+  "abstract": "Open-vocabulary segmentation (OVS) assigns semantic labels to pixels beyond categories fixed during training. Although retrieval-based OVS improves query-specific adaptation with pixel-annotated examples, treating retrieved support as complete supervision can suppress classes visible in the query yet absent from support. Our analysis shows that query regions, retrieved examples, and pretrained text embeddings provide distinct, complementary evidence for class-level prediction. We propose Functional Evidence Routing for Segmentation (FER-Seg), which separates evidence contribution from class-level decision authority. Within this framework, regional consensus identifies support-missing classes for recovery, query-support agreement calibrates retrieved evidence, and text anchoring constrains posterior changes to preserve class identity. Based on these routed roles, FER-Seg performs a provenance-constrained posterior recomposition that transfers candidate-specific corrections while preserving noncandidate pairwise posterior ratios relative to the adapted preservation estimator before mask projection. Across five matched benchmarks, FER-Seg improves the retrieval-based baseline by 1.28-3.42 mIoU and 3.32-7.15 mAcc points; controlled analyses confirm these gains stem from provenance routing rather than added capacity or generic confidence rules.",
+  "abstract_ja": "",
+  "authors": [
+    "Shoulong Liu",
+    "Weiqing Min",
+    "Guorui Sheng",
+    "Shuqiang Jiang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21705",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Open-vocabulary segmentation (OVS) assigns semantic labels to pixels beyond categories fixed during training. Although retrieval-based OVS improves query-specific adaptation with pixel-annotated…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation",
+  "url": "https://arxiv.org/abs/2612.21705",
+  "use_case": ""
+}

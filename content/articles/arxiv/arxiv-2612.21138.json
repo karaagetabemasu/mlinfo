@@ -1,0 +1,33 @@
+{
+  "abstract": "Online 3D human reaction generation aims to synthesize a person's reaction to a partner on the fly, where efficiency is as critical as quality. Existing methods usually cast it as a plain conditional generation problem, predicting the reactor's next pose from the combined past motions of the actor and the reactor. We argue, however, that these two motions play distinct roles in shaping the reaction: i) intrinsic dynamics -- the reactor's own motion carries strong temporal dependencies, in that each pose is correlated with its recent history; and ii) extrinsic dynamics -- the actor's motion acts as an external stimulus that determines how the reactor responds and may alter the motion of the reactor. We observe that collapsing them into an entangled conditioning signal prevents full exploitation of either and worsens the quality-efficiency trade-off. Thus, we propose reformulating the task as dual-dynamics modeling and introduce Dual-dynamics MeanFlow (DMF). It decomposes reaction generation into two simpler sub-problems, each solved by a dedicated flow: i) a self-driven flow generates a base motion from the reactor's own history, thereby capturing the intrinsic dynamics; and ii) a partner-driven flow aims to model the extrinsic dynamics and refine the base into the final reaction. This divide-and-conquer design allows DMF to reduce computation without sacrificing quality, e.g., achieving competitive FID against the recent ARMFlow on InterHuman and InterX with more than $3\\times$ FLOPs reduction and $2\\times$ speedup. Code is available at https://github.com/zhouyuan888888/DMF.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuan Zhou",
+    "Luanyuan Dai",
+    "Jinxing Zhou",
+    "Qingshan Xu",
+    "Yanrong Guo"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/zhouyuan888888/DMF",
+  "hasCode": true,
+  "id": "arxiv-2612.21138",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Online 3D human reaction generation aims to synthesize a person's reaction to a partner on the fly, where efficiency is as critical as quality. Existing methods usually cast it as a plain conditional…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DMF: Dual-Dynamics Modeling for Online 3D Human Reaction Generation",
+  "url": "https://arxiv.org/abs/2612.21138",
+  "use_case": ""
+}

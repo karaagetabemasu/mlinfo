@@ -1,0 +1,32 @@
+{
+  "abstract": "Vision-Language-Action (VLA) models remain vulnerable to multi-source perturbations, including visual degradation, action disturbances, and environmental changes, which can impair closed-loop execution during deployment. Training with heterogeneous perturbations introduces two challenges: complex perturbations may interfere with nominal skill acquisition, while extreme residuals may dominate optimization under quadratic objectives. We propose CAPE-VLA, a training framework that jointly regulates perturbation exposure and residual influence. Action-Chunk Maximum Correntropy Criterion (AC-MCC) applies a position-wise correntropy penalty that preserves locally quadratic supervision while providing bounded, redescending influence in residual space. Structured Robust Curriculum Training (SRCT) progressively introduces atomic and compositional perturbations after clean behavior acquisition, followed by clean-dominant recovery. Furthermore, we theoretically establish that SRCT modulates the residual-gradient bound of AC-MCC through perturbation exposure, providing a principled basis for balancing perturbation robustness and nominal task performance. Experiments on LIBERO show that AC-MCC improves clean-task performance across Transformer-, diffusion-, and flow-matching-based policies. With a Qwen-$π_0$ backbone, CAPE-VLA improves average task success rates from 33.3\\% to 86.0\\% under ten medium-severity atomic perturbations, from 39.9\\% to 94.0\\% under seven low-severity compositional perturbations, and from 59.3\\% to 85.2\\% under six low-severity held-out perturbations, while maintaining a clean-task success rate of 96.8\\%. Real-robot experiments across four manipulation tasks and four perturbations show an improvement from 26.6\\% to 65.6\\%. CAPE-VLA requires no modification to the inference-time architecture.",
+  "abstract_ja": "",
+  "authors": [
+    "Dakai Wang",
+    "Shuanghao Bai",
+    "Lei Xing",
+    "Haoran Zhang",
+    "Wanqi Zhou"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21666",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Vision-Language-Action (VLA) models remain vulnerable to multi-source perturbations, including visual degradation, action disturbances, and environmental changes, which can impair closed-loop…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models",
+  "url": "https://arxiv.org/abs/2612.21666",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "The handwritten text recognition task is traditionally handled by a line-level two-stage pipeline, combining a segmentation stage and a recognition stage. A recent trend has focused on end-to-end page-level recognition by relying on autoregressive decoding strategies. While the former approach involves limited context and language modeling, the latter is prone to long inference times. This paper focuses on paragraph text recognition as a compromise. We propose YoDAN (You Decode All-at-once Network) that recognizes the whole text from a paragraph image through a non-autoregressive prediction stage, reaching a favorable trade-off between recognition performance and prediction time than the state-of-the-art approaches. The model associates a set of queries to each text line. The queries of all lines are processed all together in a single transformer decoding stage to drastically reduce the inference time while benefiting from the whole context. The proposed method reaches an average character error rate of 2.43\\% across 6 datasets, the best among CTC-based approaches. It trails the most accurate autoregressive approach (DAN, 1.88\\%) by 0.55 CER points, while being 172 times faster. Source code and trained models will be released upon acceptance.",
+  "abstract_ja": "",
+  "authors": [
+    "Denis Coquenet"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22602",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "The handwritten text recognition task is traditionally handled by a line-level two-stage pipeline, combining a segmentation stage and a recognition stage. A recent trend has focused on end-to-end…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification",
+      "segmentation"
+    ]
+  },
+  "title": "YoDAN: Non-autoregressive Handwritten Paragraph Recognition with Line-level Queries",
+  "url": "https://arxiv.org/abs/2612.22602",
+  "use_case": ""
+}

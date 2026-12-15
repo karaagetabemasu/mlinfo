@@ -1,0 +1,31 @@
+{
+  "abstract": "Large language models (LLMs) are often trained on diverse reasoning trajectories to solve problems with multiple strategies. Yet without explicit instructions, models frequently exhibit strategy collapse, repeatedly relying on one strategy even when they can execute another if prompted. We study this gap between execution capability and autonomous choice in verifiable symbolic search (breadth-first vs. depth-first) and in natural-language Euclidean geometry (synthetic vs. coordinate proofs). In symbolic search, a prompt-trained model solves 98% of problems without prompts yet never autonomously covers both strategies on the same problem, despite executing the neglected strategy more accurately when prompted. Controlled interventions trace this gap to the first step where the strategies diverge: guiding that single legal step without prompts substantially restores neglected-strategy execution (up to 95.9%), and supervising this early fork restores dual-strategy coverage to 86%--88% across training seeds, while revealing trade-offs with tagged execution. In geometry, where coordinate proofs dominate training length and reliability, omitting training prompts intensifies coordinate concentration (57% to 87%) and forcing mixed strategies lowers accuracy under equal compute. Overall, autonomous accessibility is distinct from execution capability: unlocking diverse reasoning requires supervising early branching decisions, while turning diversity into test-time gains requires reliable, complementary strategies. The symbolic experiment environment is available at https://github.com/Bowen1911/Symbolic_graph_env.",
+  "abstract_ja": "",
+  "authors": [
+    "Sunbowen Li",
+    "Dandan Song",
+    "Yinuo Ge",
+    "Haopeng Li",
+    "Jingxuan Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/Bowen1911/Symbolic_graph_env",
+  "hasCode": true,
+  "id": "arxiv-2612.20613",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Large language models (LLMs) are often trained on diverse reasoning trajectories to solve problems with multiple strategies. Yet without explicit instructions, models frequently exhibit strategy…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Capable Yet Inaccessible: Strategy Collapse in Multi-Strategy Large Language Model Reasoning",
+  "url": "https://arxiv.org/abs/2612.20613",
+  "use_case": ""
+}

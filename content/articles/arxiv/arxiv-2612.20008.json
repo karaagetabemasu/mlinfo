@@ -1,0 +1,28 @@
+{
+  "abstract": "Aspect Sentiment Triplet Extraction (ASTE) aims to extract structured triplets comprising aspect terms, opinion terms, and sentiment polarities. Existing ASTE methods often treat each predicted triplet as an indivisible candidate to be accepted, rejected, or reranked. However, prediction errors often exhibit partial correctness, where a flawed candidate may contain correct elements while failing as a complete triplet. Such candidate-level decisions can filter unsupported predictions, but they provide limited guidance for localizing errors in flawed candidates or assessing their potential for further refinement. To address this granularity mismatch, we propose CoVer, a collaborative verification framework with structured editing for ASTE refinement. CoVer coordinates a diagnostic verifier with a multi-role generator. The verifier predicts triplet-level support and element-level statuses for generated candidates, and a rule-based router maps these diagnostic signals to structured edit actions. To train this collaborative refinement process, we construct controlled synthetic errors from gold triplets and further augment them with model-generated errors, aligning diagnostic supervision with generator refinement. During inference, CoVer verifies and refines the candidate set until it stabilizes. Experiments across four ASTE benchmarks and five random seeds show that CoVer outperforms prior representative baselines, achieving 71.31 average F1. Further analysis reveals that CoVer reduces major structured errors and improves extraction completeness while maintaining precision.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenna Lai",
+    "Haoran Xie",
+    "Qing Li",
+    "S. Joe Qin"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20008",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Aspect Sentiment Triplet Extraction (ASTE) aims to extract structured triplets comprising aspect terms, opinion terms, and sentiment polarities. Existing ASTE methods often treat each predicted…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "CoVer: Collaborative Verification with Structured Editing for Aspect Sentiment Triplet Extraction",
+  "url": "https://arxiv.org/abs/2612.20008",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "A video stream can continue indefinitely, yet memory is always limited. The key challenge for a video assistant lies in determining what to retain and what to discard. We first examine the hybrid architecture of the Qwen3.5 series, which combines Gated DeltaNet layers with full-attention layers. Our study shows that retaining even randomly selected older key-value (KV) entries in full-KV attention layers improve question answering, despite the recurrent state having processed the entire stream. However, existing token importance scores exhibit distinct retention bias, allowing scoring preferences to directly shape which periods remain represented when historical entries compete in a single pool. We therefore introduce Varve, a training-free, query-independent KV-retention policy that allocates historical memory across age ranges before selecting tokens by importance. At matched memory on Qwen3.5-9B, Varve ranks first or second across seven benchmarks against 6 KV-compression baselines, achieving 67.1% on Video-MME and 69.9% M-Avg on MLVU. Memory sweeps show that it retains 90% of full-KV accuracy at 18.3$\\times$ compression on DelayRecall and 8.2$\\times$ on a CG-Bench development subset. This work highlights explicit temporal coverage as a design consideration, paving the way for future bounded-memory streaming systems.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaohan Wang",
+    "Ziyu Xu",
+    "Chenlong Wang",
+    "Xuyi Yang",
+    "Anning Hu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22581",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "A video stream can continue indefinitely, yet memory is always limited. The key challenge for a video assistant lies in determining what to retain and what to discard.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "qa"
+    ]
+  },
+  "title": "Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs",
+  "url": "https://arxiv.org/abs/2612.22581",
+  "use_case": ""
+}

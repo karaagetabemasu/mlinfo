@@ -1,0 +1,29 @@
+{
+  "abstract": "The amount of computation needed to make a prediction can vary considerably across inputs, yet a conventional Transformer processes every token through the same number of layers. A looped Transformer can vary its computational depth by repeatedly applying a shared block of layers to an evolving representation. This paper traces the development of looped Transformers from early work on weight sharing and adaptive computation in machine translation to recent efforts to improve reasoning by increasing depth at inference time. Under what conditions can a model solve harder problems by running the same block more times than it did during training? We approach this question by examining how architecture and training shape the model's ability to retain and reuse intermediate results. Across language, vision, multimodal reasoning, and embodied control, we compare how models use these results to retrieve related facts, refine spatial predictions, and guide actions. The stability of a prediction can be a misleading stopping criterion because later decisions may depend on information acquired in subsequent passes. Drawing on published results, we assess the benefits of choosing a depth for each input under a fixed computational budget and examine when fewer passes translate into lower latency. For models that interact with their environment, an open question is how to weigh the benefit of refining a prediction against the cost of delaying an action.",
+  "abstract_ja": "",
+  "authors": [
+    "Yulin Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21644",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "The amount of computation needed to make a prediction can vary considerably across inputs, yet a conventional Transformer processes every token through the same number of layers. A looped Transformer…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "translation"
+    ]
+  },
+  "title": "Rethinking Depth in Looped Transformers: Mechanisms, Capabilities, and Computational Trade-offs",
+  "url": "https://arxiv.org/abs/2612.21644",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Partially observable Markov decision processes (POMDPs) let robots plan under a wide range of real-world uncertainties, including action failures and perception errors. However, online search is expensive. We present Vec-DESPOT, a parallel CPU planner that applies single instruction, multiple data (SIMD) vectorization to full, closed-loop POMDP planning, supporting both numerical and symbolic POMDPs. It stores beliefs in a structure-of-arrays layout and vectorizes model simulation across sampled scenarios. For symbolic models, it packs states and observations into machine words and evaluates transitions and observations with bitwise operations. It combines multi-threaded search of a shared belief tree with dynamically batched, vectorized leaf rollouts. We evaluate Vec-DESPOT on classical numerical benchmarks, table-top tasks modeled from real robot execution videos, and long-horizon household tasks over house-scale scene graphs. Vec-DESPOT achieves near-$100\\%$ success with $0.1$s of planning per decision and substantially outperforms strong parallel planners in discounted return. On large-scale household tasks, Vec-DESPOT achieves up to $789.7\\times$ the tree construction throughput of sequential DESPOT, and its discounted return at $0.1$s exceeds that of DESPOT at $10$s. Vec-DESPOT substantially outperforms Vec-QMDP, the closest prior work, on tasks that require active information gathering.",
+  "abstract_ja": "",
+  "authors": [
+    "Xuanjin Jin",
+    "Wenjing Tang",
+    "Panpan Cai"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19910",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Partially observable Markov decision processes (POMDPs) let robots plan under a wide range of real-world uncertainties, including action failures and perception errors. However, online search is…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning",
+  "url": "https://arxiv.org/abs/2612.19910",
+  "use_case": ""
+}

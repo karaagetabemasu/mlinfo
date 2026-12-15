@@ -1,0 +1,29 @@
+{
+  "abstract": "Differentiable logic gate networks (DLGNs) directly learn Boolean circuits, making them attractive for resource-constrained edge inference. However, the residual initialization used to train deep convolutional DLGNs can strongly dominate the resulting architecture. We observe that 82.67% of the discretized gates remain the initialized identity operation after training, revealing insufficient architectural adaptation. To address this issue, we propose CLEAR (Confidence-guided Logic candidate Elimination And Retraining), together with CSDLR (Cross-Stage Dense Logic Routing). CLEAR improves the exploration and competition of Boolean candidates, while CSDLR enhances information and gradient propagation across logic stages. These two stages respectively improve gradient propagation and gate exploration, and can be jointly incorporated into convolutional DLGNs. Experimental analysis shows that the proposed framework reduces the proportion of identity gates to 28.49%, resulting in a less initialization-dominated gate distribution. On CIFAR-10, the small and large models achieve 78.13% accuracy with 3.14M gates and 87.61% accuracy with 60.34M gates, respectively. At a comparable gate budget, the large model surpasses LogicTreeNet-G by 1.32%. On CIFAR-100, the proposed framework improves accuracy from 39.53% to 50.05% at the same 11.84M deployed-gate count. These results demonstrate that CLEAR and CSDLR effectively alleviate initialization dominance and improve the accuracy-gate-count trade-off while retaining efficient, deterministic Boolean-circuit inference.",
+  "abstract_ja": "",
+  "authors": [
+    "Pei Pan",
+    "Jianhang Zhou",
+    "Xiupeng Shi",
+    "Wang Kang",
+    "Yanan Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20729",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Differentiable logic gate networks (DLGNs) directly learn Boolean circuits, making them attractive for resource-constrained edge inference. However, the residual initialization used to train deep…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Confidence-Guided Candidate Elimination and Cross-Stage Dense Routing for Convolutional Differentiable Logic Networks",
+  "url": "https://arxiv.org/abs/2612.20729",
+  "use_case": ""
+}

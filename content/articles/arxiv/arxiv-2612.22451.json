@@ -1,0 +1,25 @@
+{
+  "abstract": "Repeated pressure calculations can account for a substantial part of the cost of simulating multiphase displacement in heterogeneous reservoirs. Holding the total flow field fixed over several transport timesteps reduces this cost but introduces errors as the saturation and phase mobilities evolve. We propose HDF, a hybrid numerical--neural method that corrects the resulting saturation and well-production predictions. The method learns a joint correction to cell and produced-water volumes and enforces water conservation and physical volume bounds. In two-dimensional incompressible oil--water displacement, HDF reduces the cumulative per-well water-production root-mean-square error of frozen flow by 82--93\\% across eight reservoir models and two prediction interval regimes. It outperforms the tested direct and routing-based neural predictors, and appreciable improvements are obtained with data from only 16 reference simulations. Tests on unseen permeability fields demonstrate partial geological generalization without retraining. Conventional midpoint pressure updates remain more accurate, but controlled grid refinement reveals a computational crossover. On the $128\\times128$ SPE10-derived grid, HDF reduces individual forecast time relative to midpoint by 17--28\\% and the production error of frozen flow by approximately 71\\%. For the shorter prediction interval, approximately 11,600 forecasts recover the initial computational cost when both methods satisfy a production-error target of 0.05\\% of reservoir pore volume. These findings identify the benefits of conservative residual learning and the conditions under which it can become competitive with additional pressure calculations.",
+  "abstract_ja": "",
+  "authors": [
+    "Sofianos Panagiotis Fotias"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22451",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "multi-agent",
+  "summary": "Repeated pressure calculations can account for a substantial part of the cost of simulating multiphase displacement in heterogeneous reservoirs. Holding the total flow field fixed over several…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Hybrid Numerical--Neural Simulation of Immiscible Two-Phase Flow in Porous Media",
+  "url": "https://arxiv.org/abs/2612.22451",
+  "use_case": ""
+}
