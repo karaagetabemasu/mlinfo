@@ -1,0 +1,31 @@
+{
+  "abstract": "On-device models still lag behind frontier large language models, particularly on smartphones constrained by DRAM capacity, bandwidth, computation, and power. Coarse-grained subnetwork selection and dynamic expert loading enable larger models under tight memory budgets, but fixed subnetworks can compromise quality by limiting token-level routing, while dynamic loading incurs weight-transfer overhead during prefill and decoding. We propose CAPE-MoE (Context-Adaptive Pooling of Experts), which constructs a shared expert pool for each segment. The router retains the anchor token's top-ranked experts and selects the remaining candidates by combining the anchor's scores with the preceding segment's mean routing probabilities. Each token then selects its own subset of experts from the pool. At the SwiftKV boundary, a second routing stage uses representations updated by preceding MoE layers to select experts for subsequent layers. SwiftKV constructs their KV caches from the same boundary representations, reducing prefill computation while retaining full-depth decoding. At matched expert-weight traffic per generated token, CAPE-MoE outperforms Static S-MoE (S=16) on six of seven benchmarks after 300B-token pretraining and all six after instruction tuning, with comparable theoretical decoding throughput.",
+  "abstract_ja": "",
+  "authors": [
+    "Dongsheng Xu",
+    "Boheng Chen",
+    "Shuai Cao",
+    "Yu You",
+    "Hanyu Hu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.24005",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "On-device models still lag behind frontier large language models, particularly on smartphones constrained by DRAM capacity, bandwidth, computation, and power. Coarse-grained subnetwork selection and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+  "url": "https://arxiv.org/abs/2612.24005",
+  "use_case": ""
+}

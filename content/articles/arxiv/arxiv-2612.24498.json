@@ -1,0 +1,28 @@
+{
+  "abstract": "Mini-batch test-time training evaluates every gradient in a block at the same incoming weights. We ask how closely a memory can track one prototype per residue modulo $m$ and how many states it needs for exact prediction. We assume unit retention and a fixed write coefficient per symbol for counting. For fixed incoming weights, the next states for successive increment counts form an arithmetic progression, even with a nonlinear predictor. For two-token blocks and $m\\geq 3$, we prove that the minimum worst-case tracking error is $\\frac{1}{2}\\sin(π/m)$ times the minimum prototype separation. We achieve this minimum with a two-dimensional memory whose prototypes form a regular polygon. At any fixed relative tolerance in $(0,1/2)$, the largest feasible block size grows as $\\sqrt{m}$. With smooth convex losses and positive step sizes, exact counting requires at least $C+m$ reachable states for block size $C\\geq 2$ and modulus $m\\geq 2$. Our counter uses one scalar weight that takes exactly $C+m$ values. General smooth losses save one state only for parity with odd $C$. In a six-token test for linear memories, we relate the separation of intermediate states to the error in returning to the initial weights. Freezing gradients breaks a learned three-cycle even when we match the write coefficients. At modulus 13, both our two-dimensional construction and memories trained with random Fourier features counted correctly on test sequences of up to 4096 tokens. Only the construction met the one-step error target of one eighth of the minimum separation.",
+  "abstract_ja": "",
+  "authors": [
+    "Yunhe Li",
+    "Haoyu Zhang",
+    "Tao Jiang",
+    "Linqi Song"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.24498",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Mini-batch test-time training evaluates every gradient in a block at the same incoming weights. We ask how closely a memory can track one prototype per residue modulo $m$ and how many states it needs…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Modular Counting in Fast-Weight Memories with Frozen Gradients",
+  "url": "https://arxiv.org/abs/2612.24498",
+  "use_case": ""
+}

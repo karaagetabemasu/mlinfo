@@ -1,0 +1,33 @@
+{
+  "abstract": "While reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in language model reasoning, it still lacks fine-grained credit assignment. To bridge this gap, recent methods extract self-derived credit signals directly from the policy itself, such as token entropy, on-policy self-distillation (OPSD), and answer-belief probes, as training-free proxies for token- or step-level credit. Yet can signals derived from the model itself genuinely provide reliable credit assignment? To investigate this question, we introduce \\textsc{CA-VAL}, a benchmark for systematically evaluating self-derived credit signals at the step level. \\textsc{CA-VAL} evaluates each signal along two complementary axes: (i) whether it faithfully captures a step's oracle advantage (its contribution to final-answer success, estimated via independent Monte Carlo rollouts), and (ii) whether it identifies mathematically erroneous reasoning steps. Across $\\sim$3,000 candidate steps from $\\sim$200 math problems and two models, existing self-derived signals struggle on both fronts. On our primary OLMo-3-7B common evaluation set, even the best signal reaches a within-prefix correlation of only $0.246$ with the Monte Carlo advantage estimate and at most $54.5\\%$ balanced accuracy at predicting advantage direction, while specialized credit signals do no better than plain likelihood at catching erroneous steps. Taken together, our findings suggest that the empirical gains of such methods may stem from mechanisms other than accurate credit assignment.",
+  "abstract_ja": "",
+  "authors": [
+    "Yingguo Gao",
+    "Zhitong Dong",
+    "Jicai Pan",
+    "Jingting Ding",
+    "Jinjie Gu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23691",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "While reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in language model reasoning, it still lacks fine-grained credit assignment. To bridge this gap, recent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+  "url": "https://arxiv.org/abs/2612.23691",
+  "use_case": ""
+}

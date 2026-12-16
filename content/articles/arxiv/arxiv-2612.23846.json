@@ -1,0 +1,36 @@
+{
+  "abstract": "Tiny-object perception in video is limited by weak single-frame appearance and scarce temporal annotations. We introduce Motion Before Appearance (MBA), an architecture-agnostic pretraining principle and framework that teaches standard video backbones how tiny objects move before adapting to their appearance. An online generator produces grayscale clips in which moving targets and camera-locked distractors share one appearance distribution, making motion the discriminative cue; a disposable CenterNet-style head supervises localization and multi-lag association, and only the backbone weights transfer downstream. Applied to MViTv2-S and Slow-R50, continuing Kinetics-400 pretraining with MBA raises DUST detection AP by 8.00 points, MIST-Hard segmentation mIoU by 2.78 points, and ITSDT-15K detection mAP$_{50}$ by 2.57 points, and MBA outperforms supervised and self-supervised Kinetics-400 initializations in all but one architecture-matched comparison. Frozen-feature probes further show that MBA backbones encode velocity far more strongly than Kinetics-400 initializations, both under held-out synthetic shapes and backgrounds and on MIST benchmark data. Code and pretrained checkpoints will be made publicly available.",
+  "abstract_ja": "",
+  "authors": [
+    "Youssef Beshir",
+    "Youssef Korny",
+    "Vithurshan Suthakar",
+    "Regina S. K. Lee",
+    "Shweta Mahajan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23846",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Tiny-object perception in video is limited by weak single-frame appearance and scarce temporal annotations. We introduce Motion Before Appearance (MBA), an architecture-agnostic pretraining principle…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "Motion Before Appearance: Synthetic Motion Pretraining for Multi-Frame Tiny Object Perception",
+  "url": "https://arxiv.org/abs/2612.23846",
+  "use_case": ""
+}

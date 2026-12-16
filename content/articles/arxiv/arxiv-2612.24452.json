@@ -1,0 +1,25 @@
+{
+  "abstract": "In PyTorch, Adam(weight_decay=$λ$) adds $λw$ to the gradient before Adam's per-parameter normalisation (coupled decay), whereas AdamW applies the decay after it. We show that in continual learning this one-argument difference changes measured forgetting by more than the gap between many methods. On 20-task Split CIFAR-100 with ResNet-18, coupled decay at $λ= 10^{-4}$ lowers final accuracy relative to AdamW by -4.2 points for experience replay and -15.9 for LwF over ten seeds. The gap survives per-optimiser learning-rate tuning, is larger in class-incremental learning, and persists when Adam's state is kept across tasks. We derive and test the main mechanism: parameters that receive a zero gradient, such as the output rows of past and future tasks in a shared head, are driven to zero at a rate set by the learning rate rather than by $λ$. With a frozen pretrained ViT, whose features cannot change, this alone lowers task-incremental accuracy from 95.4\\% to 17.0\\%, and restoring the rows recovers it. When the optimiser state is kept, erasure is delayed by a number of steps that we derive and confirm (median measured over predicted half-life 1.00). Decay on gradient-silent backbone parameters may explain part of the extra feature loss, and only at the largest $λ$. In the CGLB graph benchmark, its default coupled decay costs -32.2 points for the unprotected baseline, mostly through parameters that do receive gradients. We recommend decoupled decay, None gradients for inactive parameters, and reporting linear-probe accuracy alongside head accuracy.",
+  "abstract_ja": "",
+  "authors": [
+    "Motaz Sabri"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.24452",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "In PyTorch, Adam(weight_decay=$λ$) adds $λw$ to the gradient before Adam's per-parameter normalisation (coupled decay), whereas AdamW applies the decay after it. We show that in continual learning…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Coupled Weight Decay Inflates Forgetting in Continual Learning",
+  "url": "https://arxiv.org/abs/2612.24452",
+  "use_case": ""
+}

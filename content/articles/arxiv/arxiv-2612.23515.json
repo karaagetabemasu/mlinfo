@@ -1,0 +1,26 @@
+{
+  "abstract": "This paper trains the gates of fast-transform circuits and uses the resulting unitary transforms as sparsifying bases for tensor completion. Algebraic signal processing derives fast algorithms, of complexity $O(N\\log N)$ for size $N$, for classical transforms such as the discrete Fourier and cosine transforms. Written on the binary digits of the index, such an algorithm is a quantum circuit, a product of $2\\times2$ and $4\\times4$ unitary gates; keeping the arrangement and training the gates gives a unitary transform with $O(\\log^2N)$ parameters. Two arrangements are studied, those of the discrete Fourier transform and of the type-IV discrete cosine transform, on resting-state functional magnetic resonance imaging scans, four-way tensors. A scan is modeled as sparse under one such transform per mode, and iterative hard thresholding fills its missing entries with no further regularizer. The gates are unfrozen in stages: first the angles of the controlled-phase gates, then every gate. Each transform is trained once, on five subjects of a dataset, by alternating minimization with closed-form updates or, for the angles, by Adam, and is applied unchanged to unseen subjects. Every method runs on the same masks at an operating point chosen without the ground truth. On two spatially smoothed datasets, every trained circuit completes unseen subjects better than the untrained one. With three tenths or half of the entries observed, the best circuit matches or leads every low-rank model and a supervised 3-D U-Net; with one tenth, a low-rank model with a smoothness prior leads, as does the U-Net on one dataset.",
+  "abstract_ja": "",
+  "authors": [
+    "Shiwen An",
+    "Konstantinos Slavakis"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23515",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "This paper trains the gates of fast-transform circuits and uses the resulting unitary transforms as sparsifying bases for tensor completion. Algebraic signal processing derives fast algorithms, of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Unfreezing Fast Transforms: Trainable Quantum Circuits for Tensor Completion",
+  "url": "https://arxiv.org/abs/2612.23515",
+  "use_case": ""
+}
