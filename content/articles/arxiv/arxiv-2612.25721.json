@@ -1,0 +1,31 @@
+{
+  "abstract": "Residual connections are fundamental to modern deep neural networks, yet their standard additive form merges the module output with the shortcut feature without considering their directional relationship. Repeated accumulation of components parallel to the shortcut feature may introduce directional redundancy and limit the expressive capacity of the network. To address this issue, we propose Riemannian Orthogonal Residual (ROR) with radial forgetting, which jointly regulates newly introduced directions and shortcut information. Specifically, ROR constructs a Riemannian metric from multiscale group-wise magnitude statistics. The metric characterizes feature anisotropy and appropriately defines orthogonality between the module output and the shortcut feature. ROR then retains only the metric-orthogonal component of the module output, enabling each layer to learn richer representations. Furthermore, depth-dependent radial forgetting progressively attenuates the shortcut feature. This preserves training stability while allowing orthogonal updates to induce larger directional changes in deeper layers and reshape the representation more effectively, enhancing the modeling capacity of the network. Our method readily extends to both convolutional and Transformer architectures. Extensive experiments across multiple architectures and datasets demonstrate the effectiveness of our method. For example, on ImageNet-1k, our method achieves 78.33\\% top-1 accuracy with ViT-B, outperforming the standard residual connection by 5.06\\%.",
+  "abstract_ja": "",
+  "authors": [
+    "Binghao Ye",
+    "Wenjuan Li",
+    "Bing Li",
+    "Haifeng Wang",
+    "Dong Liang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.25721",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Residual connections are fundamental to modern deep neural networks, yet their standard additive form merges the module output with the shortcut feature without considering their directional…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Riemannian Orthogonal Residual Updates with Radial Forgetting for Deep Neural Networks",
+  "url": "https://arxiv.org/abs/2612.25721",
+  "use_case": ""
+}

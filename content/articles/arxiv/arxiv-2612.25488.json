@@ -1,0 +1,33 @@
+{
+  "abstract": "Open-set writer identification requires assigning samples from known writers to their identities while rejecting samples from unseen writers. Most writer-identification benchmarks use full handwritten pages with rich textual context. The ICDAR 2026 CircleID competition instead asks the model to identify writers from a single hand-drawn circle, making writer-specific cues sparse and out-of-distribution rejection the primary objective. We propose a competitive CircleID pipeline based on DINOv2, LoRA, NetVLAD, and multi-prototype ArcFace with cluster-level open-set rejection. In a post-competition evaluation, it reaches 65.166% top-1 accuracy on the private leaderboard, surpassing the published winning score of 64.801%. Rather than proposing a new architecture, we analyze which components of this pipeline transfer from isolated circles to full handwritten pages. We reconstruct CircleID-style open-set protocols for CVL and Historical-WI using Known, Pseudo-unknown, and Unknown writer pools, distinct from prior closed-set retrieval protocols. Our experiments show that the representation-learning components transfer more reliably than the CircleID-specific rejection rule. While the DINOv2 + LoRA + NetVLAD + ArcFace backbone remains effective on page-level data, the cluster-based OOD rule drops by 11.4 percentage points on CVL and 5.2 percentage points on Historical-WI relative to the best rejection rule on each dataset because page-level protocols provide only one test sample per known writer. A joint train-and-test clustering rule achieves 74.67% open-set top-1 accuracy on CVL with a three-seed ensemble, while multi-prototype Mahalanobis rejection performs best on Historical-WI at 54.13%. These results show that representation learning transfers robustly across datasets, whereas effective open-set rejection depends strongly on per-writer test-sample density.",
+  "abstract_ja": "",
+  "authors": [
+    "Md Raihan",
+    "Thomas Gorges",
+    "Lukas Hüttner",
+    "Vincent Christlein"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.25488",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Open-set writer identification requires assigning samples from known writers to their identities while rejecting samples from unseen writers. Most writer-identification benchmarks use full…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "anomaly-detection",
+      "embedding"
+    ]
+  },
+  "title": "Cross-Dataset Transfer in Open-Set Writer Identification: From Hand-Drawn Circles to Handwritten Pages",
+  "url": "https://arxiv.org/abs/2612.25488",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "Reliable vehicle localization remains challenging in Global Navigation Satellite System (GNSS)-compromised and GNSS-denied environments where satellite positioning may become unavailable, degraded, or vulnerable to interference and spoofing. This paper presents a stereo visual navigation framework for short-horizon planar global displacement prediction of autonomous vehicles. Stereo point correspondences are established using the Scale Invariant Feature Transform (SIFT), and temporal correspondences are tracked using a chained Kanade--Lucas--Tomasi (KLT) tracker. The resulting correspondences form a compact 101 geometric feature representation. A conditional framework classifies displacement direction independently for the global longitudinal and lateral displacement components ($dx_g$ and $dy_g$, respectively) using XGBoost classifiers, followed by specialized XGBoost prediction models. Evaluation uses a custom differential-drive vehicle equipped with a synchronized 60 mm baseline global-shutter stereo camera system in an indoor miniature city environment with VICON motion capturing ground truth. The proposed classifiers achieved test accuracies of 88.5\\% and 88.0\\% for $dx_g$ and $dy_g$, respectively. The displacement prediction framework achieved three-standard-deviation displacement error of 19.54 mm and 19.86 mm for $dx_g$ and $dy_g$. At the trajectory level, the reconstructed visual trajectory achieved an ATE RMSE of 210.92 mm and a translational RPE RMSE of 7.12 mm. The complete framework required approximately 216.8 ms per displacement estimate, corresponding to 4.6 updates per second. These results demonstrate the effectiveness of compact geometric features for short-horizon planar displacement prediction in GNSS-compromised and GNSS-denied environments.",
+  "abstract_ja": "",
+  "authors": [
+    "Ahmad Mohammadi",
+    "Vahid Hemmati",
+    "Parham Kebria",
+    "Frederick Owusu-Ambrose",
+    "Ali Karimoddini"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.25559",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Reliable vehicle localization remains challenging in Global Navigation Satellite System (GNSS)-compromised and GNSS-denied environments where satellite positioning may become unavailable, degraded,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromised Environments",
+  "url": "https://arxiv.org/abs/2612.25559",
+  "use_case": ""
+}

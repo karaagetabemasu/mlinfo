@@ -1,0 +1,31 @@
+{
+  "abstract": "Long-horizon planning requires large language model (LLM) agents to sustain interdependent decisions while revising plans when new information reveals a conflict. However, next-token prediction is not designed specifically for planning and does not directly target how representations evolve across successive planning decisions. Repeated turns in representation trajectories may disrupt coherent planning, but necessary plan revisions can also produce large directional changes. To reduce unnecessary turns while preserving necessary adjustments, we propose Planning-Aware Curvature Regularization with Exemptions (PACE). PACE penalizes directional changes across three consecutive action representations and selectively relaxes the penalty to accommodate plan revisions. During curvature-guided planning imitation, hidden-state changes and prediction uncertainty jointly soften the penalty at potential planning transitions. During feedback-guided planning refinement, a process reward model assesses planning-action quality, and large turns associated with high-quality actions are exempted from the curvature penalty. On DeepPlanning's Shopping and Travel tasks, PACE achieves an average task success rate of 60.00\\% using a 27B-parameter backbone, the highest among the compared systems, including leading closed-source models and much larger open-weight models. Ablation studies show that curvature regularization and selective exemptions both improve task success. Selected trajectory analyses further illustrate more coherent progression while retaining local turns during plan revisions. These results show that jointly encouraging representation continuity and preserving necessary turns can improve long-horizon planning.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiao Zhang",
+    "Xiangyu Li",
+    "Juntao Lyu",
+    "Hanbing Liu",
+    "He Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.25724",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Long-horizon planning requires large language model (LLM) agents to sustain interdependent decisions while revising plans when new information reveals a conflict. However, next-token prediction is…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "PACE: Planning-aware curvature regularization with exemptions for long-horizon planning",
+  "url": "https://arxiv.org/abs/2612.25724",
+  "use_case": ""
+}
