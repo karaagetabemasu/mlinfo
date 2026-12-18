@@ -1,0 +1,33 @@
+{
+  "abstract": "Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience. However, existing agents intervene open-loop, without anticipating the consequences of their corrections. Unverified corrections waste costly robot interaction and contaminate the replay buffer, trading sample efficiency for reduced human effort. We propose TrustIntervene, a closed-loop agentic intervention framework in which a hierarchical policy proposes corrections and a world model certifies them before execution. Specifically, we train RoleWorld, an action-conditioned world model that imagines the future as task-role masks with metric depth and estimates task progress. We then compose skills for stage recognition, progress recovery, and safe fallback into a training-free intervention hierarchy. Finally, the agent imagines each correction with RoleWorld and filters out those that would reduce progress and degrade task-role relations before execution. Experiments on six real-robot tasks show that TrustIntervene achieves the highest 93.8% task success rate and reduces the human intervention rate by 9.0%, substantially improving the training efficiency of real-world RL.",
+  "abstract_ja": "",
+  "authors": [
+    "Zeyi Liu",
+    "Kexian Li",
+    "Yicong Ye",
+    "Yudong Lin",
+    "Haoyuan Deng"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26920",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.26920",
+  "use_case": ""
+}

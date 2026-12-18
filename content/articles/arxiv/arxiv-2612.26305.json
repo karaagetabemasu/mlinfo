@@ -1,0 +1,30 @@
+{
+  "abstract": "Overtaking on a multi-lane highway requires an autonomous vehicle to decide when to leave its lane, whether to continue the maneuver as its speed advantage shrinks, and when to return to its own lane. Existing decision-making strategies have been evaluated primarily in simulation, at low speeds, or using custom-designed planners. Utility-based models such as Minimizing Overall Braking Induced by Lane Changes (MOBIL) evaluate each lane change individually without considering the ongoing maneuver sequence, while state machine strategies prescribe a fixed sequence of maneuver phases. We present the open-source Highway Overtaking Module that extends Autoware with this decision-making level and leaves path generation and safety checks to the native planner. Its policy, MOBIL+, extends MOBIL with a speed-deficit gate, target tracking, handover to successive targets, and a passing timeout. In 174 simulation runs across 42 configurations, MOBIL+ ensures continuous overtaking maneuvers similar to a headway-based Finite State Machine (FSM), overtakes across multiple lanes, and needs 21% less time than MOBIL to complete the maneuver when the target vehicle temporarily accelerates. A recorded drive on a public highway shows a fully autonomous overtaking maneuver of a truck by accelerating from 84 km/h to over 100 km/h without safety-driver intervention.",
+  "abstract_ja": "",
+  "authors": [
+    "Marvin Seegert",
+    "Lukas Lüdemann",
+    "Korbinian Moller",
+    "Johannes Betz"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26305",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "timeseries",
+  "summary": "Overtaking on a multi-lane highway requires an autonomous vehicle to decide when to leave its lane, whether to continue the maneuver as its speed advantage shrinks, and when to return to its own…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Overtaking at Highway Speed: A Maneuver-Aware Decision Layer for Autoware",
+  "url": "https://arxiv.org/abs/2612.26305",
+  "use_case": ""
+}

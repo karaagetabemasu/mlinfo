@@ -1,0 +1,29 @@
+{
+  "abstract": "Metropolis sampling with a graph neural network requires many energy evaluations, each of which may change the inputs to the next. We introduce Light-Cone Monte Carlo, a method that evaluates local edits in parallel and retains intermediate features across acceptances and rejections. For an L-layer network with one-hop updates on a fixed graph, we prove that edits more than 2L hops apart can share a cache snapshot. Committing any accepted subset restores the exact cached features of a fresh forward pass, and a nonlinear readout of a pooled summary requires only the acceptance tests to run in order. Across seven interatomic potentials, double-precision energy differences agree with full evaluation to within 3x10^-9 eV. On a 128,000-atom alloy, caching intermediate features reduces steady-state time per trial by 3.2-8.8x over optimised local recomputation across four potentials in both double and mixed precision.",
+  "abstract_ja": "",
+  "authors": [
+    "Haipeng Yuan",
+    "Ruge Zhang",
+    "Haozhi Han",
+    "Ting Cao",
+    "Yunxin Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26150",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "gnn",
+  "summary": "Metropolis sampling with a graph neural network requires many energy evaluations, each of which may change the inputs to the next. We introduce Light-Cone Monte Carlo, a method that evaluates local…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains",
+  "url": "https://arxiv.org/abs/2612.26150",
+  "use_case": ""
+}

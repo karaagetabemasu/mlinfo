@@ -1,0 +1,35 @@
+{
+  "abstract": "Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from small, scattered, and partly conflicting clues. Vision-language models (VLMs) process such scenes in a single inference pass: tiny clues go unnoticed, conflicts are never explicitly weighed, and an early wrong guess steers all later output. We propose GeoVerdict, a training-free framework that instead treats geolocalization as dynamic evidential argumentation: observations extracted from magnified image regions serve as arguments that support or refute candidate locations and are ranked against one another when they clash. A location becomes the verdict only by surviving adjudication against every recorded counter-argument. A Cognitive State Graph records the arguments and their relations, and deterministic graph diagnostics route each open issue that still blocks a verdict to the VLM agent equipped to resolve it. We further release GeoVerdict-Bench, a leakage-controlled benchmark of 400 landmark-free images with conflicting clues. On it, GeoVerdict lifts the 1-km accuracy of an open-source backbone from 0.5% to 5.8%, an 11.5times gain and 3.2times the accuracy of the strongest dedicated geolocalization baseline, and reaches 9.8% with a stronger proprietary backbone; it also reduces geodesic error on 78.5% of the images relative to direct prompting of the same backbone.",
+  "abstract_ja": "",
+  "authors": [
+    "Hongling Pan",
+    "Ruoxuan Wang",
+    "Hao Tong",
+    "Yuhui Lin",
+    "Yuhang Zhao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26261",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
+  "url": "https://arxiv.org/abs/2612.26261",
+  "use_case": ""
+}

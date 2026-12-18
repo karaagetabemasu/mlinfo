@@ -1,0 +1,28 @@
+{
+  "abstract": "Graphs whose nodes are the components of a multivariate time series and whose edges encode conditional Granger causality summarize the dependence structure of a dynamical system on as many nodes as there are processes, regardless of the number of lags. Such graphs are directed mixed graphs (DMGs), whose bidirected edges represent latent processes, and their conditional Granger noncausalities are characterized by $μ$-separation. Existing constraint-based learning algorithms decide edges by individual tests, so a single test error can propagate. We learn the graph whose $μ$-separation model agrees best with all tests of conditional Granger noncausality jointly, by an integer-programming encoding of $μ$-separation that extends the min-length encoding of GLIP and certifies global optimality. A second encoding based on reachability and cutting planes solves the same problem. Additional constraints make the optimal graph the greatest element of its Markov equivalence class, so the search runs over equivalence classes. The method can be combined with any test of conditional independence, and when all tests up to a given conditioning-set size are used, the size of the integer program grows at most quadratically in their number. In experiments with corrupted oracles, simulated persistent time series and air-quality data, it is markedly more robust to missed dependences than $μ$-FCI and recovers the separation model better in most simulated settings. On air-quality data, its graphs are less stable across time windows than those of $μ$-FCI.",
+  "abstract_ja": "",
+  "authors": [
+    "Søren Wengel Mogensen",
+    "Lucas Kook"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26653",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Graphs whose nodes are the components of a multivariate time series and whose edges encode conditional Granger causality summarize the dependence structure of a dynamical system on as many nodes as…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": []
+  },
+  "title": "Exact Learning of Time Series Graphs via Integer Programming",
+  "url": "https://arxiv.org/abs/2612.26653",
+  "use_case": ""
+}

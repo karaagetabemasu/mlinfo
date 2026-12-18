@@ -1,0 +1,32 @@
+{
+  "abstract": "Distributed acoustic sensing (DAS) records are often contaminated by strong random and coupling noise, and clean labels for supervised denoising are rarely available. Self-supervised methods based on Noisier2Noise and iterative data refinement (IDR) avoid this requirement by progressively refining pseudo-labels produced by the network itself. In IDR, however, the teacher network that generates the pseudo-labels is a hard copy of the student from the previous epoch. The training target therefore changes abruptly between epochs, and errors in the copied weights can accumulate during refinement. To address this issue, a Mean Teacher-based IDR (MTIDR) method was proposed for robust self-supervised denoising of DAS data. MTIDR inherits the two-stage warm-up and refinement structure of IDR but replaces the hard copy with a teacher whose weights are an exponential moving average (EMA) of the student weights and are updated at every iteration. An adaptive decay schedule lets the teacher follow the student closely during warm-up and become more stable during refinement, and a consistency loss between the student and teacher outputs provides additional supervision. The method requires no clean labels and adds no trainable parameters. Synthetic experiments demonstrated that MTIDR suppresses coupling noise more completely than IDR, causes less damage to the effective signal, and remains stable throughout training, whereas the performance of IDR fluctuates and degrades in the late stage. Applications to a DAS vertical seismic profile record and two Utah FORGE records with strong and weak signals showed that MTIDR reduces signal leakage and removes strong coherent noise more completely than IDR.",
+  "abstract_ja": "",
+  "authors": [
+    "Huanhuan Tang",
+    "Shijun Cheng",
+    "Xiangfang Zeng",
+    "Weijian Mao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26420",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Distributed acoustic sensing (DAS) records are often contaminated by strong random and coupling noise, and clean labels for supervised denoising are rarely available. Self-supervised methods based on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising",
+  "url": "https://arxiv.org/abs/2612.26420",
+  "use_case": ""
+}

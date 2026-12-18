@@ -1,0 +1,31 @@
+{
+  "abstract": "Uncertain flight timing and evolving fleet availability complicate online coordination of heterogeneous airport ground service vehicles. We develop a reinforcement learning framework that refines vehicle selection while preserving learned flight-choice probabilities. A frozen pretrained multilayer perceptron supplies these probabilities, and a bipartite graph attention network ranks feasible vehicles conditional on each candidate flight. During proximal policy optimization, bounded rolling-horizon mixed-integer optimization supplies assignment recommendations, and a reward based on schedule scenarios accounts for delay risk through a finite-scenario upper-tail mean. The deployed policy acts without the optimization expert. Simulations using data from Shanghai Pudong International Airport compare eight PPO configurations trained with four seeds and evaluated on 100 common randomized flight scenarios, together with deep Q-learning, three dispatching heuristics, and adapted GA-Improve and Neural-AGH benchmarks. All evaluated methods complete all required flight services on the tested scenarios. With a 15-min guidance horizon, the fully guided anchored policy reduces the vehicle task-count coefficient of variation (CV) by 34.5% relative to its guided pretrained anchor, with a mean change in daily schedule margin of +0.24 min. Its mean daily schedule margin is 1972.15 min, exceeding GA-Improve by 3.75% and Neural-AGH trained on this study's objective by 9.05%. The unanchored guided graph policy increases mean daily schedule margin by 4.86% and reduces vehicle task-count CV by 57.2% relative to deep Q-learning. These results support refining conditional vehicle selection to balance task allocation while retaining the timing buffer of a learned flight-choice policy.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinyun Lao",
+    "Baichuan Mo",
+    "Zhuojian Zhang",
+    "Yu Shen",
+    "Yuchuan Du"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26519",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Uncertain flight timing and evolving fleet availability complicate online coordination of heterogeneous airport ground service vehicles. We develop a reinforcement learning framework that refines…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Anchored Graph Reinforcement Learning with Optimization Guidance for Real-Time Airport Ground Service Vehicle Dispatching under Flight-Time Uncertainty",
+  "url": "https://arxiv.org/abs/2612.26519",
+  "use_case": ""
+}

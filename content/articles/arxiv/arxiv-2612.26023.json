@@ -1,0 +1,33 @@
+{
+  "abstract": "Exploiting complementary optical and acoustic cues from RGB cameras and forward-looking sonar is important for underwater object detection in complex marine environments. However, their distinct perspective and polar imaging geometries make cross-view fusion difficult. Existing detectors fuse pre-rendered Cartesian sonar and RGB images without perspective-polar geometry; under severe single-modality degradation, feature-based fusion loses correspondence and fails to exploit the intact view. Although Cartesian sonar images preserve uniform object scales, converting a polar sector into a rectangle introduces empty exterior regions and pre-encoding Cartesian resampling, reducing detection efficiency. We propose the Polar-Domain Geometric Fusion Detector (PGFDet), which extracts multiscale features directly from RGB images and raw polar sonar arrays for dual-view detection. Its bidirectional Geometry-Guided Cross-View Fusion (GCF) module aligns both views using nominal extrinsics and acquisition metadata, with deformable offsets addressing projection ambiguity and extrinsic drift. GCF also applies discrepancy-aware channel-spatial gating to selectively transfer complementary cues while suppressing interference from a degraded modality. After fusion, Sonar Grid Rectification resamples the fused polar features onto a uniform Cartesian grid, restoring consistent scales for multiscale aggregation and box decoding. We further establish the Challenging RGB-Sonar (C-RGBS) benchmark from synchronized unexploded ordnance recordings with 3D-consistent dual-view annotations and simulated degradations across three RGB and two sonar levels, including unseen near-zero visibility. Comparisons against eleven baselines on C-RGBS show that PGFDet improves dual-view detection across different detector architectures under degraded conditions, with pronounced RGB gains under unseen near-zero visibility.",
+  "abstract_ja": "",
+  "authors": [
+    "Yi Xu",
+    "Ruichao Hou",
+    "Tongwei Ren"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26023",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "detection",
+  "summary": "Exploiting complementary optical and acoustic cues from RGB cameras and forward-looking sonar is important for underwater object detection in complex marine environments. However, their distinct…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection",
+  "url": "https://arxiv.org/abs/2612.26023",
+  "use_case": ""
+}

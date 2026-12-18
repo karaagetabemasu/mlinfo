@@ -1,0 +1,35 @@
+{
+  "abstract": "Computational pathology relies on visual representations that transfer across diagnostic and prognostic tasks. Most pathology foundation models learn from tissue patches, combining information from multiple cells and the surrounding stroma in a single regional embedding. Although effective for tissue-level analysis, this aggregation obscures subtle differences in cell morphology and makes it difficult to distinguish intrinsic cellular features from tissue architecture. We introduce CFM, a cell-centered foundation model designed to capture cellular morphology and the immediate tissue environment. A field-of-view (FOV) study identifies $24~μ\\mathrm{m}$ as an effective crop size. Using morphology-based sampling at this scale, we select 92 million representative cell-centered images from 9.3K whole-slide images (WSIs) spanning 11 cancer types. We continue self-supervised pretraining of a DINOv2 Vision Transformer on these images without cell-type labels. We evaluate frozen encoders on four cell-type and mitotic-morphology classification benchmarks using a common linear-probing protocol. Among 13 models, CFM achieves the highest mean validation balanced accuracy (74.56%), exceeding its DINOv2 initialization by 7.58 percentage points (pp) and the strongest external baseline by 4.00 pp. CFM ranks first on three of the four benchmarks. These results show that cell-centered self-supervised pretraining yields morphological representations that transfer across cell-level tasks in computational pathology.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaiwen Sun",
+    "Qing Xia",
+    "Hui Sun",
+    "Wenji Wang",
+    "Lixing Tan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26689",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Computational pathology relies on visual representations that transfer across diagnostic and prognostic tasks. Most pathology foundation models learn from tissue patches, combining information from…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "A Self-Supervised Foundation Model for Cellular Morphology in Computational Pathology",
+  "url": "https://arxiv.org/abs/2612.26689",
+  "use_case": ""
+}

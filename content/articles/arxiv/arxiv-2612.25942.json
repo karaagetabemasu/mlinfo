@@ -1,0 +1,33 @@
+{
+  "abstract": "Fetal echocardiographic object detection is challenging because cardiac structures vary in size, and smaller structures often exhibit low contrast, ambiguous boundaries, and dense spatial overlap. These conditions affect oriented bounding-box (OBB) candidate generation and selection within each class. We propose Multi-Expert Anatomy-Guided Negotiation (MEAG), an object-detection framework that separates candidate generation from candidate selection. MEAG introduces a dual-expert candidate generator combining the original YOLO26m-OBB path and an added detail path. During training, anatomical policy distillation combines teacher decisions with annotations to provide list-wise supervision for a learned arbitrator. During inference, the arbitrator ranks candidates using detector confidence, rotated geometry, and relative anatomical relations, while an evidence-aware safeguard retains the detector-confidence candidate when replacement evidence is insufficient. MEAG was evaluated on 300 four-chamber fetal echocardiograms with 15 annotated classes and compared with six oriented detection methods. It achieved a mean mAP$_{50}$ of 0.748, a 6.6% relative improvement over YOLO26m-OBB (0.702), and increased the mean AP$_{50}$ across the six difficult structures from 0.442 to 0.531 (+20.1%). These findings show that combining complementary candidates with anatomical arbitration improves fetal echocardiographic object detection, particularly for structures with weak visual evidence.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuyuan Bao",
+    "Camilla Fazi",
+    "Federica Fontanella",
+    "Netzahualcoyotl Hernandez-Cruz"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.25942",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Fetal echocardiographic object detection is challenging because cardiac structures vary in size, and smaller structures often exhibit low contrast, ambiguous boundaries, and dense spatial overlap.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography",
+  "url": "https://arxiv.org/abs/2612.25942",
+  "use_case": ""
+}

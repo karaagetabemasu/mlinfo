@@ -1,0 +1,33 @@
+{
+  "abstract": "Recent vision-language models (VLMs) ground all objects of a given category by writing bounding boxes as text, one box at a time. They have no explicit step for removing duplicates, such as non-maximum suppression. On images with many objects, they sometimes fail to stop and keep writing the same box. Mechanistic interpretability studies have found localization heads that read object locations from the image. But the image does not change during generation, and the same heads are used for every box. The information needed to avoid objects that already have a box must therefore come from the model's own output. We discover a small set of attention heads in Qwen3-VL-2B and InternVL3.5-2B that read this information, and we name them history heads. They are the top 16 of the 448 heads in each model ranked by causal effect, and none of them is a localization head. Before each new box, history heads read all previously generated boxes and lower the localization heads' attention to the image regions those boxes point to. Their reading of these boxes accounts for most of the model's ability to avoid objects that already have a box. The information they read is formed at the text of each box in the context of the image and represents the image region the box points to. The generated boxes thus serve both as the output and as the model's own memory of which image regions are already covered. This finding enables a training-free inference-time intervention, namely contrastive decoding against a forward pass in which the history heads cannot read the generated boxes. It reduces non-terminating outputs from 25% to 2% for Qwen3-VL-2B and from 8% to 1% for InternVL3.5-2B and raises F1 for both models.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuya Masuda",
+    "Tatsuya Harada"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.25911",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "detection",
+  "summary": "Recent vision-language models (VLMs) ground all objects of a given category by writing bounding boxes as text, one box at a time. They have no explicit step for removing duplicates, such as…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.25911",
+  "use_case": ""
+}
