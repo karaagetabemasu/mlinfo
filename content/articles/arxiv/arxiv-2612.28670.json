@@ -1,0 +1,33 @@
+{
+  "abstract": "Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independent evaluators rarely have access to model internals or training corpora. Generated reports alone are difficult to interpret because radiology templates, prompt sensitivity, and language familiarity can all resemble training-data reuse. We present $M^3$-DETECT, a black-box audit that uses only generated responses and organizes the analysis into three layers. Layer 1 measures recovery of distinctive content from a candidate report. Layer 2 tests whether this recovery persists across prompts and remains clinically consistent according to an external labeler. Layer 3 examines whether the signal follows the image-report association using matched, no-image, and clinical-decoy queries. Controlled correct-versus-shuffled pairing experiments and reverse queries test this attribution. Across controlled experiments, preserved image-report pairings produced a repeatable attribution signal. Shuffling suppressed this signal, and querying the image assigned during training restored it. The result was consistent across independent training runs and transferred across models and datasets, while detectability varied with exposure strength and model configuration. With frozen thresholds, the full pipeline yielded no observed false positives on held-out controls. Code available: https://github.com/Bean-Young/M3-DETECT",
+  "abstract_ja": "",
+  "authors": [
+    "Yuezhe Yang",
+    "Xingbo Dong",
+    "Hao Wang",
+    "Zhe Jin",
+    "Jinman Kim"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/Bean-Young/M3-DETECT",
+  "hasCode": true,
+  "id": "arxiv-2612.28670",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independent evaluators rarely have access to model internals or training corpora.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+  "url": "https://arxiv.org/abs/2612.28670",
+  "use_case": ""
+}

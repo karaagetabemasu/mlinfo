@@ -1,0 +1,35 @@
+{
+  "abstract": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that social coordination can be modeled jointly in a compact, socially expressive motion space without jointly synthesizing every person's full-body motion. We introduce CrowdDirector, a hierarchical generative framework that separates global social coordination from local body motion. In the first stage, SocialDiT, a social diffusion transformer, alternates temporal and social attention to jointly generate compact root, head, and wrist trajectories for all people, capturing spatial relationships and coarse body activities. It supports individual and scene descriptions for semantic guidance, and incorporates relational commands specifying proximity, gaze, and relative orientation into social attention for explicit group control. To bridge global coordination and local motion synthesis, we extract contextual social latents from SocialDiT that complement the explicit trajectories. Together, these trajectories and latents guide BodyDiT, a shared motion prior that generates expressive full-body motion independently for each person. Experiments on Embody3D demonstrate that CrowdDirector achieves state-of-the-art performance in text-to-motion generation, motion forecasting, and relational control, while scaling to larger crowds and achieving 24.4 FPS for 32-person scenes on a single NVIDIA A100.",
+  "abstract_ja": "",
+  "authors": [
+    "Yiming Huang",
+    "Wojciech Zielonka",
+    "Siwei Zhang",
+    "Alexander Richard",
+    "Michael Zollhöfer"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.29413",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation",
+      "forecasting"
+    ]
+  },
+  "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+  "url": "https://arxiv.org/abs/2612.29413",
+  "use_case": ""
+}

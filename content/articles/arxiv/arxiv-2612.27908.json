@@ -1,0 +1,27 @@
+{
+  "abstract": "Single-loop bilevel algorithms achieve optimal sample complexity, yet rely on exact Hessian- and Jacobian-vector products whose retained autodiff graphs inflate memory and runtime on large models. Replacing second-order products with directional finite differences yields a fully Hessian-free single-loop template, but existing theory faces two barriers: restrictive difference steps such as $δ\\lesssim ε$ or $ε^{1.5}$ that fall below floating-point roundoff, and severe condition-number scaling of $κ^{12}$--$κ^{24}$. We overcome both barriers through exact surrogate tracking and function-value Lyapunov decomposition. Restricted to a clipping ball $\\mathcal{B}_R$, a difference quotient acts not as a noisy perturbation of the exact product but as an unbiased evaluation of a smooth surrogate map with $δ$-independent Lipschitz moduli, eliminating $δ$ from variance-reduced recursions and isolating truncation bias to a clean stationarity floor. We then construct a four-part Lyapunov function combining the upper objective, a lower function-value potential $Φ_y$, a local-curvature quadratic potential $Φ_z$, and a split-staleness estimator residual. Canceling intermediate errors via telescoping sums relaxes finite-sum scaling from $κ^{12}$ to $κ^4$, STORM scaling from $κ^{18}$ to $κ^9$, and difference steps to tight $Θ(\\sqrtε)$ for forward differences and $Θ(ε^{1/4})$ for central differences. Plugging standard estimators into this framework yields the FD-SPABA, FD-SFFBA, FD-SAGA, FD-SRMBA, and FD-SOBA suite, delivering $1.59\\times$ speedup with $2.83\\times$ lower memory at $d_y = 102{,}400$ and $2.3\\times$ speedup with $3.1\\times$ lower memory on ResNet-18 CIFAR-10 hyper-cleaning.",
+  "abstract_ja": "",
+  "authors": [
+    "Jialin Ying",
+    "Guohua Wu",
+    "Yihuan Liao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.27908",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Single-loop bilevel algorithms achieve optimal sample complexity, yet rely on exact Hessian- and Jacobian-vector products whose retained autodiff graphs inflate memory and runtime on large models.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Surrogate Tracking for Single-Loop Hessian-Free Bilevel Optimization: Sharp $κ^4$ Scaling and Tight Step Sizes",
+  "url": "https://arxiv.org/abs/2612.27908",
+  "use_case": ""
+}
