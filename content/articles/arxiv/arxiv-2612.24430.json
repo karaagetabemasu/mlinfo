@@ -1,0 +1,31 @@
+{
+  "abstract": "Mobile robots in large indoor facilities lose their pose after power cycling, repositioning, or odometry drift, and AMCL reconverges slowly in symmetric airport corridors. This paper recovers it in a pre-built 2D LiDAR map from a wall-mounted QR code viewed by an Intel RealSense D435i RGB-D camera. Nine QR feature pixels are deprojected to 3D using the factory-calibrated depth intrinsics reported by the sensor, with a three-direction diagonal spiral search covering depth holes at QR boundaries. Singular Value Decomposition of the point set yields the QR plane normal and atan2 the heading. Reading the heading from a direction in the point set rather than from image reprojection frees it of the marker's metric size and of the two-fold planar ambiguity that affects PnP on small targets. A supervised pass registers the QR map-frame pose; at runtime it gives the robot pose, published on /initialpose to reset AMCL's particle filter without navigation stack changes. In airport terminal deployment on a retrofitted Tennant T7 scrubber, range error stayed under 15 mm across the recommended 0.3-3.0 m envelope, with every trial converging and 60-120 ms latency on a Raspberry Pi 4. A released Monte Carlo evaluation over 2000 trials per condition gives the full error distributions and a monocular PnP baseline.",
+  "abstract_ja": "",
+  "authors": [
+    "M. Karnekar",
+    "G. Ramkumar"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.24430",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Mobile robots in large indoor facilities lose their pose after power cycling, repositioning, or odometry drift, and AMCL reconverges slowly in symmetric airport corridors. This paper recovers it in a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation",
+  "url": "https://arxiv.org/abs/2612.24430",
+  "use_case": ""
+}

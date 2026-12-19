@@ -1,0 +1,27 @@
+{
+  "abstract": "Device-edge collaborative LLM inference under KV-only interfaces, where an on-device small language model shares precomputed key-value caches from long, noisy private histories with a stronger edge LLM while raw text remains local, has become an important paradigm for personalized assistants. Within this collaboration, directly transferring precomputed caches avoids redundant edge prefilling while keeping raw histories on-device. However, through disjoint-donor counterfactual tests and device-unique subset stratification, we reveal that existing cross-model KV baselines readily degenerate into content-insensitive soft prompts on noisy histories, a phenomenon we term faithfulness collapse, while device-edge KV collaboration also faces cross-hop retrieval blind spots and constrained wireless bandwidth. We propose FaithKV, a framework for frozen heterogeneous LLMs centered on restoring faithful, content-dependent KV collaboration. Asymmetric dual-view handshaking and bandwidth-adaptive sparse low-bit uploading deliver relevant cross-hop evidence within wireless budgets, while a manifold-locked anti-shortcut edge translator combining ridge warm-start, native-projection subspace locking, and donor-contrastive training promotes content-dependent reading of transferred states. Across two model families, three heterogeneous model pairs, and five benchmarks, FaithKV uses tens to a few hundred KiB of traffic to deliver the strongest counterfactual faithfulness $Δ_d$ across all open-ended and multiple-choice benchmarks and substantial accuracy gains on multi-hop QA and long-term memory, while clarifying binary-prior and cross-family boundaries.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziming Dai"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.28330",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Device-edge collaborative LLM inference under KV-only interfaces, where an on-device small language model shares precomputed key-value caches from long, noisy private histories with a stronger edge…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+  "url": "https://arxiv.org/abs/2612.28330",
+  "use_case": ""
+}

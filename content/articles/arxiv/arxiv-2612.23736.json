@@ -1,0 +1,30 @@
+{
+  "abstract": "Accurate motion control of tendon-driven continuum manipulators is challenging under load due to deformation, friction, and hysteresis. Calibration using nominal tendon commands may leave desired configurations underrepresented, limiting feedforward accuracy. Feedback control can correct errors but requires configuration sensing, which can be difficult in surgery. We propose R2DL, a framework that uses reinforcement learning (RL) to calibrate feedforward motion compensation. A deep Q-network (DQN) iteratively adjusts tendon commands with backbone-marker feedback. The DQN policy is trained once at 50 g and deployed at 0, 50, and 100 g to collect configuration-command pairs. Temporal convolutional networks (TCNs) learn inverse mappings and generate commands from desired-angle histories without runtime pose or tension feedback. Separate TCNs on a planar 1-DOF manipulator yield mean in-plane tip errors of 1.93, 1.67, and 1.62 mm at 0, 50, and 100 g. At 100 g, error is 60% lower than with the same TCN architecture trained on nominal-command data. A separate model conditioned on the known payload achieves mean errors of 1.28-2.79 mm at unseen static payloads of 20, 70, and 120 g.",
+  "abstract_ja": "",
+  "authors": [
+    "Jonghyun Kang",
+    "Junhyun Park",
+    "Daehyun Kwon",
+    "Minho Hwang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23736",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Accurate motion control of tendon-driven continuum manipulators is challenging under load due to deformation, friction, and hysteresis. Calibration using nominal tendon commands may leave desired…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "R2DL: Feedforward Motion Compensation for Tendon-Driven Continuum Manipulators under Load Using RL-Guided Calibration",
+  "url": "https://arxiv.org/abs/2612.23736",
+  "use_case": ""
+}

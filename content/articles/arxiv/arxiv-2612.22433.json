@@ -1,0 +1,34 @@
+{
+  "abstract": "Prior work improves Reinforcement Learning (RL) efficiency for generative models mainly through training strategies. Less attention goes to rollout costs. Rollouts provide samples and rewards for policy updates across RL methods, yet most existing methods adopt a fixed number of sampling steps. Optimizing dynamic sampling budgets could offer a shared, adaptable component without changing existing methods learning objectives or policy update rules. Redesigning rollouts requires checking whether current paradigms conflate sample quality with learning signal quality. Rollouts should provide effective optimization signals, not high quality sampling images. Longer rollouts may improve sampling quality, but this is not RL's ultimate goal. % Better sampling images do not necessarily yield more accurate relative rewards among candidates. So rollout compute should thus be allocated based on learning signal quality, not image quality. We propose \\ourmethod, a Free Lunch approach that improves training efficiency through adaptive rollout optimization. We train \\Budget~(ABA) using latents, prompts, and preceding denoising trends to allocate sampling budgets. Model performance under a standard inference protocol, in turn, provides feedback for optimizing ABA. This enables recursive joint evolution of generation capabilities and compute allocation. \\ourmethod reduces average training costs by 49.2\\% while improving average performance by 3.1\\% without \\textbf{\\textit{any}} compromise.",
+  "abstract_ja": "",
+  "authors": [
+    "Renye Yan",
+    "Jikang Cheng",
+    "Yi Gao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22433",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Prior work improves Reinforcement Learning (RL) efficiency for generative models mainly through training strategies. Less attention goes to rollout costs.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.22433",
+  "use_case": ""
+}

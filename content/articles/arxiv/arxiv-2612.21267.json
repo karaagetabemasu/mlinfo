@@ -1,0 +1,31 @@
+{
+  "abstract": "In asynchronous reinforcement learning (RL) for large language models, the trainer learns from data that an older policy sampled. Score centering (SC) removes drift, the most harmful error that this staleness causes. Prior work pairs SC with truncated importance sampling (TIS) and trains stably, while other work finds that the same combination can collapse. We find that both results are right, each in its own setting. What separates the settings is how far the trainer moves from the sampler before fresh data arrives. We call this distance and measure it with the KL between the two. A larger batch averages away the noise part of this distance, while the signal part is learning itself and piles up on stale data. We vary staleness, batch size, and learning rate on Qwen3.5-0.8B-Base and Qwen3.5-4B-Base. Without SC, training collapses with or without importance sampling. With SC, training stays stable while the trainer stays close to the sampler, but it can still collapse with small batches and stale data. In these settings, TIS and masked importance sampling (MIS) keep the trainer somewhat closer, but do not prevent collapse. A KL penalty toward the sampler prevents collapse but requires tuning, and even a tuned penalty only comes close to matching a lower learning rate. A larger batch, a lower learning rate, or less staleness each rescue SC by shrinking a different part of the distance.",
+  "abstract_ja": "",
+  "authors": [
+    "Shu Liu",
+    "Qi Fang",
+    "Shubham Agarwal"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21267",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "In asynchronous reinforcement learning (RL) for large language models, the trainer learns from data that an older policy sampled. Score centering (SC) removes drift, the most harmful error that this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Drift and Distance: When Is Score Centering Enough in Asynchronous RL?",
+  "url": "https://arxiv.org/abs/2612.21267",
+  "use_case": ""
+}

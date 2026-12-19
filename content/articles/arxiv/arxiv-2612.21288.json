@@ -1,0 +1,32 @@
+{
+  "abstract": "Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-1.4B and recAMPLIFY-1m with comparable non-looped transformers, we find that the answer to both is no. First, all iterations share one feature space, so a single SAE covers them all, unlike the layers of a non-looped transformer. Second, the next iteration largely writes a removed feature back. Only 23% of what a concept removal takes away is still missing after it in Ouro and 14% in recAMPLIFY, against 83% and 98% in the non-looped models. This loop repair is done by the MLPs of the looped block, since most of a removal stays missing when their outputs are held at unperturbed values. Because of this repair, removing a feature at all four iterations hurts predictions 3.4 times (Ouro) and 4.2 times (recAMPLIFY) as much as the four single removals add up to. Practically, detectors built from a few features of the protein model anticipate 1,138 Swiss-Prot annotations added since 2020, and copying annotations from related proteins misses 80% of them. A looped model is thus best read with one SAE for all iterations and feature removals at every iteration.",
+  "abstract_ja": "",
+  "authors": [
+    "Anqi Li",
+    "Zhixuan Ge",
+    "Jiarong Qian",
+    "Wei Qiu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21288",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+  "url": "https://arxiv.org/abs/2612.21288",
+  "use_case": ""
+}

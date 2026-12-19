@@ -1,0 +1,27 @@
+{
+  "abstract": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in batch active learning and gradient matching, respectively. Both problems can be formulated as maximizing a monotone set function under a cardinality constraint. A natural approach is batch greedy, which selects in each round the items with the largest individual marginal gains. The performance of batch greedy is characterized by the submodularity and supermodularity ratios $γ$ and $η$, which capture how the joint gain of a set of items differs from the sum of their individual gains. The standard approximation guarantee of $1-e^{-γη}$ never exceeds $1-1/e$ of the optimum, even for modular functions, on which batch greedy is optimal. We bridge this gap by incorporating curvature $α$, the largest fraction of its marginal gain that an item can lose as the selected set grows. We prove that batch greedy attains at least $\\frac{1}α(1-e^{-αγη})$ of the optimum. This guarantee approaches $γη$ as $α$ tends to zero and recovers optimality for modular functions. We also derive a complementary guarantee based on inverse curvature, which captures how much marginal gains can increase. A unified recursive argument establishes both guarantees and recovers six known results. In batch active learning with label noise variance of at least $0.3$, our combined guarantee proves that batch greedy achieves greater information gain than a uniformly random set of the same size in expectation on 50 of 60 instances, compared with 33 for the corresponding guarantee without curvature.",
+  "abstract_ja": "",
+  "authors": [
+    "Rares-Mihail Neagu",
+    "Sriram Pemmaraju",
+    "Bijaya Adhikari"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22912",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Unified Weakly Modular Function Guarantees",
+  "url": "https://arxiv.org/abs/2612.22912",
+  "use_case": ""
+}

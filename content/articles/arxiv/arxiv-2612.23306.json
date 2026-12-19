@@ -1,0 +1,28 @@
+{
+  "abstract": "Time-series foundation models forecast each future step separately, as a set of quantiles, but many decisions depend on the whole path: whether a peak crosses a limit or when it comes. Training-free methods couple the steps with a dependence estimated from the history, which ignores what the model expects for the coming horizon. We propose AskTwice, a training-free adapter that queries the frozen model twice, on the series and on its first differences. If two neighboring steps are each uncertain but their difference is not, they must move together, so the two forecasts give a target correlation for every pair of neighboring steps; the sampler keeps the forecast marginals and costs one extra forward pass. On targets observed after the release of every model we use (32 sources) and with 96 observations of history, AskTwice lowers the CRPS of the path maximum by 30% against the historical AR(1) copula, and by 15.5% against the same sampler fed with the historical correlation, which isolates the second query. The second query improves the paths of five forecaster architectures, and with TimesFM-3, AskTwice outperforms the trained path generator PathFM-300M on fps-bench.",
+  "abstract_ja": "",
+  "authors": [
+    "Vladimir Poludnyakov",
+    "Alexey Zaytsev"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23306",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Time-series foundation models forecast each future step separately, as a set of quantiles, but many decisions depend on the whole path: whether a peak crosses a limit or when it comes. Training-free…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": []
+  },
+  "title": "Ask Twice: Turning a Frozen Quantile Forecaster into a Path Generator",
+  "url": "https://arxiv.org/abs/2612.23306",
+  "use_case": ""
+}

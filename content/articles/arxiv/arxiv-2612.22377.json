@@ -1,0 +1,29 @@
+{
+  "abstract": "Smartwatches measure daily heart rate (HR) but do not indicate whether it matches activity-induced metabolic demand. We present Wrist2HR-Twin, a three-stage, physiology-centered pipeline that estimates personalized HR trajectories from wrist motion data through metabolic-proxy (Module 1) and oxygen-uptake (VO2; Module 2) estimation to HR estimation with interpretable physiological outputs (Module 3). The pipeline was internally validated on an 8-participant daily-life simulation dataset and externally validated on 33 healthy adults. We assessed accuracy, physiological interpretability and plausibility, and error localization, benchmarking against eight data-driven models. Compared to the pipeline's core deep learning component (multilayer perceptron; MLP), ours achieves identical median HR estimation error internally (MAE: 7.0 vs. 7.0 bpm) but significantly higher error externally (13.8 vs. 8.4 bpm). For plausibility, all HR estimates from Wrist2HR-Twin and benchmark models were physiologically plausible within 40-220 bpm and hold strong positive median Spearman correlation between estimated HR and measured VO2 (rho>0.705). For interpretability, our pipeline additionally outputs VO2, intermediate gas-exchange states and metabolic-hemodynamic parameters, mostly physiologically consistent with prior studies. For error localization, replacing Module 1 outputs with metabolic equivalent of task references reduced externally-validated HR MAE from 13.8 to 5.1 bpm. Its MAE was significantly lower than or competitive with the MET-driven benchmark models except the CNN-LSTM. The current bottleneck highlights the limitations of translating wrist motion-derived mechanical energy into a physiologically meaningful metabolic demand proxy, motivating future development of a dedicated biomechanical-to-metabolic coupling module to bridge these two behavioral and physiological layers.",
+  "abstract_ja": "",
+  "authors": [
+    "Yaowen Zhang",
+    "Libera Fresiello",
+    "Ying Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22377",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Smartwatches measure daily heart rate (HR) but do not indicate whether it matches activity-induced metabolic demand. We present Wrist2HR-Twin, a three-stage, physiology-centered pipeline that…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Wrist2HR-Twin: A Physiology-Centred Inference Pipeline from Wrist Inertial Sensing to Interpretable Personalized Heart-Rate Trajectories",
+  "url": "https://arxiv.org/abs/2612.22377",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "Average precision, the area under the precision-recall curve, is routinely reported for scoring classifiers, usually without a measure of uncertainty. We view the value computed by software such as scikit-learn as the plug-in estimator of a functional of the joint distribution of score and label. This view gives three tools. Confidence intervals: under continuity of the score and a prevalence strictly between 0 and 1, the estimator is asymptotically normal with an explicit influence function, and the plug-in interval has asymptotic coverage $1-α$. Test-set sizes: for an i.i.d. test set, $0.4\\{Φ^{-1}(1-α/2)/\\varepsilon\\}^2$ expected positives give half-width at most $1.19\\varepsilon$ for every distribution; no such rule exists in the sample size $n$ alone, because the variance grows like $1/π$ as the prevalence $π\\to0$. Computation: the standard error costs $O(n\\log n)$ operations, 250-800 times faster than a bootstrap with 1000 replications. The theory is new for average precision with continuous scores. The functional is not Hadamard differentiable; we truncate at a small recall level and let the level go to zero. For the worst-case factor $Ψ_1=\\sup(π\\times\\mathrm{variance})$ we prove $0.3537\\leΨ_1\\le9/16$ and conjecture $Ψ_1<0.40$. In simulations the intervals cover 94.3-95.3% at the planned sizes; a bank telemarketing example illustrates the rule.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenxin Jiang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21154",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Average precision, the area under the precision-recall curve, is routinely reported for scoring classifiers, usually without a measure of uncertainty. We view the value computed by software such as…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Statistical Views on Average Precision: Confidence Intervals and Test-Set Sizes",
+  "url": "https://arxiv.org/abs/2612.21154",
+  "use_case": ""
+}

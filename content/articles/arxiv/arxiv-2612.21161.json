@@ -1,0 +1,31 @@
+{
+  "abstract": "Vision-language-action (VLA) models are commonly evaluated end to end, where one policy must locate the target, reach it, grasp it, and complete the task. When such a policy fails under a distribution shift, the final score does not reveal which part of this chain failed. For instance, on the position swap of LIBERO-PRO, eight policies that achieve 96.8 to 100% on LIBERO-Object fall to 0 to 18%, and this collapse does not show whether their grasping ability itself fails to generalize. To isolate this ability, we introduce Sketch, a modular evaluation harness that grounds the target, moves the gripper next to it, and leaves only the grasping stage to the evaluated policy. When only the pick is delegated to the policy, final benchmark task success ranges from 21% to 87%. Moreover, six of the eight policies encode the robot's location more strongly than the target object, which suggests that position-dependent shortcuts contribute to poor transfer. Across models, stronger target-directed motion is associated with higher transfer performance in the harness. For $π_{0.5}$, the transferable grasp is acquired within about two epochs of fine-tuning and can be learned from about five demonstrations per object. A real-robot experiment shows the same pattern, since the policy grasps an object at unseen positions when initialized nearby, even when it fails to reach those positions from the ready pose. Thus, end-to-end failure does not imply failure of the learned grasp skill, and modular evaluation can reveal transferable abilities that conventional benchmarks hide.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhengcheng Shen",
+    "Florian Fleckner",
+    "Jiaming Wang",
+    "Van Minh Do",
+    "Volodymyr Shcherbyna"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21161",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Vision-language-action (VLA) models are commonly evaluated end to end, where one policy must locate the target, reach it, grasp it, and complete the task. When such a policy fails under a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Which VLAs Learn a Grasp That Transfers to New Object Positions?",
+  "url": "https://arxiv.org/abs/2612.21161",
+  "use_case": ""
+}

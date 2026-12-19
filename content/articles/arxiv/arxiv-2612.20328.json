@@ -1,0 +1,32 @@
+{
+  "abstract": "Automated harness optimization improves frozen language models by revising the program around the model from execution feedback. Can a Transformer learn such a revision rule? We study in-context harnesses (ICHs): the harness is the set of demonstrations placed before each query of a frozen in-context learner, the executor. A Transformer proposer writes each new context from the previous contexts and their execution traces, and the context it proposes is executed next, so its trace feeds the following round. For a pretrained linear-attention executor for linear regression, we prove two results. First, a one-layer linear-attention proposer can be trained in this closed loop one round at a time: gradient flow on its query and key weights converges globally and exponentially in every round, using only recorded traces, and the trained loop attains the accelerated Chebyshev rate in the number of evaluations without being told the spectrum. Second, trained layers added to every round read how earlier revisions changed the executor's predictions and adapt each harness to its task without further evaluations. Under a spectral condition on these observed effects, enough depth brings the expected loss close to that of the best harness in the evaluated span of each task, and the loop keeps the accelerated rate. As a consequence, harness optimization corrects the bias of the frozen executor under covariate shift, which more demonstrations do not remove, at a cost in evaluations only. Controlled experiments support these results.",
+  "abstract_ja": "",
+  "authors": [
+    "Wei Huang",
+    "Mingyuan Bai",
+    "Atsushi Nitanda",
+    "Taiji Suzuki"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20328",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Automated harness optimization improves frozen language models by revising the program around the model from execution feedback. Can a Transformer learn such a revision rule?",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Transformers Learn to Optimize In-Context Harnesses",
+  "url": "https://arxiv.org/abs/2612.20328",
+  "use_case": ""
+}

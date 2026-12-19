@@ -1,0 +1,30 @@
+{
+  "abstract": "Accident anticipation aims to recognize early signs of an impending crash while avoiding false alarms during normal driving. Most existing approaches use binary supervision, which does not explicitly capture how risk evolves as an accident approaches. Building on our prior model PRE-ACT, we propose PRE-ACT+, which directly predicts continuous accident risk without auxiliary classification or preference-ranking objectives. We supervise the model with a continuous target that increases with temporal proximity to the collision. Experiments on the CAP and DADA subsets of MM-AU, Nexar, and DAD demonstrate improved anticipation performance over PRE-ACT and other baselines. We further show that pretraining on the large-scale CAP dataset improves downstream performance after fine-tuning on target datasets. To assess behavior throughout each sequence, we complement our previously introduced Separation Score with measures of pre-anomaly score variability and Temporal Ordering Accuracy (TOA), which quantifies how consistently predictions remain non-decreasing after anomaly onset. Together, these measures assess premature risk activation, score variability, and temporal ordering beyond conventional anticipation metrics. Code and pretrained models are available at https://github.com/giddyyupp/PRE-ACT-plus",
+  "abstract_ja": "",
+  "authors": [
+    "Samet Hicsonmez",
+    "Eray Çakar",
+    "Nermin Samet",
+    "Fatma Güney"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/giddyyupp/PRE-ACT-plus",
+  "hasCode": true,
+  "id": "arxiv-2612.22654",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Accident anticipation aims to recognize early signs of an impending crash while avoiding false alarms during normal driving. Most existing approaches use binary supervision, which does not explicitly…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "PRE-ACT+: Anticipating Accidents with Continuous Risk Supervision",
+  "url": "https://arxiv.org/abs/2612.22654",
+  "use_case": ""
+}

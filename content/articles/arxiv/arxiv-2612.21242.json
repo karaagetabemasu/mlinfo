@@ -1,0 +1,33 @@
+{
+  "abstract": "Randomized recurrent neural networks can provide intelligent systems with a reservoir through which short-term memories can be stored and retrieved. Typically, these networks rely on unstructured random recurrent connectivity, and theoretical analysis illustrates that such connectivity creates nearly orthogonal coding slots for each sample of a streaming input. Random recurrent matrices provide limited control to tune reservoir states to match the frequencies of input signals of interest. Through an updated theoretical understanding of reservoir network coding principles, we propose a simple approach that constructs a \"fractional\" circulant matrix (based on fractional power encoding) for the recurrent matrix. A single length scale hyperparameter controls the transition rate between reservoir \"coding slots\" over time. The reservoir network continuously interpolates and can be tuned between nearly time-invariant and rapidly changing representations. In addition, the circulant recurrent matrix can be decomposed by the fast Fourier transform -- computing the recurrent update with $\\mathcal{O}(N\\log N)$ complexity and storing only one parameter per each of $N$ reservoir neurons. We perform empirical memory capacity analysis of linear reservoir networks, and show how tuning the length scale controlling temporal correlations between reservoir states increases the memory capacity for band-limited input by 50% compared with the standard random orthonormal matrix. On 128 datasets from the UCR Time Series Classification Archive, we also show that the proposed approach improves the classification accuracy of reservoir networks and the best average rank is achieved by jointly tuning decay and length scale together with other hyperparameters.",
+  "abstract_ja": "",
+  "authors": [
+    "Kenny Schlegel",
+    "Jari Beysen",
+    "E. Paxon Frady",
+    "A. Loutfi",
+    "Evgeny Osipov"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21242",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Randomized recurrent neural networks can provide intelligent systems with a reservoir through which short-term memories can be stored and retrieved. Typically, these networks rely on unstructured…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Reservoir Computing with Circulant Matrices",
+  "url": "https://arxiv.org/abs/2612.21242",
+  "use_case": ""
+}

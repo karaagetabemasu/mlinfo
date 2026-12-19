@@ -1,0 +1,33 @@
+{
+  "abstract": "Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless calls or require identical tool-call histories, missing reuse opportunities when different histories reach equivalent tool-relevant states. We present ST-DAG, a tool-serving system that accelerates agentic RL rollouts by organizing sibling rollouts into a shared directed acyclic graph of verified state transitions. For each tool call, ST-DAG reuses a recorded transition only when the current environment satisfies its state conditions. ST-DAG combines directly indexed full-state records with local-state records derived through runtime read/write tracking and merges concurrent requests for the same transition, allowing one execution to serve multiple rollouts. It stores a transition for reuse only after a verification run on an isolated state copy reproduces the tool result and updated state produced by the real execution. Across six benchmarks, ST-DAG achieves tool-serving speedups of up to 3.958x over no cache and 1.697x over exact-history caching baseline, with no degradation in RL rewards. Scaling experiments further show that both replay rate and tool-serving speedup increase with the number of sibling rollouts, indicating that ST-DAG delivers greater efficiency gains as rollout generation scales.",
+  "abstract_ja": "",
+  "authors": [
+    "Haoyuan Xu",
+    "Xinyan Ma",
+    "Xiaohan Wang",
+    "Chang Li",
+    "Rongchuan Mu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21412",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+  "url": "https://arxiv.org/abs/2612.21412",
+  "use_case": ""
+}

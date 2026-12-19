@@ -1,0 +1,29 @@
+{
+  "abstract": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is exacerbated by the general sparsity inherent to multimodal data, where many tokens do not require multimodal information and so contribute little to cross-modal alignment. To strengthen the training signal, we propose Focused Diffusion (FoDi), an approach that shifts the masking during training towards multimodally important tokens. Using the priors of autoregressive multimodal models, we score every token in the training corpus and increase the masking probability for those with higher scores. We use the proposed method to convert various autoregressive VLMs into discrete diffusion VLMs and evaluate the resulting models on a variety of vision-language benchmarks. The results show that models converted with FoDi consistently outperform discrete diffusion VLMs trained with uniform masking across different inference budgets, resulting in new state-of-the-art diffusion VLMs at the 4B and 8B scales. In addition, we score the tokens of scene graph datasets with a specialized autoregressive model and fine-tune with FoDi, which yields more performant specialized models than conventionally trained baselines. We publish the training code and model checkpoints at https://avagr.github.io/publications.",
+  "abstract_ja": "",
+  "authors": [
+    "Alexander Agroskin",
+    "Hilde Kühne"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.27166",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+  "url": "https://arxiv.org/abs/2612.27166",
+  "use_case": ""
+}

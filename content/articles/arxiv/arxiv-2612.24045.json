@@ -1,0 +1,32 @@
+{
+  "abstract": "Text-to-image (T2I) synthesis has been revolutionized by diffusion models. However, state-of-the-art (SOTA) like Stable Diffusion still suffers from well-known alignment issues like subject mixing and subject neglect when composing from multi-subject prompts. While recent efforts aim to address these misalignment issues, they remain vulnerable to bad initial noise seeds. We propose ReSeed: a training-free pipeline that improves T2I alignment even under poor initializations, by explicitly modifying the initial latent representation. Alignment failures observed in multi-subject settings can be attributed to cross-attention overlap and inadequate subject semantics, both of which fundamentally stem from a poor initial noise. To this end, ReSeed performs spatial disentanglement on the initial latent to mitigate subject mixing. Our core insight is that diffusion models, despite sub-optimal seeds, can still reliably synthesize individual subjects and their attributes. Accordingly, we introduce a partial denoising scheme to generate early semantic features for individual subjects and attributes. By injecting representative features into the disentangled latent, ReSeed successfully guides the denoising process towards more faithful generations. Extensive experiments demonstrate the superiority of our method compared to existing SOTA approaches.",
+  "abstract_ja": "",
+  "authors": [
+    "Hasindu Dewasurendra",
+    "Hyun-Soo Kang",
+    "Taejoon Kim"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.24045",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "attention",
+  "summary": "Text-to-image (T2I) synthesis has been revolutionized by diffusion models. However, state-of-the-art (SOTA) like Stable Diffusion still suffers from well-known alignment issues like subject mixing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Bad Seeds to Faithful Images - Noise Backstepping for Compositional T2I Alignment",
+  "url": "https://arxiv.org/abs/2612.24045",
+  "use_case": ""
+}

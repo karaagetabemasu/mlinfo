@@ -1,0 +1,31 @@
+{
+  "abstract": "Continuous space-time video super-resolution (C-STVSR) reconstructs a low-resolution, low-frame-rate video at any target spatial resolution and frame rate, a pair we refer to as an output request. Existing generative C-STVSR methods repeat generation from the same input video at each target resolution and frame rate, increasing cost and allowing restored details to vary across requests. We propose CanoST, which runs a video diffusion model once per input video to produce a request-independent canonical generative state. The state combines the input frames restored with a fixed spatial upscaling factor and their multiscale VAE decoder features. A continuous renderer reconstructs outputs at arbitrary spatial resolutions and timestamps from this state. We further introduce canonical-state adaptation, which trains the generator through rendered outputs at intermediate timestamps and larger spatial upscaling factors, shaping the state to support these outputs even though it remains defined only at input timestamps. Experiments on five benchmarks demonstrate state-of-the-art perceptual quality, with LPIPS reductions of 11.9%-24.9% relative to the best competing result in each GoPro setting. Compared with the evaluated generative C-STVSR methods, CanoST improves temporal consistency and consistency across output requests while achieving a 1.8-4.5$\\times$ speedup over the fastest of these methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Geunhyuk Youk",
+    "Jeonghyeok Do",
+    "Munchurl Kim"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21557",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Continuous space-time video super-resolution (C-STVSR) reconstructs a low-resolution, low-frame-rate video at any target spatial resolution and frame rate, a pair we refer to as an output request.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "CanoST: Learning Canonical Generative States for Continuous Space-Time Video Super-Resolution",
+  "url": "https://arxiv.org/abs/2612.21557",
+  "use_case": ""
+}

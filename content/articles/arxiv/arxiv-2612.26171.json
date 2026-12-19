@@ -1,0 +1,25 @@
+{
+  "abstract": "How many bits must we append to a history to bring the normalized Solomonoff forecast for the next $H$ bits within total variation distance $δ$ of a target? Can one program find such a prompt for every finite history? Fix a universal monotone machine $U$. First let the target be the distribution of the first $H$ bits of a computable stationary binary process $μ$. For each history of at most $n$ bits, take the length of its shortest successful prompt. Write $R^δ_{U,μ}(n,H)$ for the largest of these lengths. We prove matching upper and lower bounds. For $0<δ<1/2$, all sufficiently large $n$ and every $1\\le H\\le n$ with $n/H\\ge\\log_2(H+4)$, $R^δ_{U,μ}(n,H)=Θ_{U,μ,δ}(H\\log_2(2+n/H))$. Now fix $H\\ge1$ and any target distribution on $H$-bit strings, even a noncomputable one. Let $q_*$ be the probability of a least likely string. A prompt selection function assigns a finite prompt to each finite history. For every computable selection function, including the one that always returns the empty prompt, the supremum of the error over all histories is $1-q_*$. No finite history attains it. For every fixed $0<δ\\le1$, there exist exactly $2^{\\aleph_0}$ prompt selection functions that succeed on every finite history. If $0<δ<1-q_*$, all such functions are noncomputable, and no single program can compute the minimum successful prompt length for every finite history. If $1-q_*\\leδ\\le1$, every selection function succeeds. The empty prompt always works, so the minimum length is zero. We formalize both theorems and their corollaries in Lean 4.",
+  "abstract_ja": "",
+  "authors": [
+    "Fengqi Hou"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26171",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "How many bits must we append to a history to bring the normalized Solomonoff forecast for the next $H$ bits within total variation distance $δ$ of a target? Can one program find such a prompt for…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Prompt length and computability in Solomonoff prediction over a finite horizon",
+  "url": "https://arxiv.org/abs/2612.26171",
+  "use_case": ""
+}

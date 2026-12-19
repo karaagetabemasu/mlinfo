@@ -1,0 +1,33 @@
+{
+  "abstract": "No single frozen encoder is best for every task: encoders trained with different objectives excel on different downstream tasks. Multi-teacher distillation compresses several such teachers into one student, but it has to trade off their disagreements once, during distillation, and commits to a single fixed representation before the downstream task is known. We propose teacher-conditioned distillation, which avoids this early commitment: the student is conditioned on a compact mode embedding and is trained to reproduce a different teacher for each embedding, so that one model provides a family of representations. Our method, FeatMode, implements the conditioning with a feature aggregator that combines the intermediate layers of a frozen pretrained backbone. Each teacher corresponds to a mode of the conditional representation, and its mode embedding recovers this mode. With the mode embedding optimized per task, FeatMode approaches the best teacher on semantic segmentation, depth and surface normal estimation, and correspondence finding, whereas each teacher is strong only on some of these tasks. Compared with a student with fixed distillation from the same teachers, FeatMode reproduces each teacher more faithfully and transfers better to downstream tasks.",
+  "abstract_ja": "",
+  "authors": [
+    "Olaf Dünkel",
+    "Nikita Araslanov",
+    "Christian Theobalt",
+    "Christian Rupprecht",
+    "Adam Kortylewski"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26988",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "No single frozen encoder is best for every task: encoders trained with different objectives excel on different downstream tasks. Multi-teacher distillation compresses several such teachers into one…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "FeatMode: Conditional Distillation of Visual Representations",
+  "url": "https://arxiv.org/abs/2612.26988",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Models involving multiple uncertain input parameters often inform decisions. Understanding the relative importance of the uncertainty surrounding specific parameters can help to improve these models. Sobol' sensitivity analysis, a popular tool for parameter ranking, can impose prohibitive computational demands for slow models, especially as the number of model parameters increases. Emulation and adaptive sampling can reduce the computational burden. Emulation replaces the computer model with a fast machine-learning model (emulator) trained on a smaller number of model simulations. Adaptive sampling can reduce the number of simulations needed for training. Selecting an approach for Sobol' sensitivity analysis requires deciding which (if any) emulator to use and whether to sample adaptively. Here we develop guidelines to inform these decisions. Our guidelines compare the computational cost and accuracy of several popular emulation-based approaches and an adaptive sampling method combined with Kriging (AKMCS) relative to standard Sobol' sensitivity analysis for several models. We find that for models with (i) run times of 1 second or less and up to 30 parameters or (ii) run times of 1 minute or less and up to 5 parameters, standard Sobol' works best. For models with longer run times, and especially those with more parameters, emulation-based approaches can provide comparable results at lower computational cost. Specifically, for models with run times of 10 minutes to 10 hours and 2 to 15 parameters, we recommend AKMCS. For models with run times of 1 second to 1 minute and 10 to 15 parameters, we recommend either AKMCS or Kriging. For models with 20 parameters and a run time of 1 second to 10 hours, we recommend Kriging. For models with 30 parameters and more than 1 second run time, we simply recommend against AKMCS due to its inconsistent results compared to standard Sobol'.",
+  "abstract_ja": "",
+  "authors": [
+    "Samantha Roth",
+    "Haochen Ye",
+    "Jeremy Wang",
+    "Robert Nicholas",
+    "Vivek Srikrishnan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23482",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Models involving multiple uncertain input parameters often inform decisions. Understanding the relative importance of the uncertainty surrounding specific parameters can help to improve these models.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "When to use emulation and adaptive sampling for Sobol' sensitivity analysis",
+  "url": "https://arxiv.org/abs/2612.23482",
+  "use_case": ""
+}

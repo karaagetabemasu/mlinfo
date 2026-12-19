@@ -1,0 +1,28 @@
+{
+  "abstract": "Robust 3D point cloud registration spends much of its runtime building compatibility structures over large correspondence sets. When the correspondences are sorted by geometric consistency, many pairs can be registered from a short prefix, although the required number of correspondences varies from pair to pair. We propose Correspondence-Adaptive Budgets (CAB), a plug-and-play wrapper around existing estimators that chooses the budget for each pair. A lightweight gate sends hard pairs directly to the full budget, and for the remaining pairs the estimator runs on increasingly long prefixes until a controller decides to stop. We calibrate the controller separately for each difficulty group using Learn-then-Test. Assuming i.i.d. pairs within each group, this guarantees with 90% confidence that the probability of the full estimator succeeding and CAB failing is at most 1%, regardless of the mixture of difficulty groups. On a pre-registered blind test of 2,623 previously unseen pairs, CAB matches the recall of the full estimator while achieving CPU speedups of 1.68$\\times$, 2.10$\\times$ and 2.71$\\times$ for SC$^2$-PCR, TurboReg and MAC, respectively, on pairs with more than 30% overlap. GPU speedups range from 1.78$\\times$ to 3.44$\\times$. At lower overlap, CAB remains at least as fast as the full budget estimator. On a second blind test with recalibration, the risk of CAB stays at or below 0.31%, while marginal calibration reaches 1.7-2.5% above 30% overlap. Over all 72 conditions, the highest realized risk is 0.62%.",
+  "abstract_ja": "",
+  "authors": [
+    "Aleix Francia Albert",
+    "Neil De La Fuente"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.27150",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Robust 3D point cloud registration spends much of its runtime building compatibility structures over large correspondence sets. When the correspondences are sorted by geometric consistency, many…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration",
+  "url": "https://arxiv.org/abs/2612.27150",
+  "use_case": ""
+}

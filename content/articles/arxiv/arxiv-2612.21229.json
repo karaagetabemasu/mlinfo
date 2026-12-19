@@ -1,0 +1,30 @@
+{
+  "abstract": "Small language models (SLMs) offer an attractive balance between semantic understanding and inference cost for large-scale classification. However, numerical evidence extracted from contextual data is awkward to represent as text, and better generative reasoning does not necessarily imply better discriminative decisions. We investigate these challenges in query--product relevance classification with a context-aware dual-head framework. A lightweight multilayer perceptron integrates numerical statistics of the candidate set with a final-layer language-model representation, avoiding textual serialization of numerical features. A discriminative head predicts relevance, while the original language-model head provides structured teacher-rationale supervision during training. We further examine rejection sampling and group relative policy optimization (GRPO) for factor-level rationale optimization. Preliminary results on a query-disjoint binary adaptation of the public ESCI dataset suggest that numerical fusion improves ROC-AUC from approximately 0.69 to 0.70, with a further gain of approximately 35 basis points from joint rationale supervision. Subsequent GRPO increases agreement with teacher factors by approximately 100 basis points, while classification ROC-AUC and macro-F1 exhibit no discernible improvement in the preliminary comparison. These observations motivate evaluating generative supervision in terms of downstream decision utility rather than rationale agreement alone. The framework retains direct discriminative inference without autoregressive rationale decoding.",
+  "abstract_ja": "",
+  "authors": [
+    "Guibin Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21229",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Small language models (SLMs) offer an attractive balance between semantic understanding and inference cost for large-scale classification. However, numerical evidence extracted from contextual data…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models",
+  "url": "https://arxiv.org/abs/2612.21229",
+  "use_case": ""
+}

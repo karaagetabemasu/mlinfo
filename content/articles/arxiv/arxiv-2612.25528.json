@@ -1,0 +1,36 @@
+{
+  "abstract": "Vision foundation models (VFMs) pre-trained on large-scale natural image datasets have shown remarkable transferability across visual domains, yet their systematic evaluation for medical imaging remains limited. In this work, we benchmark 16 non-medical VFMs, both convolutional and transformer-based, on 20 medical image classification datasets from the MedMNIST and MedIMeta collections and on retinal fundus images from the UK Biobank (UKBB). We assess their performance under three learning paradigms, supervised fine-tuning, semi-supervised learning, and multi-task learning, to examine how pre-training objectives, model families, and data scales affect transfer efficiency. Under linear probing, vision transformers (ViTs) outperform convolutional networks (CNNs) on all 20 datasets (+4.1 accuracy and +6.7 Cohen's Kappa points for the family means). Fine-tuning the encoder narrows the architecture gap to about one point, and its benefit over linear probing grows with the size of the target dataset. Pseudo-labeling raises the accuracy of fine-tuned models in about three quarters of the label-limited settings but their balanced accuracy in fewer than half, as it favors the frequent classes. On UKBB, DINOv2 adapted with LoRA matches full fine-tuning, whereas multi-task models are less accurate than independently trained models for sex and age. We further analyze the effects of input resolution, resizing strategies, and learning-rate schedules, and derive scenario-specific recommendations for small-sample, limited-label, multi-task, and class-imbalanced settings. All code and evaluation pipelines are publicly available at https://github.com/FupingWu90/FMMIC.",
+  "abstract_ja": "",
+  "authors": [
+    "Fuping Wu",
+    "Xi Jia",
+    "Rima Mustafa",
+    "Mateusz C. Florkow",
+    "Tobias H. Dovmark"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/FupingWu90/FMMIC",
+  "hasCode": true,
+  "id": "arxiv-2612.25528",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Vision foundation models (VFMs) pre-trained on large-scale natural image datasets have shown remarkable transferability across visual domains, yet their systematic evaluation for medical imaging…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "semi-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification",
+  "url": "https://arxiv.org/abs/2612.25528",
+  "use_case": ""
+}

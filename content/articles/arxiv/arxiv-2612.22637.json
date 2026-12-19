@@ -1,0 +1,35 @@
+{
+  "abstract": "Chest radiography is one of the most widely used diagnostic imaging modalities in clinical practice, yet multimodal representation learning from chest X-ray (CXR) images and radiology reports remains fundamentally limited by the projection nature of radiographs. Findings that are subtle or inconclusive in a radiograph may be more clearly resolved in computed tomography (CT), which provides full volumetric information. In this work, we propose a tri-modal contrastive pretraining framework that uses CT as privileged supervision to enrich CXR representations, while requiring only CXR at inference time. Our main idea is to use the radiology report as a semantic bridge between CT and CXR-specific representation spaces, where, by aligning the text embeddings each encoder derives from the same report, volumetric semantics can propagate into the radiograph encoder without requiring direct CT-to-CXR image alignment. We additionally identify a distribution gap introduced by synthetic digitally reconstructed radiographs used during pretraining and show that gradient reversal improves transfer to real clinical radiographs in the zero-shot setting. On the BRAX benchmark, the proposed full model achieves the best zero-shot performance among all evaluated methods, improving mAP from 0.6649 to 0.6744 and AUC from 0.6118 to 0.6416 over BioViL-T, while the bridge-only variant achieves the strongest fine-tuned AUC of 0.7511. These results show that CT-privileged, text-bridged pretraining is an effective and deployment-friendly strategy for learning representations from chest radiographs. Code and pretrained weights are available at https://github.com/jrjoaorenato/TextBridge-CT2CXR.",
+  "abstract_ja": "",
+  "authors": [
+    "João Renato Ribeiro Manesco",
+    "Yasmin Rodrigues Sobrinho",
+    "Gabriel Lino Garcia",
+    "Luiz Carlos Marques Junior",
+    "João Paulo Papa"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/jrjoaorenato/TextBridge-CT2CXR",
+  "hasCode": true,
+  "id": "arxiv-2612.22637",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Chest radiography is one of the most widely used diagnostic imaging modalities in clinical practice, yet multimodal representation learning from chest X-ray (CXR) images and radiology reports remains…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "embedding"
+    ]
+  },
+  "title": "Text-Bridged Contrastive Pretraining with Privileged CT Information for Chest Radiographs",
+  "url": "https://arxiv.org/abs/2612.22637",
+  "use_case": ""
+}

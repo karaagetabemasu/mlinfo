@@ -1,0 +1,28 @@
+{
+  "abstract": "Exemplar-free class-incremental learning (EFCIL) must preserve previously learned classes without retaining past examples. Recent methods based on Gaussian class prototypes show promising performance. However, they face two fundamental challenges as the feature extractor evolves. One major obstacle is that new-class features tend to interfere with old-class representations. Although contrastive learning alleviates this issue in warm-start settings, applying it directly in cold-start EFCIL disrupts both old- and new-class representations. Moreover, stored old-class prototypes drift away as the feature space is updated using new-class data. To resolve these problems, we propose a unified two-stage EFCIL framework. In the first stage, we mitigate the representation disruption by decoupling the contrastive-learning space from the classification space. Specifically, we propose to apply contrastive learning in a separate embedding space while leveraging features from the old feature extractor as anchors. We further propose an old-class repulsion mechanism that enhances separation between old- and new-class features to complement the contrastive learning objective in the classification space. In the second stage, we propose a generic calibration method that derives class-specific calibrators based on estimated prototype-feature similarities. The closed-form weighted least-squares solutions effectively mitigate prototype drift without iterative optimization. In addition, we show that existing calibrators are special cases of ours. Extensive experiments across multiple benchmarks show that our proposed framework achieves state-of-the-art performance.",
+  "abstract_ja": "",
+  "authors": [
+    "Jeevan Thapa",
+    "Rui Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21668",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Exemplar-free class-incremental learning (EFCIL) must preserve previously learned classes without retaining past examples. Recent methods based on Gaussian class prototypes show promising performance.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning",
+  "url": "https://arxiv.org/abs/2612.21668",
+  "use_case": ""
+}

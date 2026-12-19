@@ -1,0 +1,33 @@
+{
+  "abstract": "Living systematic reviews are updated as new trials appear. At each update, reviewers decide for every outcome whether its GRADE certainty rating (a judgment of how much confidence the evidence supports) should change, and why. This step is done by hand, and existing benchmarks do not test it. We introduce LESBench (Living Evidence Synthesis Benchmark), built from the full version histories of ten Cochrane reviews and checked against the official PDFs. It contains 176 version-to-version outcome transitions and 1,409 questions in five task categories, from rating lookup to change explanation and abstention. Ratings rarely move (27% of transitions), and when they do, they do not follow the volume of evidence: 18 of the 22 downgrades happen while the number of studies grows. We evaluate four LLMs, three runs each, in four settings that differ only in the context given before each question, on the 967 questions all four settings share. Given the published rating, models answer 99.9% of questions correctly. Given the prior rating and the new trial reports (the real update task), they reach 52.0%, below simply copying the prior rating (59.0%), and they often abstain where a rating can be derived. A fourth setting adds the updated pooled estimate and a rating derived from it by GRADE rules, with a three-model vote where the rules cannot decide. Accuracy rises to 60.8%, what that rating alone scores (60.0%): the models answer correctly 97.4% of the time when it is right and 2.6% when it is wrong. Updating certainty from new evidence remains an open problem.",
+  "abstract_ja": "",
+  "authors": [
+    "Joytun Tonny",
+    "Sajidur Rahman",
+    "Md. Faiyaz Abdullah Sayeedi",
+    "Saddam Mukta",
+    "Md Adnan Arefeen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21062",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Living systematic reviews are updated as new trials appear. At each update, reviewers decide for every outcome whether its GRADE certainty rating (a judgment of how much confidence the evidence…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "LESBench: Can Language Models Reliably Update Evidence Certainty in Living Evidence Synthesis?",
+  "url": "https://arxiv.org/abs/2612.21062",
+  "use_case": ""
+}

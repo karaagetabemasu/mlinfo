@@ -1,0 +1,35 @@
+{
+  "abstract": "Layout-conditioned remote sensing image generation synthesizes scenes with specified object categories, locations, and orientations, requiring consistency in both object shape and surrounding shadows. Geometry determines object form, whereas shadows connect objects to their backgrounds and provide visual cues for recognition and spatial structure perception. However, existing methods primarily rely on bounding boxes, which lack category-specific contour details and can lead to distorted shapes and blurred boundaries. Boxes also inadequately describe cast shadows governed by illumination and three-dimensional structure, limiting spatial consistency between objects and shadows. We propose GeoShape, a shape- and shadow-conditioned diffusion framework that converts object geometry and shadow attenuation into layout-driven generation conditions. The geometric branch learns shape knowledge from training pseudo masks through a shape codebook to construct fine-grained shape priors. The shadow branch predicts soft shadow and illumination attenuation maps through teacher decomposition and distillation without shadow annotations, constraining local light--dark relationships around objects. The two conditions are fused to guide diffusion generation at multiple scales. Inference requires only rotated boxes and category labels. Across DIOR-R, DOTA, and HRSC, GeoShape reduces FID by an average of 6.60 relative to the best external baseline on each dataset. Augmentation with generated samples improves downstream mAP$_{50:95}$ by an average of 3.05 percentage points.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiao Ling",
+    "Yuxin Zhu",
+    "Qinghong Sheng",
+    "Yihui Wang",
+    "Jun Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21923",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Layout-conditioned remote sensing image generation synthesizes scenes with specified object categories, locations, and orientations, requiring consistency in both object shape and surrounding…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency",
+  "url": "https://arxiv.org/abs/2612.21923",
+  "use_case": ""
+}

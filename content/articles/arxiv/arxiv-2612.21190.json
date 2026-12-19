@@ -1,0 +1,36 @@
+{
+  "abstract": "Surgical decision-making is a process in which surgeons make several judgments driven by their intended objectives for a specific patient during surgery. Such judgments involve predicting which action follows and where each instrument will move. Existing surgical anticipation methods primarily predict future action categories or instrument motion in the image plane, rather than explicit 3D point trajectories. In this work, we explore predicting future 3D instrument motion directly from monocular surgical videos using motion forecasting and dense point maps. Our key insight is that video generation models already provide strong geometric priors for learning how objects move during interactions but are not trained for surgical data. To this end, we introduce SurgForesightTrack, a collection of dense 3D point tracks and scene geometry curated from approximately 300 hours of laparoscopic and cataract surgery videos. We then present \\method, a motion-aware adaptation of a pretrained 3D motion forecaster that leverages geometric and motion priors learned from general-domain videos. \\method formulates forecasting relative to the last observed instrument position and introduces displacement-dependent supervision to address the tendency of conventional regression objectives to underestimate motion. On motion-rich windows, \\method achieves the lowest reported 3D trajectory errors on MultiBypass140 and Cataract-1K. On two unseen datasets, HeiChole and CATARACTS, it reduces 2D average displacement error over LoRA-adapted MotionForesight by $3.1\\%$ and $17.4\\%$, respectively, without further adaptation. Our ablations show that motion-aware supervision improves motion recovery without increasing endpoint error. Our code and model will be made available at https://adwaykanhere.github.io/surgforecast/",
+  "abstract_ja": "",
+  "authors": [
+    "Adway Kanhere",
+    "S. Swaroop Vedula",
+    "Shameema Sikder",
+    "Vishal M. Patel"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21190",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Surgical decision-making is a process in which surgeons make several judgments driven by their intended objectives for a specific patient during surgery. Such judgments involve predicting which…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "3d"
+    ],
+    "task": [
+      "generation",
+      "regression",
+      "forecasting"
+    ]
+  },
+  "title": "SurgForecast: Motion-Aware Adaptation of Video Priors for 3D Surgical Instrument Forecasting",
+  "url": "https://arxiv.org/abs/2612.21190",
+  "use_case": ""
+}

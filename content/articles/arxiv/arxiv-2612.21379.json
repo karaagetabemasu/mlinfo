@@ -1,0 +1,32 @@
+{
+  "abstract": "Graph-based semi-supervised learning (SSL) leverages the relational structure among samples to exploit both labeled and unlabeled data. Existing approaches differ in where the graph enters the learning problem. Among them, Laplacian Regularized Kernel Methods (LapKMs), which inject the graph as a regularizer on the predictor, are renowned for rigorous theory, yet have been overlooked for a long time due to the scalability bottleneck. This paper argues that the long-standing stagnation of LapKMs arises from an optimization gap rather than a model deficiency: the coupling of the kernel matrix and the graph Laplacian induces prohibitive computation and numerical instability. We propose LapTop, a Tractable optimization scheme for large-scale LapKM, which reformulates LapKM via a tailored Alternating Direction Method of Multipliers (ADMM) and decouples it into two well-structured subproblems, i.e., graph Laplacian label smoothing and kernel ridge regression. Together with a memory-efficient block coordinate descent solver, LapTop trains exact kernel models on million-node graphs using a single consumer-grade GPU, and supports more diverse loss functions than the existing LapKMs. Across six large-scale benchmarks, LapTop substantially outperforms existing LapKM solvers and ranks among the top three methods on every dataset when evaluated against graph neural networks, graph Transformers, and two-stage smoothing. On Products, it uses only 10.1 GB of memory, which is below the 12.3 GB used by tuned GraphSAGE and less than half the 22.1 GB required by Polynormer. Our results call for a re-examination of LapKMs as a principled complement to deep graph learning.",
+  "abstract_ja": "",
+  "authors": [
+    "Junhong Zhang",
+    "Zhihui Lai",
+    "Richard Yi Da Xu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21379",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Graph-based semi-supervised learning (SSL) leverages the relational structure among samples to exploit both labeled and unlabeled data. Existing approaches differ in where the graph enters the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "semi-supervised"
+    ],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "LapTop: Reviving Laplacian Regularized Kernel Models for Large-Scale Graph Learning",
+  "url": "https://arxiv.org/abs/2612.21379",
+  "use_case": ""
+}

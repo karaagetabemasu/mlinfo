@@ -1,0 +1,31 @@
+{
+  "abstract": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral patterns present in multispectral data. We propose a hybrid, multi-branch architecture that addresses this limitation. A ResNet-50 convolutional network and a Swin-Tiny transformer jointly extract global features, which are fused into a joint representation. Three specialized branches process the input in parallel: a morphological branch captures structural patterns, a graph attention network models relationships among SLIC superpixels, and a learnable wavelet branch extracts frequency information. Each specialized branch output is modulated by an independent learned sigmoid gate before being combined with the global representation. Monte Carlo Dropout provides predictive uncertainty estimates, which are passed along with the combined features to a fuzzy classification layer with 32 rules and Gaussian, Sigmoid, and Triangular membership functions. Evaluated on the 13-band EuroSAT multispectral dataset, the proposed model achieves an overall accuracy of 98.42%. These results indicate the potential of combining complementary feature representations with uncertainty-aware classification for satellite image classification.",
+  "abstract_ja": "",
+  "authors": [
+    "Kamalesh Panda",
+    "Adyasa Patnaik",
+    "Soumya Ranjan Nayak"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22376",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
+  "url": "https://arxiv.org/abs/2612.22376",
+  "use_case": ""
+}

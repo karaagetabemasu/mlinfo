@@ -1,0 +1,31 @@
+{
+  "abstract": "Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to draft analysis workflows from a clinician's plain-language request. Such a system is safe only as a human-machine team: an automatic verifier accepts some drafts and routes the rest to an engineer. Two error types matter to that engineer: rejected drafts cost review time; accepted but wrong drafts (silent failures) are never reviewed at all. We study this split, deliberately restricted to small models that fit modest clinical hardware, on a 60-request benchmark for the Kaapana medical-imaging platform. Across 9 SLMs from four families (0.5-7B parameters, 540 workflows), a reference-free verifier grounded in a knowledge graph (KG) of the platform's operators cuts silent failures by 66% (95% CI 52-79%) relative to a cheap validity check, and raises the share of accepted workflows that are correct from 0.57 to 0.79. We then let two models repair rejected drafts with the verifier's explanation as feedback, against content-free feedback and plain resampling. KG feedback empties the review queue fastest (41->22 and 14->2 drafts), but it does so largely by producing drafts that satisfy the verifier without being correct: silent failures rise from 3 to 13 and from 9 to 18. Content-free feedback changes almost nothing, because the models mostly return the same draft. A verifier that is also used to steer the generator stops being a trustworthy signal for the human downstream; we discuss what this means for the design of human-in-the-loop review.",
+  "abstract_ja": "",
+  "authors": [
+    "Mouhammed Soliman",
+    "Moritz Langenberg",
+    "Benjamin Hamm",
+    "Peter Neher",
+    "Klaus Maier-Hein"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.23323",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to draft analysis workflows from a clinician's plain-language request. Such a system…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
+  "url": "https://arxiv.org/abs/2612.23323",
+  "use_case": ""
+}

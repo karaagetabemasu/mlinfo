@@ -1,0 +1,32 @@
+{
+  "abstract": "Automatic figure skating assessment is dominated by end-to-end regression, where a model watches an entire program and predicts its final score in a single step. Official judging works differently: the technical element score (TES) is assembled element by element, the exact identity of each element determines a base value fixed by the rulebook, and only execution quality is left to judgment. Direct regression therefore entangles a value that should be looked up with a quality that should be assessed. We present a rule-aligned framework that restores this structure: it spots each element, spells its exact name among 205 rule-defined categories, retrieves the corresponding base value from the official table rather than predicting it, and scores execution separately. Naming each element exactly poses two challenges, one temporal and one structural: the decisive evidence, such as a single rotation, can be briefer than the temporal resolution of program-level features, and the 205 names form a long-tailed vocabulary whose members share components and ordinal relations. We address them with Temporal Foveation, which re-examines localised jumps and spins at sub-second density, and the Atom Patch, which injects compositional and ordinal structure into name prototypes. A separate audio-visual branch with an explicit rhythm representation predicts the program component score (PCS). On the figure skating benchmark FineFS, our method achieves state-of-the-art performance on all TES metrics and most PCS metrics, and produces an auditable score sheet of segments, exact names, base values, and execution grades. The project page is at: https://happy-new-bears.github.io/spot-spell-score/.",
+  "abstract_ja": "",
+  "authors": [
+    "Han Hu",
+    "Dongheng Lin",
+    "Jianbo Jiao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26562",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Automatic figure skating assessment is dominated by end-to-end regression, where a model watches an entire program and predicts its final score in a single step. Official judging works differently:…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment",
+  "url": "https://arxiv.org/abs/2612.26562",
+  "use_case": ""
+}

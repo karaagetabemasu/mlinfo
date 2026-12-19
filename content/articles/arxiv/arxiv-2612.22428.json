@@ -1,0 +1,35 @@
+{
+  "abstract": "Most continuous vision-and-language navigation (VLN-CE) methods cast control as autoregressive text generation, decoding a single action sequence token by token. This single-path paradigm not only incurs sequential decoding latency, but also discards directional consensus and backup continuations across closely related candidate trajectories. However, distinct candidate action sequences often share the same initial moves before diverging in later steps; retaining only one sequence ignores the support of other candidates for the current move and limits the agent's ability to adapt when locally obstructed. Motivated by this observation, we propose DiscVLN, a discriminative multi-trajectory joint decision-making framework built on a multimodal decision model. Instantiated on the 2.21B-parameter d3-nano backbone, DiscVLN takes a single-turn instruction, a fixed budget of uniformly sampled historical RGB views, and the current observation, and reuses the native option readout to score all 121 valid action chunks in a single forward pass, summing shared-prefix probabilities to unify training supervision and execution-time switching. After supervised imitation (SFT) and online DAgger fine-tuning on R2R-CE and RxR-CE, we further introduce Cache-Portfolio Policy Optimization (CPPO), an online reinforcement learning algorithm that optimizes ordered trajectory portfolios in closed loop. On the R2R-CE and English RxR-CE unseen validation splits, DiscVLN achieves 55.8% and 52.6% success rate, respectively. Holding model weights fixed, expanding cache capacity from 1 to 4 improves success rate by +1.0 and +0.5 percentage points on the two benchmarks, confirming the direct benefit of multi-trajectory joint decision-making over single-path execution.",
+  "abstract_ja": "",
+  "authors": [
+    "Liang Su",
+    "Zining Wang",
+    "Xinhua Lai",
+    "Jungang Xu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22428",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Most continuous vision-and-language navigation (VLN-CE) methods cast control as autoregressive text generation, decoding a single action sequence token by token. This single-path paradigm not only…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+  "url": "https://arxiv.org/abs/2612.22428",
+  "use_case": ""
+}

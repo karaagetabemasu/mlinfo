@@ -1,0 +1,33 @@
+{
+  "abstract": "Background: Automated segmentation of acute-to-subacute ischemic stroke lesions on diffusion-weighted imaging (DWI) is less reliable for small lesions, and published pipelines rarely isolate single design choices. Methods: We used the 250 training cases of the Ischemic Stroke Lesion Segmentation 2022 (ISLES'22) challenge. Preprocessing registered fluid-attenuated inversion recovery (FLAIR) images to DWI, harmonised apparent diffusion coefficient (ADC) units and derived exponential ADC and an estimated b0 image without losing lesion voxels. Fifty cases formed a locked test set, and 200 were split into five folds stratified by lesion burden. A three-dimensional (3D) and a two-dimensional (2D) U-Net (DynUNet) were trained identically on four input representations (40 runs) and compared with paired Wilcoxon tests and Holm correction. Results: The 3D network outperformed the 2D network at every input: on development cases by a median of 0.025-0.037 in Dice and 0.100-0.144 in lesion-wise F1 (Holm p < 0.001). On the test set, the 3D setups reached a Dice of 0.782-0.790 and a lesion-wise F1 of 0.702-0.718, against 0.731-0.765 and 0.608-0.663 for 2D. No input improved on DWI and ADC alone in the 3D network (Holm p >= 0.16). The gap was largest for lesions under 1 mL, persisted when the 2D training budget was doubled, and held for lesion-wise F1 in bidirectional transfer between two source subsets. Conclusions: Network dimensionality mattered more than diffusion input, especially for small lesions. Adding FLAIR, exponential ADC or an estimated b0 image to DWI and ADC gave no significant benefit to a 3D U-Net.",
+  "abstract_ja": "",
+  "authors": [
+    "Abiola Mayokun Aderoju",
+    "Ekundayo Hunsipe",
+    "Tomilola Ajose",
+    "Mba Odim"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21963",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Background: Automated segmentation of acute-to-subacute ischemic stroke lesions on diffusion-weighted imaging (DWI) is less reliable for small lesions, and published pipelines rarely isolate single…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Two-Dimensional versus Three-Dimensional U-Net for Ischemic Stroke Lesion Segmentation: Effects of Diffusion Input and Lesion Size",
+  "url": "https://arxiv.org/abs/2612.21963",
+  "use_case": ""
+}

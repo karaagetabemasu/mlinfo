@@ -1,0 +1,31 @@
+{
+  "abstract": "The performance of an extended Kalman filter depends critically on the choice of coordinates in which the filter is implemented. A poor choice of coordinates leads to linearisation error that gets ``baked into'' the covariance estimate and degrades filter performance. Equivariant filters (EqF) find ``good'' coordinates by exploiting symmetry compatible with the system dynamics (minimising prediction linearisation error), or the measurement equation (minimising measurement update linearisation error), or both. When it is not possible to choose a single symmetry that is compatible with both the system dynamics and the measurement equation, it is of interest to ask which symmetry should be prioritised to maximise performance. In this paper, we show that for a typical filtering problem, with a good system model and noisy measurements, then the symmetry should be chosen to prioritise the measurement geometry. In this case, the prediction step of the filter becomes non-linear and we propose an Unscented Equivariant Filter (UEqF), based on a generalisation of the Lie-Group UKF (LG-UKF) proposed in [1] to homogeneous state spaces, to improve the filter performance. We showcase this approach empirically on an example problem, estimating the position of a 3D point with Euclidean velocity kinematics using polar range measurements. Choosing the standard Euclidean symmetry, one recovers linear prediction dynamics with a nonlinear measurement, while using the spherical symmetry, one has a linear measurement update equation with nonlinear prediction dynamics. The proposed UEqF with spherical symmetry outperforms the standard EKF, the EqF with either Euclidean or spherical symmetry, and the LG-UKF.",
+  "abstract_ja": "",
+  "authors": [
+    "Martin Scheiber",
+    "Yixiao Ge",
+    "Giulio Delama",
+    "Stephan Weiss",
+    "Robert Mahony"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26910",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "The performance of an extended Kalman filter depends critically on the choice of coordinates in which the filter is implemented. A poor choice of coordinates leads to linearisation error that gets…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Combining Adequate Symmetry Choices with Unscented Equivariant Filtering",
+  "url": "https://arxiv.org/abs/2612.26910",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "A language model to be served in a block-scaled format, in which a block of numbers shares one scale, can be trained in a wider format that scales each number by its own exponent and rounded afterwards, or trained with the rounding in its forward pass; the second route is expected to give the lower loss after rounding, the served loss, because the model learns a function that tolerates the rounding. We show that for NVIDIA's NVFP4 most of the format-trained model's advantage lies in how the model is stored, not in the predictions it makes. Before rounding, a transformer makes the same predictions when the scale of a hidden coordinate moves between the layer that writes it and the layer that reads it. One such rescaling, set by a SmoothQuant-style balancing rule for both models of a matched pair, lowers the served loss of the model rounded afterwards, whose scales are unbalanced for the block format, and raises that of the format-trained model, whose weights, trained under the rounding, sit where rounding them costs unusually little loss. Afterwards the format-trained model serves the higher loss in 8 of 9 pairs: it still tolerates rounding better, but that tolerance costs more loss before rounding than it saves after; in the ninth, one of the two trained longest, the rescaling removes 90% of its lead. Comparisons of the two routes therefore also measure each model's scale balance and weight placement, and should rescale both models before attributing a difference to the function.",
+  "abstract_ja": "",
+  "authors": [
+    "Harvey Dam",
+    "Vinu Joseph",
+    "Ganesh Gopalakrishnan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19886",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A language model to be served in a block-scaled format, in which a block of numbers shares one scale, can be trained in a wider format that scales each number by its own exponent and rounded…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Rescaling Removes Most of the Rounded-Loss Advantage of Training Under NVFP4",
+  "url": "https://arxiv.org/abs/2612.19886",
+  "use_case": ""
+}

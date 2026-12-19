@@ -1,0 +1,30 @@
+{
+  "abstract": "Reservoir computing trains only a linear readout on a fixed random recurrent network and has mostly been studied on time-series prediction. Here we ask whether this minimal scheme can control an agent in a real video game. A frozen echo state network of 3000 leaky neurons with local input weights and a broad range of time scales receives a tile map of the player's surroundings, read from the working memory of the Super Nintendo game Super Mario World running in an emulator. Only the 3001 x 8 weights of a linear readout are trained, in closed form by ridge regression on soft labels from a look-ahead planner that searches with emulator save-states, in dataset-aggregation (DAgger) rounds in which the agent itself drives. Without a reinforcement-learning reward or backpropagation, the agent finishes the level Yoshi's Island 2 on its own. On seven training levels the best variant reaches 38 +/- 6% of a level on average over five random reservoirs (best 48%), on par with a strong bunny-hopping baseline (35%). Rewinding the emulator after the agent's deaths so that the planner labels the rest of the level gives four times more labels per round but improves the agent only slightly; a taller view helps more. A fair comparison of feature maps suggests that any benefit of the reservoir comes from its fading memory rather than its recurrent connections, although the difference is not statistically significant with five reservoirs. The agent does not transfer to seven held-out levels (10%, below the baseline's 12%); we discuss likely causes. We release the code, all trained readouts and videos of the agent.",
+  "abstract_ja": "",
+  "authors": [
+    "Felix Köster"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21265",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Reservoir computing trains only a linear readout on a fixed random recurrent network and has mostly been studied on time-series prediction. Here we ask whether this minimal scheme can control an…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "time-series"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner",
+  "url": "https://arxiv.org/abs/2612.21265",
+  "use_case": ""
+}

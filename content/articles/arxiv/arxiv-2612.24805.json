@@ -1,0 +1,29 @@
+{
+  "abstract": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate deployment performance when neighboring windows or complete flight logs cross evaluation splits. This paper presents LACT, a leakage-audited protocol that evaluates an auditable temporal-statistical scorer under strict log-disjoint splits and converts window scores into cloud-side flight-log rankings. In a historical local cache, all 1,238 available log identifiers occur in every partition; using the same compact LightGBM model, AUPRC falls from 0.6822 on this leaked split to 0.5027 after strict resplitting. Across five strict splits, LACT reaches 0.6592 +/- 0.0851 window AUPRC and remains statistically comparable to the strongest evaluated tree control. Top-tail aggregation reaches 0.8020 +/- 0.1058 log AUPRC and recovers 0.6340 +/- 0.0818 of anomalous logs within a 20 percent review budget, a 3.15-fold lift over random review. Five replays of 209 held-out logs from a UAV-mounted Jetson Orin NX preserve the offline review set while reducing p95 payload from 11.23 to 1.87 MB and p95 LAN latency from 3.38 to 0.84 seconds. A separate trace-driven simulation estimates 0.93 seconds p95 latency at 240 logs/minute with four workers; this estimate is not a production service-level agreement. The open-source reproducibility package is available at https://anonymous.4open.science/r/LACT-6DEC/README.md.",
+  "abstract_ja": "",
+  "authors": [
+    "Junhao Wei",
+    "Yifu Zhao",
+    "Haochen Li",
+    "Yanxiao Li",
+    "Dexing Yao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.24805",
+  "likes_count": 0,
+  "publishedAt": "2026-12-15",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation Anomaly and Reliability Logs",
+  "url": "https://arxiv.org/abs/2612.24805",
+  "use_case": ""
+}

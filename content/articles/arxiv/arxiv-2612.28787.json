@@ -1,0 +1,28 @@
+{
+  "abstract": "We demonstrate end-to-end black-box parameter extraction of a pretrained multilayer Transformer under native FP16 inference. Our attack requires only continuous input embeddings and the corresponding residual outputs before the final LayerNorm. To overcome FP16 rounding errors, we introduce zero-carrier and asymmetric-scale probing to isolate attention signals and reconstruct intermediate hidden states. We further exploit the even--odd decomposition of GELU to recover feed-forward parameters. Using $408,640$ query sequences on Pythia-14M, we recover the exact six-layer ordering, correctly assign all $24$ attention heads, and match $94.89%$ of feed-forward neurons with both input and output cosine similarities above $0.95$. The recovered model achieves a relative residual error of only $0.866%$ on held-out random embeddings.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiaqi Zheng",
+    "Shi Tang",
+    "Zirui Chen",
+    "Xiaoyang Dong"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.28787",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "We demonstrate end-to-end black-box parameter extraction of a pretrained multilayer Transformer under native FP16 inference. Our attack requires only continuous input embeddings and the corresponding…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
+  "url": "https://arxiv.org/abs/2612.28787",
+  "use_case": ""
+}

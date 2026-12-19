@@ -1,0 +1,34 @@
+{
+  "abstract": "Text-to-image prompts contain scene descriptions and auxiliary instructions, including style terms and artist names, specifying scene appearance. Models can confuse these roles: an artist name intended to control style may introduce an unrequested person. We study how auxiliary text changes scene content and whether its influence can be controlled while preserving appearance. We introduce AuxBench, a GenEval extension measuring unrequested content (leakage) and reduced adherence to the scene (neglect) across six models. Artist suffixes increase the unrequested-person rate by 6-52 percentage points, with leakage for single names and real prompts (2-10 points). Interventions show that the leakage channel follows the text encoder (in SDXL, SD3.5 and FLUX, mainly the end-of-text summary or pooled vector rather than the artist tokens) and also carries the desired style, but leakage is established earlier than style in five of six models. We therefore restrict auxiliary access to content formation by replacing summary conditioning, delaying auxiliary text, and passing it through learned register tokens. On DreamShaper, temporal and register routing remove 84% and 94% of artist-induced leakage while retaining 34% and 25% of the measured style. Matched adapter controls isolate the benefit of restricting the conditioning path, and training-free temporal routing reduces leakage across six models. These findings connect auxiliary-induced prompt-following failures to conditioning pathways and show that routing improves the trade-off between leakage and style.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziyi Dong",
+    "Guojun Ma",
+    "Shu-Tao Xia",
+    "Pengxu Wei",
+    "Liang Lin"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22461",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Text-to-image prompts contain scene descriptions and auxiliary instructions, including style terms and artist names, specifying scene appearance. Models can confuse these roles: an artist name…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Not All Prompt Tokens Should Paint: Tracing and Routing Auxiliary Tokens in Text-to-Image Diffusion",
+  "url": "https://arxiv.org/abs/2612.22461",
+  "use_case": ""
+}

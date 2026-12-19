@@ -1,0 +1,32 @@
+{
+  "abstract": "2D Gaussians offer an explicit image representation that is fast to render, but existing methods still need seconds of iterative optimization per image to reach high quality. To address this limitation, we propose FoldGI, which reaches high quality in less than one second by folding the iterative optimization into one feedforward pass followed by a few calls to a learned optimizer. The feedforward pass constructs an initial Gaussian representation by anchoring Gaussians on a regular grid and directly predicting their geometry and color with a fully convolutional network, thereby avoiding the nondifferentiable position sampling used in some existing methods. The initial representation is subsequently refined by the learned optimizer, which jointly updates all Gaussians based on rendering feedback. At each call, the image residual and Gaussian parameter gradients computed from the current rendering are fed into a shared update network that predicts bounded parameter updates. The cost of repeated rendering and gradient computation motivates our optimization folding strategy, which uses a frozen base optimizer trained with many small steps as the teacher and trains the student optimizer to reproduce the effect of multiple teacher steps in a single update. By treating the call index as a token position, we further adapt length extrapolation from large language models, allowing a single model to keep improving beyond the number of calls used in training. Experiments on four benchmark datasets demonstrate that FoldGI achieves the best MS-SSIM and LPIPS on every dataset, with competitive or superior PSNR and substantially shorter reconstruction times than existing methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Yicui Shi",
+    "Wenxuan Yu",
+    "Yuhan Chen",
+    "Ying Fang",
+    "Zhanhua Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22691",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "2D Gaussians offer an explicit image representation that is fast to render, but existing methods still need seconds of iterative optimization per image to reach high quality. To address this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation",
+  "url": "https://arxiv.org/abs/2612.22691",
+  "use_case": ""
+}

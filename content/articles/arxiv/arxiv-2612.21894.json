@@ -1,0 +1,29 @@
+{
+  "abstract": "What should be the computational architecture of embodied intelligence? We introduce Antaedon, a sensorimotor architecture inspired by how people adjust a reach and how GPT generates a sequence one token at a time. Antaedon combines pretrained vision, language and detection models with a randomly initialized 16-layer transformer trained on robot demonstrations and corrections. It predicts eight commands, executes one and observes the outcome before deciding again. At every layer, control tokens can use vision, language, recent motion, fingertip forces and estimated task progress. A directional attention mask keeps explicit motion history and prior task estimates out of the two visual maps that locate the object and its destination. Within each labeled region, action errors teach the controller which visual details matter. In simulation, Antaedon succeeds on 50.0% of 2,000 LIBERO-PRO Swap trials, compared with 28.5% for the strongest baseline, MolmoAct2. On 415 paired Object Swap trials, the requested object was nearest to each gripper just before its first command to close. Even within these pairs, Antaedon succeeds in 96.6% of trials and MolmoAct2 in 67.2%.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruoyu Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21894",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "What should be the computational architecture of embodied intelligence? We introduce Antaedon, a sensorimotor architecture inspired by how people adjust a reach and how GPT generates a sequence one…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.21894",
+  "use_case": ""
+}

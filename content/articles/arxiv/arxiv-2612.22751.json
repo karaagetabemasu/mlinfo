@@ -1,0 +1,33 @@
+{
+  "abstract": "Face-forgery evaluation covers identity swaps made by one pipeline: a face or head is generated locally and pasted back into the real frame, leaving a compositing seam. Recent editors such as VACE and UniVideo instead regenerate the whole frame, so no seam exists. Whether detectors validated on paste-back forgeries catch these edits is unknown, because no benchmark edits the same sources by both pipelines. NoSeam fills this gap: paste-back and whole-frame editors edit a common pool of source videos and reference identities, so sources, identities, encoding and real controls are shared across pipelines, and 29 detectors are scored against 10,051 real videos at 1% false-positive rate. Detection transfers poorly. The four strongest paste-back detectors fall from 67.2% recall to 21.9% on whole-frame head swaps. The edits that detectors miss are also hard for viewers to tell from real videos, so human review does not fill the gap. Interventions on fixed outputs identify two cues introduced by pasting: compositing boundaries and head blur. Restoring both raises the hardest whole-frame edits to paste-back-level AUC. Training on NoSeam raises Effort's recall on seven whole-frame editors absent from training from 35.8% to 67.0%, whereas GAN paste-back training alone lowers it. Detector coverage must therefore be tested across editing pipelines, not only across methods. NoSeam, released for research use under a data agreement, makes it measurable.",
+  "abstract_ja": "",
+  "authors": [
+    "Yanan Wang",
+    "Tianyi Wang",
+    "Shengcai Liao",
+    "Guangyi Liu",
+    "Khaled Shuaib"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22751",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Face-forgery evaluation covers identity swaps made by one pipeline: a face or head is generated locally and pasted back into the real frame, leaving a compositing seam. Recent editors such as VACE…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing",
+  "url": "https://arxiv.org/abs/2612.22751",
+  "use_case": ""
+}

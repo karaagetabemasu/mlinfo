@@ -1,0 +1,27 @@
+{
+  "abstract": "Simulators that generate pretraining tables for tabular foundation models can supervise with probabilities that average over hidden variables, such as latent features or the mechanism that generated the table, instead of hard labels. We organize these targets into a supervision ladder, from the hard label to the posterior predictive distribution, and show how to climb it with few samples by reusing the simulator's own draw. Because training averages gradients over many query rows, a target that is less noisy for every row can still make the averaged gradient noisier. This cannot happen when every row's target keeps the full model input and averages over the same simulator variables, but rowwise posterior predictive targets can raise the variance by up to a factor $(q+1)^2/(4q)$ for $q$ queries. On a discrete prior, richer targets cut the updates needed by up to $5.9\\times$ before accounting for their cost. Yet on 1,000-row tables a rowwise target reduced per-query gradient variance by 22% while raising table-gradient variance by 57-61%, and gains did not consistently transfer to 38 real datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Tobias Maringgele"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.28081",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Simulators that generate pretraining tables for tabular foundation models can supervise with probabilities that average over hidden variables, such as latent features or the mechanism that generated…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "tabular"
+    ],
+    "task": []
+  },
+  "title": "The Supervision Ladder for Tabular Foundation Models",
+  "url": "https://arxiv.org/abs/2612.28081",
+  "use_case": ""
+}

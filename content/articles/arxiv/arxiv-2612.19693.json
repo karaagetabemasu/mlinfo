@@ -1,0 +1,29 @@
+{
+  "abstract": "Visuomotor policies learned from expert demonstrations often inherit the slow execution pace of human teleoperation. Temporal downsampling provides a straightforward way to shorten demonstration sequences, but removes intermediate action targets essential for precise manipulation. Instead, retaining both original and downsampled demonstrations provides complementary fine- and coarse-timescale supervision. However, similar observations across the two sources can be associated with different action targets, creating competing optimization objectives when training a shared policy. To address this challenge, we propose Multi-Timescale Coordination (MTC), a training-time execution-acceleration framework for visuomotor policy learning. Specifically, MTC employs Accelerated Demonstration Filtering to identify reliable downsampled trajectories through optimal-transport-based deviation assessment, and Competing Objective Coordination to adaptively balance the two imitation objectives through Nash bargaining. By coordinating demonstration quality and optimization objectives, MTC enables policies to learn shorter execution horizons while retaining fine-grained manipulation supervision. Extensive experiments across nine static simulation tasks demonstrate $1.62\\times$ and $1.45\\times$ control-step speedups for ACT and Diffusion Policy, respectively, with improvements of 9.5 and 14.1 percentage points in mean success rates. Further evaluations on dynamic simulation and six real-world tasks on two platforms show the effectiveness of the MTC, achieving an 8\\% improvement in real-world mean success rates and an 18.5\\% reduction in control steps across three tasks with step-count measurements.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiaying Tang",
+    "Yuhui Duan",
+    "Ning Mei",
+    "Yuntian Wang",
+    "Chunzheng Li"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.19693",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Visuomotor policies learned from expert demonstrations often inherit the slow execution pace of human teleoperation. Temporal downsampling provides a straightforward way to shorten demonstration…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination",
+  "url": "https://arxiv.org/abs/2612.19693",
+  "use_case": ""
+}

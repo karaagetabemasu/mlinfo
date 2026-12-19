@@ -1,0 +1,33 @@
+{
+  "abstract": "Streaming language models keep a few attention sinks and a recent window, which keeps generation stable with constant memory, but once a token leaves the window nothing it contained can affect a later output. We present Ledger, a training-free write path for evicted tokens. At eviction, each token is written into a fixed-size ledger of key--value slots: salient, novel tokens allocate a slot, a token with a matching key and a conflicting value overwrites it, so newer facts supersede older ones, and low-salience tokens are merged. The ledger is read next to the sinks and window with a capped share of each attention output, which provably bounds how far it moves the stable computation, and every surviving slot keeps a causal path to later outputs. We also make access measurable: a graded counterfactual access score, a horizon estimator with a finite-sample guarantee, and an intervention ladder. At 4,096 device states per head on Llama-3.1-8B, Ledger keeps the stability horizon of StreamingLLM beyond 1M tokens, extends its access horizon from 2K to 128K tokens, and raises 64K update accuracy from 11% to 65%, above eviction and merging baselines. InfLLM, which uses a CPU store, is more accurate but $3.8\\times$ slower.",
+  "abstract_ja": "",
+  "authors": [
+    "Aarav Sharma",
+    "Priya Nair",
+    "Meera Gupta",
+    "Rohan Mehta",
+    "Ananya Gupta"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21479",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Streaming language models keep a few attention sinks and a recent window, which keeps generation stable with constant memory, but once a token leaves the window nothing it contained can affect a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Write Before You Evict: Constant-Memory Streaming with a Causal Path to Old Content",
+  "url": "https://arxiv.org/abs/2612.21479",
+  "use_case": ""
+}

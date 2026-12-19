@@ -1,0 +1,31 @@
+{
+  "abstract": "Multi-camera edge multi-object tracking (MOT) incurs growing encoding, transmission, and inference costs as the number of concurrent streams increases. Frame rate determines both input workload and temporal evidence for motion prediction and cross-frame association, coupling resource control with tracking requirements. Our key observation is that the sampling density needed to maintain tracking quality varies across scenes and over time. We present FlexTrack, a closed-loop edge MOT system that treats source-side frame rate as a per-stream online control variable driven by tracking states. FlexTrack integrates a sampling-aware tracker and a window-level Mamba controller that reuses intermediate tracking outputs. Sources use controller feedback to select frames before encoding. On three public MOT benchmarks, FlexTrack reduces detector calls by 17.9-57.1% across sequences. It saves the least on sequences whose tracking accuracy is most sensitive to reduced frame rates and adjusts the rate over time within a sequence. In a four-stream RTSP/H.264 edge deployment, FlexTrack reduces the average network traffic rate by 24.87% and the number of processed frames by 35.35%. Average MOTA remains within 0.1 percentage points of Native when evaluated at each policy's processed timestamps. These results demonstrate that tracking-state feedback can guide source-side sampling to reduce detector calls and network traffic while maintaining tracking accuracy in deployment.",
+  "abstract_ja": "",
+  "authors": [
+    "Xujiang Tang",
+    "Yutao Tang",
+    "Lingying Zhao",
+    "Guangxi Chen",
+    "Zhengrui Qin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.26504",
+  "likes_count": 0,
+  "publishedAt": "2026-12-16",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multi-camera edge multi-object tracking (MOT) incurs growing encoding, transmission, and inference costs as the number of concurrent streams increases. Frame rate determines both input workload and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "FlexTrack: Adaptive Frame Rate Control for Efficient Multi-Object Tracking on Edge Devices",
+  "url": "https://arxiv.org/abs/2612.26504",
+  "use_case": ""
+}

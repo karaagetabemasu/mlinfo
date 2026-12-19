@@ -1,0 +1,31 @@
+{
+  "abstract": "We study the sample complexity of model-free algorithms for time-homogeneous Markov decision processes (MDPs) with a generative model. Specifically, we consider tabular MDPs with $S$ states and $A$ actions. For $γ$-discounted MDPs, we design an algorithm that returns an $\\varepsilon$-optimal stationary policy with high probability using $\\widetilde{O}(SAH^3/\\varepsilon^2)$ samples and $O(SA\\log(2H))$ memory cost, where $H=(1-γ)^{-1}$. For weakly communicating average-reward MDPs, we obtain the same guarantee using $\\widetilde{O}(SA\\operatorname{span}(h^*)/\\varepsilon^2)$ samples and $O(SA\\log(2\\operatorname{span}(h^*)/\\varepsilon))$ space, where $h^*$ is an optimal bias with $\\operatorname{span}(h^*)\\ge1$. Both sample complexity bounds match those of model-based algorithms up to logarithmic factors. Our method is based on value iteration with dyadic scheduling both across and within epochs. Across epochs, we refine the approximation to the optimal value function, with the error tolerance halved between successive epochs. Within each epoch, we maintain value snapshots at dyadic scales and reuse estimates of their differences across iterations, requiring only $O(SA\\log(2H))$ memory. A slow update scheme limits changes in the value iterates, reducing the sample cost of estimating differences over short intervals. By controlling both the accumulated estimation error and its variation, we establish a performance guarantee for the returned stationary policy.",
+  "abstract_ja": "",
+  "authors": [
+    "Chenyu Lu",
+    "Zijun Chen",
+    "Zihan Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.20059",
+  "likes_count": 0,
+  "publishedAt": "2026-12-12",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "We study the sample complexity of model-free algorithms for time-homogeneous Markov decision processes (MDPs) with a generative model. Specifically, we consider tabular MDPs with $S$ states and $A$…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "tabular"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Optimal Model-Free Sample Complexity for Time-Homogeneous MDPs",
+  "url": "https://arxiv.org/abs/2612.20059",
+  "use_case": ""
+}

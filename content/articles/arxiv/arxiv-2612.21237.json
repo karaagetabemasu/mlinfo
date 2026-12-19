@@ -1,0 +1,28 @@
+{
+  "abstract": "Population-based optimizers can trace Pareto fronts of engineering designs without gradients, but they typically require thousands of fitness evaluations, prohibitive when each is a high-fidelity simulation. We propose the Optimization Framework with Guiding Surrogates (OFGS), an online surrogate-assisted framework compatible with any population-based optimizer without modifying its operators. OFGS trains a neural-network surrogate fully online without pre-training and evaluates part of the population at every generation to stay anchored to the true objective. True evaluations are partitioned into six data sets for training, validation, and error estimation; automatic input and output transformations let the surrogate train on small datasets; and a two-way trust rule based on local and global surrogate errors sets the fraction of true evaluations per generation and selects the individuals receiving them. OFGS was tested with NSGA-III on 12 DTLZ and ZDT problems, with moth-flame optimization on 43 single-objective functions including CEC2017, and on constrained single- and multi-objective welded beam problems, over 20 independent runs. On the multi-objective benchmarks, OFGS reduced true evaluations by 22--87\\% (median 78\\%) with at most 0.6\\% hypervolume loss. On the welded beam problems, it used 87\\% and 83\\% fewer true evaluations, staying within 0.5\\% of the base optimizers' solutions. On the single-objective functions, it reduced evaluations on 34 of 43 but reached a worse final value on 13, mostly steep and hybrid ones. OFGS substantially reduces the cost of expensive multi-objective optimization with nearly unchanged solution quality, and suits single-objective problems whose objective does not change steeply across the search space.",
+  "abstract_ja": "",
+  "authors": [
+    "Omer F. Erdem",
+    "Majdi I. Radaideh"
+  ],
+  "category": "math-theory",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21237",
+  "likes_count": 0,
+  "publishedAt": "2026-12-13",
+  "source": "arxiv",
+  "subcategory": "optimization",
+  "summary": "Population-based optimizers can trace Pareto fronts of engineering designs without gradients, but they typically require thousands of fitness evaluations, prohibitive when each is a high-fidelity…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization",
+  "url": "https://arxiv.org/abs/2612.21237",
+  "use_case": ""
+}

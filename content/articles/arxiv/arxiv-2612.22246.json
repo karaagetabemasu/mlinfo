@@ -1,0 +1,27 @@
+{
+  "abstract": "Track 3 of the EEG/EMG Foundation Challenge 2026 is about predicting when a person falls asleep. A four-channel consumer EEG headband streams the recording in 5-s windows; after each one, using only the past, a prediction is due of the time left until the first N2 epoch. The score, a binned, weighted mean absolute error (W-bMAE), puts 53% of its weight on the last 40 s before onset. This entry pools 24 small causal networks (GRUs and causal transformers over hand-crafted features and learned window encoders) and reports the time that minimises the expected metric under the pooled posterior. It placed second on the sealed test set with 31.59 s, level with the winner; the organisers' audit confirmed both. Midway through the challenge the sealed recordings lost their opening minutes, so a seeded ablation runs on cross-validation streams cut the same way. Training on streams that start at random points is worth 13.9 s to one network, more than any architecture change; models trained on uncut streams fell to the score of a constant on cut ones. The decision rule is worth 20 s over the posterior median, and plain MAE regression scores worse than a constant. Several training changes that improved every network made the pool worse by making the networks alike. Perturbation tests show that the networks rely on the ear electrodes and read the balance between frequency bands.",
+  "abstract_ja": "",
+  "authors": [
+    "Volodymyr Sokhatskyi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.22246",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Track 3 of the EEG/EMG Foundation Challenge 2026 is about predicting when a person falls asleep. A four-channel consumer EEG headband streams the recording in 5-s windows; after each one, using only…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Causal Prediction of Time to Sleep Onset from a Four-Channel Consumer EEG Headband",
+  "url": "https://arxiv.org/abs/2612.22246",
+  "use_case": ""
+}

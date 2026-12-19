@@ -1,0 +1,31 @@
+{
+  "abstract": "Enterprise governance, risk management, and compliance (GRC) require fast, evidence-based decisions at scale. Decision models fit this setting well by scoring all candidate answers in one pass and returning probabilities directly. However, existing models usually focus on one area and assume every question has a single right answer in a fixed list. In practice, enterprise risk reviews cover many specialized domains, often require selecting multiple obligations at once, and need the model to abstain when no listed option applies or key evidence is missing. We introduce Shield-Jev 1.0, along with the Shield-Jev-Data corpus and the GRC-Decision-Index benchmark. To support all of these capabilities in one model, we propose Calibrated Multi-Task Decision Adaptation (CMDA), which keeps the base model fixed and trains lightweight adapters to produce calibrated probabilities while supporting single-pass multi-select scoring and reliable abstention. On GRC-Decision-Index, Shield-Jev-1.0-9B achieves 82.15% macro accuracy and 0.0652 expected calibration error (ECE), outperforming all evaluated 9B and 27B open baselines on both metrics. Its ECE is 36.4% lower than that of elephant-1. Shield-Jev-1.0-27B reaches 84.26% macro accuracy and 0.0598 ECE. At both scales, single-pass multi-select scoring reduces the number of forward passes by a factor of 5.84 relative to per-option scoring. Both models more than halve the forced guessing rate when the correct option is absent and also reduce it when evidence is insufficient. Accuracy on the internal general suite and Public Skill on the Jev Decision Index stay within 0.15 points of the respective base model scores.",
+  "abstract_ja": "",
+  "authors": [
+    "Kangzhi Zhang",
+    "Suyang Zhong",
+    "Jingzhe Zhu",
+    "Liyao Sun",
+    "Daoyuan Lin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.21442",
+  "likes_count": 0,
+  "publishedAt": "2026-12-14",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Enterprise governance, risk management, and compliance (GRC) require fast, evidence-based decisions at scale. Decision models fit this setting well by scoring all candidate answers in one pass and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model",
+  "url": "https://arxiv.org/abs/2612.21442",
+  "use_case": ""
+}
