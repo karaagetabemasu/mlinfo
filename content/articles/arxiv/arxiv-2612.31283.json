@@ -1,0 +1,25 @@
+{
+  "abstract": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity. On 20,000 held-out archive configurations, coordinate RMSE is 0.0112 mm. Across 96 generated evaluation scenes, refinement reduces median paired jerk by 49.66% relative to the same unrefined polynomial (95% bootstrap interval 47.70-51.76%) and removes 28 sampled collisions. A waypoint-preserving C^2 spline has no sampled collisions but misses the 0.5 mm clearance target in five scenes. The interval rule accepts all 96 refined candidates. Margin/depth tests distinguish candidate clearance from bound conservatism. A separate 96-query bank tests held-out endpoint connections. Median end-to-end sequential planning takes 2.00 s (p95 2.13 s), placing the method in the offline or quasi-static planning regime. The condition covers the learned static polygon. Physical safety requires additional bounds on geometry, radius and tracking error.",
+  "abstract_ja": "",
+  "authors": [
+    "Jahan Zeb Gul"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.31283",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+  "url": "https://arxiv.org/abs/2612.31283",
+  "use_case": ""
+}

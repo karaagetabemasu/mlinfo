@@ -1,0 +1,30 @@
+{
+  "abstract": "Color calibration and contrast enhancement are widely applied to wireless capsule endoscopy images to improve visual readability, yet their true impact on deep neural lesion detectors remains unclear because rendering changes are routinely confounded with train-test domain mismatch. We disentangle these factors through a controlled, multi-seed benchmark on the SEE-AI dataset across convolutional and Transformer detectors, systematically evaluating photometric renderings, local Laplacian enhancement, and augmentation strategies. Under matched training and testing, the tested photometric renderings have negligible impact on detection accuracy, remaining within random-seed variance; in contrast, cross-rendering mismatch triggers a 57-67% collapse in average precision. Frozen foundation-model probes clarify this dissociation: endoscopy-pretrained EndoViT remains nearly invariant across renderings, varying by only 0.005 in area under the receiver operating characteristic curve, whereas general-domain DINOv2 stays discriminative but less stable, consistent with detector-level distribution shift rather than lost patch-level lesion cues. At inference, retraining-free CIELAB quantile alignment outperforms feature-level test-time adaptation baselines, preserving in-domain accuracy within tolerance and recovering up to 0.25 average precision on invertible shifts, while failing on local nonlinear contrast enhancement. At training time, dynamic per-epoch calibration-manifold augmentation outperforms standard hue-saturation-value jitter by over 0.10 in cross-rendering average precision at 0.97 retention and avoids its bleeding-detection degradation. Finally, constrained local detail enhancement faces a tight trade-off against lesion color deviation, and matched-sensitivity evaluation shows that fixed confidence thresholds invert cross-architecture false-positive rankings by 4-6x.",
+  "abstract_ja": "",
+  "authors": [
+    "Yihao Wen",
+    "Jun Zeng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30358",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Color calibration and contrast enhancement are widely applied to wireless capsule endoscopy images to improve visual readability, yet their true impact on deep neural lesion detectors remains unclear…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection",
+  "url": "https://arxiv.org/abs/2612.30358",
+  "use_case": ""
+}

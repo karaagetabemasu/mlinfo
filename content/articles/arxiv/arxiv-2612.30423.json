@@ -1,0 +1,29 @@
+{
+  "abstract": "Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions at every turn. In agentic search this is costly, because each candidate can issue its own tool calls and grow a long trajectory. Much of this cost is wasted: models repeat themselves, so different trajectories often follow similar paths and take near-identical actions. The challenge is to scale inference while keeping costs low. We propose adaptive beam search, which allocates compute adaptively where it is needed. We compare different variants of adaptive beam search across a range of search benchmarks and models, and find that Generate-to-Target, a method that samples candidates until a diversity criterion is satisfied, matches standard beam search at 0.2x of its tokens. Adding one self-verification branch at the first obtained answer raises accuracy significantly and matches Best-of-N (BoN) with the same verification, up to N=5, at about a third of its tokens. Together, this provides a framework for tree-search algorithms that are efficient, diverse and accurate.",
+  "abstract_ja": "",
+  "authors": [
+    "Philipp Schwartenbeck",
+    "Ke Tran",
+    "Srivani Kambhampati",
+    "Adrià de Gispert",
+    "Felix Hieber"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30423",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+  "url": "https://arxiv.org/abs/2612.30423",
+  "use_case": ""
+}

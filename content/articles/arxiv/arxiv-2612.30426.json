@@ -1,0 +1,28 @@
+{
+  "abstract": "Visual redaction is routinely treated as an irreversible erasure boundary: practitioners blur credentials, mosaic faces, paint translucent dark markers, draw opaque rectangles in PDFs, or crop sensitive screen regions. In practice, deployed workflows violate information-theoretic guarantees across three layers: (1) signal-preserving linear or bijective filters (swirl, Gaussian blur, mosaic pixelation), (2) leaky overlay and metric channels (unexcised PDF text or image streams, 8-bit alpha highlighters, and proportional font-width oracles on 100%-opaque flattened boxes), and (3) container persistence bugs (un-truncated trailing DEFLATE streams past PNG IEND or virtual-canvas crop chunks). We formalize epsilon-irreversible visual redaction and pair six deterministic synthetic attacks with an empirical study across 8 live desktop/PDF tools, 6 pinned open-source codebases, 15 live captures from Windows, Android, iOS, Discord, and WhatsApp, a 7-codec JPEG/WebP matrix, and a 6-font by 3-entity (N=1,000) corpus. Our measurements recover 100.0% of characters from ImageMagick blur/pixelation and GIMP 2.10 Gaussian blur, expose linear-RGB compositing in GIMP gegl:pixelize (18.8% naive sRGB vs. 100.0% after IEC 61966-2-1 linearization), break default ShareX pixelation (98.75%) and ksnip 4-pass IIR blur (82.50%) while Flameshot's outer-fringe control stays at chance (3.75%), show that live WhatsApp JPEG transcoding preserves 97.6%/89.3% highlighter Ink F1 and 100.0% exact Depix recovery, recover 100% of text beneath Edge /Ink and iOS Quartz /Stamp PencilKit PDF overlays, and leak 5.16 bits on real Snipping Tool and Android captures (up to 8.59 bits on vector PDFs). Finally, we release an automated pre-publication auditor inspecting /AP PDF overlays, PNG oFFs/caNv chunks, WebP trailers, incremental PDF revisions, and embedded image XObjects.",
+  "abstract_ja": "",
+  "authors": [
+    "Aman Kumar"
+  ],
+  "category": "mlops",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30426",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "deployment",
+  "summary": "Visual redaction is routinely treated as an irreversible erasure boundary: practitioners blur credentials, mosaic faces, paint translucent dark markers, draw opaque rectangles in PDFs, or crop…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "The Illusion of Visual Erasure: An Empirical Security Analysis of Image, Document, and Container Redaction Failures, and a Formal Framework for Safe Redaction",
+  "url": "https://arxiv.org/abs/2612.30426",
+  "use_case": ""
+}

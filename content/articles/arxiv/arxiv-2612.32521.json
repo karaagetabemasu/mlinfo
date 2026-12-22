@@ -1,0 +1,34 @@
+{
+  "abstract": "Promptable segmentation models such as the Segment Anything Model (SAM) turn a prompt, often a bounding box, into an object mask. In practice the box comes from a human annotator, a detector or a vision-language model (VLM), and it is rarely perfect. Many methods therefore build on SAM to make it robust to such boxes. However, they often measure box error by its overlap (IoU) with the ground-truth box. This number can be the same for a box that adds background and one that cuts off part of the object. Here, we show that, at equal box IoU, the final mask depends on this difference, and that truncation is the most damaging error. Yet real prompters truncate far less often: on natural images they truncate at most 30% of their boxes, whereas the standard box perturbation used to evaluate methods such as Stable-SAM truncates 85%. Synthetic evaluation therefore overstates the gains of robust methods and can change their ranking. We instead fit a box generator on real boxes. Its boxes rank methods closer to human boxes than the standard perturbation does, and we use them to train a small head on a frozen SAM that adjusts the embedding of each box. Trained only on COCO and applied to SAM 2.1, it raises the mask IoU of truncating human boxes from 60.9 to 70.5 and of all human boxes from 76.8 to 80.1, above Stable-SAM even when it is retrained on our boxes, and with fewer good masks damaged.",
+  "abstract_ja": "",
+  "authors": [
+    "Simon Ravé",
+    "Pejman Rasti",
+    "David Rousseau"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32521",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Promptable segmentation models such as the Segment Anything Model (SAM) turn a prompt, often a bounding box, into an object mask. In practice the box comes from a human annotator, a detector or a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything",
+  "url": "https://arxiv.org/abs/2612.32521",
+  "use_case": ""
+}

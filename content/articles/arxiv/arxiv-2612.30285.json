@@ -1,0 +1,33 @@
+{
+  "abstract": "Group Relative Policy Optimization (GRPO) has emerged as a promising framework for aligning visual generative models with human preferences. Prior methods typically adapt GRPO to deterministic flow-based models by reformulating ODE sampling as a stochastic process, incurring substantial computational overhead. In this paper, we propose Pairwise Trajectory Optimization (PTO), an ODE-native method inspired by GRPO that operates directly on deterministic sampling trajectories. For each prompt, PTO generates a group of correlated trajectories by perturbing a shared initial noise sample. After ranking the trajectories by their final rewards, PTO selects the middle-ranked trajectories as primaries for optimization and retains the others as fixed references. At selected denoising steps, the objective pushes each primary prediction toward reference states with above-average rewards and away from those with below-average rewards. On FLUX.1-dev, PTO achieves strong preference alignment and image quality with approximately 27 GPU-hours of training. PTO reaches DanceGRPO's peak smoothed HPS-v2.1 reward with an estimated $12\\times$ speedup. Experiments with multiple reward objectives on FLUX.1-dev, Z-Image-Turbo, and SD3.5-Medium further demonstrate the applicability of PTO across backbones and reward settings. Code is available at https://github.com/zju-pi/PTO.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhenghe Zhao",
+    "Zhenyu Zhou",
+    "Jiawei Chen",
+    "Can Wang",
+    "Defang Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/zju-pi/PTO",
+  "hasCode": true,
+  "id": "arxiv-2612.30285",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Group Relative Policy Optimization (GRPO) has emerged as a promising framework for aligning visual generative models with human preferences. Prior methods typically adapt GRPO to deterministic…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Aligning Flow Models with Pairwise Trajectory Optimization",
+  "url": "https://arxiv.org/abs/2612.30285",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of model capability. In this work we demonstrate inconsistencies in the VLM/MLLM performance measures in popular benchmarks. Instead, rankings tend to align with benchmark identity. That is, tasks within a single benchmark, even those targeting different capabilities, yield similar model rankings. % Crucially, we identify \\emph{task formulation}, the textual definition of the task input and output format, as a source of such discrepancies. To study this, we construct controlled variants of benchmarks, holding the visual content and semantic goal fixed for each item, while varying the task formulation (binary, multiple-choice, or open-ended). We demonstrate that this change can substantially alter model success on the same example, the resulting overall model rankings\\rev{, and on items verified to be semantically equivalent across formulations. Model rankings are therefore conditional on task formulation: a single-format ranking reflects performance under that formulation, not a formulation-independent measure of capability}. % A natural response is to evaluate tasks under multiple formulations, but this substantially increases evaluation costs. To mitigate this, we propose a {\\em formulation-aware subset selection} based on {Item Response Theory} (IRT). This approach efficiently approximates multi-formulation evaluation using compact subsets, which we confirm recover the performance trends as the full matrix\\rev{, and better preserve worst-case agreement across formulations than standard IRT or random selection}. % We conclude that reliable MLLM evaluation must account for variation across task formulations\\rev{, with leaderboards reporting formulation-conditional rankings}, and offer an effective and efficient protocol to do so.",
+  "abstract_ja": "",
+  "authors": [
+    "Aviya Maimon",
+    "Issar Tzachor",
+    "Amir David Nisan Cohen",
+    "Rami Ben-Ari",
+    "Reut Tsarfaty"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.29722",
+  "likes_count": 0,
+  "publishedAt": "2026-12-17",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of model capability. In this work we demonstrate inconsistencies…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation",
+  "url": "https://arxiv.org/abs/2612.29722",
+  "use_case": ""
+}

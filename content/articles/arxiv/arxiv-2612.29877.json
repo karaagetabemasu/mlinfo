@@ -1,0 +1,30 @@
+{
+  "abstract": "Active viewpoint selection is critical for robotic grasping in cluttered scenes, where a single observation often leaves the target occluded. Existing next-best-view (NBV) methods rely on hand-crafted geometric or semantic information gain, or query vision-language models (VLMs) at inference time at the expense of latency. We propose PrefNBV, a new NBV policy trained from offline VLM preferences over candidate viewpoints augmented with predicted grasp poses. By scoring views with grasp candidates overlaid, the VLM provides grasp-aware viewpoint rankings that are used to train a lightweight network to predict the next-best view from the current observation in a single forward pass, without VLM queries or candidate rendering at inference. In simulation, PrefNBV achieves the highest grasp success rate (77.5% vs. 69.5% for the strongest baseline) and reduces the abort rate from 17.8% to 5.3%. Its scoring time stays nearly constant as the number of candidates grows, making it 2.3x faster than voxel-based baselines on the same CPU for 64 candidates. On a real robot, PrefNBV succeeds in 14 of 15 trials across three cluttered scenes, compared with 11 of 15 for the strongest baseline. These results show that offline VLM preferences are an effective supervision source for grasp-aware active perception. Project page: https://prefnbv.github.io",
+  "abstract_ja": "",
+  "authors": [
+    "Tae Hyeon Kweon",
+    "Dong Il Park",
+    "Soo Jeon"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.29877",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Active viewpoint selection is critical for robotic grasping in cluttered scenes, where a single observation often leaves the target occluded. Existing next-best-view (NBV) methods rely on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping",
+  "url": "https://arxiv.org/abs/2612.29877",
+  "use_case": ""
+}

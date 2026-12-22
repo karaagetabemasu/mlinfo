@@ -1,0 +1,32 @@
+{
+  "abstract": "3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels. Recent methods save GPU memory by rendering images in blocks or limiting the number of Gaussians. At ultra-high resolution, scene details can outnumber the Gaussians that fit in memory. To our knowledge, this is the first analysis of 3DGS on images exceeding 300 megapixels. We find that scoring positions independently during densification can concentrate new Gaussians on a few details while leaving others blurred. UHR-GS ranks candidates by their marginal gain, the additional error reduction each provides given those already selected. We estimate these gains in two rounds from the mean residual computed in one pass over the training views. At equal Gaussian counts, UHR-GS outperforms the individual scoring rules we tested. On one RTX 3090, UHR-GS reduces mean LPIPS by 25% to 35% relative to BoundedGS on three aerial datasets with 61 to 340 megapixels per image. It also improves F1 scores for thin, bright ground features such as road markings.",
+  "abstract_ja": "",
+  "authors": [
+    "Sunjae Jeong",
+    "Heejin Yun",
+    "Haesung Park",
+    "Songwon Lim",
+    "Jaeseung Kim"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30578",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images",
+  "url": "https://arxiv.org/abs/2612.30578",
+  "use_case": ""
+}

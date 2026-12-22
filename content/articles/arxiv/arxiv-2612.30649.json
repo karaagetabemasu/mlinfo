@@ -1,0 +1,28 @@
+{
+  "abstract": "Analog compute-in-memory (CIM) accelerators require aggressive weight quantization to fit neural networks on chip. The five signed levels of 2-bit block-floating-point FP2-E1M0, $\\{0, \\pm 0.5, \\pm 1\\}$, map directly onto a differential 2T2R Resistive RAM (ReRAM) pair using only three physical conductance states. Because each crossbar column yields one summed current, it carries a single shared scale factor, locking block size $B$ to tile height $M$. While amortising analog-to-digital converter (ADC) overheads favours tall tiles ($M \\ge 128$), larger $M$ exposes severe deterministic ohmic loading: across sense resistor $R_s$, bitline current is attenuated by $1/(1 + R_s G_{\\text{col}})$. Driving both cells of each weight on one bitline with opposite polarities lets a single ADC convert the signed sum, but at $M=128$ loading collapses raw CIFAR-10 ResNet-18 accuracy to 24.2% across three seeds. Since $G_{\\text{col}}$ is fixed after programming, a single compile-time 4-bit code per bitline cancels this attenuation digitally without calibration data or retraining. Paired with quantization-aware training at $B=M$, 4-bit activations, and a 6-bit ADC, a 128-row tile reaches $91.96 \\pm 0.19\\%$ accuracy--within 0.25 points of its digital ceiling--at 108.1 TOPS/W tile efficiency ($2.8\\times$ a calibrated 32-row tile). With distributed wire resistance and high-resistance cells, fitting the bitline constant to the compile-time resistive mesh keeps accuracy within 0.14 points of the lumped model up to $M=256$. Finally, updating constants from elapsed time and a nominal drift exponent maintains accuracy within 0.75 points of the ceiling for one year without array read-back.",
+  "abstract_ja": "",
+  "authors": [
+    "Shaivi Nandi",
+    "Madhav Rao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30649",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Analog compute-in-memory (CIM) accelerators require aggressive weight quantization to fit neural networks on chip. The five signed levels of 2-bit block-floating-point FP2-E1M0, $\\{0, \\pm 0.5, \\pm…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights",
+  "url": "https://arxiv.org/abs/2612.30649",
+  "use_case": ""
+}

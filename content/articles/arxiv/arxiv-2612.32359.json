@@ -1,0 +1,34 @@
+{
+  "abstract": "Video large language models (VideoLLMs) often produce empty, truncated, garbled, or looping responses that semantic benchmarks miss. We show that these failures have two origins. Contract faults arise when the deployed configuration departs from what a checkpoint was trained for. We trace the degenerate outputs of LLaVA-NeXT-Video to a position overflow in its released inference script and show that half precision makes Molmo2 emit only exclamation marks. Intrinsic loops persist in every model under a corrected configuration, and an attention probe on three VideoLLMs finds that a copied token attends to the frames of the token that it copies, which we call temporal pointer regression. We propose coverage-guided re-grounding (CGR), a training-free decoding method that penalizes the extension of repeated spans, shifts attention toward the least covered frames, and checks each completed sentence for restatement. On 13 mainstream VideoLLMs and 1,000 videos, CGR lowers the loop rate from 13% to 0.02% and the share of restated sentences from 12.0% to 1.2% while maintaining caption-grounded question-answering accuracy comparable to greedy decoding. This work enables deployers to diagnose and repair degenerate outputs before they reach users, which makes VideoLLMs more dependable and trustworthy in real-world deployment.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuxin Cao",
+    "Wei Song",
+    "Xuefei Yin",
+    "Jin Song Dong"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32359",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Video large language models (VideoLLMs) often produce empty, truncated, garbled, or looping responses that semantic benchmarks miss. We show that these failures have two origins.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation",
+      "regression"
+    ]
+  },
+  "title": "Diagnosing and Repairing Output Degeneration in Video Large Language Models",
+  "url": "https://arxiv.org/abs/2612.32359",
+  "use_case": ""
+}

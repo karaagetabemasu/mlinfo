@@ -1,5 +1,5 @@
 {
-  "abstract": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? Each task has a success rate drawn independently from an unknown population and produces conditionally independent Bernoulli trials at that rate. The law of $n+1$ outcomes identifies the optimal decision after $n$ trials, yet efficient learning can require order $n$ extra trials per task. Splitting length-$n$ records achieves regret $\\varepsilon=a/\\sqrt n$ relative to the population oracle at cost $O_a(\\varepsilon^{-2})$ for every fixed $a>0$. When $\\varepsilon\\sqrt n\\to0$, minimax cost over populations and public fallbacks is $Θ(\\varepsilon^{-2})$ exactly when the extra depth allowance is $Ω(n)$, even with adaptive sampling. In this regime, two unknown arms raise the cost to $Θ(\\sqrt n/\\varepsilon^2)$, one of sixteen numbered results we verify in Lean 4.",
+  "abstract": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? For independent tasks with rates drawn from an unknown population and conditionally i.i.d. Bernoulli trials, the law of $n+1$ outcomes identifies the optimal decision, yet learning it efficiently can require order $n$ extra trials per task. Splitting length-$n$ histories achieves regret $\\varepsilon=a/\\sqrt n$ relative to the population oracle at cost $O_a(\\varepsilon^{-2})$ for any fixed $a>0$. When $\\varepsilon\\sqrt n\\to0$, minimax cost over populations and public fallbacks is $Θ(\\varepsilon^{-2})$ exactly when the retest allowance is $Ω(n)$, even with adaptive sampling. With two unknown task-dependent success rates, the cost rises to $Θ(\\sqrt n/\\varepsilon^2)$. We verify all numbered results in Lean 4.",
   "abstract_ja": "",
   "authors": [
     "Zehao Lin",
@@ -16,7 +16,7 @@
   "publishedAt": "2026-12-17",
   "source": "arxiv",
   "subcategory": "efficient",
-  "summary": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? Each task has a success rate drawn independently from an unknown population and produces…",
+  "summary": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? For independent tasks with rates drawn from an unknown population and conditionally i.i.d.",
   "summary_ja": "",
   "tags": {
     "learning": [],

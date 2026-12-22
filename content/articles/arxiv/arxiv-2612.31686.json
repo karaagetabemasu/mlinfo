@@ -1,0 +1,29 @@
+{
+  "abstract": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to analysts. The established safeguard for rare attacks is class-conditional (Mondrian) calibration at the attack-family level. We show this safeguard is insufficient: attack families are mixtures of sub-types with widely varying difficulty, so a family-level guarantee is satisfied by easy, abundant sub-types while hard, rare ones fail silently. On CICIoMT2024, CICIoT2023 and Edge-IIoTset, after removing a capture-time artefact and other leakage sources, family-level Mondrian calibration attains its nominal 95% family coverage, yet the worst-covered sub-type is covered in only 0.01--0.66 of cases across three classifier families. We propose Sub-type-Max Conformal Prediction (SubMax-CP), a post-hoc rule that computes a conformal threshold per attack sub-type, assigns each family the most permissive threshold of its sub-types, and pools sub-types too rare for individual calibration, while the IDS still predicts only families at run time. We prove that SubMax-CP guarantees $1 - α$ coverage for every sub-type with at least $\\lceil (1 - α)/α\\rceil$ calibration samples. Across 216 settings (three datasets, three classifiers, two scores, four miscoverage levels, three seeds), SubMax-CP meets the per-sub-type target in 81--90% of settings, versus 3--17% for family-level Mondrian CP and 26--42% for clustered CP. At $α= 0.05$, it raises worst sub-type coverage to 0.93--0.95 while escalating 1.6--18.3% of flows, whereas a bottom-up sub-type classifier escalates 28--100%. SubMax-CP thus turns conformal triage from an average-case into a per-attack guarantee at a viable analyst workload.",
+  "abstract_ja": "",
+  "authors": [
+    "Alireza Mohammadi",
+    "Ali Yavari"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.31686",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
+  "url": "https://arxiv.org/abs/2612.31686",
+  "use_case": ""
+}

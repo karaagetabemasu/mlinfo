@@ -1,0 +1,34 @@
+{
+  "abstract": "A fundamental challenge in EEG-based brain-computer interfaces (BCIs) is to model the relationships among stimulus-evoked neural responses, perceived visual content, and natural language. However, existing frameworks typically treat EEG image reconstruction and EEG captioning as separate tasks, training task-specific models independently and leaving shared image-text semantics underexploited. To address this limitation, we propose EMDiT, a unified conditional-generation framework that jointly models both tasks within one backbone. Specifically, EMDiT first learns an image-text-aligned EEG representation via contrastive learning, and then projects the aligned EEG, image, and text features as separate token streams into a joint image-text space in a multi-stream MM-DiT. Modeled through cross-modal attention and mask-conditioned generation, this shared space enables text supervision to enforce semantic fidelity in image reconstruction and visual features to enrich EEG captions with fine-grained details. Experiments on THINGS-EEG show that a single EMDiT model achieves state-of-the-art performance on both tasks, surpassing dedicated single-task models. Controlled ablations further confirm that coupling visual features with textual features in this joint space mutually boosts both tasks over single-modality decoding without extra recordings. Our code is available at https://github.com/L-23-git/EMDiT.",
+  "abstract_ja": "",
+  "authors": [
+    "Weihao Li",
+    "Jiaxin Qi",
+    "Shaofeng Zhang",
+    "Xinting Hu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/L-23-git/EMDiT",
+  "hasCode": true,
+  "id": "arxiv-2612.30935",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A fundamental challenge in EEG-based brain-computer interfaces (BCIs) is to model the relationships among stimulus-evoked neural responses, perceived visual content, and natural language. However,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding",
+  "url": "https://arxiv.org/abs/2612.30935",
+  "use_case": ""
+}

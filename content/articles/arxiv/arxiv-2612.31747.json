@@ -1,0 +1,33 @@
+{
+  "abstract": "Detecting distant objects is essential for autonomous highway driving, yet perception degrades with range as objects shrink in the image and radar returns become sparse. Image foveation can be used to magnify distant regions and preserve small details, while radar supplies complementary geometric and motion cues; however, combining these two techniques requires associating sparse radar returns with non-uniformly warped image features. We propose Foveated Radar-Camera Fusion (FoRC), a framework for long- and ultra-long-range 2D object detection operating in perspective image space. FoRC first applies saliency-based warping to magnify distant objects. It then enriches radar returns with multi-scale visual context and renders them into a dense radar feature pyramid via feedforward Gaussian splatting. The Gaussian covariances are adapted using the local Jacobian of the foveation warp, keeping them aligned with the foveated image space, and deformable cross attention then allows image features to collect relevant radar evidence around the projected neighborhood. On the TruckDrive dataset, FoRC achieves 52.68% overall mAP and 28.38% ultra-long-range mAP, outperforming existing baselines by 7.27 and 6.01 points, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "David G. Shatwell",
+    "Shaojun Zhu",
+    "Mubarak Shah"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.31747",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "detection",
+  "summary": "Detecting distant objects is essential for autonomous highway driving, yet perception degrades with range as objects shrink in the image and radar returns become sparse. Image foveation can be used…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Foveated Radar-Camera Fusion for Long-Range Object Detection",
+  "url": "https://arxiv.org/abs/2612.31747",
+  "use_case": ""
+}

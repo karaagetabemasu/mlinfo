@@ -1,0 +1,34 @@
+{
+  "abstract": "Unified multimodal diffusion models (UMDMs) have been advancing rapidly, yet their image generation still struggles to maintain semantic faithfulness to the prompt. Since the understanding branch of a UMDM can analyze semantics and verify results, test-time scaling (TTS) offers a training-free remedy. However, existing TTS methods return the verification feedback either as a score, which can only rank candidates, or as a rewritten prompt, which risks semantic drift and lacks strength control. We therefore ask: for TTS on UMDMs, is there a better form in which to return this feedback? We propose Semantic Compass, a self-check TTS framework for UMDMs that returns the feedback as a direction in the conditioning space. Semantic Compass leverages the understanding branch to check the semantic attribute consistency between the decoded intermediate image and the original prompt. It then constructs a contrastive prompt from the inconsistent attributes, which describes what the image actually shows, and takes the difference between the original and the contrastive prompt in the conditioning space to obtain a semantic attribute residual. This residual is scaled and injected into the early timesteps of the next generation attempt, providing a targeted correction of adjustable strength while leaving the original prompt intact. Extensive experiments and analysis validate the effectiveness and efficiency of Semantic Compass.",
+  "abstract_ja": "",
+  "authors": [
+    "Yu Zhang",
+    "Jialei Zhou",
+    "Jiankai Zuo",
+    "Tianyu Wang",
+    "Yu Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30338",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Unified multimodal diffusion models (UMDMs) have been advancing rapidly, yet their image generation still struggles to maintain semantic faithfulness to the prompt. Since the understanding branch of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation",
+  "url": "https://arxiv.org/abs/2612.30338",
+  "use_case": ""
+}

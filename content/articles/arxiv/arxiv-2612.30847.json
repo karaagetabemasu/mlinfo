@@ -1,0 +1,32 @@
+{
+  "abstract": "Training-free methods generate $360^\\circ$ panoramas with a frozen diffusion model: they denoise overlapping perspective views of the sphere and fuse them at every step. Two operations of this loop damage what the model receives: averaging views whose noises differ leaves less noise than the model expects, and interpolating latents blurs them a little more at every step. SphereSplint keeps the diffusion model and its autoencoder frozen and splits its state on the sphere into a signal and a noise: only the clean estimates of the views are fused, and every view draws its noise from one shared white field, so that each view receives exactly white noise and overlapping pixels share the noise of their common area. A memory term, which we derive, carries a part of the gap between the signal of each view and its clean estimate to the next step, as a step of the model's own sampler does. Plain interpolation is replaced by a linear resampler of latents, the only trained part, trained once per autoencoder without the diffusion model. On the 20 prompt sets of SphereDiff, with FLUX.1 and FLUX.2, SphereSplint agrees better with the prompts than SphereDiff, LF-MD and DynamicScaler, and with Wan 2.2 it generates panoramic videos.",
+  "abstract_ja": "",
+  "authors": [
+    "Mathis Koroglu",
+    "Hugo Caselles-Dupré",
+    "Matthieu Cord"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.30847",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Training-free methods generate $360^\\circ$ panoramas with a frozen diffusion model: they denoise overlapping perspective views of the sphere and fuse them at every step. Two operations of this loop…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SphereSplint: Fuse the Signal, Not the Noise, for $360^\\circ$ Panorama Generation",
+  "url": "https://arxiv.org/abs/2612.30847",
+  "use_case": ""
+}

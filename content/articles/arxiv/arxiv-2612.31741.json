@@ -1,0 +1,31 @@
+{
+  "abstract": "The highly folded cortex of gyrencephalic brains is hard to register in 3D, so spherical registration is commonly used to instead align feature maps such as sulcal depth on a sphere. Most existing methods rely on deformation models that only promote diffeomorphism through soft constraints, do not provide a direct inverse, and limit global alignment to rotations. They lack symmetric formulations, and some are slow or make energy functions hard to swap. Our contribution is twofold. First, we introduce a new deformation model on the sphere, polymöbius transformations, which are to Möbius transformations what polyaffine ones are to affine ones in Euclidean space. Möbius transformations are conformal diffeomorphisms of the sphere, and polymöbius transformations blend their generators into a stationary velocity field whose exponential is a diffeomorphism by construction, with a simple inverse and support for log-Euclidean operations. Second, we propose a spherical block-matching registration algorithm based on this model. Local matches are found independently on small blocks of the feature maps and used to estimate a Möbius or a polymöbius transformation. Our approach has a symmetric formulation and leverages differentiable programming, which makes it fast and modular. We evaluate our method on the alignment of manual annotations after registration, on the recovery of synthetic deformations, and on the regularity of the estimated transformations. It compares favourably with state-of-the-art methods, yielding accurate correspondences without topological folding, while offering a new perspective on spherical registration.",
+  "abstract_ja": "",
+  "authors": [
+    "Antoine Legouhy",
+    "Katja Heuer",
+    "Kevin Martinez-Anhom",
+    "Nicolas Traut",
+    "Erik Maikranz"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.31741",
+  "likes_count": 0,
+  "publishedAt": "2026-12-18",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "The highly folded cortex of gyrencephalic brains is hard to register in 3D, so spherical registration is commonly used to instead align feature maps such as sulcal depth on a sphere. Most existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Block-matching registration on the sphere using polymöbius transformations",
+  "url": "https://arxiv.org/abs/2612.31741",
+  "use_case": ""
+}
