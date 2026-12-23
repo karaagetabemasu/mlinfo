@@ -1,0 +1,32 @@
+{
+  "abstract": "Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model. State-of-the-art draft models are trained offline for a specific target model. In this work, we introduce just-in-time speculative decoding, a novel approach to accelerate generation where the draft model is learned online during generation. Our method fits a kernel regression model on hidden representations of the target LLM. After each verification step, our draft model can be updated efficiently using the exact closed-form solution of the online training objective. Our approach requires no offline training and can be applied to any target model off-the-shelf. On seven LLMs from $0.6$B to $70$B parameters, our method speeds up generation by $2.0\\times$ to $2.7\\times$, outperforming other training-free methods while being competitive with trained draft models.",
+  "abstract_ja": "",
+  "authors": [
+    "Ayoub Hammal",
+    "Pierre Zweigenbaum",
+    "Caio Corro"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35758",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation",
+      "regression"
+    ]
+  },
+  "title": "Just-in-Time Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.35758",
+  "use_case": ""
+}

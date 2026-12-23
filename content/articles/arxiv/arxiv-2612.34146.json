@@ -1,0 +1,33 @@
+{
+  "abstract": "Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce this cost; adapting models to these approximate states helps preserve generation quality. We propose REPRISE, which distills a frozen dense teacher into a student using sparse attention and reused caches. Selective replay exploits generation refreshes that overwrite historical generation KV, rebuilding only the cache computations required by selected predictions so later losses train prompt-cache construction. Inference combines sparse prompt attention with separate prompt and generation refresh schedules. We evaluate UltraLLaDA-8B on RULER and LongBench V1/V2. Under shared parallel decoding, REPRISE achieves 5.05$\\times$ and 1.55$\\times$ complete-generation speedups over Dual Cache on RULER 32K and LongBench V1 subsets, respectively, with an 8.59-point RULER score gain. In matched later-block tests with fixed trajectories and identical selected losses, selective replay matches the gradients of activation-checkpointed full-history reconstruction using only 8.7-17.6% of its update time and 22.4-46.6% of its peak GPU memory. REPRISE is available at https://anonymous.4open.science/r/REPRISE-1454/.",
+  "abstract_ja": "",
+  "authors": [
+    "Qian Xu",
+    "Feng Zhang",
+    "Wenhao Li",
+    "Yuhao Shen",
+    "Jinyang Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34146",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
+  "url": "https://arxiv.org/abs/2612.34146",
+  "use_case": ""
+}

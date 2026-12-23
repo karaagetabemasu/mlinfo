@@ -1,0 +1,31 @@
+{
+  "abstract": "Continual open-set domain adaptation requires a system to adapt across a domain shift, reject unknown objects, and learn new classes without forgetting. The standard approach of aligning target features to the source pulls unknown objects into the known region and compromises the open-set boundary; updating the network online further causes catastrophic forgetting of earlier classes. On the COSDA-HR benchmark, even a carefully tuned gradient-trained pipeline reaches only $17\\%$ known-class accuracy once $90\\%$ of unknowns must be rejected. We propose ANCHOR to resolve both conflicts without updating the network: on a frozen backbone, it decouples classification and open-set rejection into separate feature spaces, classifying in a domain-aligned space to bridge the domain gap while scoring rejection in the raw feature space so the source-calibrated boundary is never corrupted by alignment. Evaluated on COSDA-HR with a DINOv2-B backbone, ANCHOR reaches an H-Score of $63.58$, outperforming all baselines, and is the only method to achieve positive backward transfer, doing so across both self-supervised transformer and supervised CNN backbones. On a constructed CORe50 protocol it again leads on H-Score, with positive backward transfer on the same backbone. The framework requires no backpropagation on the target stream.",
+  "abstract_ja": "",
+  "authors": [
+    "Rishav Kumar",
+    "Darshita Jain",
+    "Anima Majumder"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34851",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Continual open-set domain adaptation requires a system to adapt across a domain shift, reject unknown objects, and learn new classes without forgetting. The standard approach of aligning target…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "ANCHOR: Adaptive Non-parametric Continual Hyperspherical Open-set Recognition for Home-Robot Object Recognition",
+  "url": "https://arxiv.org/abs/2612.34851",
+  "use_case": ""
+}

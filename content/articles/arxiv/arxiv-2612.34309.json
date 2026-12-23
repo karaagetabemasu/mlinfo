@@ -1,0 +1,30 @@
+{
+  "abstract": "Threat actors evade the safeguards of generative AI services by rephrasing, translating, obscuring, or splitting refused requests until a variant passes. When an incident is declared, responders must find policy-violating activity across millions of requests, yet per-request detectors miss these variants, and exhaustive human review is infeasible and exposes reviewers to harmful content. We present BEACON, a system that changes the unit of investigation from a single prompt to communities of related requests that may span accounts and sessions. Our key insight is that an investigation asks two questions that differ in cost: which requests belong together, and how much of each community violates the incident policy. BEACON answers the first question for every request with inexpensive multilingual embeddings, a sparse similarity graph, and community detection, so the number of communities emerges from the data. It answers the second question from random samples under a fixed budget. BEACON gives every community an equal first share, spends the rest where samples show the most flags, and estimates each community's flagged count with exact lower and upper counts. We evaluate BEACON on 2.46 million real requests. By assessing only 14% of requests, BEACON ranks communities nearly as well as assessing every request. BEACON outperforms the baseline (Clio-style) in finding flagged requests with the same budget. In a real-world incident, BEACON cuts the human review load by 92%, and its findings lead to enforcement actions.",
+  "abstract_ja": "",
+  "authors": [
+    "Waris Gill",
+    "Matthew Dressman",
+    "Angela Argentati"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34309",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Threat actors evade the safeguards of generative AI services by rephrasing, translating, obscuring, or splitting refused requests until a variant passes. When an incident is declared, responders must…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "BEACON: A Scalable System for Investigating Generative AI Abuse",
+  "url": "https://arxiv.org/abs/2612.34309",
+  "use_case": ""
+}

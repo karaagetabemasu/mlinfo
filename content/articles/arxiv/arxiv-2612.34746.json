@@ -1,0 +1,32 @@
+{
+  "abstract": "Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera. While a multimodal large language model (MLLM) can generate a language plan from the demonstration video without such data, the plan lacks the precise positions needed to distinguish similar objects and to determine where each object is placed. To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video by reproducing the state change of each manipulation stage. At the core of SSB-WM is a stage-level world model that imagines the robot's scene after each state change. The imagined scene serves as the subgoal of a goal-conditioned policy. Since the world model needs nothing from the video except the state changes, SSB-WM is trained only on the robot's own data and requires no paired data. We further design a parser that converts each state change in the video into a subtask grounded in the robot's scene, without using a large language model. To the best of our knowledge, SSB-WM is the first framework that uses a stage-level world model trained only on the robot's own data to imitate third-person videos. On unseen LIBERO-10 tasks demonstrated by four robot arms, SSB-WM achieves over twice the success rate of a language-plan baseline and outperforms MimicPlay and UniSkill. SSB-WM retains 95% of its success rate when the demonstrator or the camera changes, while the language-plan baseline retains only 80%. SSB-WM also completes over three times as many tasks as the language-plan baseline when imitating the real-world human videos of the WatchAct benchmark. Ablation studies show that the subgoals imagined by the world model generalize better to unseen scenes than subgoals from other sources.",
+  "abstract_ja": "",
+  "authors": [
+    "Zihao Wang",
+    "Chuanyi Zhang",
+    "Wenxin Fang",
+    "Junming Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34746",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera. While a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model",
+  "url": "https://arxiv.org/abs/2612.34746",
+  "use_case": ""
+}

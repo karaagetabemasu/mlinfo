@@ -1,0 +1,30 @@
+{
+  "abstract": "Language models are used as judges to pick the better of two answers, but such judges are biased. A decision model is a language model trained further to return a probability for each option instead of writing text; the model it was trained from is its backbone. To find out whether a decision model is a less biased judge than its backbone, we compare Cloudflare's Clef-flash with Qwen3.5-9B, and Clef with Qwen3.8-27B. Both comparisons use 3,646 answer pairs from five benchmarks, judged in both orders, unchanged and with misleading cues: a false claim that most people prefer the wrong answer, model names written on the answers, or an unrelated sentence added to the right answer. When the backbone is read from its first token, the decision model is about as accurate as the backbone. The decision model also changes its pick less often when the answers are swapped (21.4% vs. 29.9% of pairs at 9B, 12.9% vs. 23.5% at 27B), and is misled less by model names and by the popularity claim (8.1% vs. 31.8% of right verdicts turn wrong, and 13.0% vs. 20.5%). When the backbone instead writes its reasons first (chain-of-thought, or CoT), the decision model's advantage against the popularity claim disappears at 9B and reverses at 27B. The CoT backbone is then misled about as often as the decision model at 9B (8.0% vs. 8.1%), and half as often at 27B (7.7% vs. 15.4%, on a sample of about 1,400 pairs). The CoT backbone is also more accurate than the decision model (86.4% vs. 72.9% at 9B, and 90.1% vs. 77.5% at 27B). Reasoning does not fix everything: at 9B, the unrelated sentence misleads the CoT backbone more than the decision model (23.8% vs. 13.5%). We compare complete judging setups, so we cannot say what causes these differences. We can say that the answer to our question depends on how the backbone is asked. We release code, prompts and about 267,000 logged judgments",
+  "abstract_ja": "",
+  "authors": [
+    "Mohammed Samiuddin",
+    "Maaz Malik",
+    "Mohammed Abdul Wahab",
+    "Tasneem Bano Rehman"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.33819",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Language models are used as judges to pick the better of two answers, but such judges are biased. A decision model is a language model trained further to return a probability for each option instead…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Is a Decision Model a Less Biased Judge Than Its Backbone?",
+  "url": "https://arxiv.org/abs/2612.33819",
+  "use_case": ""
+}

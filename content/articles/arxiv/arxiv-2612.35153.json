@@ -1,0 +1,33 @@
+{
+  "abstract": "World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon humanoid whole-body manipulation. As a humanoid turns its torso, task-relevant cues leave the head-camera view, and similar views recur at different task stages. Retaining the full history is impractical, as context length and latency grow with the episode, and conditioning on every predicted future frame is costly and largely redundant. Yet the next action usually depends on only a few past events and on the next key moment of the task. We therefore propose REARVIEW, a humanoid WAM that learns to construct a fixed-size context for action generation. For the past, a streaming memory with a fixed number of slots updates a slot only when new content is routed to it and a learned gate accepts the write, so early events persist at a constant memory size. For the future, REARVIEW selects one key moment from the world model's prediction and feeds its latent frame to the policy without decoding it. Both selections are learned from the action loss, without relevance annotations. Because the selected moment changes slowly within a task stage, the world model can run asynchronously at a lower rate without stalling control. Experiments on a suite of humanoid tasks show that REARVIEW improves the average stage-completion score by 24.3 points over the strongest baseline.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinyuan Lv",
+    "Zhen Zhao",
+    "Bowei Zhang",
+    "Shuanghao Bai",
+    "Xinhua Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35153",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
+  "url": "https://arxiv.org/abs/2612.35153",
+  "use_case": ""
+}

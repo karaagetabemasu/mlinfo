@@ -1,0 +1,30 @@
+{
+  "abstract": "A reinforcement learning (RL) outer loop in cascade autonomous aerial vehicle (AAV) control issues velocity commands that, unchecked, can exceed what the vehicle can realise. On a quad tilt-rotor vertical take-off and landing (VTOL) aircraft, whose actuator authority depends on rotor tilt and roll, feasibility is per-axis and state-dependent, which safe-RL methods commonly address by projection hidden from the agent or unenforced penalties. The proposed Physics-Aware Action Shaper is a dual-role module at that interface. Each step it derives per axis, from current tilt and roll authority, the largest speed from which the vehicle can stop, clips the agent's command to it, and returns the plan velocity with command quality and smoothness scores as observations and reward terms. Twin Delayed Deep Deterministic Policy Gradient (TD3) is used unmodified. Over a simulated five-stage curriculum (1 m at 10 degrees tilt to 5 m at 30 degrees; five seeds per condition, survival-gated), four of five seeds passed the first gate with 99.5 to 100% random-target success and no safety termination. One chain reached the full envelope and, as a single-chain case study, matched a classical Finite Time Lyapunov Control cascade on identical episodes (100% against 98.5% success). In first-stage ablations no seed learned without the shaper, none passed the gate without enforcement, and without signals every policy relied on enforcement (at most 0.5% success without it). A run-time physics ceiling enforcing kinematic stop-feasibility is a viable safety mechanism for cascade RL under state-dependent actuator authority; closed-loop safety was measured in nominal simulation.",
+  "abstract_ja": "",
+  "authors": [
+    "Wan Faris Aizat Wan Aasim",
+    "Ahmad Mahmood",
+    "James Richard Forbes",
+    "Mohamed Okasha"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35732",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "A reinforcement learning (RL) outer loop in cascade autonomous aerial vehicle (AAV) control issues velocity commands that, unchecked, can exceed what the vehicle can realise. On a quad tilt-rotor…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Physics-Aware Action Shaping for Safe Reinforcement Learning of Tilt-Rotor VTOL Velocity Control",
+  "url": "https://arxiv.org/abs/2612.35732",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unable to control their CoT to evade monitors. This capability, CoT controllability, is measured by testing whether models can follow constraints on the form of their reasoning (e.g., writing only in lowercase). We find that current evaluations are substantially underelicited. For seven of the eight reasoning models we test, the better of GEPA prompt optimization and few-shot prompting raises controllability on the constraints it was optimized on (e.g., Kimi K3: 5% to 46%), and for four of them on held-out constraints. Building on Donoway et al. (2025), we introduce Parameter-Constrained Finetuning (PCFT), which trains a small subset of LoRA parameters, limiting what training can teach so that gains more likely reflect elicitation of latent capability. Training just 1,000 randomly chosen parameters raises held-out controllability from 1% to 39% on gpt-oss-20b and from 4% to 31% on gpt-oss-120b. Elicited controllability can reduce monitorability: when gpt-oss-120b is told to hide its use of a hint on GPQA, PCFT lowers a CoT monitor's detection rate from 82% to 50%, while the optimized prompt reduces it to 71%. Because developers measure CoT controllability to judge CoT monitoring's robustness, evaluations that fail to elicit the capability will overstate its reliability. We therefore recommend that developers apply and report elicitation procedures for CoT controllability and other safety-relevant capabilities.",
+  "abstract_ja": "",
+  "authors": [
+    "Sebastian Prasanna",
+    "Arun Jose",
+    "Jurgis Kemeklis"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35873",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unable to control their CoT to evade monitors. This capability, CoT controllability,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+  "url": "https://arxiv.org/abs/2612.35873",
+  "use_case": ""
+}

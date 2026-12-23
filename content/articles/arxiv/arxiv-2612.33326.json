@@ -1,0 +1,26 @@
+{
+  "abstract": "Soft constraints shape how a response should be written, asking for a writing style, a situation to respect, or a scope of content. Unlike hard constraints, they cannot be verified by code, so existing pipelines build preference data for them by asking an LLM judge which response is better. Whether a response follows a soft constraint is a subjective call, so the judge's verdict carries its own biases, and a soft constraint does not always change the response enough to give the judge anything to compare. We present REVERB, whose principle is to plant, between the two responses of a pair, a difference that is easy to tell apart and to learn from. Reversing one soft constraint into its contrary gives two mirrored prompts, and each response is labeled as preferred under the prompt that produced it. Whether the two responses really separate along the reversed constraint is then verified: an LLM sees only the two responses and must recover the reversed constraint, a test with a known answer, and pairs that fail it are discarded. A single open-weight model runs the whole pipeline and produces 7,949 verified pairs. Direct preference optimization (DPO) on this data improves constraint following on two benchmarks by up to 18.4 points on two student models, outperforming every compared baseline, beating the judge-labeled pipeline by up to 12.3 points with fewer pairs, and preserving general abilities across five benchmarks.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuetian Mao",
+    "Chunyang Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.33326",
+  "likes_count": 0,
+  "publishedAt": "2026-12-20",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Soft constraints shape how a response should be written, asking for a writing style, a situation to respect, or a scope of content. Unlike hard constraints, they cannot be verified by code, so…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Learning Soft Constraints from Reversed and Recoverable Preference Pairs",
+  "url": "https://arxiv.org/abs/2612.33326",
+  "use_case": ""
+}

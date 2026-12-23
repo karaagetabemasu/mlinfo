@@ -1,0 +1,31 @@
+{
+  "abstract": "Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. The out-of-the-box deployments under a power budget are a uniform cap on every GPU or fewer GPUs at full power. This paper presents a power model that predicts the speed and energy use of an LLM training or serving workload under a power cap. Its inputs are datasheet specifications and live telemetry. A capacity planner built on the model takes a site's power budget and decides how many GPUs to deploy, in which configuration and at which cap. For training, we measured its plans on a host of AMD Instinct MI355X GPUs at 40-70% of rated power. They ran 1.21-1.46x as fast as fewer GPUs at full power and, at 40%, 1.09-1.14x as fast as the uniform cap. For serving, the planner also splits the GPUs between prompt processing and token generation and caps each group separately. On an eight-GPU MI325X host at 40-70% of rated power, the uniform cap missed a latency target in four of six cases. The plans, chosen before the capped runs, met the latency targets within the power budget in all six. In five of them, they served 1.07-1.76x as many tokens per second as the better out-of-the-box deployment. Across 396 projected cases with 64 GPUs, the median gain is 1.18x, and 1.46x at 40% of rated power. A kernel-generation agent uses the same model to decide whether a kernel should be optimized for speed or energy. On MI355X, the energy-aware objective made a token-generation kernel 1.17x faster than the library and cut its energy per call by 22%.",
+  "abstract_ja": "",
+  "authors": [
+    "Anshu Raina",
+    "Rajesh Poornachandran",
+    "Yanyuan Qin",
+    "Kailash Gogineni",
+    "Ravi Gupta"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35957",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+  "url": "https://arxiv.org/abs/2612.35957",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "A patient may initially share data for medical AI research but may later withdraw consent. By then, the data may have already shaped an AI model that took substantial time and computing resources to train. We investigate how to remove the contributions of such patients without retraining the model or losing what the model has learned from other patients, in the context of whole-tumor glioma segmentation on brain MRI. Building on low-rank adaptation (LoRA), we train a surrogate model to predict an update for each patient. Across 698 patients, adaptation improved segmentation performance for both Swin UNETR and nnFormer. Even after we withdrew 75% of patient contributions, average performance remained within 0.2 percentage points of the pre-withdrawal score for both models. Our method removes a stored patient contribution from the model in milliseconds, avoiding the cost of refitting standard LoRA adapters or repeating full fine-tuning.",
+  "abstract_ja": "",
+  "authors": [
+    "Adhitya Kamakshidasan",
+    "Tyler Richards",
+    "Tolga Tasdizen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36013",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A patient may initially share data for medical AI research but may later withdraw consent. By then, the data may have already shaped an AI model that took substantial time and computing resources to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Machine Unlearning via Decomposable LoRA Adaptation for Brain MRI Segmentation",
+  "url": "https://arxiv.org/abs/2612.36013",
+  "use_case": ""
+}

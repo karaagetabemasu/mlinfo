@@ -1,0 +1,33 @@
+{
+  "abstract": "Patient-specific mask priors are increasingly available in adaptive medical segmentation, but their deployment-time reliability is non-stationary: a prior may be accurate for one case and stale, misregistered, or absent for the next. This exposes a safety-floor problem (prior conditioning can push accuracy below an image-only baseline when the prior is unreliable) that clean-prior evaluation does not reveal. We recast prior conditioning as a design problem and study PriorAdapt, a three-axis design space (entry point, gating granularity, and prior-pathway fallback/initialization) instantiated by three members: input-channel concatenation (PriorAdapt-CC), bottleneck dual-encoder fusion with a presence switch (PriorAdapt-BDE), and dense reliability-gated decoder fusion (PriorAdapt-DRG). Under a matched training budget across three adaptive-radiotherapy benchmarks, the best member depends on the prior's failure mode. Simple input fusion attains the best clean-prior Dice, most clearly on prior-rich benchmarks where the image-only baseline leaves headroom, yet falls below the image-only floor on 11 of 15 corruption cells (4 by more than one patient-level standard error), whereas the presence-aware members BDE and DRG show no meaningful floor violations. A cheap presence switch (BDE) is therefore the practical default, while per-voxel reliability gating (DRG) may be worth its added cost only when the prior is present yet locally wrong, where it matches rather than significantly beats the cheaper switch. Code: https://github.com/ChengyinLee/PriorAdapt",
+  "abstract_ja": "",
+  "authors": [
+    "Chengyin Li",
+    "Qisheng He",
+    "Doris N. Rusu",
+    "Rafi Ibn Sultan",
+    "Anna Lavrova"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/ChengyinLee/PriorAdapt",
+  "hasCode": true,
+  "id": "arxiv-2612.35931",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Patient-specific mask priors are increasingly available in adaptive medical segmentation, but their deployment-time reliability is non-stationary: a prior may be accurate for one case and stale,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation",
+  "url": "https://arxiv.org/abs/2612.35931",
+  "use_case": ""
+}

@@ -1,0 +1,25 @@
+{
+  "abstract": "Reasoning frameworks from Chain-of-Thought to Tree-of-Thoughts are constructive: they build an answer step by step, so a single early error cascades and is rarely caught. We propose Equilibrium of Thoughts (EoT), which reframes reasoning as stabilization under adversarial probing: generate an answer, attack it for the single strongest objection, revise if the attack lands, and repeat until the critic concedes. The accepted answer is the reasoning equilibrium, motivated by fixed-point, argumentation, and game-theoretic perspectives. Our central finding concerns who should attack. Self-critique helps, but the bottleneck is the critic. Holding the reasoner fixed and varying only the adversary, we show a strong cross-model critic gives the largest gains: it rescues a weak reasoner (+20 on AIME for a 32B model) and lets critic capability substitute for reasoner capability, while a same-family critic helps less, and of two equally accurate critics the one whose errors overlap less with the reasoner's helps more. This prompt-only recipe helps across math, science, code, and multi-hop QA, including benchmarks where multi-agent debate degrades accuracy, and with a self-critic it is statistically indistinguishable from debate at about 60% of its tokens. Finally, EoT wraps an initializer instead of replacing it: composed on Tree-of-Thoughts with the same critic, it reaches 93.3 on AIME-2024 (86.7 for ToT alone), at the cost of tree search. Adversarial critique thus complements constructive reasoning: the stronger the initializer, the higher EoT reaches.",
+  "abstract_ja": "",
+  "authors": [
+    "Ning Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35826",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Reasoning frameworks from Chain-of-Thought to Tree-of-Thoughts are constructive: they build an answer step by step, so a single early error cascades and is rarely caught. We propose Equilibrium of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Equilibrium of Thoughts: Reasoning as Iterative Stabilization Under Adversarial Probing",
+  "url": "https://arxiv.org/abs/2612.35826",
+  "use_case": ""
+}

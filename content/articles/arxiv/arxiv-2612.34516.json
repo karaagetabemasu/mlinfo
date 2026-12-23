@@ -1,0 +1,35 @@
+{
+  "abstract": "Sparse autoencoders (SAEs) learn sparse decompositions of neural network activations through reconstruction and sparsity objectives, supporting concept discovery, model interpretation, and steering through feature interventions. A common limitation of SAEs is that they can learn different codes for semantically related regions. To account for this problem, we introduce Consistent SAE (CoSAE), which augments patch-level SAE training with a semantic contrastive objective. Using patch affinities from a frozen DINO teacher as a proxy for semantic relatedness, CoSAE encourages similar sparse codes for related patches and dissimilar sparse codes for unrelated patches within each image. Within a Matryoshka SAE, we apply this objective to selected nested prefixes, leaving the final group of concepts without direct semantic supervision to retain capacity for patch-specific variation. We extensively evaluate CoSAE across several datasets and tasks using complementary measures of concept quality, spatial localization, and representation consistency. CoSAE improves both Locality and Locality consistency over the baselines, and substantially increases representation consistency within and across images. The learned concepts enable more successful steering of downstream vision-language models while requiring interventions on fewer concepts than the baselines. More broadly, this work suggests that external semantic signals can be a practical lever for shaping what SAEs learn, beyond reconstruction and sparsity alone.",
+  "abstract_ja": "",
+  "authors": [
+    "Eyad Alshami",
+    "Ada Görgün",
+    "Robin Hesse",
+    "Jonas Fischer",
+    "Wolfgang Stammer"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34516",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Sparse autoencoders (SAEs) learn sparse decompositions of neural network activations through reconstruction and sparsity objectives, supporting concept discovery, model interpretation, and steering…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency",
+  "url": "https://arxiv.org/abs/2612.34516",
+  "use_case": ""
+}

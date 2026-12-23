@@ -1,0 +1,35 @@
+{
+  "abstract": "Multi-image reasoning requires multimodal large language models (MLLMs) to integrate visual evidence across images. However, how cross-image interaction shapes the visual representations used for generation remains unclear. We examine this interaction through visual Keys and Values, which govern how text queries attend to and aggregate visual information. We observe that cross-image interaction changes both components: disabling its induced change in either one lowers accuracy. Describing later-image Keys and Values as coefficients along directions defined by earlier images, we find that cross-image interaction makes more of these coefficients negative. Removing or reversing the negative reconstruction terms in the current representation progressively weakens support for the correct answer. This degradation serves as an effective reference branch for Key-Perturbed Contrastive Decoding (K-PCD) and Value-Perturbed Contrastive Decoding (V-PCD), two training-free methods that contrast original predictions against internally perturbed visual branches at inference time. Across seven models from three families and four multi-image benchmarks, K-PCD and V-PCD achieve the two highest average accuracies and outperform state-of-the-art baselines in cross-model average accuracy on three of four benchmarks. Code is available at https://github.com/comeandcode/Perturbed-KV-Contrastive-Decoding-MultiImage-MLLM.",
+  "abstract_ja": "",
+  "authors": [
+    "Yiyang Liu",
+    "Qifan Wang",
+    "James Chenhao Liang",
+    "Dongfang Liu",
+    "Ying Nian Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/comeandcode/Perturbed-KV-Contrastive-Decoding-MultiImage-MLLM",
+  "hasCode": true,
+  "id": "arxiv-2612.36105",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multi-image reasoning requires multimodal large language models (MLLMs) to integrate visual evidence across images. However, how cross-image interaction shapes the visual representations used for…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning",
+  "url": "https://arxiv.org/abs/2612.36105",
+  "use_case": ""
+}

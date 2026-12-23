@@ -1,0 +1,27 @@
+{
+  "abstract": "Agentic reinforcement learning (RL) and multi-turn rollout workloads generate batches of trajectories that share long prefixes, naturally forming prefix trees. While recent tree-attention kernels already achieve FlashAttention-level hardware utilization in both forward and backward passes, training directly on a full prefix tree still exceeds GPU memory because activations scale with the total unique tokens in the tree. To address this memory bottleneck with small, controllable overhead, we introduce TreeChunk, which generalizes chunked backpropagation to prefix trees and pairs it with a memory-aware dynamic programming (DP) planner. TreeChunk schedules variable-length DFS-ordered spans in reverse order, building shared ancestor KV caches once and releasing each branch's activations immediately after its gradients finish. Across real agentic RL rollout trees and four Qwen3 model scales (0.6B to 8B) under a unified GPU memory budget, TreeChunk achieves 7.76x-9.19x training speedup over dense sequence packing, 1.06x-1.24x over SplitTree, and 1.12x-1.35x over AReaL-DTA (Adaptive B), while incurring only 0.7%-1.9% extra prefix-forward time overhead.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiarui Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35191",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Agentic reinforcement learning (RL) and multi-turn rollout workloads generate batches of trajectories that share long prefixes, naturally forming prefix trees. While recent tree-attention kernels…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation",
+  "url": "https://arxiv.org/abs/2612.35191",
+  "use_case": ""
+}

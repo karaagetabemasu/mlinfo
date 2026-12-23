@@ -1,0 +1,34 @@
+{
+  "abstract": "Production LLM agents emit large volumes of tool-use traces, most of which repeat a small number of underlying procedures. We present ETHOGRAM, a system that clusters agent traces by their executed behavior, the ordered sequence of tool calls, rather than by the user request that triggered them, to distill redundant traffic into representative scenario candidates and surface traces that match no known behavior as potential drift for review. Two difficulties shape the design. Execution order carries signal, so we embed each tool call separately and align traces with Dynamic Time Warping (DTW); a controlled comparison shows order-agnostic optimal transport and retry-penalizing edit distance both do worse. And with no ground-truth labels, we validate with a label-free suite spanning three independent families (structure from the raw calls, a held-out cross-modal check on user text the clusterer never sees, and an LLM-perceptual audit), plus a matched-coverage test that separates real gains from methods that merely cluster fewer traces. On two production corpora from different agent architectures, per-call embedding with DTW raises tool-set contrast, an embedding-independent measure of how much more tool vocabulary traces share within a cluster than across clusters, by about 24% over the deployed baseline, and in production it distills recurring traffic into a few hundred candidate regression scenarios.",
+  "abstract_ja": "",
+  "authors": [
+    "Harsh Amin",
+    "Evren Yortucboylu",
+    "Vishaal Kapoor",
+    "Sarthak Ahuja",
+    "Mariam Dundua"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35583",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Production LLM agents emit large volumes of tool-use traces, most of which repeat a small number of underlying procedures. We present ETHOGRAM, a system that clusters agent traces by their executed…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "ETHOGRAM: Clustering Tool-Use Traces by Executable Behavior",
+  "url": "https://arxiv.org/abs/2612.35583",
+  "use_case": ""
+}

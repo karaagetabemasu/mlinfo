@@ -1,0 +1,26 @@
+{
+  "abstract": "We propose an estimator for multivariate nonlinear Hawkes processes, in which past events may excite or inhibit future ones. It keeps the flexibility of neural networks but, unlike neural temporal point process models, retains interpretable kernels and branching ratios, and it replaces nonconvex training by a convex program. The kernels and the possibly time-varying base intensities are single hidden layer networks whose hidden weights are drawn at random and frozen, as in an extreme learning machine, so the predictor is linear in the output weights. Under the link $\\max(λ, 0)$ the exact log-likelihood is then concave, as for point process generalized linear models, and Newton's method maximizes it in a few steps. With a probit activation the compensator splits into a closed-form term and the negative mass of the predictor, which an adaptive grid evaluates with a certified error bound. The final Newton matrix gives standard errors for the branching ratios and pointwise bands for the kernels at no extra cost, and in simulations the intervals for the branching ratios cover at close to their nominal level under both excitation and inhibition. In held-out comparisons with the tick library, the estimator is more accurate than the expectation maximization estimator on smooth kernels, and than the Wiener-Hopf estimator under inhibition, which the learners restricted to nonnegative kernels cannot represent. On two bivariate processes it has the lowest kernel error of all learners, and keeping the negative mass rather than dropping it lowers that error by up to 47% under inhibition. On the benchmarks of the neural network model NNNH, where we refit it, the estimator is at least as accurate and two to three orders of magnitude faster. It is available in the open-source package hawkelm.",
+  "abstract_ja": "",
+  "authors": [
+    "Jashwanth Mummalaneni",
+    "Shashi Jain"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.33560",
+  "likes_count": 0,
+  "publishedAt": "2026-12-20",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "We propose an estimator for multivariate nonlinear Hawkes processes, in which past events may excite or inhibit future ones. It keeps the flexibility of neural networks but, unlike neural temporal…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "An Extreme Learning Machine for Nonlinear Hawkes Processes",
+  "url": "https://arxiv.org/abs/2612.33560",
+  "use_case": ""
+}

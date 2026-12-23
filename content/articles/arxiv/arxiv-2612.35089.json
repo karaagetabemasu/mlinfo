@@ -1,0 +1,34 @@
+{
+  "abstract": "Large language models have enabled Text-to-CAD systems that generate editable parametric models from natural-language descriptions. However, these systems are evaluated mainly in terms of program executability, geometric similarity, or visual plausibility. It therefore remains unclear whether a generated model can enter a simulation workflow and remain structurally reliable under load. We present PhysCAD, a framework in which a single pipeline, comprising program execution, volumetric meshing, and static finite-element analysis, serves as both the evaluation criterion and the source of the training signal. As the evaluation criterion, the pipeline underlies PhysCAD-Bench, a benchmark that pairs a simulation-screened corpus of text descriptions, CadQuery programs, and reference models with a unified evaluation protocol. The protocol measures pipeline reachability, geometry consistency, and Strict Static Pass, a static reliability criterion that combines solver completion, safety factors, and a displacement limit. As the source of the training signal, the same pipeline is run offline, and the outcomes are converted into preference pairs. Supervised fine-tuning first establishes an executable CadQuery prior, and Direct Preference Optimization then enables a discrete program generator to learn from non-differentiable finite-element feedback without any simulator calls during gradient updates. On 1,200 test prompts, the resulting model, PhysCAD-DPO, achieves a Strict Static Pass rate of 78.5%, compared with 60.0% after supervised fine-tuning. The proportion of outputs satisfying both the static and geometric criteria increases from 35.0% to 50.8%. PhysCAD provides a reproducible basis for evaluating and improving simulation-compatible Text-to-CAD generation under a controlled static-analysis protocol.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhijing Yang",
+    "Jiahan Chen",
+    "Jiasheng Xue",
+    "Fence Yuan",
+    "Yin Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35089",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Large language models have enabled Text-to-CAD systems that generate editable parametric models from natural-language descriptions. However, these systems are evaluated mainly in terms of program…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+  "url": "https://arxiv.org/abs/2612.35089",
+  "use_case": ""
+}

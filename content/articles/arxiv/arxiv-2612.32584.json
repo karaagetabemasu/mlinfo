@@ -1,0 +1,31 @@
+{
+  "abstract": "Activation steering typically adds a vector to the residual stream. Hybrid language models carry a matrix-valued recurrent state, which persists across tokens and is read out by the current query. We study this state as a steering site, an approach we call Hybrid Steering (HyS), and compare it with Contrastive Activation Addition (CAA) in the residual stream. Steering matrices, obtained as mean state differences between contrasting texts, are low-rank. A single additive write fades as the model reads further context, so we introduce a clamp: a delta-rule write that holds the state's projection on the leading key directions fixed at every token. HyS combines up to five concepts without subset-specific retuning and better preserves their individual effects than CAA. It is more selective than CAA as well: when the answer language is changed, it rewrites the prose but leaves generated code intact. Recurrent states are therefore a natural site for controlling hybrid models, with more adaptive and composable behaviour than residual steering.",
+  "abstract_ja": "",
+  "authors": [
+    "Stepan Epifantsev",
+    "Viacheslav Chaunin",
+    "Vladimir Luzin",
+    "Petr Tsyganov",
+    "Elena Tutubalina"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32584",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Activation steering typically adds a vector to the residual stream. Hybrid language models carry a matrix-valued recurrent state, which persists across tokens and is read out by the current query.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Beyond the Residual Stream: Concept Steering through Recurrent States",
+  "url": "https://arxiv.org/abs/2612.32584",
+  "use_case": ""
+}

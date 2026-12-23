@@ -1,0 +1,29 @@
+{
+  "abstract": "Kolmogorov--Arnold networks (KANs) replace the linear maps and fixed activations of a multilayer perceptron (MLP) with learned univariate functions on every edge. This seems a natural fit for tabular data, but the evidence that they outperform a well-tuned MLP is mixed. We compare KANs with MLPs and XGBoost, each tuned over size, learning rate and regularization, on 18 tables of up to ten million rows. We regularize the KAN by the curvature penalty of penalized splines, applied to every B-spline edge function, and find that this penalty is what lets the KAN surpass the MLP. On HIGGS, the penalized KAN reaches a test accuracy of 0.7956 against 0.7887 for the best tuned MLP and 0.7801 for XGBoost, and without the penalty it falls below the MLP. More broadly, when the penalized KAN wins depends on the representation of the inputs. Five of our datasets come in matched versions that describe the same events either by raw measurements or by features derived from them, and in all five the lead of the KAN over the MLP is larger on the raw version, where it persists or grows, than on the derived one, where it vanishes or reverses; on HIGGS, the KAN reaches 0.7943 from the 21 raw features alone. On datasets with engineered features, counts or categorical codes, the KAN typically ties or loses. Training on a hierarchy of refined knot grids reduces sensitivity to the penalty weight and improves reliability across seeds in our comparisons. Where the KAN wins by the largest margins, it uses 5 to 23 times fewer parameters and reaches the MLP's validation score 3 to 12 times sooner.",
+  "abstract_ja": "",
+  "authors": [
+    "Ben S. Southworth",
+    "Daniel McBride",
+    "Annie Lu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35972",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Kolmogorov--Arnold networks (KANs) replace the linear maps and fixed activations of a multilayer perceptron (MLP) with learned univariate functions on every edge. This seems a natural fit for tabular…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "tabular"
+    ],
+    "task": []
+  },
+  "title": "Curvature-Regularized KANs Outperform Tuned MLPs on Raw Tabular Features",
+  "url": "https://arxiv.org/abs/2612.35972",
+  "use_case": ""
+}

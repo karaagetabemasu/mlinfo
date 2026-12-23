@@ -1,0 +1,29 @@
+{
+  "abstract": "PSMA PET/CT characterizes the whole-body tumor burden of patients with prostate cancer, and changes in PET biomarkers such as metabolic tumor volume and total lesion glycolysis between a baseline and a follow-up scan reflect treatment response. Registering these scans enables lesion-by-lesion comparison, provided that the estimated transform aligns the anatomy without altering lesion volume or uptake. We propose a lesion-preserving registration framework for this task and evaluate it in the Learn2Reg 2026 PSMAReg challenge. After rigid alignment, a dual-stream, coarse-to-fine network predicts a residual diffeomorphic deformation from the CT images, registering a whole-body pair in about 20 s without deformable per-pair optimization. We constrain the deformation with an inverse-consistency term and a lesion-Jacobian term that penalizes local volume changes within PET lesions. Ablations on held-out subjects show that the inverse-consistency term stabilizes training and that the lesion penalty roughly halves biomarker errors at a small cost in organ overlap. On the challenge test set, our method ranks third in registration accuracy and joint third in deformation regularity, but its comparatively weak biomarker preservation places it seventh of 16 teams overall. A lesion-level analysis on held-out subjects suggests that this weakness relates to lesion visibility: the lesion penalty halves errors for lesions visible on CT but reduces them much less for lesions that CT does not show. Code is available at https://github.com/Fjr9516/amortized-psma-reg.",
+  "abstract_ja": "",
+  "authors": [
+    "Jingru Fu",
+    "Yining Jiao",
+    "Malte Hoffmann"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "https://github.com/Fjr9516/amortized-psma-reg",
+  "hasCode": true,
+  "id": "arxiv-2612.34024",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "gan",
+  "summary": "PSMA PET/CT characterizes the whole-body tumor burden of patients with prostate cancer, and changes in PET biomarkers such as metabolic tumor volume and total lesion glycolysis between a baseline and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Keep the Lesion, Move the Body: Volume-Preserving Deep Registration for Longitudinal PSMA PET/CT",
+  "url": "https://arxiv.org/abs/2612.34024",
+  "use_case": ""
+}

@@ -1,0 +1,25 @@
+{
+  "abstract": "A model can rank high-rated reviews above low-rated ones yet predict nearly every rating as low. We examined this discrepancy in Bilge-9B-base and Qwen3-8B-Base using 7,200 Turkish movie, product and hotel reviews in matched pairs and 2,400 additional movie and product reviews. We compared two ways of combining prompts. One varied the class assigned to each letter and the other varied the order of the options. Each fixed decision used four queries. In a prespecified comparison on the additional reviews, varying the assignment improved balanced accuracy by 26.72 percentage points more for Bilge than for Qwen on movies (97.5% interval 24.68-28.71) and by 22.00 points more on products (19.44-24.47). Qwen retained higher balanced accuracy under both strategies. In exploratory analyses at a zero threshold, averaging log probability ratios for Turkish words shifted the accuracy gap toward Bilge across nine prompt pairs per domain. Bilge led in 11 of the 18 comparisons. Exchanging which task wording preceded the review changed the winner in both domains. With the original prompts on products, a cutoff from earlier reviews raised Qwen's word-based balanced accuracy from 55.98% to 90.51% without changing its ranking of reviews. These results show why evaluations should report how the scores order reviews, how the cutoff assigns classes and which prompt decisions the reported accuracy averages.",
+  "abstract_ja": "",
+  "authors": [
+    "Ismail Burak Yavru"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34340",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A model can rank high-rated reviews above low-rated ones yet predict nearly every rating as low. We examined this discrepancy in Bilge-9B-base and Qwen3-8B-Base using 7,200 Turkish movie, product and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Bilge or Qwen? How Response Formats and Decision Thresholds Shape Rating Predictions from Turkish Reviews",
+  "url": "https://arxiv.org/abs/2612.34340",
+  "use_case": ""
+}

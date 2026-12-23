@@ -1,0 +1,33 @@
+{
+  "abstract": "We present OmniCone, a framework for omnidirectional flight on small aerial robots. A single compact panoramic free-space field supports local guidance, trajectory generation, and verification. For each angular cone, an ordinal survival function estimates the probability that free space extends to a queried distance. We reduce swept-volume containment in this field to one distance comparison per intersected cone and bound the additional clearance required by finite angular and radial resolution. From four fisheye images, a network predicts the field and proposes stopping trajectories using 2.8\\,GMAC per frame. A verification-aware loss penalizes candidates that exceed the predicted bounds. We train the network solely on simulated scenes and public panoramas and deploy it without fine-tuning on the test scenes. We conducted real-world flight experiments in a parking garage and building passages unseen during training. Our quadrotor flew safely at speeds up to 3.1\\,m/s. On board, a single low-power RK3588 chip with a 6-TOPS neural processor ran OmniCone at 10\\,Hz alongside visual--inertial odometry and flight control. OmniCone reached the goal without collision in 95.0\\,\\% of 160 closed-loop tasks in Gaussian-splatting twins of eight real scenes, compared with 80.0\\,\\% for the best of seven baselines. We will open-source our implementation at https://github.com/kafeiyin00/OmniCone",
+  "abstract_ja": "",
+  "authors": [
+    "Jianping Li",
+    "Pengfei Wan",
+    "Shaonan Yu",
+    "Xinhang Xu",
+    "Hongmin Shen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/kafeiyin00/OmniCone",
+  "hasCode": true,
+  "id": "arxiv-2612.33360",
+  "likes_count": 0,
+  "publishedAt": "2026-12-20",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "We present OmniCone, a framework for omnidirectional flight on small aerial robots. A single compact panoramic free-space field supports local guidance, trajectory generation, and verification.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight",
+  "url": "https://arxiv.org/abs/2612.33360",
+  "use_case": ""
+}

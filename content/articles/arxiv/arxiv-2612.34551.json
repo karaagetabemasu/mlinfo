@@ -1,0 +1,28 @@
+{
+  "abstract": "Safe quadruped locomotion on uncertain terrain requires online adaptation of stochastic exploration without driving the robot toward unsafe states. We present GWO-SVPIO, an STL-guided adaptive exploration framework that tunes the action-noise variance $σ^2$ applied around a fixed locomotion policy, using Signal Temporal Logic (STL) robustness as the fitness signal. A Grey Wolf Optimizer (GWO) provides a lightweight, gradient-free instantiation; the framework is optimizer-agnostic and drops onto existing sampling-based controllers without redesign. In simulation on the ANYmal-C quadruped (NVIDIA Newton, 500 scenarios per terrain), GWO-SVPIO achieves mean STL robustness $\\barρ= +0.140$, $+0.238$, $+0.007$, and $-0.627$ on flat, rough, slope, and slippery terrain, with satisfaction rates of 70.6%, 100%, 73.4%, and 0%. The slippery condition ($μ= 0.15$) remains unsatisfied by all tested methods, but GWO-SVPIO degrades most gracefully. We distil the GWO expert into a 55,681-parameter network that predicts $σ^{*2}$ with $R^2 = 0.62$ in 0.12ms on an L40S GPU. On a real Unitree Go2 Air, a command-level deployment over 60 flat-ground trials walks 12.9% farther than the MPPI/Pure-Policy analogue and 6.4% farther than ColoredMPPI while preserving body-height and tilt margins.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohsen Omidi",
+    "Bryan Duggan",
+    "Maria Chiara Leva",
+    "Brian Vaughan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34551",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Safe quadruped locomotion on uncertain terrain requires online adaptation of stochastic exploration without driving the robot toward unsafe states. We present GWO-SVPIO, an STL-guided adaptive…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion",
+  "url": "https://arxiv.org/abs/2612.34551",
+  "use_case": ""
+}

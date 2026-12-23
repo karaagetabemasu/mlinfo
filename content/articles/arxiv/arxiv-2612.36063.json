@@ -1,0 +1,33 @@
+{
+  "abstract": "Vision-language models (VLMs) are built on large language models (LLMs) and inherit their knowledge of the world. However, this memorized knowledge often overrides what the image shows: given a peacock with three legs, VLMs still answer two. Existing mitigation methods treat this as a vision problem, modifying the visual input or the attention to visual tokens. Yet, they barely reduce such errors. In this work, we show that VLMs can learn to follow the image from text alone, without seeing a single image during training. Our key finding is that the failure arises inside the language model: by blocking its access to the image layer by layer, we locate a band of middle layers, the knowledge retrieval (KR) region, where the answer switches to the memorized fact. Building on this finding, we introduce PriorFlat, a LoRA adapter that trains only the KR region on 160 synthetic text facts, teaching the model to trust the stated in-text evidence (e.g., \"this eyeglass is made of wood\") over its memory. Across three VLMs and five benchmarks, PriorFlat improves accuracy on images that contradict common knowledge in every setting, by up to 27.0%, while five existing methods change it by at most 2.23%. The gains extend to attribute types never seen in training (counts, colors, and sizes). Training the same adapter on non-KR regions is less effective. To our knowledge, PriorFlat is the first to reduce this failure through identification of KR region for each model and by light-weight text-only training exclusively within it to flatten answer probabilities in the absence of supporting image evidence, offering a new direction to mitigate knowledge-driven hallucination in VLMs.",
+  "abstract_ja": "",
+  "authors": [
+    "Ding Zhang",
+    "Khai-Nguyen Nguyen",
+    "Yuyang Cheng",
+    "Deepak Kumar Pokkalla",
+    "Rizal Fathony"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36063",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Vision-language models (VLMs) are built on large language models (LLMs) and inherit their knowledge of the world. However, this memorized knowledge often overrides what the image shows: given a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.36063",
+  "use_case": ""
+}

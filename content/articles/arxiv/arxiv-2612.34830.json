@@ -1,0 +1,33 @@
+{
+  "abstract": "Pretrained vision-language-action (VLA) policies handle routine manipulation, while precision-critical stages often require corrective experience. We introduce PARIS, a physical agent-in-the-loop recursive improvement system that connects on-demand teaching to teacher-free deployment. A phase classifier trained on human warmup annotations switches between the VLA and a lightweight RL Token (RLT) policy during online training and deployment. A separate request head asks for help at difficult RLT states only during the critical stages of online training. A multimodal teacher agent observes the scene, examines policy proposals, and executes short corrections with physical feedback. An execution-aligned interface records the actions that actually ran across takeovers and handbacks. These interactions update the RLT policy and the experience stored in task memory, while VLA and teacher weights remain frozen. To handle corrections of varying quality, we reuse the existing critic to estimate teacher-agent advantage and adjust strictly positive teacher-action behavioral cloning weights, while retaining VLA support regularization on autonomous actions. Deployment retains VLA, RLT and the phase classifier, with no teacher calls or teacher-token costs. Full PARIS achieves 247/250 teacher-disabled successes from full-task initial states across four physical task families and simulated peg insertion, averaging 98.8% versus 76.8% for geometric support behavior regularization (GSBR) without corrections and 73.2% for the task-finetuned base policy.",
+  "abstract_ja": "",
+  "authors": [
+    "Tongqing Chen",
+    "Hang Wu",
+    "Jiasen Wang",
+    "Guozhao Huang",
+    "Jia Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34830",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Pretrained vision-language-action (VLA) policies handle routine manipulation, while precision-critical stages often require corrective experience. We introduce PARIS, a physical agent-in-the-loop…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation",
+  "url": "https://arxiv.org/abs/2612.34830",
+  "use_case": ""
+}

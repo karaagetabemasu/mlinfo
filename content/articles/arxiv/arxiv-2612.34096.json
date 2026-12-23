@@ -1,0 +1,33 @@
+{
+  "abstract": "Memory is essential for long-horizon manipulation, where past observations help vision-language-action (VLA) models distinguish visually similar situations that require different actions. Existing designs face a trade-off between preserving temporal detail and keeping visual history efficient to access. Sparse keyframes can miss intervening events, while dense video histories accumulate redundant frames and become costly to process. We introduce WeaveMem, a streaming visual memory that organizes demonstration and execution histories into blocks, pairing visual anchors with compact tokens for subsequent changes. Given an anchor frame and its interval frames, DynEx produces these tokens and is trained with latent video reconstruction and motion supervision. New observations extend the active block until the next anchor, allowing WeaveMem to reuse cached features and key-value states along stable prefixes. The training-free DynSelect uses current views, instruction, and robot state to select blocks for action prediction while retaining the full history for later decisions. On RoboMME and MIKASA-Robo-VLA-30, WeaveMem achieves 61.17% and 30.67% success, respectively, and transfers to a physical Dual YAM bimanual robot. In a RoboMME ablation, adding interval dynamics improves mean success by 15.88 percentage points over keyframes alone, with gains in all four task categories. Jointly scaling training data and updates raises RoboMME success to 85.00%, while current-only and keyframe baselines plateau earlier. At inference, WeaveMem also improves readout efficiency: history KV reuse and selection of nine history blocks yield a $1.68\\times$ speedup over full-history recomputation, with a 4.75-percentage-point drop in success.",
+  "abstract_ja": "",
+  "authors": [
+    "Duo Xu",
+    "Ziyu Wei",
+    "Ziqin Wang",
+    "Jie Hu",
+    "Jiahao Xie"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34096",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Memory is essential for long-horizon manipulation, where past observations help vision-language-action (VLA) models distinguish visually similar situations that require different actions. Existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "WeaveMem: Scalable Streaming Memory with Interval Dynamics",
+  "url": "https://arxiv.org/abs/2612.34096",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a transformer block respond to batching in opposite ways. The shared-weight fully connected (FC) layers share weights across requests and become compute-bound as the batch grows, while the private-KV attention operators stream a KV cache that is private to each request and remain memory-bound regardless of batch size. Executed sequentially, each class leaves idle exactly the resource the other needs. Current designs answer this by assigning the two classes to separate specialized devices, but resources cannot be shared across devices, so each must be provisioned for the peak demand of its own class. We present Duet, a hardware-software co-design that serves both classes on a single array. Duet introduces a fissionable systolic array, whose row-wise fission lines partition the array into fragments matched to the batched GEMMs of the FC layers and the per-request GEMVs of the attention operators; an inner-block pipeline, which decomposes a transformer block into four stages so that the two classes of different micro-batches overlap on one core; and a co-design exploration that searches the fission-line placement jointly with the schedule, attaining near-flexible performance with roughly one fifth of the lines. The execution time of a block thus shifts from the sum of the two stages toward their maximum, a gain drawn entirely from the compute and bandwidth bubbles that sequential execution leaves behind. Across four LLMs, Duet achieves average speedups of 13.29x over a systolic array and 1.73x over SAGAR, while reducing energy by 70.25% and 25.99% respectively. On a production serving trace, it further lowers the mean per-token latency by 12.5x over SAGAR.",
+  "abstract_ja": "",
+  "authors": [
+    "Cong Guo",
+    "Xuanzeng Song",
+    "Bowen Duan",
+    "Haoxuan Shan",
+    "Chiyue Wei"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35933",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Duet: Harmonizing Compute and Memory Demands for LLM Decoding",
+  "url": "https://arxiv.org/abs/2612.35933",
+  "use_case": ""
+}
