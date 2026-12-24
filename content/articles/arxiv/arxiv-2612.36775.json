@@ -1,0 +1,29 @@
+{
+  "abstract": "SLAM pose revisions can change what a saved depth observation says about a surface's presence. Because clipped log-odds accumulation is non-invertible, correcting an earlier update cannot generally be reduced to subtracting it from the final score. Full replay restores consistency but repeats comparisons whose contributions may remain unchanged. Frame-wide motion thresholds skip work, yet the same revision can leave evidence unchanged on a smooth surface and alter it at a depth boundary. We introduce Certified Evidence Reuse, which certifies unchanged region-keyframe contributions and recomputes the remainder before replaying the clipped histories. For fixed surface geometry, eight-corner projective bounds and lazily populated multiradius depth summaries test local invariance. Certification is conditional on conservative numerical enclosures of the implemented scorer, with recalculation when its conditions fail. Across 50,000 adversarial trials, all 42,823 skipped contributions matched full replay exactly. Native RTAB-Map evaluations on TUM RGB-D and sensor-adapted ETH3D also recorded zero contribution differences. On ten dense TUM configurations with neighborhood scoring, certification reduces aggregate memory-maintenance time by 42.17% against optimized full replay and 36.22% against the fastest of three exact baselines selected per configuration, winning six of ten against the latter. In aggregate across these ten dense TUM configurations, it outperforms all four tested 1 mm accumulated-motion settings in runtime and replay fidelity. Across four sensor-adapted ETH3D neighborhood-scoring suites, aggregate speedups over hindsight range from 1.250x to 1.470x, with 15 of 16 wins. On two held-out dense recordings, a development-selected threshold matches certification's false and missed removal counts despite score and subpatch-class disagreements.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohamed Gallai",
+    "Azaz-Ur-Rehman Nasir",
+    "Anwar Elhadad"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36775",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "SLAM pose revisions can change what a saved depth observation says about a surface's presence. Because clipped log-odds accumulation is non-invertible, correcting an earlier update cannot generally…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions",
+  "url": "https://arxiv.org/abs/2612.36775",
+  "use_case": ""
+}

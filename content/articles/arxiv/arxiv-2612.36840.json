@@ -1,0 +1,30 @@
+{
+  "abstract": "Universal Cross-Domain Retrieval (UCDR) aims to retrieve relevant images from unseen domains and categories, requiring generalization under both domain and semantic shifts. Recent methods improve UCDR by learning or simulating source-domain prompt components, but such source-based adaptation may still entangle class semantics with domain-specific visual cues. We instead propose CAPT (Cross-modal Anchored Prompt Tuning), a parameter-efficient framework that adapts a fully frozen CLIP backbone without domain-specific prompts or backbone fine-tuning. The key module, DSIP (Deep Self-Instance Prompting), reads out layer-wise instance-specific visual prompts from CLIP's frozen text-class anchors, constraining per-image adaptation to convex combinations of those anchors rather than to free visual features or source prompts. For cross-domain feature alignment, PACE (Per-sample Alignment via Cross-domain Gap Estimation) routes each sample between contrastive alignment and prototype anchoring using a residual domain gap, measured by the similarity difference between same-domain and cross-domain class prototypes. Routing on this gap removes the hand-tuned loss weight between the two objectives and chiefly protects UdCDR retrieval. Across DomainNet, Sketchy, and TU-Berlin, CAPT sets a new state of the art on the Unseen and Mixed protocols with only 1.35M trainable parameters. Code is available at https://github.com/pcmin03/CAPT.",
+  "abstract_ja": "",
+  "authors": [
+    "Chanmin Park",
+    "Minyoung Kang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/pcmin03/CAPT",
+  "hasCode": true,
+  "id": "arxiv-2612.36840",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Universal Cross-Domain Retrieval (UCDR) aims to retrieve relevant images from unseen domains and categories, requiring generalization under both domain and semantic shifts. Recent methods improve…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "CAPT: Cross-modal Anchored Prompt Tuning for Universal Cross-Domain Retrieval",
+  "url": "https://arxiv.org/abs/2612.36840",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Visual navigation seeks continuous closed-loop generation of safe, coherent, executable trajectories from onboard visual observations. Diffusion-based navigation policies commonly generate sequences of motion increments, causing inference errors to accumulate and impair executability and geometric quality of generated trajectories. We propose ArcDP, an absolute-representation-centered diffusion policy for visual navigation. While preserving the global geometric correlations of trajectory points during training and generation, it eliminates the error accumulation introduced by incremental representation, enabling training, inference, and execution to operate around the same trajectory object. To guide trajectory generation, we construct a novel Ordered Trajectory Bridge (OTB) according to navigation conditions, introducing coarse-grained geometric priors into candidate initialization and training. Multi-source training samples are organized by geometric resampling and normalization, enabling the model to learn the geometric characteristics within a unified problem space, and generate diverse candidate trajectories. An execution adaptation module is then designed to perform local geometric refinement, providing a feasible track intended for robot dimensions and motion constraints. On the PointGoal task in Scene-N1, ArcDP ranks highest in overall success rate (SR: 77.7%) and success weighted by path length (SPL: 74.5%) among the state-of-the-art methods compared. In the NoGoal exploration task, its exploration area and episode duration also remain at a leading level. Indoor and outdoor real-world experiments conducted on the Unitree Go2 and G1 further verify the deployment feasibility of the complete system on quadruped and humanoid robot platforms.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuan Ding",
+    "Bingxu Zhu",
+    "Nan Luo",
+    "Mingbo Zhang",
+    "Yuhan Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36216",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Visual navigation seeks continuous closed-loop generation of safe, coherent, executable trajectories from onboard visual observations. Diffusion-based navigation policies commonly generate sequences…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations",
+  "url": "https://arxiv.org/abs/2612.36216",
+  "use_case": ""
+}

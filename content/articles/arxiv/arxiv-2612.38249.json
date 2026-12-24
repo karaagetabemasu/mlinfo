@@ -1,0 +1,32 @@
+{
+  "abstract": "AI-generated image (AIGI) detection has advanced rapidly, yet on the newest text-to-image models even robust detectors degrade sharply. In this paper, we find that the reconstruction residuals (the difference between a photograph and its autoencoder reconstruction) of different autoencoders share one pattern and differ mainly in amplitude and spatial scale. From this property, we derive a diagnostic, the Residual Scaling Sweep, and a simple remedy. The sweep shows that most detectors trained with existing recipes respond only near the magnitude and the sign of their training residual, and they fail to keep up with recent generators, which leave particularly weak residuals at finer scales. We therefore propose Residual Family Augmentation: the residual is added back to the photograph within a bounded range of magnitudes and at both signs, all labeled fake, plus a second reconstruction pass. The detector then no longer depends on the magnitude or sign of one residual and responds across that range, including the weaker residuals of autoencoders never seen in training. Notably, we find that simply halving the patch of the pretrained backbone, which adds no parameter, restores the residual to scales the backbone retains, and the augmentation reaches its full gain only with the halved patch. Trained on a single older autoencoder, our detector leads seven public detectors by five points or more in mean balanced accuracy over eleven sets from the newest generators, while remaining competitive with the best baseline across public benchmarks. Code and data: https://gwb21.github.io/RFA.",
+  "abstract_ja": "",
+  "authors": [
+    "GeunWoo Bae",
+    "YoungJoon Yoo"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38249",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "image-gen",
+  "summary": "AI-generated image (AIGI) detection has advanced rapidly, yet on the newest text-to-image models even robust detectors degrade sharply. In this paper, we find that the reconstruction residuals (the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders",
+  "url": "https://arxiv.org/abs/2612.38249",
+  "use_case": ""
+}

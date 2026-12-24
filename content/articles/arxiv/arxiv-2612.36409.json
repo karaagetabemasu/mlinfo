@@ -1,0 +1,34 @@
+{
+  "abstract": "Infrared and visible image fusion (IVIF) aims to combine visible appearance and structure with infrared thermal information. Existing methods generally prescribe fusion behavior through predefined objectives, task-specific supervision,or external conditions. However, they generally lack a feed back mechanism that jointly uses source-referenced pixel-and semantic-level supervision to assess and refine the evolving fusion result. To address this, we propose Fuse-Assess-Refine (FAR),a recurrent IVIF framework that implements such feedback through an assess-refine-reassess loop without requiring fused ground truth, task annotations, or external prompts. At each step, the Source-Referenced Pixel Assessor derives evidence and correction directions for visible structure, thermal saliency, and illumination by comparing the current result with reliable source responses. The Semantic Context Encoder learns annotation free semantic context through DINOv2 distillation weighted by cross-modal agreement, and the Evidence-Gated Feature Refiner integrates these signals into multiscale feature updates. The updated result is reassessed to generate guidance for subsequent refinement, forming a recurrent feedback loop. Extensive com parative, downstream, and ablation experiments demonstrate the fusion performance of FAR and validate its source-referenced pixel-and semantic-level self-supervised feedback and recurrent refinement.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuan Ruan",
+    "Yiming Sun",
+    "Jianyu Miao",
+    "Pengfei Zhu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36409",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Infrared and visible image fusion (IVIF) aims to combine visible appearance and structure with infrared thermal information. Existing methods generally prescribe fusion behavior through predefined…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Fuse-Assess-Refine: Recurrent Source-Referenced Self-Feedback for Infrared-Visible Image Fusion",
+  "url": "https://arxiv.org/abs/2612.36409",
+  "use_case": ""
+}

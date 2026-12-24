@@ -1,0 +1,28 @@
+{
+  "abstract": "Preserving language-specific preferences is challenging under language-imbalanced training, especially when preferences conflict across languages. We study this interaction using a controlled preference dataset derived from global opinion data, varying language imbalance and cross-language preference conflict. Across four multilingual LLMs, we compare supervised fine-tuning (SFT) and direct preference optimization (DPO). As imbalance increases, SFT largely preserves the input language but loses preference accuracy, whereas DPO increasingly produces English responses to minority-language inputs, especially under shared preferences. This reveals a multilingual alignment paradox: preference conflict reduces preference accuracy but can protect language fidelity. At an English-to-each-minority ratio of 100:1, conflict reduces English fallback across all four models and raises mean joint language-and-preference accuracy after DPO from 43.2\\% to 62.1\\%. Objective analysis shows that, unlike SFT, within-language DPO comparisons leave output-language probabilities unconstrained, allowing implicit rewards to shift toward English under shared preferences. Under conflict, opposing minority updates sustain stronger residual preference signals that weaken the English preference margin and strengthen the target-language reward advantage for the locally preferred answer. Sparse autoencoder analysis further identifies stronger target-language and weaker English-associated activity under conflict. Intervening on these features reduces English fallback with limited impact on preference accuracy. Our findings suggest that language-selection features are retained with language-specific preferences even under severe imbalance in the alignment process.",
+  "abstract_ja": "",
+  "authors": [
+    "Binwei Yao",
+    "Zhengguang Zhou",
+    "Rheeya Uppaal",
+    "Junjie Hu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36379",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Preserving language-specific preferences is challenging under language-imbalanced training, especially when preferences conflict across languages. We study this interaction using a controlled…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse",
+  "url": "https://arxiv.org/abs/2612.36379",
+  "use_case": ""
+}

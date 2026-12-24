@@ -1,0 +1,33 @@
+{
+  "abstract": "We present MIMIR (Multiple Instance Microscopy Image Registration), a deep learning method that registers whole-slide images in the feature space of a frozen pathology foundation model (UNI). Its clone-warp-re-embed (CWR) training recipe creates registration pairs with known deformations from single slides, so training needs no serial sections or landmark annotations. Trained on 843 hematoxylin and eosin slides, MIMIR lowers the mean target registration error on the Kartasalo prostate stack from 27.3 micrometers after affine pre-registration to 13.6 micrometers, and without its stack prior the accumulated error from 323 to 107 micrometers. Across three stacks, it changes the local tissue shape by only 2.2-3.7% per link, against 15.5-23.0% for VALIS, and folds no section. The stack prior lowers the prostate stack anisotropy from 1.57 to 1.16 and raises the accumulated error to 189 micrometers. Pairwise metrics favour VALIS, yet in the planes perpendicular to the sections it straightens oblique structures into columns, while MIMIR keeps them more coherent. MIMIR accounts for only 5 of the 89 minutes needed to reconstruct the 260-section prostate stack on one GPU. Image loading and feature extraction account for 62 minutes, a cost that can be partially shared with downstream tissue analysis tasks. Without training or checkpoint selection on the images from the Automatic Non-rigid Histological Image Registration (ANHIR) challenge, MIMIR improves 223 of 230 cross-stain pairs over pre-registration and lowers the median relative landmark error from 0.0032 to 0.0024, and a short fine-tune on public cross-stain sections lowers it to 0.0022.",
+  "abstract_ja": "",
+  "authors": [
+    "Roman Kinakh",
+    "Irene Felipe",
+    "Francisco X. Real",
+    "Dariusz Lachowski",
+    "Arrate Muñoz-Barrutia"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38098",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "We present MIMIR (Multiple Instance Microscopy Image Registration), a deep learning method that registers whole-slide images in the feature space of a frozen pathology foundation model (UNI). Its…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "MIMIR: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space",
+  "url": "https://arxiv.org/abs/2612.38098",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "A megakernel executes a computation in one persistent GPU kernel, eliminating gaps between kernel launches. Changing a task boundary or the time at which an operator publishes an output can leave workers idle under a previously effective schedule, reducing bandwidth utilization. We present MAGOS, an autonomous agent that starts from a conventional implementation and jointly optimizes the task graph, operator implementations, and worker schedule. Its optimization harness combines an editable megakernel template with tools to estimate multiprocessor idle time and locate stalls within tasks using warp-level traces. The agent uses these diagnostics to guide edits, checks outputs against a reference, and times execution on the GPU. For schedule edits, the harness varies task costs and benchmarks queues with the same compiled operators. Across 60 configurations on three GPU architectures, MAGOS achieves $1.02\\times$ to $1.45\\times$ decode-step speedups over the faster of tuned vLLM and SGLang, with absolute gains in memory bandwidth utilization of 1.9% to 23.6%.",
+  "abstract_ja": "",
+  "authors": [
+    "Xingbo Gao",
+    "Lingxiao Ma",
+    "Yunchao Jiang",
+    "Ruxia Zhang",
+    "Xiao Ma"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36795",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A megakernel executes a computation in one persistent GPU kernel, eliminating gaps between kernel launches. Changing a task boundary or the time at which an operator publishes an output can leave…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "MAGOS: An Autonomous Megakernel Agent for Jointly Optimizing Task Graphs, Operators, and Schedules",
+  "url": "https://arxiv.org/abs/2612.36795",
+  "use_case": ""
+}

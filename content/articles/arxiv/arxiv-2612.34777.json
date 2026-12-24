@@ -1,18 +1,18 @@
 {
-  "abstract": "Token offsets assign the same length to a keyword and a fragment of an identifier. Should they contribute equally to the distance between a query and a key? We introduce two positional encodings. Distance learns a positive width for each token, accumulates these widths into ordered coordinates shared across layers, and bounds the penalty for separation. Distance-QK lets the query and key jointly adjust this bound. We compare positional rules in hybrid decoders trained on Python or English and in fully global decoders trained on Python. With 30 of 144 heads global at 123M and 40 of 192 at 200M, both methods outperform hybrid RoPE and NoPE at 4K and 16K. At 32K, twice the longest training window, we isolate the two contributions in 123M hybrid models. Replacing physical offsets with learned distances reduces perplexity by 2.40% on Python and 2.59% on English. Conditioning the bound reduces it by a further 2.34% and 3.75%, respectively. Across settings, Distance-QK lowers 32K perplexity by 3.87-8.99% relative to hybrid RoPE and 2.09-5.07% relative to hybrid NoPE. In fully global 123M Python models, Distance-QK reduces 32K perplexity by 3.58% relative to RoPE.",
+  "abstract": "Transformers must balance a preference for nearby tokens with the ability to retrieve relevant information over long contexts. Conventional positional encodings often measure distance by token counts, while unbounded distance penalties can eventually overwhelm even strong content matches. We introduce Distance and Distance-QK, two positional encodings that learn both how far apart tokens are and how much their separation should matter. Distance constructs continuous, content-dependent coordinates shared across layers and bounds the positional penalty to preserve long-range accessibility. Distance-QK further adapts this bound to each query-key pair, enabling selective long-range retrieval while preserving local sensitivity. Among ten positional encoding methods evaluated on Python, Distance achieves the lowest perplexity at 4K and Distance-QK at 16K and 32K. Across Python and English, Distance-QK consistently outperforms matched RoPE and NoPE baselines in all 18 comparisons. Its perplexity continues to improve as context extends beyond the training window, achieving reductions of up to 8.99% over RoPE and 5.07% over NoPE at twice the maximum training length.",
   "abstract_ja": "",
   "authors": [
     "Haokun Zhou"
   ],
-  "category": "nlp",
+  "category": "deep-learning",
   "codeUrl": "",
   "hasCode": false,
   "id": "arxiv-2612.34777",
   "likes_count": 0,
   "publishedAt": "2026-12-21",
   "source": "arxiv",
-  "subcategory": "rag",
-  "summary": "Token offsets assign the same length to a keyword and a fragment of an identifier. Should they contribute equally to the distance between a query and a key?",
+  "subcategory": "transformer",
+  "summary": "Transformers must balance a preference for nearby tokens with the ability to retrieve relevant information over long contexts. Conventional positional encodings often measure distance by token…",
   "summary_ja": "",
   "tags": {
     "learning": [],

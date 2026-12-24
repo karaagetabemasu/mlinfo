@@ -1,0 +1,33 @@
+{
+  "abstract": "Robotic manipulation in biomedical laboratories must accommodate changes in object and equipment layouts while completing tasks within platform-defined deadlines. Demonstration-trained policies often require task-specific trajectories and fine-tuning to extend task coverage. Coding agents offer an alternative by composing reusable robot modules into executable programs, but iterative program synthesis and repeated test-time reasoning can incur substantial inference costs. We present TempoPlan, a programmatic task-planning framework that combines layout adaptation, deadline-constrained execution, and cost-aware model allocation. A shared module interface decouples RGB-D perception, motion control, and evaluation from task- and simulator-specific implementations, with platform-specific adapters enabling compatibility across heterogeneous simulation environments. During development, a high-capability coding agent synthesizes and refines task programs through simulation feedback. First-Success Freezing fixes the program and its settings at the first episode that passes the native task evaluator and visual checks, incurs no unresolved action errors, and completes within the original task deadline. During held-out evaluation, lower-cost agents execute the frozen program by selecting supported modules and grounding action targets and parameters from current observations. The success-prioritized decision strategy prioritizes comparable verified successes and uses failures to identify risks requiring additional checks. We evaluate TempoPlan on 11 manipulation tasks across LabUtopia, AutoBio, and Pipette. Across these tasks, GPT-6-luna (high) and DeepSeek4.1-Flash (high) achieve macro-average success rates of 50.8% and 72.0%, respectively. Project page: https://github.com/hbhuiyou/TempoPlan",
+  "abstract_ja": "",
+  "authors": [
+    "Zhe Liu",
+    "Huanbo Jin",
+    "Mingjian Luo",
+    "Zhe Wang",
+    "Zhaohui Du"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/hbhuiyou/TempoPlan",
+  "hasCode": true,
+  "id": "arxiv-2612.36513",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Robotic manipulation in biomedical laboratories must accommodate changes in object and equipment layouts while completing tasks within platform-defined deadlines. Demonstration-trained policies often…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
+  "url": "https://arxiv.org/abs/2612.36513",
+  "use_case": ""
+}

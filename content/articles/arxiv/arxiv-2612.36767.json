@@ -1,0 +1,26 @@
+{
+  "abstract": "Sampling-based model predictive control with a learned world model scores a library of candidate action sequences, keeps a few survivors, and may receive several state updates before the next cycle. Re-scoring only the survivors can miss a better pruned candidate; re-scoring the whole library repeats most of the work. We ask when a pruned candidate can be discarded without changing the decision. We first show that norm-based triggers are ill-suited to this task: near a safety boundary, an isotropic trigger that never misses a switch fires with probability tending to one as the dimension grows, even when scaled by the gradient norm. We then propose certified directional re-screening. Each trajectory cost is split into a smooth part and monotone, possibly discontinuous, barrier terms, and trajectory sensitivities computed once per cycle give lower bounds after the update. A deterministic certificate based on layerwise curvature bounds of tanh networks returns the full re-scoring decision; a split-conformal variant does so with probability at least 1-alpha and remains effective for the deeper and higher-dimensional models we test, including a latent world model with learned cost and clearance heads. On five benchmarks with state or latent dimension up to 16, the conformal certificate re-evaluates 1.5-17.4% of the pruned candidates without missing a switch and needs 1.9-14.8 times fewer rollouts than its isotropic counterpart. End-to-end CPU latency falls by up to 2.5 times; in closed loop on the unicycle, decisions match full re-planning and, after a per-cycle preparation, each update is answered about three times faster.",
+  "abstract_ja": "",
+  "authors": [
+    "Gen Zhang",
+    "Yingying Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36767",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Sampling-based model predictive control with a learned world model scores a library of candidate action sequences, keeps a few survivors, and may receive several state updates before the next cycle.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+  "url": "https://arxiv.org/abs/2612.36767",
+  "use_case": ""
+}

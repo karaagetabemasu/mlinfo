@@ -1,0 +1,32 @@
+{
+  "abstract": "Unified industrial anomaly detection requires one model to distinguish defects from normal variation across multiple product categories. Small defects are particularly challenging because they may occupy only a few feature-map locations. We introduce FlowMoG, a normalizing-flow detector that combines hierarchical mixture-of-Gaussians modeling with fine-scale calibration of likelihood-derived anomaly scores. Building on HGAD, FlowMoG uses a compact residual coupling network, an image-reduced likelihood penalty, and product-conditioned rank calibration of local negative log-likelihoods. At inference, the model estimates the product identity and integrates calibrated evidence across feature resolutions. On BTAD, FlowMoG achieves 96.73 +/- 0.21% image AUROC, 97.73 +/- 0.06% pixel AUROC, and 88.45 +/- 0.14% area under the per-region overlap curve (AUPRO) over five seeds, with 65% fewer trainable flow and prior parameters than HGAD. Relative to HGAD selected using synthetic defects on validation images (HGAD-Syn), macro image AUROC increases by 2.10 percentage points (paired 95% confidence interval: 1.14-3.06). The largest gain occurs on product 02, where image AUROC increases from 85.31% to 91.94% and AUPRO from 65.20% to 77.69%. Exchanging scoring rules without retraining reverses the relative performance of the two models: FlowMoG leads HGAD-Syn by 3.62 percentage points under calibrated scoring but trails it by 2.81 points under likelihood-entropy scoring, a 6.43-point interaction contrast. Reducing input resolution from 1024 to 256 pixels lowers AUPRO by 19.78 points, whereas the tested changes in coupling capacity have comparatively small effects on image AUROC. A modified FlowMoG configuration on VisA does not improve on HGAD-Syn. These results identify scoring-rule choice and spatial sampling as consequential factors in the evaluated BTAD setting.",
+  "abstract_ja": "",
+  "authors": [
+    "Morteza Mahvelatishamsabadi",
+    "Alireza Mahvelati Shamsabadi",
+    "Sudong Lee"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36502",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Unified industrial anomaly detection requires one model to distinguish defects from normal variation across multiple product categories. Small defects are particularly challenging because they may…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection",
+  "url": "https://arxiv.org/abs/2612.36502",
+  "use_case": ""
+}

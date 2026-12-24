@@ -1,0 +1,34 @@
+{
+  "abstract": "Remote photoplethysmography (rPPG) recovers the blood volume pulse waveform from subtle colour and motion changes in facial video. Most deep methods regress a single waveform, yet many waveforms plausibly fit a given video, and the ground-truth label varies with measurement conditions, subject, and the body site where it is recorded. A single estimate is pulled toward their average and cannot provide confidence measurements. Recent generative work recovers this diversity, but it generates from hand-crafted facial summaries rather than the video itself, discarding the spatial detail that backbones operating directly on the video exploit. We present RhythmFlow, a conditional flow-matching formulation of rPPG. A periodic-sparse-attention video backbone transports a Gaussian sample to the pulse waveform, conditioned on two complementary views. The image plane preserves the periphery and motion context, while its UV space provides a pose-invariant facial representation. Since accuracy degrades under unseen capture conditions, we further propose a label-free test-time adaptation built on the equivariance of heart rate to temporal resampling. Predictions on rescaled copies of a clip must agree once mapped back, and their average becomes a pseudo-label. Repeated draws per clip also expose predictive uncertainty, which we calibrate into a per-window band whose width tracks reliability and flags failing windows. RhythmFlow sets the lowest heart-rate RMSE on four benchmarks and the lowest MAE on three, and leads cross-dataset MAE on all six transfers, where the adaptation reduces error further, by up to 35%. Sampling the flow takes a few steps, which keeps inference practical, and one step already suffices for heart rate.",
+  "abstract_ja": "",
+  "authors": [
+    "Navid Hassan Zadeh",
+    "Brian MacDonald",
+    "Thi Kieu Khanh Ho",
+    "Narges Armanfard"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38131",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Remote photoplethysmography (rPPG) recovers the blood volume pulse waveform from subtle colour and motion changes in facial video. Most deep methods regress a single waveform, yet many waveforms…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching",
+  "url": "https://arxiv.org/abs/2612.38131",
+  "use_case": ""
+}

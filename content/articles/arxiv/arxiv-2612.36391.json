@@ -1,0 +1,34 @@
+{
+  "abstract": "Many robot agents process new instructions only after the current action or inference step ends. We introduce ForceDuplex, a full-duplex robot-use agent that integrates language, vision and force feedback while moving and in contact. A semantic-physical contract lets a vision-language model (VLM) steer a fast local controller through versioned, time-limited and revocable commands. In-generation interleaving allows new instructions and contact evidence to enter the same VLM context during decoding. The agent revises its goal through scoped updates that can refer to an object's force history. A warm-up pass compiles the scene into a variable-size set of action embeddings. A 2.6 MB force-gated pointer head selects among these actions without a fixed action vocabulary. A hybrid contact solver reports stalls and infeasibility to the agent, triggering retreat, re-observation and re-entry. Across 432 paired MuJoCo tasks, full ForceDuplex achieves 90.0% completion, compared with 38.9% for a half-duplex agent and 49.3% for an admittance baseline. It recovers 48/48 jammed insertions and handles 96/96 mid-motion edits. Median simulated command revocation time is 4 ms, compared with 2.4 s for the half-duplex agent. In an offline evaluation, the pointer head achieves 97.8% zero-shot action-selection accuracy on held-out object names and phrasings, with a 95th-percentile latency of 58 ms on a single RTX 4090. In a supervised hardware trial, a UR5 with wrist force sensing and a 125 Hz control loop picks up an unseen object and places it on an unseen platform in response to an open-vocabulary instruction.",
+  "abstract_ja": "",
+  "authors": [
+    "Wangyu Sun",
+    "Shuai Li",
+    "Yuhua Zheng",
+    "Naimeng Cang",
+    "Suoquan Wu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36391",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Many robot agents process new instructions only after the current action or inference step ends. We introduce ForceDuplex, a full-duplex robot-use agent that integrates language, vision and force…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting",
+  "url": "https://arxiv.org/abs/2612.36391",
+  "use_case": ""
+}

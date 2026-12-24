@@ -1,0 +1,32 @@
+{
+  "abstract": "Explicit local 3D geometry helps aerial vision-language models judge nearby obstacle clearance, yet training with reliable local cues can reduce the risk predictor's sensitivity to RGB when anticipating hazards farther ahead. We study this multimodal shortcut through controlled interventions on geometric and visual inputs and introduce SkyWard, a single-pass, multi-head policy for outdoor UAV Vision-Language Navigation (UAV-VLN). SkyWard predicts 20 m lookahead risk along future paths, uses visual risk to gate rerouting, and pairs cruise control with a separate landing procedure for verified physical touchdown. Across StartLux-4B and Qwen2.5-VL-3B, corridor dropout improves high-risk recall when clearances are masked and increases RGB sensitivity under clean geometry, while cross-trajectory conflict-aware training (+CAT) further improves recall under false-safe conflicts. Across 300 AirSim episodes, SkyWard Full achieves 73.3% verified touchdown success at 89.1 ms median decision latency. In comparison, StartLux +CAT trades clean-depth success (67.3%) for conflict robustness, Qwen2.5-VL-3B reaches 67.3% after single-scalar stop-logit calibration, and a zero-retraining median filter recovers touchdown success under severe depth noise.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyu Zhai",
+    "Shuxiang Zhang",
+    "Zhuqing Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36200",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Explicit local 3D geometry helps aerial vision-language models judge nearby obstacle clearance, yet training with reliable local cues can reduce the risk predictor's sensitivity to RGB when…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
+  "url": "https://arxiv.org/abs/2612.36200",
+  "use_case": ""
+}

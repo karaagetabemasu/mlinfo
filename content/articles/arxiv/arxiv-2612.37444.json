@@ -1,0 +1,33 @@
+{
+  "abstract": "Real-world photographs often exhibit mixed contrast degradations induced by challenging illumination conditions (e.g., low light, backlighting, and over-exposure), together with local corruptions such as noise, blur, and compression artifacts, reducing visibility and obscuring fine image details. Most existing methods target a single enhancement setting, which, however, often leads to brittle behavior when multiple degradations coexist within an image. In this work, we present Generalized Image Contrast Enhancement (GICE), a unified framework that addresses diverse contrast degradations while recovering realistic structures and details. Specifically, we cast generalized contrast enhancement as a conditional image generation problem and introduce an exposure-aware decomposition module that separates the input into complementary exposure-variant and exposure-invariant components. The decomposition is learned through multi-exposure supervision and real-world degradation augmentation, enabling robust separation of information requiring contrast correction from structures and textures requiring preservation. We further develop a layer-adaptive conditioning mechanism that adjusts the contributions of the two components across diffusion layers, effectively balancing global contrast correction and local detail reconstruction. Finetuned on a pretrained SD-Turbo model, GICE performs efficient one-step refinement and employs trainable VAE skip modules to compensate for fine-detail loss during latent compression. Extensive experiments demonstrate that GICE generalizes well across diverse lighting conditions and consistently outperforms previous task-specific models. The code and model are available at https://github.com/PolyU-VCLab/GICE.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruodai Cui",
+    "Shuaizheng Liu",
+    "Rongyuan Wu",
+    "Lei Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/PolyU-VCLab/GICE",
+  "hasCode": true,
+  "id": "arxiv-2612.37444",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Real-world photographs often exhibit mixed contrast degradations induced by challenging illumination conditions (e.g., low light, backlighting, and over-exposure), together with local corruptions…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "GICE: Generalized Image Contrast Enhancement with Diffusion Priors",
+  "url": "https://arxiv.org/abs/2612.37444",
+  "use_case": ""
+}

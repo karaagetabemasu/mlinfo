@@ -1,0 +1,28 @@
+{
+  "abstract": "A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. Before accessing the protected records reserved for further training, we bound the largest reduction attainable within a specified family. For bounded scalar regression, we fix a public encoder and a finite public partition tree independently of protected records. We use only the encoder's outputs. A dynamic program uses differentially private statistics to prune the tree, assign an index to each retained leaf, and select a decoder from a finite public catalog. The joint release of statistics, predictors, risk bounds, and training decisions satisfies pure central differential privacy for training and assessment records. For each new input, we randomize its assigned index under pure local differential privacy and decode the result. Using an independent assessment sample, we obtain an upper confidence bound on the existing predictor's risk and a lower confidence bound on the minimum risk in the family. For binary targets on a fixed finite pool, we use a single release of differentially private assessment counts to fit a predictor and obtain simultaneous confidence bounds on all pairwise risk differences in the finite family. In our study on the Covertype dataset, we demonstrate that the assessment can provide sufficient statistical evidence to justify retaining the existing predictor without further training on protected records. Using only the released statistics and public information, an independent analyst can recompute the upper confidence bound on the largest attainable risk reduction and verify that it falls below the requested reduction.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohit Kumar",
+    "Somayeh Kargaran"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36569",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. Before accessing the protected…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+  "url": "https://arxiv.org/abs/2612.36569",
+  "use_case": ""
+}

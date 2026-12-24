@@ -1,0 +1,32 @@
+{
+  "abstract": "Multimodal language models can encode useful visual information and still answer incorrectly. We investigate this gap through the Guided Answer Space (GAS), an explicit set of candidate answers specifying the alternatives the model must distinguish. By varying this space while keeping the image, question, and target answer fixed, and intervening on intermediate representations, we provide evidence for an Answer Bottleneck in determining correct answers from encoded visual evidence. Crucially, intermediate visual representations already provide substantial support for accurate open-ended answers: they help recover accuracy lost to image corruption and retain much of their contribution even when their states are held fixed in later layers. Across eleven models on TextVQA and GQA, two-choice selection depends on visual tokens through fewer layers than open-ended answering, with a median difference equivalent to 42% of model depth; expanding the GAS extends this dependence to later layers. Building on these findings, we develop a two-stage inference procedure that constructs a GAS from other models' answers and then selects the final answer from it, without ground-truth access during either stage. With only one answer from each of two other models, this procedure corrects a third of the target model's original open-ended errors and improves accuracy by 2.49 percentage points, whereas sampling more answers from the target model itself brings no gain. Our findings show that answer requirements shape the decoder's reliance on visual evidence and that models can recognize correct answers they fail to generate.",
+  "abstract_ja": "",
+  "authors": [
+    "Hong-Han Wang",
+    "Yuntao Wang",
+    "Jiawei Huang",
+    "Hu Ding"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36278",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Multimodal language models can encode useful visual information and still answer incorrectly. We investigate this gap through the Guided Answer Space (GAS), an explicit set of candidate answers…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Models See More Than They Say: The Answer Bottleneck in Multimodal Language Models",
+  "url": "https://arxiv.org/abs/2612.36278",
+  "use_case": ""
+}

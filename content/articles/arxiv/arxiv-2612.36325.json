@@ -1,0 +1,26 @@
+{
+  "abstract": "Large-scale probabilistic adequacy studies, particularly chronological simulations, are computationally costly, which motivates machine-learning surrogates that predict loss-of-load hours (LOLH), loss-of-load expectation (LOLE) and expected energy not supplied (EENS) rapidly. This paper trains gradient-boosted surrogates on 10000 stochastically generated scenarios sampled around the adequacy standard, each combining a 32-unit conventional fleet, a Weibull-distributed wind resource and a battery energy storage system (BESS). Every scenario is evaluated with the capacity outage probability table (COPT) without storage and under three load-based dispatch rules (greedy, risk-aware, daily foresight), and its wind features are kept parametrically consistent with the COPT; 4000 further scenarios are simulated chronologically under outage-aware dispatch, which discharges the battery only into realised shortfalls. On 2000 independent test scenarios, XGBoost reaches a coefficient of determination of 0.990-0.995 and a median error of 5-8%, and classifies compliance with the 3 h/yr and 0.1 day/yr standards with a balanced accuracy of 97-99%; on 1000 chronological test scenarios it reaches 0.977-0.982 and 15-17%. LightGBM performs equally well, and CatBoost reduces the error by a further 8-10%. Near the standard, the same 50-600 MW battery reduces LOLH by 4%, 21%, 44% and 71% under the four rules, and its features carry 1-18% of the SHapley Additive exPlanations (SHAP) attribution, consistent with exact COPT sensitivities. The models also perform well under different wind conditions, but retraining is needed when the generator fleet or load pattern changes significantly. Overall, this study provides a fast and accurate method for assessing power system reliability and shows the importance of battery operating strategies in systems with high wind power.",
+  "abstract_ja": "",
+  "authors": [
+    "Samita Rani Pani",
+    "Pallav Kumar Bera"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36325",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Large-scale probabilistic adequacy studies, particularly chronological simulations, are computationally costly, which motivates machine-learning surrogates that predict loss-of-load hours (LOLH),…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
+  "url": "https://arxiv.org/abs/2612.36325",
+  "use_case": ""
+}

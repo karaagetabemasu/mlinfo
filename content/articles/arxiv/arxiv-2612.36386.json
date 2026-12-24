@@ -1,0 +1,31 @@
+{
+  "abstract": "Language models are often deployed through APIs that do not expose model weights or activations. To decide where to rely on these models, users need to know which inputs tend to lead to errors. We study behavior notes: from labeled examples of a target model's answers, a language model writes a single explanation per subject domain that describes the kinds of questions the target gets wrong. A plausible-sounding note may still fail to help prediction, so we test whether a note helps a predictor model identify the target's errors on new questions from that domain, measured by MCC, Cohen's kappa and F1. We then propose an agent harness in which the writer iteratively refines its note based on how much its drafts improve prediction on held-out examples. On 17 test domains from MMLU and MMLU-Pro, single-pass and agent notes from GPT-5.5 improve prediction for all eight targets we study in kappa and F1, compared with a baseline given the target's error rate and a baseline given the target's answers to similar questions. Prompt optimization changes mean kappa from 0.179 to 0.181. The agent's notes reach 0.209. Finally, we show that a note's improvement over the error-rate baseline can be used as a reward to train a smaller open-weight writing agent with GRPO. Training Gemma 4 31B raises kappa on the training target by 0.013 on average over the three training targets, with no detectable loss on other targets.",
+  "abstract_ja": "",
+  "authors": [
+    "Anish Kiran Kulkarni",
+    "Andy Hsu",
+    "Ravikumar Balakrishnan",
+    "Prashanth Arun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36386",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Language models are often deployed through APIs that do not expose model weights or activations. To decide where to rely on these models, users need to know which inputs tend to lead to errors.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "NoteStradamus: Notes to Predict Closed LLM Behavior",
+  "url": "https://arxiv.org/abs/2612.36386",
+  "use_case": ""
+}

@@ -1,0 +1,25 @@
+{
+  "abstract": "Constructing deep neural networks without gradient-based iterative backpropagation remains a foundational challenge in machine learning. While the Homogeneous Extremum Solver (HES) achieves deterministic polynomial-time weight construction at the output stage by aligning first-order spatial gradients ($\\nabla_x h = 0$) within a null-space linear program, extending exact extremum alignment to intermediate hidden layers ($u < n$) previously required non-convex heuristic backtracking due to coupled downstream derivatives. In this paper, we resolve this open bottleneck by introducing Cascaded Layer-Wise HES, an end-to-end polynomial-time algorithm that constructs multi-layer networks sequentially without backtracking. By partitioning manifold anchors into hierarchical curriculum stages, freezing solved prefix layers, isolating an unconstrained slope reservoir ($l_u > N$), and enforcing $2|\\mathcal{D}_{\\mathrm{prev}}|$ linear logit and spatial Laplacian inequalities, our method guarantees exact zero-gradient inheritance ($\\|\\nabla_x h^{[n]}\\|_2 < 10^{-12}$ on Two-Moons and $\\le 2.10\\times 10^{-15}$ on 10-class UCI Digits) and $100\\%$ trace-mean curvature sign preservation across arbitrary network depths. Furthermore, we unify variable hidden-width regimes ($l_u > N$, $l_u = N$, and narrow bottlenecks $l_u < N$ via super-class grouping and residual skip paths), derive closed-form layer-width feasibility schedules, and analyze per-stage complexity reductions over monolithic single-layer solvers. Experiments across synthetic manifolds and UCI Digits validate $100\\%$ deterministic convergence, up to $4.70\\times$ solve speedup over heuristic backtracking, and $55\\%$ peak layer width reduction.",
+  "abstract_ja": "",
+  "authors": [
+    "Shengjian Chen"
+  ],
+  "category": "math-theory",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36560",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "optimization",
+  "summary": "Constructing deep neural networks without gradient-based iterative backpropagation remains a foundational challenge in machine learning. While the Homogeneous Extremum Solver (HES) achieves…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "End-to-End Polynomial-Time Deep Neural Network Construction via Cascaded Layer-Wise Extremum Alignment",
+  "url": "https://arxiv.org/abs/2612.36560",
+  "use_case": ""
+}
