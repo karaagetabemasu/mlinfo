@@ -1,0 +1,34 @@
+{
+  "abstract": "Interactive video world models generate scenes in response to user actions. To maintain a consistent world, previously observed regions should retain their appearance when revisited, even after long rollouts. Existing memory-augmented models condition the generator on retrieved history, yet revisited regions still exhibit visual drift. We propose MemAnchor, a memory-anchored denoising framework that treats reprojected history as a partial observation of the target view. Alongside historical context frames, MemAnchor builds a target-aligned latent memory canvas by reprojecting a source frame using depth and camera pose, then filling missing regions with patch-level memory from a 3D point bank. On covered patches, the canvas is noised to match the current denoising level and blended directly into the latent being denoised. An annealed schedule progressively reduces anchoring strength to zero during early denoising, using memory to stabilize scene layout while leaving later steps to refine visual details without further canvas injection. We fine-tune MemAnchor with self-generated memory, without changing the architecture or adding context tokens. On both first- and third-person MIND, MemAnchor achieves the best memory consistency, improving PSNR over the strongest published baseline by 3.69 dB and 1.05 dB, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Yunyi Chen",
+    "Yiyan Xu",
+    "Xingrui Wang",
+    "Jiahao Wang",
+    "Hansheng Zeng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40151",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Interactive video world models generate scenes in response to user actions. To maintain a consistent world, previously observed regions should retain their appearance when revisited, even after long…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "MemAnchor: Memory-Anchored Denoising for Video World Models",
+  "url": "https://arxiv.org/abs/2612.40151",
+  "use_case": ""
+}

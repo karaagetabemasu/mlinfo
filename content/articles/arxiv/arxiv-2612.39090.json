@@ -1,0 +1,36 @@
+{
+  "abstract": "Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consistency over long play sessions. Conventional game engines enforce executable rules and reliable state, though visual fidelity still relies on bespoke 3D assets and shaders. We present StreamRender-H3, a real-time interactive rendering framework that decouples world simulation from visual synthesis across a flat semantic map interface. A code game engine maintains maps, physics, collisions, and camera poses, sending semantic maps for every frame to a streaming video diffusion renderer fine-tuned from MiniMax-H3 Ref2VA. Visual appearance is controlled independently through a single opening reference image and a structured text prompt held fixed throughout the session. For real-time streaming generation, the renderer denoises each chunk bidirectionally inside a sliding window containing a persistent sink and recent history. We pre-train the model with teacher forcing, Resampling Forcing, and three-branch guidance fitting over text and semantic inputs, then apply streaming distribution matching distillation (DMD) with short-span native bidirectional critics so the deployed generator produces each chunk in two denoising steps. To remove decoding bottlenecks, we build Fast Causal H3 VAE through an automated coding-agent loop and kernel optimization, decoding two latent frames at 720p in 23.8ms on one NVIDIA GB200 GPU, a 13.7x speedup over the released decoder at 33.04dB PSNR. Served on Sol-Engine across eight GB200 GPUs with static-context KV caching, AdaLN projection caching, and Blackwell-tuned FlashAttention-4, the two-step diffusion renderer reaches 218ms per streaming step, achieving a 3.67x speedup over the...",
+  "abstract_ja": "",
+  "authors": [
+    "Yanzuo Lu",
+    "Tian Ye",
+    "Yitong Li",
+    "Shuchen Xue",
+    "Haozhe Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39090",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
+  "url": "https://arxiv.org/abs/2612.39090",
+  "use_case": ""
+}

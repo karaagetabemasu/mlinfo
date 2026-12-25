@@ -1,0 +1,30 @@
+{
+  "abstract": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter. Under input saturation, however, the safety filter remains feasible only if the safe region of the CBF is a control invariant set. The largest such set, the maximal control invariant set (MCIS), is characterized by Hamilton-Jacobi (HJ) reachability through a value function, whose grid-based computation scales exponentially with the state dimension. This letter approximates the MCIS by running the reachability recursion over a few samples whose positions are part of the iteration. The samples migrate along the gradient of the value function estimate, obtained by Gaussian process regression, and come to rest where the HJ equation is satisfied. A CBF is then synthesized by subtracting a constant margin from the value function estimate, to keep its safe region inside the MCIS despite the estimation error. Because this safe region is not guaranteed to be control invariant, randomized verification bounds the fraction of its states that violate a finite-step return condition, with a number of test states independent of the dimension. Simulations on a Dubins vehicle show a more accurate estimate than fixed placements yield, and safe navigation under input saturation.",
+  "abstract_ja": "",
+  "authors": [
+    "Yeongho Song",
+    "Hongro Jang",
+    "Hyondong Oh"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38757",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter. Under input saturation, however, the safety filter remains feasible only if the safe region of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation",
+      "regression"
+    ]
+  },
+  "title": "Reachability-Based Approximation of Control Invariant Sets with Migrating Samples for Control Barrier Function Synthesis",
+  "url": "https://arxiv.org/abs/2612.38757",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D mask evidence to the object surface. Second, the explicit Gaussians serve as cross-view anchors that align inconsistent mask identities and accumulate multi-view support into per-Gaussian labels. Finally, an in-scene classifier infers consistent identities for under constrained Gaussians. To directly evaluate 3D volumetric completeness, we score instance identities at the Gaussian level rather than only through rendered masks. Across challenging benchmarks, our method achieves superior per-Gaussian classification while also improving conventional mIoU and Panoptic Quality.",
+  "abstract_ja": "",
+  "authors": [],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "hf-2612.33904",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "huggingface",
+  "subcategory": "segmentation",
+  "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "generation",
+      "segmentation"
+    ]
+  },
+  "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+  "url": "https://arxiv.org/abs/2612.33904",
+  "use_case": ""
+}

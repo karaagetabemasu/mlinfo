@@ -1,0 +1,31 @@
+{
+  "abstract": "End-to-end visuomotor policies provide strong reactive control, yet fine-tuning one policy sequentially across tasks causes catastrophic forgetting. Conversely, cloud language-model agents can compose modular tools, but their decoding latency and token cost make closed-loop physical interaction slow and brittle. We present RoboWeave, a skill-graph composition framework that connects an offline coding agent with a frozen library of visuomotor policies, motion planners, and geometric primitives. Rather than retraining motor weights or querying language models online, RoboWeave runs a single-pass boundary transition policy over onboard RGB-D, proprioception, and brief history to select the next valid skill and bounded parameters, protecting active contact while enabling recovery. To adapt across sequential phases without forgetting, we introduce SafeKernel, a continual memory using compact radial kernels over fixed state embeddings. It routes familiar states to frozen per-phase LoRA experts, falls back to an unbiased base policy on unseen scenes, and clamps local update radii before reaching conflicting archived decisions. Under the same conflict rule, inseparable states escalate to offline graph edits that leave archived skill menus unchanged. Across sequential RoboCasa365 splits, ablations, and zero-shot real-world bimanual rollouts, RoboWeave reaches 66.7% success at zero API tokens, keeps 100% archived retention with stable held-out performance, and runs $2.6\\times$ to $10.0\\times$ faster than cloud agents.",
+  "abstract_ja": "",
+  "authors": [
+    "Zihao Li",
+    "Xihe Shao",
+    "Zihan Liu",
+    "Muqing Jiang",
+    "Ranpeng Qiu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38929",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "End-to-end visuomotor policies provide strong reactive control, yet fine-tuning one policy sequentially across tasks causes catastrophic forgetting. Conversely, cloud language-model agents can…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation",
+  "url": "https://arxiv.org/abs/2612.38929",
+  "use_case": ""
+}

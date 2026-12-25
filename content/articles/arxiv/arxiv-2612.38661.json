@@ -1,0 +1,31 @@
+{
+  "abstract": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For actions that would be hard to undo, the model should use the program to check its plan before the robot moves. We build Robo-Pi, a simple, extensible harness that runs the model's code in a persistent Python workspace. Its core can schedule a controller to read sensors and adjust commands while the model reasons. Before issuing a motion command, the program can use saved depth maps and camera calibration to check a planned path for collisions. Skills written in plain text can guide the choice of checks, and the program can call learned control policies as tools. With GPT-6.1 Sol at high reasoning effort, Robo-Pi closely matched Codex's success rate across all 481 Embodied First Exam (EFE) Standard core tasks. It used 48.8% fewer input tokens per trial. Robo-Pi's simple, modular design provides a common baseline for studying what makes a good harness for robot use. The harness should let the program correct actions between model calls and supply tools the model struggles to replace with its own code.",
+  "abstract_ja": "",
+  "authors": [
+    "Hengyi Liu",
+    "Jiawei Gu",
+    "Linjie Li",
+    "Benlin Liu",
+    "Kangrui Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38661",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "What Makes a Good Harness for Robot-Use Agents?",
+  "url": "https://arxiv.org/abs/2612.38661",
+  "use_case": ""
+}

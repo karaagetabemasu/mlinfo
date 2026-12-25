@@ -1,0 +1,34 @@
+{
+  "abstract": "Answering questions about construction drawings often requires reading symbols, labels and connections across several sheets. Most existing benchmarks for multimodal large language models (MLLMs) use single-sheet multiple-choice questions without checking whether models can locate relevant elements. We introduce PlanSight, a benchmark with 3,039 multistep questions in 50 task types, using one to three architectural, HVAC, lighting or structural drawings. Models must align floor plans across sheets and, when required, point to relevant elements. We use ground truth annotations to calculate answers automatically and identify these elements. We review each example and score both answers and coordinates. Our generator produces aligned synthetic drawings with annotations. We create controlled pairs, called twins, by editing text in vector PDFs. We generate questions about real drawings using manually created ground truth annotations. The 12 MLLMs we evaluate score between 34.5 and 81.9 out of 100. The best baseline without images scores 26.7. Models struggle most with tracing thin wires and finding routes. They often answer correctly but point to the wrong elements, and fail to notice when tags or labels are deleted. Lower image resolution reduces scores by up to 39.1 points. For 8 shared task types with enough evaluation examples, synthetic and real scores rank models almost identically (Spearman $ρ=0.97$), so synthetic scores are a good estimate of how models rank on real drawings. We will release the synthetic tasks and evaluation code.",
+  "abstract_ja": "",
+  "authors": [
+    "Volodymyr Budzan",
+    "Vasyl Borsuk",
+    "Eduard Anton",
+    "Oleksandr Gureiev"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39969",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Answering questions about construction drawings often requires reading symbols, labels and connections across several sheets. Most existing benchmarks for multimodal large language models (MLLMs) use…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "qa"
+    ]
+  },
+  "title": "PlanSight: Grounded Question Answering on Construction Drawing Sets",
+  "url": "https://arxiv.org/abs/2612.39969",
+  "use_case": ""
+}

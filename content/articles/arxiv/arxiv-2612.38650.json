@@ -1,0 +1,35 @@
+{
+  "abstract": "Few-Shot Sign Language Recognition (FSLR) aims to recognize unseen sign categories from only a few labeled examples, reducing the dependence on large annotated corpora. This task remains challenging because sign videos contain fine-grained spatiotemporal dynamics, while supervision is highly limited. Although Transformer-based models can capture long-range temporal dependencies, their quadratic complexity with respect to sequence length limits their efficiency for video modeling. In contrast, Mamba provides linear-time sequence modeling, making it suitable for efficient temporal representation learning. We present KiMamba-FS, a text-guided Mamba framework for FSLR. The framework consists of three main components. First, Kinematic Keyframe Selection uses hand, mouth, and facial motion to select informative frames, reducing redundant or weakly discriminative temporal content. Second, a Fragment-Temporal Mamba branch models local sign-motion patterns within multi-scale temporal fragments and aggregates long-range dependencies over the reconstructed sequence. Third, a text-video contrastive objective aligns video representations with sign gloss embeddings, encouraging a semantically structured feature space for few-shot recognition. Experiments on WLASL, ASL Citizen, and VSL show that KiMamba-FS achieves strong performance over representative few-shot baselines across multiple N-way 1-shot settings while maintaining favorable efficiency for temporal modeling. The source code is publicly available at https://github.com/trantrongnb/KiMamba-FS.git.",
+  "abstract_ja": "",
+  "authors": [
+    "Trong Tran",
+    "Duc Cuong Pham",
+    "Dat Tran-Anh",
+    "Van Thuong Vu",
+    "Nam Vu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/trantrongnb/KiMamba-FS.git",
+  "hasCode": true,
+  "id": "arxiv-2612.38650",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Few-Shot Sign Language Recognition (FSLR) aims to recognize unseen sign categories from only a few labeled examples, reducing the dependence on large annotated corpora. This task remains challenging…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": [
+      "classification",
+      "embedding"
+    ]
+  },
+  "title": "KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition",
+  "url": "https://arxiv.org/abs/2612.38650",
+  "use_case": ""
+}

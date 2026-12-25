@@ -1,0 +1,35 @@
+{
+  "abstract": "Video anomaly detection (VAD) aims to localize events that deviate from routine activity in a scene. Training-free detectors often use descriptions of routine activity as a reference for normality. Yet the same description may match normal frames more closely in one video and anomalous frames more closely in another. We propose ReCAP, a training-free VAD framework that adapts the normal reference and the directions used to measure departures from it. ReCAP assigns less weight to normal descriptions that respond more strongly to candidate events than to reference windows in the same video. Reference-conditioned axis projection then discounts directions along which routine activity varies widely relative to the candidate displacement. A signed quadratic term distinguishes windows with similar linear scores by comparing their departures from visually matched references. To retain contrast when an event extends into neighboring windows, ReCAP combines local context with a video-specific normal reference and restricts the resulting feature residual to the span of the category axes. Positive gains in these projections calibrate the anomaly score. ReCAP achieves a frame-level area under the receiver operating characteristic curve (AUC) of 91.27% on UCF-Crime and 94.61% on XD-Violence, with 82.12% average precision on the latter.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuanhong Zhong",
+    "Xiang Yan",
+    "Huzhi Li",
+    "Jun Tian"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38336",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Video anomaly detection (VAD) aims to localize events that deviate from routine activity in a scene. Training-free detectors often use descriptions of routine activity as a reference for normality.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
+  "url": "https://arxiv.org/abs/2612.38336",
+  "use_case": ""
+}

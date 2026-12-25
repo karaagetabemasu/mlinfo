@@ -1,0 +1,35 @@
+{
+  "abstract": "Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while rejecting false matches from perceptual aliasing, and communicate over intermittent, bandwidth-limited links. Existing multi-robot datasets capture only subsets of these challenges. We present the Northeastern University Robotic Observation and Mapping (NeuROAM) dataset, collected simultaneously by five heterogeneous robots on Northeastern University's Boston campus. NeuROAM comprises 67 sequences spanning 3.95 h and 12.7 km across 14 floors of two buildings and outdoor routes, including 28 elevator rides. The robots record stereo images, LiDAR scans, inertial measurements, and inter-robot link statistics, all timestamped by a shared GNSS-disciplined clock. We provide ground-truth trajectories in a common frame and 246 manually verified intra- and inter-robot revisits. We benchmark eight single-robot SLAM systems and find that no method evaluated on complete multi-floor routes tracks all of them reliably. Camera-based methods lose tracking during rapid motion in poorly lit or textureless areas, while LiDAR-based methods struggle in geometrically degenerate environments. To separate local estimation errors from failures in collaborative mapping, we evaluate two C-SLAM systems with ground-truth odometry. Even with unrestricted communication, both systems produce distorted team maps by accepting false loop closures between floors with similar layouts. Replaying the measured communication links further limits collaboration, with both systems detecting substantially fewer inter-robot revisits. NeuROAM provides a test bed for C-SLAM systems that sustain localization, resolve perceptual ambiguity, and make effective use of intermittent communication. Project Page: https://neufieldrobotics.github.io/NeuROAM/",
+  "abstract_ja": "",
+  "authors": [
+    "Aniket Gupta",
+    "Zihao Dong",
+    "Ajinkya Bhandare",
+    "Andrew Snowdy",
+    "Carlos Anzola Castellanos"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40204",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "timeseries",
+  "summary": "Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while rejecting false…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements",
+  "url": "https://arxiv.org/abs/2612.40204",
+  "use_case": ""
+}

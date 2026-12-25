@@ -1,0 +1,34 @@
+{
+  "abstract": "No-reference image quality assessment relies on localized perceptual cues that recognition encoders discard. We study how intermediate quality representations reach a pretrained encoder's output and how quality supervision alters that transmission. Through counterfactual weight transplants between CLIP and its quality-adapted counterpart under a fixed output pipeline, we uncover a transfer reversal: localized updates that improve external quality ranking in the frozen backbone degrade transfer when completing the adapted encoder, whereas source-domain ranking rarely reverses. Probing frozen CLIP reveals linearly accessible intermediate cues that attenuate toward the output; across objectives, fine-tuning realigns late residual writes with this axis while impairing recognition. Because token handoffs show that frozen late blocks convey quality, we introduce residual protection, an orthogonal projection holding a compact quality subspace invariant across later updates with frozen weights, raising external ranking across encoder families while largely retaining recognition. In multimodal scorers, anchored spatial and convolution-free token relays show complementary cross-domain transfer against matched-budget LoRA, with the token relay better retaining visual-interface recognition.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiangcan Jia",
+    "Zihan Gu",
+    "Anran Ding",
+    "Lulu Zhao",
+    "Hua Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39597",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "No-reference image quality assessment relies on localized perceptual cues that recognition encoders discard. We study how intermediate quality representations reach a pretrained encoder's output and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "On the Transmission of Image Quality Cues in Vision Encoders",
+  "url": "https://arxiv.org/abs/2612.39597",
+  "use_case": ""
+}

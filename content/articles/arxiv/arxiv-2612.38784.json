@@ -1,0 +1,31 @@
+{
+  "abstract": "Vision-language models (VLMs) have demonstrated remarkable capabilities by learning shared representations between visual and linguistic modalities. However, these representations may also encode undesirable associations between semantic concepts and spurious attributes, leading to biased behaviors in downstream applications. Existing VLM debiasing approaches mainly rely on global representation projection, prompt modification, or model fine-tuning, which may remove useful semantic information or require additional parameter updates. In this paper, we propose AttrDebias, an attribution-guided inference-time debiasing framework that mitigates bias by selectively intervening on sparse representation neurons. Our key insight is that biased behaviors are not uniformly distributed across the representation space but are often associated with a small subset of neurons that encode sensitive-attribute information. To identify these neurons, we introduce bias integrated gradients (Bias-IG), which attributes sensitive-attribute prediction to individual representation neurons. For scenarios where task labels are available, we further introduce semantic integrated gradients (Semantic-IG) to identify task-relevant semantic neurons and reinforce useful information. Based on these attribution results, AttrDebias performs a lightweight neuron intervention during inference while keeping the pretrained VLM parameters, prompts, and downstream pipelines unchanged. Extensive experiments on multiple VLM backbones and downstream applications demonstrate that AttrDebias effectively reduces biased behaviors while preserving task utility, providing a unified and training-free solution for debiasing vision-language models.",
+  "abstract_ja": "",
+  "authors": [
+    "Yujie Lin",
+    "Min Zhang",
+    "Jinsong Su"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38784",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Vision-language models (VLMs) have demonstrated remarkable capabilities by learning shared representations between visual and linguistic modalities. However, these representations may also encode…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Steering Biased Neurons in Vision-Language Models across Multiple Tasks",
+  "url": "https://arxiv.org/abs/2612.38784",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Event cameras record brightness changes with microsecond resolution and a wide dynamic range, which makes them well suited to detecting actions. Yet temporal action detection (TAD) on events has advanced much less than on RGB video, partly because few benchmarks are recorded with a physical event camera. Detectors built on different encoders and temporal architectures tend to find the same actions but disagree on their boundaries and confidence. We introduce Calibrated Quorum Fusion (CQF), a novel fusion strategy for TAD, where detectors' temporal disagreement is turned into improved temporal confidence. CQF calibrates the scores of every detector to a common scale, merges overlapping detections of the same class and scores each fused interval by how many detectors support it. Built on CQF, EvQuorum fuses the outputs of several different detectors, in two fusion stages. To evaluate it on real events, we introduce THUMOS14-DVS, an event-based version of the widely used THUMOS14 benchmark, whose videos were replayed on a monitor and recorded with a DVXplorer event camera, and annotated with the THUMOS14 and the denser MultiTHUMOS labels. To pretrain EvQuorum encoders on actions, we build EvKinetics-400 and EvKinetics-700, event-based versions of Kinetics matched to our physical camera. Across six benchmarks and with the same backbone encoder, EvQuorum outperforms the best individual detector by 7.6 points of average mAP on THUMOS14-DVS. Code and datasets will be made public upon acceptance.",
+  "abstract_ja": "",
+  "authors": [
+    "Pablo Seijo García",
+    "Lorenzo Vaquero",
+    "Berkant Aksoy",
+    "Xosé M. Pardo",
+    "Antonio Rodríguez-Sánchez"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38857",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Event cameras record brightness changes with microsecond resolution and a wide dynamic range, which makes them well suited to detecting actions. Yet temporal action detection (TAD) on events has…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection",
+  "url": "https://arxiv.org/abs/2612.38857",
+  "use_case": ""
+}

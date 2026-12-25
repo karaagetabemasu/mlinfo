@@ -1,0 +1,25 @@
+{
+  "abstract": "Causal self-attention over a sequence of length $n$ with head dimension $h$ involves $n(n+1)/2$ admissible query--key pairs, requiring $Θ(n^2 h)$ scalar multiply-adds for exact pairwise evaluation. We present a quantum search-assisted algorithm under a paid classical-access model (without free QRAM) that approximates both the full classical forward output and the three classical local backward gradient arrays $(dQ, dK, dV)$ of a single causal attention head. We construct forward and local backward randomized estimators that avoid cross-query bias accumulation on shared keys, together with a complete quantum reporting protocol that charges all data loading, reversible routing, uncomputation, normalization, and classical aggregation. Across up to $ν$ invocations with joint failure budget $δ$, we prove explicit accuracy and work--space bounds: for fixed head dimensions, input norm scales, and tolerances, when the block width $t$ satisfies that $n/t$, the working word length $β_{\\rm w}$, and $\\log(2ν/δ)$ are at most polylogarithmic in $n$, single-head logical work is $\\widetilde O(n^{3/2})$, logical quantum depth is $\\widetilde O(\\sqrt{n})$, and peak logical quantum space is $\\widetilde O(t)$.",
+  "abstract_ja": "",
+  "authors": [
+    "Xin Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38629",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Causal self-attention over a sequence of length $n$ with head dimension $h$ involves $n(n+1)/2$ admissible query--key pairs, requiring $Θ(n^2 h)$ scalar multiply-adds for exact pairwise evaluation.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Quantum Search-Assisted Sampled Attention: Paid Classical Access, Batched Coherent Evaluation, and Complexity Bounds",
+  "url": "https://arxiv.org/abs/2612.38629",
+  "use_case": ""
+}
