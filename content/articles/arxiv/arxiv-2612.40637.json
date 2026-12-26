@@ -1,0 +1,29 @@
+{
+  "abstract": "Applications such as 4D reconstruction and robotics require temporally consistent depth, especially on moving objects. Learning such depth, however, demands real-world 4D ground truth, which is hard to collect. As a result, existing methods remain inconsistent on moving content: feed-forward models produce fluctuating depth, while optimization-based methods stabilize mainly static backgrounds, leaving dynamic regions largely unconstrained. We present Inner PieceS (IPS), a training-free, model-agnostic method that decomposes moving content into small pieces that move approximately rigidly. For each piece, IPS combines predicted depth with 2D tracks to estimate rigid motions between many frame pairs, makes these motions consistent via motion averaging, and uses them to robustly aggregate the depth that neighboring frames predict for each point. To measure temporal consistency, we compare predicted and ground-truth 3D displacements along point tracks, normalized by depth so that the error is unitless, which captures errors that per-frame depth metrics overlook. Applied to VGGT-$Ω$, MegaSaM, and Depth Anything 3, IPS reduces consistency error in dynamic regions by 21--35\\% on MPI Sintel and Dynamic Replica, while improving AbsRel in every setting, with clear qualitative gains on real-world videos.",
+  "abstract_ja": "",
+  "authors": [
+    "Adam Betis",
+    "Yoni Kasten"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40637",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Applications such as 4D reconstruction and robotics require temporally consistent depth, especially on moving objects. Learning such depth, however, demands real-world 4D ground truth, which is hard…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging",
+  "url": "https://arxiv.org/abs/2612.40637",
+  "use_case": ""
+}

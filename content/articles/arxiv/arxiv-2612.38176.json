@@ -1,0 +1,31 @@
+{
+  "abstract": "In cel animation, line art colorization fills each line-enclosed segment with a single palette color, still largely by hand with paint bucket tools. Recent methods automate this process by matching segments between colorized reference and target frames with frozen foundation models, but we identify two opportunities for more efficient adaptation. First, color-guide lines, a production convention absent from natural images, are learned implicitly from raw line art, often requiring more data than early-stage production can provide. Second, although frozen features already provide general correspondence, existing methods train a heavy U-Net from scratch to learn line art priors. We thus propose LACo, a data-efficient framework whose lightweight adapter supplies these task-specific priors to frozen DINOv2 and Stable Diffusion features: the Line-Color Prior Module (LCPM) encodes segment types indicated by color-guide lines as an inductive bias for data-efficient learning, and the Spatial Prior Module (SPM) restores fine spatial details. Even with identical foundation features, our adapter outperforms DACoN with only about 2% of its trainable parameters, and LACo matches the fully trained DACoN using 10% of the training data on both synthetic and industrial animation. Code is available at https://github.com/tobby-cpu/LACo_code",
+  "abstract_ja": "",
+  "authors": [
+    "Yuxin Zhao",
+    "Zihao Zhu",
+    "Zhiheng Zhang",
+    "Akinobu Maejima",
+    "Yuki Koyama"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/tobby-cpu/LACo_code",
+  "hasCode": true,
+  "id": "arxiv-2612.38176",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "In cel animation, line art colorization fills each line-enclosed segment with a single palette color, still largely by hand with paint bucket tools. Recent methods automate this process by matching…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "LACo: A Lightweight Adapter for Data-Efficient Line Art Colorization with Foundation Models",
+  "url": "https://arxiv.org/abs/2612.38176",
+  "use_case": ""
+}

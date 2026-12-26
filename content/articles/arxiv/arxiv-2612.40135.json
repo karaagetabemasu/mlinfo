@@ -1,0 +1,31 @@
+{
+  "abstract": "Automotive radar is robust to adverse visibility and directly measures Doppler velocity, but its point clouds are sparse, noisy, and irregular. Existing radar graph neural networks (GNNs) typically treat velocity as an ordinary node feature and apply a homogeneous message function to all edges, leaving Doppler underused as a structural cue. We propose Doppler-Routed GNN (DrGNN), a radar graph perception model built on two radar-native priors. First, a Doppler-Coherent Router uses relative velocity to modulate edge-wise message passing through a shared message backbone and a lightweight correction branch. Second, an Object-Consistent Regression loss penalizes disagreement among absolute box predictions produced by radar points assigned to the same ground-truth object. These components preserve the graph construction, task heads, and post-processing pipeline of existing radar GNNs while aligning message passing and box regression with radar sensing physics and object-level perception. On RadarScenes, DrGNN improves test mAP from 56.4% to 60.4% and test mF1 from 77.3% to 79.1%, with the strongest gains on sparse vulnerable-road-user classes. These results support Doppler-conditioned message routing as an effective structural prior for radar graph perception.",
+  "abstract_ja": "",
+  "authors": [
+    "Mahmoud Ali",
+    "Md. Al-Masrur Khan",
+    "Lantao Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40135",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "gnn",
+  "summary": "Automotive radar is robust to adverse visibility and directly measures Doppler velocity, but its point clouds are sparse, noisy, and irregular. Existing radar graph neural networks (GNNs) typically…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception",
+  "url": "https://arxiv.org/abs/2612.40135",
+  "use_case": ""
+}

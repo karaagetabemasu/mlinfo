@@ -1,0 +1,29 @@
+{
+  "abstract": "Medical foundation models (FMs) offer access to rich visual representations learned from multimodal datasets substantially larger than raw k-space datasets typically available to build MRI reconstruction models. However, their use in MRI has primarily focused on downstream image analysis, whereas recent attempts to incorporate their pretrained representations into image formation through feature-based regularization or unrolling have yielded limited gains over task-specific reconstruction methods. Here we propose LEAF-MRI, a physics-aware adaptation framework that reconciles pretrained priors with subject-specific measurements by establishing local equilibria at successive decoder stages of a frozen FM. Each local equilibrium adapter guides iterative refinement of a separate image-domain reconstruction state under a fixed decoder representation, restricting learned corrections to the nullspace of a stage-specific imaging operator. As the reconstruction state propagates across adapters at finer resolutions, adapter-matched data consistency incorporates progressively larger regions of acquired k-space. By decoupling iterative image refinement from the propagation of pretrained representations, LEAF-MRI computes multiple local equilibria with a single forward pass through the FM. Our theoretical analysis characterizes the uniqueness and convergence of local equilibria and explains how iterative refinement within each adapter reduces sensitivity to initialization, limiting the propagation of reconstruction errors across adapters. With less than 1% of the FM parameter count trainable, LEAF-MRI attains similar performance across FM backbones, and outperforms data-driven adaptation and unrolled integration of the same backbones as well as state-of-the-art task-specific and FM-based reconstruction methods in nearly all within- and cross-dataset evaluations on brain and knee MRI.",
+  "abstract_ja": "",
+  "authors": [
+    "Valiyeh A. Nezhad",
+    "Tolga Çukur"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39993",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Medical foundation models (FMs) offer access to rich visual representations learned from multimodal datasets substantially larger than raw k-space datasets typically available to build MRI…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
+  "url": "https://arxiv.org/abs/2612.39993",
+  "use_case": ""
+}

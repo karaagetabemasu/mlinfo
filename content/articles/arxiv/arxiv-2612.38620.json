@@ -1,0 +1,34 @@
+{
+  "abstract": "Exemplar-free pre-trained model-based class-incremental learning (PTM-CIL) requires learning classes that arrive sequentially without retaining previous samples. Existing methods typically freeze the pre-trained visual encoder and preserve historical knowledge through compact class-distribution moments. While freezing prevents representation drift, class distributions may still overlap locally in the feature space. Classifier adaptation can alter the decision boundaries but does not directly reshape the underlying distribution geometry. Moreover, existing methods mainly use retained moments for classifier construction or pseudo-feature generation, leaving old-class distributions fixed after their samples are discarded. We propose Moment-Optimized Distribution Learning (MODO), which directly reshapes the distributions of all seen classes in moment space. MODO learns a shared linear Distribution Optimization Layer whose effects on class means and covariances can be computed exactly, enabling distribution optimization without replaying old samples or sampling pseudo-features. We further introduce a hard-pair-aware objective that contrasts inter-class mean displacement with covariance-induced directional dispersion while emphasizing locally confusable pairs. The optimized moments are then used to construct a regularized shared-covariance Gaussian discriminant classifier in closed form. Extensive experiments on standard benchmarks show that MODO achieves competitive or superior accuracy with substantially lower training time than recent PTM-CIL methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Qianding Huang",
+    "Yang Liu",
+    "Shuaibo Feng",
+    "Yu Peijia",
+    "Zuoqi Tang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38620",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Exemplar-free pre-trained model-based class-incremental learning (PTM-CIL) requires learning classes that arrive sequentially without retaining previous samples. Existing methods typically freeze the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "MODO: Moment-Optimized Distribution Learning for Pre-Trained Model-Based Class-Incremental Learning",
+  "url": "https://arxiv.org/abs/2612.38620",
+  "use_case": ""
+}

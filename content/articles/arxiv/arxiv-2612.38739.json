@@ -1,0 +1,32 @@
+{
+  "abstract": "In visual reinforcement learning, a critic can learn to evaluate the current action using value estimates from predicted images. Background features unrelated to the task can influence these estimates. To reduce this sensitivity, we apply saliency guidance to both observed and predicted images. We use DeepLIFT to estimate each pixel's contribution to the action value (Q-value) and form binary masks by thresholding the scores and applying morphological closing. During training, we penalize changes in Q-values when pixels outside the masks are replaced. Mask prediction serves as an auxiliary task for the shared encoder. The trained policy selects actions directly from observations without predicting future frames or computing saliency maps. We trained policies with standard backgrounds and evaluated them with video backgrounds. At 50,000 steps, we compared mean returns across three runs per condition, one per training seed. With prediction horizons of two and four frames, our method achieved higher mean returns than Saliency-Guided Q-Networks (SGQN) on all three continuous control tasks. Of the three horizons tested, two frames yielded the highest mean on each task. With nine frames, mean returns fell below those of SGQN on two tasks. On Cartpole Balance with two predicted frames, mean returns were 795.6 with saliency guidance and 226.7 without it.",
+  "abstract_ja": "",
+  "authors": [
+    "Yoshiki Kato",
+    "Koma Torii",
+    "Yuji Yamauchi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38739",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "In visual reinforcement learning, a critic can learn to evaluate the current action using value estimates from predicted images. Background features unrelated to the task can influence these…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Leveraging Pixel-Space Future Prediction for Saliency-Guided Visual Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.38739",
+  "use_case": ""
+}

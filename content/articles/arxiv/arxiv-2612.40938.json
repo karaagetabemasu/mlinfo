@@ -1,0 +1,29 @@
+{
+  "abstract": "DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
+  "abstract_ja": "",
+  "authors": [
+    "Denis Zubarev",
+    "Dmitry Devyatkin",
+    "Sergey Volkov",
+    "Alexander Naumchev",
+    "Ilya Sochenkov"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40938",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+  "url": "https://arxiv.org/abs/2612.40938",
+  "use_case": ""
+}

@@ -1,0 +1,32 @@
+{
+  "abstract": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can process it directly. We propose SpeechReader, whose encoder describes an utterance's spectrogram in SpectroText, a plain-text sequence of phones annotated with their duration, pitch, loudness, and spectral shape in physical units. A decoder trained via reconstruction synthesizes speech from any SpectroText, preserving linguistic content, timing, and most acoustic properties. A frozen text LLM can then read, edit, and generate speech through SpectroText, guided by a syntax definition, and optionally few-shot examples or a learned skill. Evaluated across speech understanding, editing, and voice cloning, frontier text LLMs that have never heard audio perform strongly on most tasks even zero-shot, with few-shot prompting and learned skills yielding further gains. They achieve up to 83.7% accuracy on the speech questions of MMAU test-mini, outperforming every open speech LLM that we evaluate, and surpass the best closed-weight and open speech LLMs on compositional edits in SpeechEditBench by 6.9 and 10.4 points, while a learned skill reduces voice-cloning word error rate on Seed-TTS-eval from 28.6% to 5.4%. SpeechReader also unlocks new capabilities, such as multi-turn feedback speech editing. Finally, our analyses show that an LLM's acoustic-phonetic knowledge predicts its performance with SpectroText, suggesting that SpeechReader will naturally improve as text LLMs advance. The entire pipeline, from the SpectroText representation to the learned skills, remains human-readable and interpretable.",
+  "abstract_ja": "",
+  "authors": [
+    "Yi-Jen Shih",
+    "Haohe Liu",
+    "Puyuan Peng",
+    "David Harwath",
+    "Abdelrahman Mohamed"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39974",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
+  "url": "https://arxiv.org/abs/2612.39974",
+  "use_case": ""
+}

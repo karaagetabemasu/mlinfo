@@ -1,0 +1,34 @@
+{
+  "abstract": "JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual goal reaching. Recent methods combine JEPA with behavior cloning to solve more complex tasks, making it difficult to isolate the contribution of the world model itself. Moreover, the predictive ability of JEPA remains underused during execution, which still relies heavily on the latest observation. We propose DR-JEPA, a lightweight JEPA world model that jointly learns forward and inverse dynamics to build a shared latent space for prediction and control. In this space, DR-JEPA decomposes long-horizon language-conditioned tasks into subgoals and reaches them through inverse dynamics, without imitating expert actions or performing online search. During execution, the forward predictor estimates the robot's current state from executed actions, as in dead reckoning. This estimate, which we call the belief state, is corrected by new observations and guides both subgoal prediction and action generation. The robot can thus continue acting when frames are missing, delayed, or corrupted. With only 30M parameters, a single DR-JEPA model handles all 40 tasks across four LIBERO suites and is further validated on OGBench and Push-T. Even with one image every 50 steps, twice the subgoal horizon, it still achieves 75.7% average success on LIBERO. Under stale camera streams in LIBERO-VPro, it achieves the highest success rate (58.9%) among vision-language-action models and world action models, using only a single camera. Code is available at https://anonymous.4open.science/r/DR-JEPA.",
+  "abstract_ja": "",
+  "authors": [
+    "Yonghao Wang",
+    "Yunpeng Zhang",
+    "Dalong Du",
+    "Shuai Shen",
+    "Yang Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35193",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual goal reaching.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+  "url": "https://arxiv.org/abs/2612.35193",
+  "use_case": ""
+}

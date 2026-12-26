@@ -1,0 +1,35 @@
+{
+  "abstract": "Many clinical questions in 3D computed tomography (CT) concern focal findings in a single organ, so the token representations of an encoder matter as much as scan-level summaries. Standard self-supervised CT encoder objectives focus on training token-level representations by predicting masked content from surrounding context. Because surrounding context cannot reliably predict focal findings, these objectives provide little token-level training signal for them. We introduce CT-JEM, a joint-embedding multi-view (JEM) objective for CT, which aligns unmasked or moderately masked view pairs of a scan at the token level, so a finding provides a training signal wherever both views provide information about it. Because view invariances determine what an encoder learns, CT-JEM defines views by CT acquisition physics. Views preserve physical scale and orientation and differ in appearance only through paired reconstructions of the same scan or simulated acquisition changes. We pretrain a ViT-B on 142,326 public CT volumes and compare it with VoxelFM and TAP-JEPA using frozen-backbone probing. At the token level, CT-JEM leads in the abdomen (organ Dice 0.514 vs. 0.402 and 0.322, voxel-level lesion average precision 0.535 vs. 0.202 and 0.383), while chest results are mixed. At the scan level, CT-JEM achieves the highest macro AUPRC for abdominal findings (0.711 vs. 0.643 and 0.684), the highest external chest transfer (macro AUROC 0.773 vs. 0.752 for both), and the most consistent predictions across real reconstructions. Ablations show that acquisition-physics-defined view differences carry most of the learning signal and that moderate masking works best. Token-level multi-view alignment with acquisition-physics-defined views provides a principled basis for 3D medical image encoders that learn focal findings alongside general anatomy and remain consistent across acquisition changes.",
+  "abstract_ja": "",
+  "authors": [
+    "Fabian Drexel",
+    "Maren Frederike Stumpf",
+    "Xiufeng Yang",
+    "Louca Malerba",
+    "Somesh Mehra"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41174",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Many clinical questions in 3D computed tomography (CT) concern focal findings in a single organ, so the token representations of an encoder matter as much as scan-level summaries. Standard…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography",
+  "url": "https://arxiv.org/abs/2612.41174",
+  "use_case": ""
+}

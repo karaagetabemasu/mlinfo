@@ -1,0 +1,31 @@
+{
+  "abstract": "Tokenization is a critical preprocessing step that directly affects the performance of large language models and natural language processing (NLP) applications. Widely used statistical subword methods such as BPE and WordPiece do not take word structure into account and, in morphologically rich languages such as Turkish, can split words into units with weak semantic integrity. We propose the AdaptiveFreqMorph Tokenizer (AFM), a hybrid method that combines frequency-based whole-word preservation, heuristic morphological segmentation (longest-first suffix stripping and rule-based syllabification of the remaining stem), and BPE subword learning with SentencePiece. Frequent words are kept intact, while less frequent words are pre-segmented along suffix and syllable boundaries before subword learning. We compare AFM with four tokenizers (SentencePiece BPE, SentencePiece Unigram, the BERTurk WordPiece tokenizer and TurkishTokenizer) by training the same BiLSTM + multi-head attention classifier on the seven-class TTC4900 news corpus. AFM obtains the highest mean accuracy (89.52%) and macro-F1 (89.51%) with a vocabulary of 16,000 tokens, half the size of the 32,000-token vocabularies of the purely statistical baselines. Its advantage over TurkishTokenizer is small (0.54 points of accuracy), and it comes at the cost of longer token sequences (compression ratio 3.70 vs. 5.41-5.99) and a higher unknown-token rate (1.75%). These results suggest that morphology-aware pre-segmentation is a promising, lightweight option for Turkish tokenization, while the evaluation on a single task and dataset leaves the generality of the gains to be confirmed.",
+  "abstract_ja": "",
+  "authors": [
+    "Mehmet Ali Aytekin",
+    "Erkan Kıymık"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32311",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Tokenization is a critical preprocessing step that directly affects the performance of large language models and natural language processing (NLP) applications. Widely used statistical subword…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "segmentation"
+    ]
+  },
+  "title": "An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules",
+  "url": "https://arxiv.org/abs/2612.32311",
+  "use_case": ""
+}

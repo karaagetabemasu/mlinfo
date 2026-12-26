@@ -1,0 +1,34 @@
+{
+  "abstract": "RGB images capture color and texture, while event cameras record motion-induced changes in brightness. These complementary cues help identify pedestrian attributes, but existing fusion methods typically require both modalities at inference. We study pedestrian attribute recognition when only one frame is available. In the Event-only setting, every sample provides an event frame. In the missing-modality setting, each sample provides either an RGB frame or an event frame. We propose a knowledge graph-guided distillation method that transfers attribute information from paired observations to a single-branch student. The graph links each attribute to visual examples of pedestrians exhibiting it. During training, a teacher fuses paired RGB and event frames and retrieves similar examples from the graph for each attribute. Given only the available frame, the student learns to match the teacher's fused features, attribute-specific retrieval results, and attribute prediction scores. At inference, the student runs independently and requires about half as many floating-point operations as the teacher. On EventPAR, it achieves instance F1 scores of 88.90% with Event-only input and 89.29% with missing modalities, outperforming all 15 publicly available baselines in both settings. On DukeMTMC-VID-Attribute with simulated events, our method ranks first with an equally weighted mean instance F1 of 74.82% across the two settings. The source code and pretrained models will be released on https://github.com/Event-AHU/OpenPAR/tree/main/KDMI-PAR.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiao Wang",
+    "Jiarui Xu",
+    "Shiao Wang",
+    "Xue Wu",
+    "Jiandong Jin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/Event-AHU/OpenPAR",
+  "hasCode": true,
+  "id": "arxiv-2612.36812",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "RGB images capture color and texture, while event cameras record motion-induced changes in brightness. These complementary cues help identify pedestrian attributes, but existing fusion methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Knowledge Graph-Guided Distillation for Modality-Incomplete RGB-Event Pedestrian Attribute Recognition",
+  "url": "https://arxiv.org/abs/2612.36812",
+  "use_case": ""
+}

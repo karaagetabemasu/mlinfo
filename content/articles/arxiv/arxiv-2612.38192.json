@@ -1,0 +1,33 @@
+{
+  "abstract": "Composed Image Retrieval (CIR) aims to retrieve a target image given a reference image and a textual modification. Existing training-free methods prompt a frozen multimodal large language model (MLLM) to infer the edit intent and rewrite the composed query into a target caption or an edited image. However, collapsing heterogeneous edit constraints into a global retrieval representation leaves limited means to execute each constraint during ranking. We argue that the bottleneck of training-free CIR lies not only in intent understanding, but also in intent execution. To address this intent execution gap, we propose SkillCIR, a training-free framework that routes each inferred constraint to a specialized retrieval skill. Specifically, the frozen MLLM predicts a structured constraint plan that activates a query-specific subset of typed skills; each skill scores gallery candidates along one evidence channel, and the resulting scores are combined with explicit signs and checked by local verification. Across three benchmarks and three CLIP backbones, SkillCIR improves the primary metrics by 2.8 to 7.9 points over the prior training-free state of the art, without any parameter updates. Code is available at https://github.com/Pter61/skillcir.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuanmin Tang",
+    "Lin Li",
+    "Yang Du",
+    "Yuan Gao",
+    "Massimiliano Mancini"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/Pter61/skillcir",
+  "hasCode": true,
+  "id": "arxiv-2612.38192",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Composed Image Retrieval (CIR) aims to retrieve a target image given a reference image and a textual modification. Existing training-free methods prompt a frozen multimodal large language model…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval",
+  "url": "https://arxiv.org/abs/2612.38192",
+  "use_case": ""
+}

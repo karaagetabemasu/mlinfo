@@ -1,0 +1,35 @@
+{
+  "abstract": "Gradient Boosted Decision Trees (GBDTs) perform strongly on tabular data but typically assume that observations are independent and any latent structure in the data will be captured by the features. However, this is often inadequate in spatiotemporal contexts since it overlooks predictive information contained in nearby observations in space and time. We propose KERnel Margin Informed Trees (KERMIT-Boost), a spatiotemporal adaptation of Extreme Gradient Boosting (XGBoost). KERMIT-Boost applies kernel weighted local linear regression to the margins of earlier neighbouring observations to produce spatiotemporally informed margin estimates. A symmetric spatial kernel is combined with an asymmetric temporal kernel so that only past observations contribute to each prediction. In practice, the kernels can be interchanged depending on the context. The contribution of the past neighbourhood is adjusted by a credibility ratio based on effective kernel weights. KERMIT-Boost is first applied post-hoc to an ensemble and then incorporated into the boosting objective to influence tree construction directly. A smoothing operator can be constructed from the observation coordinates and kernel weights independent of the margins, so it can be constructed once and reused across boosting rounds. Predictive performance was evaluated across three real-world spatiotemporal case studies with a focus on pest and disease applications, including forecasting COVID-19 deaths in Europe, fruit fly count in Australia, and spur-throated locust (Austracris guttulosa) presence in Australia. The proposed method improved predictive performance relative to XGBoost for all datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Ethan K. Waters",
+    "Kerrie Mengersen",
+    "Mahdi Abolghasemi",
+    "Ky L. Mathews",
+    "Kate Helmstedt"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40352",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Gradient Boosted Decision Trees (GBDTs) perform strongly on tabular data but typically assume that observations are independent and any latent structure in the data will be captured by the features.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "tabular"
+    ],
+    "task": [
+      "regression",
+      "forecasting"
+    ]
+  },
+  "title": "Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting",
+  "url": "https://arxiv.org/abs/2612.40352",
+  "use_case": ""
+}

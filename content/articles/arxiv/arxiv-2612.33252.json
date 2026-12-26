@@ -1,0 +1,31 @@
+{
+  "abstract": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes the result. We minimize it by column generation over brief collision-free minimum-time motions. The certificate is checked before the experiment, for a rigid model and a reference noise. On a simulated Unitree H1-2, certified trajectories last 74 s for an arm and 24 s for the legs, at most half as long as literature designs, even with the same prior on the products of inertia of the legs. On the robot, a leg design that misses the coupling bound gives a model about 20% worse, while one that meets the certificate predicts as well as ours from a longer motion. Our identified model, with flexible joints and load-dependent friction, divides the torque error of the CAD model by four on the arm and two on the legs on exciting motions. Over 60 robot runs, imitation policies trained with a model identified this way rather than the CAD one drift less, track the base velocity better and use less mechanical work. Their joint angle errors grow by at most 0.2 degrees. Under the same generic randomization, the effort and base velocity gains remain. For each of the 14 measures, the identified simulator is closer to the robot in at least two thirds of the runs. Model and code: https://gepetto.github.io/robot-motion/certified-sysid/",
+  "abstract_ja": "",
+  "authors": [
+    "Constant Roux",
+    "Mathias Gatineau",
+    "Vincent Bonnet",
+    "Thomas Flayols",
+    "Olivier Stasse"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.33252",
+  "likes_count": 0,
+  "publishedAt": "2026-12-20",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation",
+  "url": "https://arxiv.org/abs/2612.33252",
+  "use_case": ""
+}

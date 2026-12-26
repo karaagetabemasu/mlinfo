@@ -1,0 +1,33 @@
+{
+  "abstract": "Multimodal precipitation nowcasting integrates radar and satellite observations to predict precipitation evolution, yet accurate forecasting at longer lead times and during extreme events remains challenging. Recent methods have made progress by fusing spatially and temporally aligned observations from the two modalities. However, temporal alignment of observations does not necessarily imply synchronized predictive information. To figure out this issue, in this paper, we analyze precipitation evolution and identify two key findings: (1) the predictive signals from the two modalities exhibit temporal offsets, as satellite-observed cloud development can precede radar echo intensification; and (2) similar radar histories can lead to different futures, yet satellite histories already show distinct cloud development. These findings suggest that directly fusing radar and satellite features under the assumption of temporal synchrony overlooks their asymmetric predictive roles, whereas satellite-observed cloud development can serve as a predictive prior to guide subsequent radar modeling. To this end, we propose a novel Satellite-Guided Dual-Granularity Mixture of Radar Experts framework for multimodal precipitation nowcasting, called SGDG-MRE. Specifically, we first model cloud development from satellite observations to establish a predictive prior, and then use this prior to guide dual-granularity expert routing for radar dynamics modeling. Frame-wise routing selects radar attention experts for different future frames, while token-wise routing further selects local spatiotemporal experts at individual positions. Extensive experiments on SEVIR and MMGD demonstrate improved forecasting performance, particularly at longer lead times and for strong precipitation.",
+  "abstract_ja": "",
+  "authors": [
+    "Qifeng Zhou",
+    "Baoquan Zhang",
+    "Xiang Fan",
+    "Kenghong Lin",
+    "Xutao Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40933",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Multimodal precipitation nowcasting integrates radar and satellite observations to predict precipitation evolution, yet accurate forecasting at longer lead times and during extreme events remains…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "forecasting"
+    ]
+  },
+  "title": "SGDG-MRE: Satellite-Guided Dual-Granularity Mixture of Radar Experts for Multi-Modal Precipitation Nowcasting",
+  "url": "https://arxiv.org/abs/2612.40933",
+  "use_case": ""
+}

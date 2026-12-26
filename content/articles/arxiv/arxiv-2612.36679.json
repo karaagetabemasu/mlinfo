@@ -1,0 +1,29 @@
+{
+  "abstract": "Online Newton Step (ONS) achieves $O(d\\log T)$ regret for exponentially concave losses in $d$ dimensions over $T$ rounds, but its Mahalanobis projection can be computationally expensive even on a Euclidean ball. In this paper, we propose Normalized ONS, a simple and efficient variant of ONS that completely eliminates Mahalanobis projections while retaining the regret guarantee. In each round, our algorithm updates an unconstrained iterate via a Newton step and uses its Euclidean projection for prediction. The main challenge is that the linearized regret at an unconstrained iterate can grow arbitrarily large and thereby invalidate the quadratic bound underlying ONS. Our key observation is that, after a standard gradient correction, moving from the prediction to the unconstrained iterate adds the same nonnegative amount to the linearized regret for every comparator. By rescaling the corrected gradient according to this common increase, we keep the linearized regret bounded and preserve the quadratic bound, thereby retaining the $O(d\\log T)$ regret bound. Overall, Normalized ONS requires only one Euclidean projection and $O(d^2)$ additional time per round on any compact convex set. We further illustrate its applications to online regression, stochastic optimization, and logistic bandits.",
+  "abstract_ja": "",
+  "authors": [
+    "Haomin Bai",
+    "Yihan Zhang",
+    "Lijun Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36679",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Online Newton Step (ONS) achieves $O(d\\log T)$ regret for exponentially concave losses in $d$ dimensions over $T$ rounds, but its Mahalanobis projection can be computationally expensive even on a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Online Newton Step without Mahalanobis Projections",
+  "url": "https://arxiv.org/abs/2612.36679",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Variational Auto-Encoders are trained to reconstruct inputs accurately from latents and to match the latent distribution to a desired prior (typically standard Gaussian). Due to the tradeoff between reconstruction and prior regularization in ELBO-based training, the latent distribution is far from the desired prior, which can result in poor generative quality. Motivated by the problem of shaping a latent distribution to the Gaussian, we introduce the smoothed KL divergence, a geodesically non-convex functional on the space of probability distributions and consider its Wasserstein Gradient Flow (WGF). This WGF requires only the score function of the smoothed distribution and is easily learned via denoising score matching. We prove that it converges to the target distribution (Gaussian) via a Lyapunov decay argument, bypassing Polyak-Lojasiewicz type conditions usually used in this context. We apply the smoothed KL WGF to derive a novel generative modeling algorithm based on autoencoders, called PC-VAE (Picard-Corrected VAE). Our algorithm introduces a time-parameterized neural network in the latent space to represent trajectories, and during training we iteratively update the entire family of trajectories using Picard iteration, to align them with the WGF. Simultaneously, we adapt the decoder to reconstruct from the end-points of the trajectories using autoencoder reconstruction losses. Once trained, generation requires only a single decoder evaluation on a Gaussian sample. We show theoretical guarantees for convergence of the WGF to Gaussian and convergence of the Picard iterates to the WGF solution, under mild assumptions on the initial latent distribution. We also provide a theoretical guarantee for the robustness of Picard iteration to approximation errors. We empirically establish the efficacy of our method on the unconditional datasets CelebA-HQ, LSUN Church and LSUN Bedroom.",
+  "abstract_ja": "",
+  "authors": [
+    "Sai Sanjay Narayanan",
+    "Gautham Govind Anil",
+    "Karthikeya Polisetty",
+    "Dheeraj Nagaraj",
+    "Sanjay Shakkottai"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35692",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Variational Auto-Encoders are trained to reconstruct inputs accurately from latents and to match the latent distribution to a desired prior (typically standard Gaussian). Due to the tradeoff between…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows",
+  "url": "https://arxiv.org/abs/2612.35692",
+  "use_case": ""
+}

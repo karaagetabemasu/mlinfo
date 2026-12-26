@@ -1,0 +1,34 @@
+{
+  "abstract": "Streaming Video Super-Resolution (VSR) relies on causal Key-Value (KV) memory for constant-memory, low-latency inference, but suffers critically from causal cache contamination, where corrupted frames pollute the historical context, causing irreversible error accumulation and hallucination drift. To address this, we propose DeCache, which introduces a Read-Write Decoupled Routing mechanism to separate the dual roles of each frame: raw degraded inputs anchor current-frame generation for physical fidelity, while model-restored \"pseudo-clean\" representations update the temporal cache to protect future memory. Through a causal Gauss-Seidel/Jacobi analysis of a draft-anchored recursive schedule, we prove that its online and offline forms reach the same causal fixed point, and find empirically that one decoupling round gives the best trade-off, whereas iterating further lowers fidelity and over-sharpens. We further design an Asymmetric Damped KV scheme, using a convex combination for Values to calibrate the perception-distortion trade-off. Finally, a 1-chunk lookahead asynchronous streaming architecture achieves mathematical equivalence to offline one-step decoupling in single-pass online inference. Experiments show DeCache sets new state-of-the-art results in perceptual quality while maintaining competitive full-reference fidelity and temporal consistency.",
+  "abstract_ja": "",
+  "authors": [
+    "Rongpeng Zhu",
+    "Weimin Bai",
+    "Yixuan Jia",
+    "Kai Zhao",
+    "He Sun"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40488",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Streaming Video Super-Resolution (VSR) relies on causal Key-Value (KV) memory for constant-memory, low-latency inference, but suffers critically from causal cache contamination, where corrupted…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DeCache: Decoupled and Damped Memory Purification for Robust Streaming Video Enhancement",
+  "url": "https://arxiv.org/abs/2612.40488",
+  "use_case": ""
+}

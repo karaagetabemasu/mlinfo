@@ -1,0 +1,35 @@
+{
+  "abstract": "Human-in-the-loop (HITL) annotation workflows underpin large-scale dataset construction, evolving datasets through repeated cycles of progressive labeling and correction. Yet existing noisy-label benchmarks are largely static, single-round snapshots, leaving this dynamic process (how a model and its training set co-evolve as labels are progressively added and corrected) largely unbenchmarked. This limits research on real-world HITL systems where models evolve alongside continuously improving datasets. We present COCO-HITL, a framework for simulating multi-label annotation workflows with error correction, in which every image carries aligned clean, noisy, and corrected labels at each round. To model more realistic noise, we introduce four empirically motivated error mechanisms (semantic similarity-based confusion, contextual hallucination, multi-factor instance-dependent omission, and predictive-confidence factors) that correlate injected errors with intrinsic visual, spatial, and semantic object properties. We release several benchmark datasets spanning noise severity levels (low, moderate, high), iteration schedules, and multiple rounds of labeling and correction. Baseline experiments in multi-label image classification show how this structured, instance-dependent noise interacts with iterative training and diverges from unstructured random noise, and ablations over the correction policy and error-generating mechanisms characterize how each shapes label quality and error persistence over iterations. COCO-HITL thus supports two complementary uses: benchmarking HITL process design (detection, flagging, and correction policies) via its configurable framework, and benchmarking iterative learning, such as warm-starting and noise-robust retraining, on its released datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Michał Choiński",
+    "Marc Oliu",
+    "Arnau Barrera",
+    "Albert Clapés",
+    "Sergio Escalera"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.37877",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "classification",
+  "summary": "Human-in-the-loop (HITL) annotation workflows underpin large-scale dataset construction, evolving datasets through repeated cycles of progressive labeling and correction. Yet existing noisy-label…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "COCO-HITL: Benchmarking Multi-Label Annotation Workflows and Iterative Learning under Instance-Dependent Noise",
+  "url": "https://arxiv.org/abs/2612.37877",
+  "use_case": ""
+}

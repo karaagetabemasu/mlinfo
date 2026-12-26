@@ -1,0 +1,34 @@
+{
+  "abstract": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are insufficient in clinical scenarios that require explicit modeling of lesion-structure relations. To bridge this gap, we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation. To address this challenge, we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation. Specifically, it infers clinically coherent lesion-structure relations and generates target-specific spatial prompts, which a frozen promptable segmentation model subsequently converts into accurate masks. To optimize anatomical relation reasoning and target-specific spatial prompt generation, we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization. Specifically, ARSA-GRPO employs clinically graded relation rewards and spatial feedback over both targets, while a complementary difficulty-aware resampling strategy prioritizes challenging lesion-structure interactions to reduce bias toward easy cases and improve robustness on difficult cases. To support this task, we construct AR-LSS-9K, the first benchmark designed for AR-LSS, enabling training and evaluation of anatomical reasoning and dense segmentation. Extensive experiments demonstrate that AR-ReasonSeg consistently outperforms state-of-the-art medical reasoning and segmentation methods, establishing a strong benchmark for anatomically grounded medical image understanding. Code: https://github.com/wwlinzi/AR-ReasonSeg",
+  "abstract_ja": "",
+  "authors": [
+    "Ziqian Wang",
+    "Chaoqun Wang",
+    "Shiyu Deng",
+    "Zhen Deng"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/wwlinzi/AR-ReasonSeg",
+  "hasCode": true,
+  "id": "arxiv-2612.38173",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "generation",
+      "segmentation"
+    ]
+  },
+  "title": "AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures",
+  "url": "https://arxiv.org/abs/2612.38173",
+  "use_case": ""
+}

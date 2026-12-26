@@ -1,0 +1,37 @@
+{
+  "abstract": "Object goal navigation (ObjectNav) requires an agent to find an object of a specified category in an unfamiliar environment. Visual foundation models have improved object recognition, but agents often rely on policies learned in simulation or hand-crafted rules to decide where to search next. Large language models (LLMs) can guide these decisions, yet repeated visual inference and LLM queries introduce delays at each navigation step. Inspired by how humans update their cognitive states during object search, CogNav models navigation as transitions among five states. We present Fast-CogNav, which preserves this formulation while reducing the cost of perception, scene graph construction, and planning. Our perception module, BoxDet, combines BoxFusion's geometric box generation and multi-view fusion with Set-of-Box prompting. It runs a local vision-language model asynchronously to recognize objects. To reduce repeated visual inference, Fast-CogNav reuses fused object semantics and 3D geometry to infer spatial relations and updates the scene graph less frequently. Residual cognitive planning focuses the LLM on changes in the scene graph and recent navigation history. Confidence-driven landmark selection avoids additional LLM queries when the choice of landmark is unambiguous. On HM3D, Fast-CogNav achieves a success rate (SR) of 77.3% and a path-length-weighted success rate (SPL) of 38.9%, with competitive results on MP3D and RoboTHOR. In our evaluation, Fast-CogNav reduces the average processing time per navigation step from 3.03 s for CogNav to 0.81 s, a 3.74x speedup. Experiments on two physical robots further demonstrate its practical applicability.",
+  "abstract_ja": "",
+  "authors": [
+    "Yihan Cao",
+    "Jiazhao Zhang",
+    "Zhinan Yu",
+    "Wengang Fan",
+    "Renjiao Yi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38771",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Object goal navigation (ObjectNav) requires an agent to find an object of a specified category in an unfamiliar environment. Visual foundation models have improved object recognition, but agents…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
+  "url": "https://arxiv.org/abs/2612.38771",
+  "use_case": ""
+}

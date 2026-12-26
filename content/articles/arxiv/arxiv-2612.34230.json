@@ -1,0 +1,32 @@
+{
+  "abstract": "Vision-Language-Action (VLA) models are central to embodied AI, but strict real-time inference on resource-constrained edge platforms remains challenging. A typical VLA model cascades a relatively compute-intensive Vision-Language Model (VLM) and a memory-bound Action Expert (AE). While VLM and AE support asynchronous parallelism algorithmically, running them concurrently via dual streams on a single GPU yields negligible speedup, motivating heterogeneous hardware. In this work, we propose VLA-PIM, a heterogeneous architecture-dataflow co-design that pairs a GPU with LPDDR5X Processing-in-Memory (PIM) for edge VLA inference. VLA-PIM uses rank-level partitioning to co-execute the VLM on the GPU and the AE on LPDDR-PIM. However, shared-bus contention limits GPU-PIM concurrency, as conventional PIM execution leaves fragmented idle windows on the data (DQ) bus and heavily occupies it with frequent inter-rank data transfers. To resolve this, we co-design an input-preloading microarchitecture and a DQ-aware dataflow, increasing the bus cycles available to the GPU by 34%. Evaluation combining Ramulator-based cycle-accurate simulation and NVIDIA Thor measurements demonstrates a 1.82x speedup and a 2.52x energy reduction over a serial GPU baseline. Our code will be open-sourced upon publication.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinyao Wang",
+    "Shiyu Huang",
+    "Xueqi Li",
+    "Qi Liu",
+    "Shirui Zhao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34230",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Vision-Language-Action (VLA) models are central to embodied AI, but strict real-time inference on resource-constrained edge platforms remains challenging. A typical VLA model cascades a relatively…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference",
+  "url": "https://arxiv.org/abs/2612.34230",
+  "use_case": ""
+}

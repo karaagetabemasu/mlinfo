@@ -1,0 +1,34 @@
+{
+  "abstract": "Generative unified image restoration (UIR) methods usually employ pre-trained text-to-image priors to address different restoration tasks, which, however, often introduce additional architectural overhead. In this paper, we propose a novel on-policy distillation (OPD) post-training framework that employs task-specific teachers to guide a unified model along its own generation trajectories, improving restoration performance without modifying the model architecture. We argue that effective OPD in UIR depends not only on how to supervise the student's generation trajectory but also on the teachers' supervision objectives. To this end, we train independent teacher models for individual restoration tasks and adopt velocity-space alignment for effective trajectory supervision. Furthermore, to alleviate the computational overhead of full-trajectory OPD, we introduce Sub-trajectory OPD (SOPD), which randomly selects a local trajectory window for gradient propagation at each iteration, enabling efficient optimization across different trajectory segments while preserving complete on-policy rollouts. We further distill our proposed method, namely SOPD-UIR, into a single-step model, extending its performance gains to single-step restoration. Extensive experiments demonstrate that SOPD-UIR consistently improves restoration performance over previous state-of-the-arts across diverse tasks. The code can be found at https://github.com/PolyU-VCLab/SOPD-UIR.",
+  "abstract_ja": "",
+  "authors": [
+    "Qiaosi Yi",
+    "Zhengqiang Zhang",
+    "Shuaizheng Liu",
+    "Chenxi Xie",
+    "Lingchen Sun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/PolyU-VCLab/SOPD-UIR",
+  "hasCode": true,
+  "id": "arxiv-2612.36321",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Generative unified image restoration (UIR) methods usually employ pre-trained text-to-image priors to address different restoration tasks, which, however, often introduce additional architectural…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SOPD-UIR: Generative Unified Image Restoration via Sub-trajectory On-Policy Distillation",
+  "url": "https://arxiv.org/abs/2612.36321",
+  "use_case": ""
+}

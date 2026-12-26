@@ -1,0 +1,29 @@
+{
+  "abstract": "Can a forward-only weight update teach a language model to produce a short, structured answer while preserving its predictions on other text? We apply local contrastive Hebbian updates throughout the text blocks of four Qwen3.5 checkpoints from 0.8B to 9B, then fit a ridge regression in the final MLP. Inspired by arithmetic tensor geometry, we define a cost as the product of a Gram-matrix half-perimeter and a log participation ratio. At matched update norms, using the cost to select columns changes five-token exact matches on 872 SST-2 validation examples from 756 to 769 at 0.8B, 768 to 782 at 2B, 820 to 821 at 4B and 831 to 831 at 9B. Training counts match except for one answer at 9B. Much of the adaptation concerns response format. On 128 reviews the original 9B model already gave 121 correct sentences when we allowed leading blank lines and scored through the period. In a separate 0.8B experiment we held the columns fixed and used the cost to weight passages whose predictions we sought to preserve. At equal training accuracy and update norm, adding the half-perimeter to participation-based weights reduced mean next-token loss by 0.0016 nats per token across three corpora. SST-2 exact matches fell from 758 to 755. On a second sample of AG News and WikiText passages the same fitted weights reduced mean loss by 0.0008 nats per token. Both methods incurred higher loss than the original model. Neither evaluation established an improvement in the fraction of originally correct predictions retained after adaptation.",
+  "abstract_ja": "",
+  "authors": [
+    "Takuya Fukatsu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34957",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Can a forward-only weight update teach a language model to produce a short, structured answer while preserving its predictions on other text? We apply local contrastive Hebbian updates throughout the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
+  "url": "https://arxiv.org/abs/2612.34957",
+  "use_case": ""
+}

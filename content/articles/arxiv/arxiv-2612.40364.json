@@ -1,0 +1,33 @@
+{
+  "abstract": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era.",
+  "abstract_ja": "",
+  "authors": [
+    "Pengyu Dai",
+    "Hongruixuan Chen",
+    "Jian Song",
+    "Clifford Broni-Bediako",
+    "Hao Zheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40364",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+  "url": "https://arxiv.org/abs/2612.40364",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/",
+  "abstract_ja": "",
+  "authors": [
+    "Haoxuan Xu",
+    "Yinghao Liu",
+    "Chengfeng Zhao",
+    "Haoran Xu",
+    "Yao Sun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40788",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+  "url": "https://arxiv.org/abs/2612.40788",
+  "use_case": ""
+}

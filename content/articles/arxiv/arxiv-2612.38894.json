@@ -1,0 +1,29 @@
+{
+  "abstract": "Spectroscopic analysis often relies on fitting peaks to a given spectrum or signal. The number of peaks as well as their overlap can be computationally challenging for regular solvers as the number of degrees of freedom is increasing. This manuscript introduces JaxPeakFit, a Multi-Peak fitting solution, on one-dimensional data, using automatic differentiation and Adam optimizer. The algorithm is built on JAX, a high-performance array computing library for Python, and fits Gaussian, Lorentzian, pseudo-Voigt and split pseudo-Voigt profiles using exact gradients, computed via automatic differentiation. The package further provides features tailored to vibrational spectroscopy, such as peak and shoulder seeding, peak pruning and per-peak parameter bounding. In benchmarks against lmfit, pyMultiFit, and NLSQ, it achieves comparable accuracy and enhanced stability in a fraction of their runtime, on both CPU and GPU. On suitable hardware, a spectrum with 100 peaks is fitted in well under one second, which makes a real-time fitting during acquisition feasible. Moreover, compatibility with float32 ensures hardware acceleration without precision loss even on consumer-grade NVIDIA GPUs.",
+  "abstract_ja": "",
+  "authors": [
+    "Eric Freiermuth",
+    "Carlo Seppi",
+    "Francesco Boschetto",
+    "Peter Wahl",
+    "Philippe C. Cattin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38894",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Spectroscopic analysis often relies on fitting peaks to a given spectrum or signal. The number of peaks as well as their overlap can be computationally challenging for regular solvers as the number…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "JaxPeakFit : Accelerated Multi-Peak Fitting with JAX",
+  "url": "https://arxiv.org/abs/2612.38894",
+  "use_case": ""
+}

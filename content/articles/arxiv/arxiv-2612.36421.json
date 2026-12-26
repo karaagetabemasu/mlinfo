@@ -1,0 +1,29 @@
+{
+  "abstract": "Many multi-task manipulation policies are trained from demonstrations with a loss on the output of an action head, which also trains the visual encoder end to end. Observations that look alike can call for different actions, yet this loss never directly asks the visual features to separate them. We add a visual-action alignment objective, a contrastive loss between the policy's visual features and the latent of an action auto-encoder. For each observation, the objective asks its visual features to identify the following action chunk among all chunks in a training batch. Its gradient therefore concentrates on observations that the visual encoder cannot yet separate but whose actions differ. The objective is training-only and adds no parameters at deployment. Our policy, SLOVA, reaches 96.2% average success on 130 simulated tasks in five LIBERO suites and 95.7% on LIBERO-90, the largest suite. In real-world tests on a low-cost arm, it succeeds in 82.5% of 160 trials over eight tasks. Removing the objective lowers the success rate on LIBERO-90 by 6.35 percentage points. These results suggest that supervising the visual features directly, and not only through the action head, can raise the success of multi-task imitation learning.",
+  "abstract_ja": "",
+  "authors": [
+    "Yichen Wang",
+    "Yusei Shuto",
+    "Danilo Vasconcellos Vargas"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36421",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Many multi-task manipulation policies are trained from demonstrations with a loss on the output of an action head, which also trains the visual encoder end to end. Observations that look alike can…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ",
+  "url": "https://arxiv.org/abs/2612.36421",
+  "use_case": ""
+}

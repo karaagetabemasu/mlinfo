@@ -1,0 +1,30 @@
+{
+  "abstract": "An analyst who asks why an outcome occurs across a labeled collection, such as why support calls escalate, needs passages that illustrate conditions associated with the outcome. Whether a passage is such evidence depends on a statistic over the whole collection, which no single passage reveals. We study this setting with Cora, a simple probe that estimates a per-chunk outcome signal (topic uplift) once from existing labels and fuses it into any retriever's ranking. System rankings change between two evaluation settings. When a known driver of the outcome is planted into real conversations, BM25, dense retrieval, a hybrid and a cross-encoder re-ranker reach only 0.33-1.15$\\times$ the random rate, while Cora with BM25 retrieves driver evidence at 2.24$\\times$ that rate at $Δ= 0.2$ and shows no above-random enrichment when no driver exists. On three conversation corpora judged passage by passage by LLMs validated against two human annotators, the re-ranker leads (+0.042 to +0.138 nDCG@10 over a hybrid). Cora improves dense retrieval by about 0.10 on the 54 queries of the development corpus, but shows no consistent gain on the 108 queries of the two held-out corpora and adds nothing on top of the re-ranker. These results are consistent with a limit of passage-level judging: a judge that reads one passage at a time can reward only what is visible in it, which is what a cross-encoder models. Corpus-level questions therefore need evaluation grounded in the collection, not only in the passage.",
+  "abstract_ja": "",
+  "authors": [
+    "Paidi Geetesh Chandra",
+    "Pratyush Chatterjee"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32306",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "An analyst who asks why an outcome occurs across a labeled collection, such as why support calls escalate, needs passages that illustrate conditions associated with the outcome. Whether a passage is…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "retrieval"
+    ]
+  },
+  "title": "What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions",
+  "url": "https://arxiv.org/abs/2612.32306",
+  "use_case": ""
+}

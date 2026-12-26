@@ -1,0 +1,25 @@
+{
+  "abstract": "A network with binary weights and activations has identical cross-entropy on two datasets at every weight setting. Yet straight-through training drives loss to zero on one, while loss on the other grows at least linearly in cumulative step size over an interval that lengthens with width. Backpropagation treats rounding as the identity, so an ignored input coordinate affects updates and gradient inner products reverse the ranking. Our threshold kernel predicts deployed loss in dense three-layer networks of width $m$ by weighting jumps by crossing frequency. Write $T$ for one plus cumulative step size. Under diagonal stability, $T$ times loss converges to an explicit constant as $m,T\\to\\infty$ with $\\log T=o(m^γ)$, $0<γ<1/18$ fixed. Bounded unbiased minibatch weights preserve the limit, and averaging over $\\log T$ extends the law to $\\log T$ of order $\\sqrt m$, up to logarithmic factors. For conflicting labels we derive equilibria and sampling costs. On handwritten digits with four-bit weights and activations at width 16,384, the kernel predicts loss within $2\\%$, while gradient inner products underestimate loss by about $55\\%$.",
+  "abstract_ja": "",
+  "authors": [
+    "Arian Eamaz"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38260",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A network with binary weights and activations has identical cross-entropy on two datasets at every weight setting. Yet straight-through training drives loss to zero on one, while loss on the other…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Threshold Kernels: How Discrete Jumps Govern Dense Low-Bit Training",
+  "url": "https://arxiv.org/abs/2612.38260",
+  "use_case": ""
+}

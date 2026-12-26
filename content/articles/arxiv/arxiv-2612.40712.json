@@ -1,0 +1,29 @@
+{
+  "abstract": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ratios while MMR relies on score differences, so a rank-preserving transformation can shift them in opposite directions and swap their choices on the same candidates. Across five models, three benchmarks, and two pruning budgets, switching from Min-Max to rank-based spacing replaces an average of 15-29% of DPP's retained tokens and 50-54% of MMR's. The performance gap between DPP and MMR changes significantly in seven of ten model-budget settings after correction for multiple comparisons, with reversals observed in both directions. At both budgets, changing score spacing produces a larger mean absolute change in downstream performance than switching between the two rules. Comparing rules under a single or mismatched score mapping therefore conflates rule design with score scaling, so score spacing should be evaluated explicitly alongside the selection rule. Code is available at https://github.com/zju-SWJ/ScoreSpacing.",
+  "abstract_ja": "",
+  "authors": [
+    "Wujie Sun",
+    "Can Wang",
+    "Defang Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/zju-SWJ/ScoreSpacing",
+  "hasCode": true,
+  "id": "arxiv-2612.40712",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+  "url": "https://arxiv.org/abs/2612.40712",
+  "use_case": ""
+}

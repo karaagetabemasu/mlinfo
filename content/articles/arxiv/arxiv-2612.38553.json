@@ -1,0 +1,36 @@
+{
+  "abstract": "Point cloud completion aims to recover complete object geometry from partial observations, yet reliable completion of real-world scans remains challenging. Existing methods rely on learned mappings or predefined reconstruction pipelines, without explicitly reasoning about the observed object's structure to determine how it should be completed. We introduce ComAgent3D, an agentic system for zero-shot point cloud completion that uses a multimodal large language model (MLLM) to interpret partial observations, direct reconstruction tools, and iteratively verify and correct the resulting shapes. ComAgent3D translates its understanding of partial observations into completion instructions and coordinates image completion and image-to-3D generation to infer complete object structures. The completed image supports both structural verification and global shape alignment with the input in pose and scale. To recover instance-specific geometry, a refinement agent distinguishes shape errors from missing observations and selects geometric corrections that fit observed surfaces while preserving plausible unobserved structures. Feedback from intermediate results allows the agents to revise generation instructions and correction decisions. We further extend the system to single-image scene reconstruction. Extensive experiments demonstrate that ComAgent3D substantially outperforms existing methods on real-world point cloud completion benchmarks and achieves state-of-the-art performance in both tasks. Our code is available at https://github.com/Tumb1eweed/ComAgent3d.",
+  "abstract_ja": "",
+  "authors": [
+    "Rui Chen",
+    "Zhe Zhu",
+    "An Li",
+    "Piaopiao Yu",
+    "Song Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/Tumb1eweed/ComAgent3d",
+  "hasCode": true,
+  "id": "arxiv-2612.38553",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Point cloud completion aims to recover complete object geometry from partial observations, yet reliable completion of real-world scans remains challenging. Existing methods rely on learned mappings…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "ComAgent3D: An Agentic System for Point Cloud Completion in the Wild",
+  "url": "https://arxiv.org/abs/2612.38553",
+  "use_case": ""
+}

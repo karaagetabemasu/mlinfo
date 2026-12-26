@@ -1,0 +1,26 @@
+{
+  "abstract": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activation-RMS weight scoring with a validation-loss-guided multiplicative controller. At each attempt, a fraction of active weights is pruned independently in convolutional and linear layers, followed by four epochs of Adam fine-tuning. Candidates are accepted when validation cross-entropy does not exceed the dense reference loss by more than 0.005; otherwise, weights and masks are restored and the pruning fraction is halved. Across five random seeds on CIFAR-10/SmallCNN, CIFAR-100/SmallCNN, and CIFAR-10/ResNet-18, the method retains 37.21%, 45.97%, and 68.53% of prunable weights, with mean test accuracies of 75.21%, 43.46%, and 91.77%, respectively. Matched-budget cubic polynomial schedules achieve higher mean accuracy on both SmallCNN benchmarks, while an unpruned control receiving the same fine-tuning budget performs best on those benchmarks. On ResNet-18, accuracy differences are inconclusive and retained weights vary substantially across seeds (18.44%-100%). Activation-RMS scoring also shows no statistically clear accuracy advantage over magnitude-only scoring. These results highlight the limitations and instability of hard-threshold validation-guided pruning control.",
+  "abstract_ja": "",
+  "authors": [
+    "Sara Meftah",
+    "Mohamed Reda Hamou"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35161",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
+  "url": "https://arxiv.org/abs/2612.35161",
+  "use_case": ""
+}

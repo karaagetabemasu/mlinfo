@@ -1,0 +1,25 @@
+{
+  "abstract": "Distributed formation controllers assume that neighboring agents perceive the same geometry between them. Constant biases in onboard sensors, such as range offsets or misaligned compasses, break this assumption, and the formation converges to a distorted shape that keeps moving. This effect has been studied one controller at a time, with analyses and compensations tailored to each case. We present a feature-agnostic theory that explains why formation controllers based on distances, bearings, displacements, or angles all fail in the same way, and what a compensation really needs. We describe a controller through the copies of the geometric constraints that each agent measures with its own sensors, and we show that the motion does not come from inaccurate sensors but from sensors that disagree with each other: the redundancy of the copies is both the origin of the motion and what makes the biases observable. The formation moves along its rigid motions, and biased bearing-based formations may collapse in finite time. Local estimators driven by the errors that the agents already measure, without any communication, stop the formation if they are fast enough and the formation that remains after removing the estimating copies is stable; for displacement-based control the convergence is global. The formation then stops at the shape perceived by the sensors whose copies are not estimating, which is the desired one when these sensors are unbiased, and the estimates converge to the biases of the estimating sensors relative to them, which is all that can be observed without an external reference. We give a constructive rule to choose the estimating agents, and we show that estimators driven by the agents' velocities always stop the formation but can identify at most as many biases as rigid motions. Simulations illustrate the four controllers.",
+  "abstract_ja": "",
+  "authors": [
+    "Hector Garcia de Marina"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32482",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Distributed formation controllers assume that neighboring agents perceive the same geometry between them. Constant biases in onboard sensors, such as range offsets or misaligned compasses, break this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "A Geometric Theory of Inconsistent Measurements in Distributed Formation Control",
+  "url": "https://arxiv.org/abs/2612.32482",
+  "use_case": ""
+}

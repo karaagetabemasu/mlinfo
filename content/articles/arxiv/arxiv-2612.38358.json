@@ -1,0 +1,32 @@
+{
+  "abstract": "Quadrotor policies today fly gate tracks at the level of human champions. Flying a new track, however, still requires either retraining or access to the drone's actual velocity and attitude, which in real flights usually come from motion capture. We address the problem of flying unseen gate tracks without any estimate of the drone's state. Our policy makes observations only via an onboard monocular camera and a gyroscope, and runs within the compute budget of a nano-quadrotor. Our key hypothesis is that training on a fixed family of primitives, short sequences of two or three gates, may be enough to fly any track composed of primitives from the same family. This is possible because a policy that sees only the next few gates receives roughly the same input on a primitive as on the matching segment of the full track, modulo changes in the environment. Building on this idea, we present TrackMotif, a framework for generalizable visual navigation in which a vision-based policy learns maneuvers on primitives. During flight, the policy composes these maneuvers to fly full tracks, guided by the given track layout and a learned switch that advances to the next gate once the current one is passed. TrackMotif achieves a 100% success rate (190/190 gates) over 40 trials on all unseen tracks at speeds of up to 2.8 m/s in real flights on a nano-quadrotor, while running entirely onboard. We also probe the limits of this generalization in simulation, tracing failures to out-of-distribution segments and indistinguishable states.",
+  "abstract_ja": "",
+  "authors": [
+    "Ege Yuceel",
+    "Abhishek Pai",
+    "Teodor Tchalakov",
+    "Sayan Mitra"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38358",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Quadrotor policies today fly gate tracks at the level of human champions. Flying a new track, however, still requires either retraining or access to the drone's actual velocity and attitude, which in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "anomaly-detection"
+    ]
+  },
+  "title": "TrackMotif: Compositional Generalization for Visual Navigation on Nano-Quadrotors",
+  "url": "https://arxiv.org/abs/2612.38358",
+  "use_case": ""
+}

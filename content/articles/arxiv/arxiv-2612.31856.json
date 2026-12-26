@@ -1,0 +1,33 @@
+{
+  "abstract": "Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and values for reads whose attention error already meets the tolerance. Our method, KeyWi, stores signed coefficients along directions selected from prefill queries. It bounds rounding and omitted components separately to obtain logit-error intervals valid for any current query in real arithmetic. In free generation on LongBench and RULER, KeyWi certifies more reads than the band-norm witness under the same quantizer and certificate. Both models restore substantially less data and finish sooner on average. Most answer scores remain close to the baseline, but both models score lower on common-word extraction at the longest RULER context. The execution gains and the quality loss illustrate what a tighter local certificate can accomplish and where answer quality must be measured separately.",
+  "abstract_ja": "",
+  "authors": [
+    "Yubo Gao",
+    "Junyan Zhang",
+    "Hong Chen",
+    "Yujie Bai",
+    "Haotian Wu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.31856",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and values for reads whose attention error already…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
+  "url": "https://arxiv.org/abs/2612.31856",
+  "use_case": ""
+}

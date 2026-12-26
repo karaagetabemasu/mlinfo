@@ -1,0 +1,30 @@
+{
+  "abstract": "Segment Anything Model 2 (SAM 2) generates multiple mask candidates for each prompt and selects one using its predicted-IoU head, but existing quantization objectives evaluate candidates independently and do not protect this selection process. We propose a mixed-precision quantization method that jointly learns the weights and a bit width for every layer, together with a teacher-relative selection-regret objective that penalizes only the additional mask quality forfeited by the quantized selector beyond its full-precision teacher. A controlled precision sweep over video propagation units shows that hard selection accuracy degrades significantly already at eight bits, even when candidate quality remains within half a percent of full precision, and that the damage increases with propagation depth. Precision learned using only the segmentation loss concentrates around the same predicted-IoU interface, which two independent routes single out. At an average precision of 4.79 bits, our method achieves 71.1 SA-V J&F and 0.743 COCO mIoU on SAM 2.1 Base+, whereas two mixed-precision baselines at the same budget preserve COCO accuracy but fall below 2.4 on video. At a matched budget, the regret objective raises candidate-set and selected-mask quality, each with a paired interval excluding zero.",
+  "abstract_ja": "",
+  "authors": [
+    "Jaein Lee",
+    "YoungJoon Yoo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36310",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Segment Anything Model 2 (SAM 2) generates multiple mask candidates for each prompt and selects one using its predicted-IoU head, but existing quantization objectives evaluate candidates…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Where Precision Matters: Selection-Regret Learning for Quantized SAM 2",
+  "url": "https://arxiv.org/abs/2612.36310",
+  "use_case": ""
+}

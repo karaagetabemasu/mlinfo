@@ -1,0 +1,34 @@
+{
+  "abstract": "Large language models (LLMs) can generate highly confident yet unsupported answers in passage-grounded question answering. Detecting such errors remains challenging because predictive confidence alone provides little indication of whether an answer is grounded in the supplied passage. Existing single-generation detectors typically rely on surface probabilities, global internal statistics, or final-layer attention, overlooking how evidence access unfolds across layers. We model attention propagation on a two-dimensional token $\\times$ layer graph and capture cross-layer evidence access via first-hit probabilities, measuring whether attention paths from answer predictions reach matched evidence spans at any layer. We propose Path-Supported Confidence (PSC), a training-free method for uncertainty quantification that combines attention-path support with predictive confidence in a single generation. Across three benchmarks and three model families, PSC achieves the best overall mean rank among single-generation methods, with first-hit scoring outperforming endpoint rollout by up to 38 AUROC points on RAGTruth. These findings suggest that attention-path support complements predictive confidence in detecting answer errors, particularly when models make highly confident predictions.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyan Lu",
+    "Jianwei Niu",
+    "Xinyu Zhang",
+    "Shasha Mo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40479",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Large language models (LLMs) can generate highly confident yet unsupported answers in passage-grounded question answering. Detecting such errors remains challenging because predictive confidence…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection",
+      "generation",
+      "qa"
+    ]
+  },
+  "title": "Beyond Predictive Confidence: First-Hit Attention Paths for Answer Error Detection",
+  "url": "https://arxiv.org/abs/2612.40479",
+  "use_case": ""
+}

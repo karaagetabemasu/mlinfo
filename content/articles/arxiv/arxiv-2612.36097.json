@@ -1,0 +1,31 @@
+{
+  "abstract": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators and construct poisoning sequences using target-oriented next-item predictions. However, their attack-oriented design introduces two limitations: (1) during generator training, overly restrictive formulations of target-oriented objectives may distort the generator's learned preference structure, leading to unrealistic poisoning sequences; (2) during sequence generation, repeatedly selecting similar high-scoring items leads to homogeneous poisoning profiles. Together, these limitations reduce profile realism and diversity, thereby compromising both attack stealthiness and effectiveness. To address these challenges, we propose Co-optimized Refinement Poisoning (CoRePo), consisting of two components: Preference-Constrained Target Generation Optimization jointly trains the generator with the recommendation objective and a relaxed band-constrained attack objective that supports plausible next-item selection while limiting disruption to learned preferences. Controlled Candidate Refinement combines inter-sequence frequency penalization, representation-distance reranking, and target-aware validity filtering to reduce profile homogenization and promote target items across broader user preference groups. Experiments on three real-world datasets show that, with only 10% of user interaction sequences observable, CoRePo achieves a 48.81% average relative improvement in target-item HR@10 over the strongest baseline, with only a marginal impact on recommendation performance for genuine users.",
+  "abstract_ja": "",
+  "authors": [
+    "Tao Jin",
+    "Guohao Wang",
+    "Zhengwei Gu",
+    "Zeyu Wang",
+    "Songtao Peng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36097",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+  "url": "https://arxiv.org/abs/2612.36097",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Volume electron microscopy (vEM) resolves organelles across whole cells but requires extensive slice-level segmentation. Although foundation encoders may reduce annotation requirements, previous EM studies focused mainly on mitochondria, used either full annotations or untrained models with sparse prompts, and lacked comparisons with networks trained from scratch on identical data. We address these gaps by comparing the ViT-Large encoders of DINOv3, SAM and μSAM, frozen or adapted with low-rank adaptation (LoRA), with nnU-Net trained from scratch for segmenting mitochondria, insulin granules and the Golgi apparatus in FIB-SEM volumes of pancreatic \\b{eta} cells. We trained all models without augmentation on the same 5%, 25% or 100% of the training slices. Mitochondria were segmented well with 5% of the slices, and the models differed mainly on the Golgi. Frozen encoders performed worse than nnU-Net at 5% and 25%. LoRA-adapted DINOv3 matched nnU-Net at 5% with much less variation across seeds, and at 25% it came close to nnU-Net trained on all slices. Code and all slice subsets will be available at https://github.com/ZE-WEN/foundation_encoders4EM upon acceptance.",
+  "abstract_ja": "",
+  "authors": [
+    "Zewen Zhuo",
+    "Alejandra Sierra",
+    "Jussi Tohka"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/ZE-WEN/foundation_encoders4EM",
+  "hasCode": true,
+  "id": "arxiv-2612.37928",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Volume electron microscopy (vEM) resolves organelles across whole cells but requires extensive slice-level segmentation. Although foundation encoders may reduce annotation requirements, previous EM…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM?",
+  "url": "https://arxiv.org/abs/2612.37928",
+  "use_case": ""
+}

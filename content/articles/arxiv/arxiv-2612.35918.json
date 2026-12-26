@@ -1,0 +1,28 @@
+{
+  "abstract": "Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot. Across seven models and six development benchmarks, the answer depends on how close the two models are in accuracy. Peer Check scores an answer by a second model's agreement with it, either averaged 50/50 with the answering model's stated confidence (no weights to fit) or added to a fitted stack of the answering model's own signals. With a peer within two accuracy points, the 50/50 average improves on stated confidence by 0.057 AUROC [0.032, 0.098] on development data; the gain shrinks by about 0.005 per point of accuracy gap, and models repeat their own answers on about 95% of items, so the gain is not a second sample. We ran three pre-registered held-out rounds, each registering the next variant after the previous result. Test 1, using the fixed 50/50 average, confirmed the peer-zone gain over stated confidence (+0.054) but contradicted the hypothesis that it beats the best self-assessment method (-0.024): a simple average is not enough against a model's strongest own signal. Test 2 therefore registered a stack with weights frozen from other datasets; it fell short of significance (+0.019, p=0.14). Test 3 registered fitting that stack on each dataset's own labelled items, and confirmed it: a close peer adds 0.033 AUROC [0.014, 0.052] to the answering model's own stack, against 0.004 for one extra call to the answering model itself, holding with only 100 labelled items (+0.034). Judging the answer brings no detectable benefit over plain agreement. A peer whose errors fall on different items catches errors self-assessment misses, provided a close peer and a small labelled sample are available.",
+  "abstract_ja": "",
+  "authors": [
+    "Melvin Smith Sam Bruce",
+    "Vignesh Balaji"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35918",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers",
+  "url": "https://arxiv.org/abs/2612.35918",
+  "use_case": ""
+}

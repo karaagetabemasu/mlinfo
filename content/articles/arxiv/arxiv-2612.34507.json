@@ -1,0 +1,31 @@
+{
+  "abstract": "Diffusion language models (DLMs) have emerged as a promising alternative to auto-regressive models with block-wise parallel decoding. However, as DLMs adopt Mixture-of-Experts (MoE) architectures to scale model capacity, the combination of parallel decoding and token-wise routing causes expert explosion: tokens processed concurrently activate a large fraction of the expert pool, incurring substantial computation and cross-device communication under distributed deployment. Existing methods mostly adopt an expert-centric perspective, which regulates only expert activation, thereby overlooking the underlying token-expert coherence including token-wise routing distribution and expert co-activation patterns, which provides important locality exploitation opportunities. We instead formulate DLM-MoE inference from a joint token-expert perspective, characterizing token-expert affinity that captures both token groups with correlated expert activation and experts repeatedly co-activated by overlapping token groups. Subsequently, we develop an affinity-aware distributed inference framework that coordinates expert placement, token assignment, and runtime adaptation. Experiments on typical benchmarks demonstrate that our method achieves up to $1.36\\times$ speedup with little accuracy degradation.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinhao Sun",
+    "Maoliang Li",
+    "Huadong Zhang",
+    "Zihao Zheng",
+    "Jiayu Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34507",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Diffusion language models (DLMs) have emerged as a promising alternative to auto-regressive models with block-wise parallel decoding. However, as DLMs adopt Mixture-of-Experts (MoE) architectures to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference",
+  "url": "https://arxiv.org/abs/2612.34507",
+  "use_case": ""
+}

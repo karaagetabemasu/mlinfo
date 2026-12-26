@@ -1,0 +1,33 @@
+{
+  "abstract": "Estimating relative camera pose from an image pair is a fundamental computer vision task. Practical applications such as robotics and augmented reality require metric scale, but many existing methods recover only up-to-scale translation. Metric relative pose regression methods offer fast inference, yet their accuracy remains limited and acquiring ground truth for training is costly. Predictions from pretrained models provide pseudo-labels for training on unlabeled image pairs, but these pseudo-labels are often noisy and directly fitting a pose regressor to them can degrade its accuracy. To train a fast pose regressor with noisy pseudo-labels, we propose a joint training objective that converts correspondence, depth, and pose predictions into robust learning signals. Epipolar geometry provides a unifying framework for combining constraints derived from pseudo-labels while accounting for uncertainty and geometric inconsistency. We introduce an uncertainty-aware epipolar segment constraint and a robust pose constraint alongside the epipolar constraint. Together, these complementary constraints enable robust metric relative pose regression by reducing the influence of noise in the pseudo-labels. On the Map-Free Dataset, our method achieves a favorable accuracy-speed trade-off. Trained on unlabeled image pairs, it outperforms most zero-shot baselines while achieving lower latency than all of them. Its accuracy also exceeds that of some methods trained with ground truth.",
+  "abstract_ja": "",
+  "authors": [
+    "Shigeki Kobayashi",
+    "Toru Tamaki",
+    "Naoya Chiba",
+    "Kazuyuki Miyazawa",
+    "Yusuke Uchida"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40170",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Estimating relative camera pose from an image pair is a fundamental computer vision task. Practical applications such as robotics and augmented reality require metric scale, but many existing methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "EpiFine: Learning a Metric Relative Pose Regressor from Unlabeled Image Pairs with Epipolar-Guided Multi-Constraint Supervision",
+  "url": "https://arxiv.org/abs/2612.40170",
+  "use_case": ""
+}

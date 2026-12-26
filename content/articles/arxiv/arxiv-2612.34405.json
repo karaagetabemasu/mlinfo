@@ -1,0 +1,32 @@
+{
+  "abstract": "Real-time motion planning for high-degree-of-freedom manipulators in changing environments requires collision avoidance, dynamic feasibility, and computational efficiency simultaneously. This paper presents \\emph{CASTOR}, a CPU-based motion planning framework that couples vector-accelerated sampling-based global planning (VAMP), {which checks collisions directly against point clouds,} with a {receding-horizon} jerk-constrained trajectory optimization (TO). The TO is built on a triple-integrator model with a hat-basis {jerk parameterization and uses the model's exact affine discretization, so the optimized states coincide with the executed reference; inter-sample bounds give margins under which the joint limits hold in continuous time, and the torque limits carry a margin for the feedback part of the controller. Collision avoidance is not imposed inside the TO: the optimized trajectory is checked against the point cloud with inflated robot spheres, and a detected collision triggers a jerk-limited stop and global replanning.} A waypoint stride {acts as a time scaling of the global path.} Experiments in simulation and on a 7-DoF humanoid manipulator arm {in dense point-cloud scenes show TO solve times well within the control period and smooth execution without collisions for static and added obstacles, while experiments with moving obstacles characterize the operating range of the reactive scheme.} The experimental videos are available at \\texttt{castor-demos.github.io}.",
+  "abstract_ja": "",
+  "authors": [
+    "Manh Cuong Nguyen",
+    "Duc Cuong Vu",
+    "Dinh Hieu Pham",
+    "Minh Nhat Vu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34405",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Real-time motion planning for high-degree-of-freedom manipulators in changing environments requires collision avoidance, dynamic feasibility, and computational efficiency simultaneously. This paper…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "CASTOR: Collision-Aware Sampling-based Trajectory Optimization with Replanning",
+  "url": "https://arxiv.org/abs/2612.34405",
+  "use_case": ""
+}

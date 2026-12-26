@@ -1,0 +1,26 @@
+{
+  "abstract": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM). We study how much feasible volume the auction must forgo to limit price manipulation and discourage quantity withholding. The pool's reserve product must not decrease after clearing. Users have private unit values or costs and private target quantities. Trading volume is the sum of users' executed quantities. Let $V^*$ denote the maximum feasible volume on submitted orders. We construct a randomized uniform-price mechanism using consensus and certification. It computes prices from orders outside each potential trade and retains a trade only when its price is certified to agree with the uniform clearing price. The mechanism is feasible and satisfies ex-post individual rationality under truthful reporting and ex-post weak quantity incentive compatibility (WQIC) for every realization of its random seed. Under WQIC, at any fixed quantity report, misreporting one's limit price cannot beat the better of truthful limit-price reporting and zero utility; with a truthful unit value or cost, understating quantity cannot help. The mechanism's expected volume loss is $V^*-\\mathbb{E} V=O(\\sqrt{\\bar q V^*}+\\bar q)$, where $V$ is its executed volume and $\\bar q$ is the public upper bound on users' quantities. We prove a matching lower bound: every uniform-price mechanism with these per-seed incentive and feasibility guarantees incurs expected loss $Ω(\\sqrt{\\bar q V^*})$ on worst-case profiles chosen independently of the random seed as $V^*/\\bar q$ grows. Thus our mechanism achieves the optimal worst-case order of volume loss in large markets. Reusing market data across price calculations yields the same guarantees in $O(N\\log(N+1))$ exact arithmetic operations and comparisons for $N$ users.",
+  "abstract_ja": "",
+  "authors": [
+    "Jing Chen",
+    "Zhike Peng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39522",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM). We study how much feasible volume the auction must forgo…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Uniform-Price Mechanism Design for AMMs with Optimal Volume Guarantees",
+  "url": "https://arxiv.org/abs/2612.39522",
+  "use_case": ""
+}

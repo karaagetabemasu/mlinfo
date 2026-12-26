@@ -1,0 +1,29 @@
+{
+  "abstract": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on the assumption of a fast local filesystem. We present Metalign-on-Steroids, which parallelizes the two slowest parts of Metalign, building the database and profiling, and leaves the code that computes the result unchanged. The Bloom prefilter is built in shards and merged with a bitwise OR, which gives the same filter, bit for bit, as the serial builder. The taxonomy harvest and the per sample reference build run in parallel. A dispatcher splits the minimap2 output by read across several copies of the unmodified alignment consumer, which removes the single core bottleneck in profiling. A memory aware runtime sets its concurrency from the scheduler's memory budget and keeps scratch files in RAM. On a 64 core node with 256~GB of RAM, building the 199,807 genome database takes 6 hours 48 minutes instead of 12 hours 9 minutes (1.78times faster), with 18% lower peak memory (58.8GB) and no swap (avoiding slow disk paging). Profiling that sample takes 34.4 minutes instead of 68.1 (about $2\\times$ faster), and its slowest phase, mapping and read processing, is 3.7times faster (44.9 to 12.2 minutes). On that sample, OPAL reports the same true positives as Metalign and fewer false positives (797 against 833), because a single part minimap2 index stops reads from being counted twice.",
+  "abstract_ja": "",
+  "authors": [
+    "Ritesh Yadav",
+    "Nayeem Uddin Mohammed",
+    "David Koslicki",
+    "Serghei Mangul",
+    "Alex Zelikovsky"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41242",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+  "url": "https://arxiv.org/abs/2612.41242",
+  "use_case": ""
+}

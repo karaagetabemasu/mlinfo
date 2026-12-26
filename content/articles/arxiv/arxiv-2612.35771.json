@@ -1,0 +1,32 @@
+{
+  "abstract": "We show that modern diffusion and flow-matching models can be understood as multi-scale generalizations of classical data-adaptive pseudo-linear filters operating on curved image manifolds. Applying an optimal denoiser in one shot blurs fine details, and naively cascading denoisers either collapses the spectrum or distorts coarse and fine scales; embedding the clean-signal predictor inside a discretized reverse-ODE step avoids both failures by blending an identity term with the denoiser across a shrinking noise aperture. For bias-free Diffusion Transformers (DiTs), including conditional classifier-free guidance (CFG), this locally linear operator is exact across all noise scales via the scale-invariant network Jacobian. Meanwhile, by Tweedie's covariance identity, the Bayes-optimal (MMSE) denoiser Jacobian is proportional to the symmetric positive semi-definite local posterior covariance. Tracking its eigen-structure reveals how denoising becomes generation through two coupled spectral tasks: Basis Locking, where eigenvectors lock onto global training-corpus principal axes at high noise and rotate onto an image's local tangent space while nulling normal directions; and Eigenvalue Telescoping, where consecutive ODE steps lift single-step variance shrinkage into the exact standard-deviation scaling needed to synthesize sharp images from white noise. This spectral view offers a compact and intuitive perspective on feature caching, classifier-free guidance, high-order ODE solvers, looped diffusion transformers, prediction correctors, and one-step generators, supported by experiments on exact-ground-truth Gaussian and manifold benchmarks as well as ImageNet-256 SiT-B/2 and SiT-XL/2.",
+  "abstract_ja": "",
+  "authors": [
+    "Peyman Milanfar",
+    "Mauricio Delbracio"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35771",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "We show that modern diffusion and flow-matching models can be understood as multi-scale generalizations of classical data-adaptive pseudo-linear filters operating on curved image manifolds. Applying…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer",
+  "url": "https://arxiv.org/abs/2612.35771",
+  "use_case": ""
+}

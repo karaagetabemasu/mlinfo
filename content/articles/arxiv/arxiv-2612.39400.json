@@ -1,0 +1,34 @@
+{
+  "abstract": "Roadside LiDAR provides geometric information on vehicles that are occluded or outside the field of view of an onboard camera. During transmission, a moving vehicle may travel several meters from its observed position. In this article, we propose a temporal prediction and perception-guided compression method for cooperative 3D detection and tracking under a limited message budget. Given a scheduled query time, the roadside unit estimates a velocity field from two successive scans. A learned gate combines the latest features with those transported to the query time by midpoint integration. To preserve the geometric cues used in camera-LiDAR fusion, we train a multiscale codec with classification and bounding box regression losses from the vehicle perception network. We evaluate the method on real and simulated validation sequences sampled at 10 and 5Hz, respectively, with delays of 200 and 400ms and budgets of 25,000 and 50,000 bytes. We train separate perception-guided codecs for observed and predicted features. At 400ms and 50,000 bytes, replacing the latest observation with the prediction increases the mean average precision for cars from 30.26% to 45.28% on the real sequences and from 47.45% to 53.41% on the simulated sequences. Average multi-object tracking accuracy increases from 32.78% to 52.20% and from 45.39% to 52.54%, respectively. The corresponding average multi-object tracking precision values decrease from 1.405 to 1.141m and from 1.036 to 0.989m. For the predicted features, perception supervision improves all three metrics over reconstruction alone in all eight settings.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhenwei Yang",
+    "Ruiguo Liu",
+    "Yibo Ai",
+    "Weidong Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39400",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Roadside LiDAR provides geometric information on vehicles that are occluded or outside the field of view of an onboard camera. During transmission, a moving vehicle may travel several meters from its…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "detection",
+      "regression"
+    ]
+  },
+  "title": "Temporal Prediction and Perception-Guided Compression of Roadside LiDAR Features for Cooperative 3D Detection and Tracking",
+  "url": "https://arxiv.org/abs/2612.39400",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "Distributed Hessian sketching gives each worker only a small sketched matrix. Averaging the workers' Newton directions reduces random error, but not the bias that all small sketches share. Positive-shift debiasing requires the sketch size $m$ to exceed the effective dimension of the Hessian; we study memory-capped workers with smaller $m$. We show that no stable sketched inverse with a positive or negative shift recovers the mean Newton direction when $m$ is below a smaller threshold that we call the fold. This holds for any number of workers once the gradient has components on two distinct Hessian eigenvalues. We introduce finite-time Hessian sketching (FT): each worker runs a negatively shifted gradient flow on its sketched quadratic and stops it at a finite time, which keeps the worker operator positive semidefinite even when the shifted sketched Hessian is indefinite. Our main result assumes Gaussian sketches in the proportional limit, weak regularization and a Hessian with a few large eigenvalues above a tail of high effective rank. Let $ζ$ be the ratio of the sketched-tail spread to the smallest large eigenvalue. When the large eigenvalues and the gradient's weights on them stay in fixed proportion, every stable shifted inverse keeps a mean-direction loss of at least order $ζ^2$, whereas FT with explicit parameters reaches $O(ζ^4\\log^2(1/ζ))$ under conditions on the tail spread. Below the fold, FT has a smaller mean-direction loss than every stable shifted inverse for any gradient with weight on two or more eigenvalues in the limit. Averaging $q$ workers of a fixed policy reduces the remaining variance at rate $1/q$, which gives contraction bounds on quadratics with no condition on the sketch size. Experiments confirm the predicted response matching and worker crossover and show fewer outer iterations on synthetic and real-data problems with small local sketches.",
+  "abstract_ja": "",
+  "authors": [
+    "Nischal Subedi",
+    "Iryna Snahoshchenko",
+    "Peng Zhao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.31865",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Distributed Hessian sketching gives each worker only a small sketched matrix. Averaging the workers' Newton directions reduces random error, but not the bias that all small sketches share.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Finite-Time Hessian Sketching Below the Effective-Dimension Threshold",
+  "url": "https://arxiv.org/abs/2612.31865",
+  "use_case": ""
+}

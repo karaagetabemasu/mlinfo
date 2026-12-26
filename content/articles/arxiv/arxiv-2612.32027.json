@@ -1,0 +1,28 @@
+{
+  "abstract": "We describe a production model that predicts how listeners perceive a voice -- confident, deep, monotone, nasal, non-native, and so on -- from a short recording. It is trained on 7.2 million tag selections by 425,000 users of a voice-training application on 648,000 recordings in six languages, two to three orders of magnitude more ratings than prior crowd-rated voice-trait datasets. We report four results. First, split-half rater agreement is not the ceiling for such a model: a head trained on one half of the raters predicts the other half 1.32x better than the first half does, and against the attenuation-corrected ceiling the deployed model reaches 0.85 of the achievable correlation on the twelve most reliable tags. Second, a head on frozen WavLM-Large and Whisper-large-v3 features is sufficient: fine-tuning WavLM, attentive pooling, reliability-aware losses, per-language normalisation, auxiliary speaker attributes and per-rater modelling each change Spearman correlation by a few thousandths or hurt. The one change that helps is self-distillation -- shrinking each recording's crowd shares toward the model's own prediction -- which gives +0.007 (95% CI [+0.006,+0.008]). Third, the predictions transfer to public speech: on Common Voice and the Edinburgh International Accents corpus the non_native score separates second-language from native English (AUC 0.89 per clip, 0.82 per speaker) and places Indian, Singaporean and Filipino English with the second-language group; on VoxCeleb2 trait tags are stable within a speaker while situational tags are not, and a tag's stability correlates with the reliability of its labels. Fourth, the distilled model transfers better than the undistilled one on every accent and speech-rate metric, so its gain is not a fit to our raters. The dataset and code are not released.",
+  "abstract_ja": "",
+  "authors": [
+    "Mikalai Karaliou"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32027",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "We describe a production model that predicts how listeners perceive a voice -- confident, deep, monotone, nasal, non-native, and so on -- from a short recording. It is trained on 7.2 million tag…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": []
+  },
+  "title": "Predicting Perceived Voice Attributes from 8.5 Million Crowd Ratings: Label Reliability, What Limits the Model, and Transfer to Public Speech",
+  "url": "https://arxiv.org/abs/2612.32027",
+  "use_case": ""
+}

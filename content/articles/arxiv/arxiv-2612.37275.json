@@ -1,0 +1,34 @@
+{
+  "abstract": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small disturbances and do not capture vertical growth. Other products compare canopy height maps predicted at different dates, but this approach is often affected by noise in the individual predictions. We present SERA-D, a deep learning super-resolution model that directly predicts canopy height difference maps at 1 m resolution from Sentinel-1 and Sentinel-2 time series. It is trained on denoised differences between successive airborne laser scanning (ALS) acquisitions in France, with an encoder pretrained for canopy height mapping (SERA-H). We evaluate SERA-D on four test zones in France and one in Denmark, against six existing products. Our predicted growth is correlated with the ALS reference (r = 0.64 when aggregated to 100 m resolution, in the Bauges test zone, against at most 0.17 for the two available growth products), but its amplitude is underestimated. For disturbance detection, SERA-D offers the best balance between precision and recall among the products based on freely available satellite images. For medium-sized disturbances, between 100 and 400 m$^2$, SERA-D detects 52% of the events in the Bauges zone, against 17% for the best other Sentinel- or Landsat-based product. For disturbances larger than 400 m$^2$, SERA-D approaches the performance of FORMSpoT, which is based on 1.5 m SPOT-6/7 images. Our model detects 92% of the events with a precision of 86%, against 95% and 91% for FORMSpoT. In Denmark, SERA-D retains this advantage over the available products without retraining. Learning height changes directly from Sentinel-1 and Sentinel-2 time series is therefore a promising way to monitor forest dynamics at fine scale with freely available data.",
+  "abstract_ja": "",
+  "authors": [
+    "Thomas Boudras",
+    "Ibrahim Fayad",
+    "Jean-Pierre Wigneron",
+    "Rasmus Fensholt",
+    "Martin Brandt"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.37275",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "timeseries",
+  "summary": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "time-series"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
+  "url": "https://arxiv.org/abs/2612.37275",
+  "use_case": ""
+}

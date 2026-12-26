@@ -1,0 +1,29 @@
+{
+  "abstract": "High-precision object localization remains challenging for two-stage detectors: on MS COCO, a 12-epoch Cascade R-CNN baseline reaches 57.0% AP50 but only 41.4% AP75, reflecting a persistent gap under strict localization criteria. We attribute this bottleneck to two structural limitations: (i) cross-scale feature misalignment in the detection neck, where element-wise fusion cannot reconcile mismatched semantic abstraction and spatial localization demands across object scales; and (ii) scale-insensitive cascade heads that apply a single regression pathway to all proposals regardless of scale or geometry. To address these limitations, we propose AlignDet, a two-stage detector coupling an attention-enhanced feature pyramid with a scale-adaptive cascade head. An adaptive parallel attention network (APAN) integrates parallel channel-spatial attention to recalibrate cross-scale feature fusion, enhancing spatial localization fidelity while preserving semantic richness. A cascade experts refinement head (CERHead) replaces the final-stage regressor with a dynamic mixture-of-experts module, where a lightweight gating network routes each proposal to a specialized expert branch for scale-adaptive bounding-box refinement, and a mean-probability load-balancing loss prevents expert collapse. Experiments on MS COCO, PASCAL VOC, and DIOR show consistent gains under the 12-epoch (1x) schedule: on COCO val2017, AlignDet achieves 43.6% AP and 48.1% AP75, outperforming the baseline (38.2% AP, 41.4% AP75) by +5.4 AP and +6.7 AP75, with +11.3 APL; it also improves PASCAL VOC mAP from 77.5% to 80.5% and DIOR AP50 from 77.8% to 82.3%. Ablations, including a capacity-matched control and scale-wise error analysis, indicate these gains stem from scale-adaptive feature alignment and localization refinement rather than increased model capacity alone.",
+  "abstract_ja": "",
+  "authors": [
+    "Yihao Yang",
+    "Shuxiao Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39426",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "High-precision object localization remains challenging for two-stage detectors: on MS COCO, a 12-epoch Cascade R-CNN baseline reaches 57.0% AP50 but only 41.4% AP75, reflecting a persistent gap under…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection",
+      "regression"
+    ]
+  },
+  "title": "AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection",
+  "url": "https://arxiv.org/abs/2612.39426",
+  "use_case": ""
+}

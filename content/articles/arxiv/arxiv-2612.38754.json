@@ -1,0 +1,33 @@
+{
+  "abstract": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts. This enables us to treat the learned dynamics model as a trusted simulator. Therefore, we can readily adopt strategies from the sim-to-real playbook, such as task context randomization and large-scale parallelization. We introduce a model-based data augmentation scheme that exploits the system's dynamics invariances to generalize beyond the strict support of real-world data. From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller. The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller. It also outperforms model-based and model-free RL baselines given the same amount of hardware interaction. We release our large-scale parallel training pipeline as an open-source, robot-agnostic library, along with training and evaluation videos: https://github.com/dsubhasish09/Infoprop-JAX.",
+  "abstract_ja": "",
+  "authors": [
+    "Devdutt Subhasish",
+    "Henrik Hose",
+    "Bernd Frauenknecht",
+    "Sebastian Trimpe"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/dsubhasish09/Infoprop-JAX",
+  "hasCode": true,
+  "id": "arxiv-2612.38754",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.38754",
+  "use_case": ""
+}

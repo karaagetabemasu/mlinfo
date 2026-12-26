@@ -1,0 +1,31 @@
+{
+  "abstract": "Group Relative Policy Optimization (GRPO) learns from differences in the quality of multiple outputs sampled from the same input. In medical image segmentation, however, masks sampled from a single probability map can differ at the pixel level yet receive nearly identical rewards, limiting the relative learning signal. We propose WithinGRPO, a policy optimization framework that operates on a single segmentation head without modifying the model architecture or increasing inference cost. We sample candidate masks from multiple rotated views of each image to capture reward variations that may remain undetected in a single orientation. Pooling these candidates into one group, however, can distort their relative evaluation because prediction quality varies across views. We therefore compute advantages independently within each view. We further observe that groups with smaller reward dispersion yield less consistent policy gradient directions across independent sampling trials. Based on this observation, we adaptively downweight their contribution to policy optimization. We found that grouping candidates within each view reduced the variance of policy gradient estimates and improved their directional consistency across independent sampling trials. Across seven segmentation architectures, WithinGRPO improved mean Dice over standard supervised training by 0.81 and 0.94 percentage points on ACDC and ISIC 2018, respectively. Our findings suggest that even under a fixed sampling budget, the choice of which candidates to compare and how much to trust their relative rewards can determine the effectiveness of policy optimization in dense prediction.",
+  "abstract_ja": "",
+  "authors": [
+    "Kyungkeon Chung",
+    "Hyejin Lee",
+    "Junyoung Park"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40407",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Group Relative Policy Optimization (GRPO) learns from differences in the quality of multiple outputs sampled from the same input. In medical image segmentation, however, masks sampled from a single…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation",
+  "url": "https://arxiv.org/abs/2612.40407",
+  "use_case": ""
+}

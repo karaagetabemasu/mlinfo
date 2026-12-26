@@ -1,0 +1,34 @@
+{
+  "abstract": "Online HD map construction predicts vectorized map elements from onboard camera images, but supervised training requires costly map annotations. Recent semi-supervised methods exploit unlabeled driving data through task-specific components such as scene reconstruction, temporal refinement, or repeated traversals of the same location. We show that generic semi-supervised learning principles achieve stronger results once they are adapted to vectorized maps. We present MapMT, a mean-teacher framework that combines consistency between clean teacher and strongly augmented student views, masking in image and BEV space, BEV feature consistency, and pseudo-label filtering with a Chamfer-distance NMS, together with a training schedule tailored to the EMA teacher. MapMT requires no architectural changes and applies to the single-shot MapTRv2 and MapQR as well as the temporal StreamMapNet. On Argoverse 2, it consistently improves all three models across all fractions of labeled data, by up to 8.6, 6.4, and 8.7 mAP points, respectively, and increases label efficiency by up to 2.5x. On nuScenes, MapTRv2 with MapMT matches the fully supervised baseline using half the labels and outperforms PseudoMapTrainer, which leverages additional datasets, sensors and models, across the majority of evaluation bins.",
+  "abstract_ja": "",
+  "authors": [
+    "Jonas Merkert",
+    "Jan-Hendrik Pauls",
+    "Nils Alexander Rack",
+    "Alexander Blumberg",
+    "Richard Schwarzkopf"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.33195",
+  "likes_count": 0,
+  "publishedAt": "2026-12-20",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Online HD map construction predicts vectorized map elements from onboard camera images, but supervised training requires costly map annotations. Recent semi-supervised methods exploit unlabeled…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "semi-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "MapMT: Boosting Label Efficiency of Vectorized HD Map Construction via Semi-Supervised Learning",
+  "url": "https://arxiv.org/abs/2612.33195",
+  "use_case": ""
+}

@@ -1,0 +1,28 @@
+{
+  "abstract": "Generative adversarial networks (GANs) are attractive generative models because, once trained, they require just a single forward pass to produce samples. Training GANs is notoriously challenging due to the adversarial objective, but a recent breakthrough in the regularization of GANs with a relativistic objective, so-called R3GANs, allows them to be trained stably and compete with diffusion models. However, the zero-centered gradient penalties behind this stability make each discriminator update expensive, and training still needs many updates to converge. In this work, we propose strategies to accelerate R3GANs training without replacing their generator or discriminator backbone. First, we evaluate the gradient penalties lazily and on a subset of each batch, which lowers the cost of each update while largely preserving the direction of the discriminator gradient. Second, we initialize the discriminator's input layer with patch whitening and align its intermediate features with a frozen DINOv2 encoder, which speeds up FID convergence. Our method achieves significant accelerations across several datasets. On FFHQ-64, it reaches the vanilla R3GAN baseline's final FID 3.6x faster in wall-clock time, and it reaches an FID of 1.64 after 20 Mimg compared with 1.95 reported for R3GAN after 100 Mimg.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohamed Elashmouney",
+    "Maurizio Filippone"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36603",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Generative adversarial networks (GANs) are attractive generative models because, once trained, they require just a single forward pass to produce samples. Training GANs is notoriously challenging due…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Accelerating R3GANs",
+  "url": "https://arxiv.org/abs/2612.36603",
+  "use_case": ""
+}

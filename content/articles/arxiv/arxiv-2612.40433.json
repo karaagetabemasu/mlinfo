@@ -1,0 +1,29 @@
+{
+  "abstract": "A key challenge for first-order reinforcement learning on legged robots is computing accurate gradients through hard contact. Each update of the policy, or actor, relies on two gradients, one through a short window of differentiable simulation and one from a critic that estimates the return beyond it. Neither is reliable. At touchdown, both velocity and contact force jump, and when sliding starts or stops, friction can jump although velocity is continuous. Small changes in state or action shift these jumps in time and thus alter all later motion. Time-stepping simulators hide this shift, so the first gradient misses its effect. The second is unreliable because a critic fitted only to values can predict the return accurately yet misjudge how it changes with the state. Fitting the critic to gradients as well helps, but these gradients pass through the same contacts and carry the same error. We present DiffTau, which computes when every contact event occurs and how this time changes with the state. The resulting saltation matrices carry gradients across each event, so one backward pass supplies exact gradients for both actor and critic. On HalfCheetah, the gradients match finite differences to a median relative error below $10^{-7}$. With event times held fixed, or with only touchdown differentiated, 99% of them are off by more than 1%. After one million samples, DiffTau attains a return of 8114, against 7478 for SAC, 6283 for PPO, and 5504 for SHAC. It reaches the final return of PPO with 12 times fewer samples and in 35% of the time of a full PPO run. Fitting the critic to gradients as well contributes a factor of 4.2 to the saving in samples.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyong Zhang",
+    "Xiyan Liu",
+    "Guoyong Mao"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40433",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A key challenge for first-order reinforcement learning on legged robots is computing accurate gradients through hard contact. Each update of the policy, or actor, relies on two gradients, one through…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic",
+  "url": "https://arxiv.org/abs/2612.40433",
+  "use_case": ""
+}

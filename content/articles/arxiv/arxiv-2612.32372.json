@@ -1,0 +1,29 @@
+{
+  "abstract": "Bayesian additive regression trees (BART) represent a regression function as a sum of trees, typically using a fixed ensemble of 50 or 200 trees. Ensemble size determines both computational cost and the degree of shrinkage, and conventional choices may be unnecessarily large for some regression functions. We propose SizeBART, which places a prior on the number of active trees and learns ensemble size jointly with the regression function. The sampler integrates out inactive trees and updates only the active ensemble, reducing computation when the data support relatively few trees. Across 18 simulation settings, SizeBART achieved lower prediction error than BART with 200 trees in all settings and BART with 50 trees in 17, while requiring only 8%-34% of the computing time of BART with 200 trees. Its predictive accuracy was also comparable to that of ensemble sizes selected by cross-validation, without requiring repeated model fitting. In a multiple myeloma application with weak predictive signal, SizeBART used approximately seven trees and achieved predictive accuracy comparable to BART with 200 trees at 7.5% of its computing time. In the California housing application with a stronger and more complex signal, SizeBART used approximately 95 trees, matched the predictive accuracy of BART with 200 trees at 16% of its computing time, and outperformed BART with 50 trees in both predictive accuracy and computational efficiency. Overall, SizeBART provides a data-adaptive approach to Bayesian model averaging over ensemble sizes.",
+  "abstract_ja": "",
+  "authors": [
+    "Saurabh Bhandari",
+    "Brian C. -H. Chiu",
+    "Yuan Ji"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32372",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Bayesian additive regression trees (BART) represent a regression function as a sum of trees, typically using a fixed ensemble of 50 or 200 trees. Ensemble size determines both computational cost and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "SizeBART for adaptive ensemble size in Bayesian additive regression trees",
+  "url": "https://arxiv.org/abs/2612.32372",
+  "use_case": ""
+}

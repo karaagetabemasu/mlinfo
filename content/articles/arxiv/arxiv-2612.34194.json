@@ -1,0 +1,33 @@
+{
+  "abstract": "Endoscope-only policy training and deployment across surgical robot setups require a consistent absolute action representation in the endoscopic camera frame. However, even after existing methods map recorded poses into this frame, kinematic errors and actuation nonidealities can leave the mapped poses inconsistent with visual observations. Global alignment can reduce systematic offsets but cannot capture all local deviations, whereas per-frame refinement can fit local errors but may amplify visual noise without a shared global reference. We therefore combine global alignment and local refinement while preserving coherent local motion to construct visually aligned camera-frame action trajectories for policy training, a task we call action canonicalization. We propose Hi-SCoPE, a two-stage hierarchical framework. Stage 1 performs global alignment by estimating a rigid transform for each recorded trajectory via differentiable rendering, supervised by instrument masks. With this transform fixed, Stage 2 refines the remaining per-frame discrepancies under geometric and motion constraints. This pipeline yields visually aligned absolute action labels, enabling policy training on demonstrations aggregated across source setups. At deployment, for each arm in a target setup, two-stage calibration and offline Gaussian process regression (GPR) provide a global mapping and pose-dependent compensation that convert predictions from a shared policy into executable commands. We evaluate trajectory alignment and policy performance on peg transfer, needle pickup, and knot tying using two source setups and three held-out target setups. Hi-SCoPE achieves a mean reprojection error of 9.97 pixels (a 28.8% reduction over the strongest adapted alignment baseline) and an overall real-robot success rate of 83.6%, 15.6 percentage points higher than the strongest baseline configuration.",
+  "abstract_ja": "",
+  "authors": [
+    "Lidian Wang",
+    "Sha Zhang",
+    "Yu Sheng",
+    "Yifan Duan",
+    "Wenxi Liang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34194",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Endoscope-only policy training and deployment across surgical robot setups require a consistent absolute action representation in the endoscopic camera frame. However, even after existing methods map…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Hi-SCoPE: Hierarchical Surgical Action Canonicalization for Policy Learning in the Endoscopic Camera Frame",
+  "url": "https://arxiv.org/abs/2612.34194",
+  "use_case": ""
+}

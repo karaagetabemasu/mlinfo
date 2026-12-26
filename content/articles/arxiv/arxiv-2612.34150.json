@@ -1,0 +1,29 @@
+{
+  "abstract": "Sequence labeling for flat named entity recognition (NER) uses tag sets of several sizes: with $N$ entity types, IO has $N+1$ tags, BIO $2N+1$, BIOES $4N+1$, and other schemes fall in between. We ask which of these sizes the task actually requires, and what the extra tags provide. First, $N+2$ tags are the minimum for encoding every flat annotation without loss: IO fails only because it cannot separate two adjacent entities of the same type, and a single extra tag fixes this. Counting annotations exactly shows that this minimum stays nearly tight even if tags need not be assigned one per token. Second, we introduce Untyped-I BIO, which keeps BIO's typed begin tags but replaces its $N$ continuation tags with a single untyped $I$ ($N+2$ tags); it attains the minimum, and it is the only scheme of that size in which every left-to-right decoding action has a fixed tag. Requiring instead that every tag be readable without context yields BIO, and adding one token of lookahead to each yields simplified BILOU and BIOES. Finally, because all of these schemes have the same number of valid tag sequences, their extra tags can be compared directly as redundancy: about one bit per token for BIO and simplified BILOU and two for BIOES; this redundancy is what tag-bigram constraints exploit to catch invalid sequences.",
+  "abstract_ja": "",
+  "authors": [
+    "Yingjia Cai"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34150",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Sequence labeling for flat named entity recognition (NER) uses tag sets of several sizes: with $N$ entity types, IO has $N+1$ tags, BIO $2N+1$, BIOES $4N+1$, and other schemes fall in between. We ask…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "How Many Tags Does Flat NER Need? Minimum Alphabets, Capacity, and Redundancy",
+  "url": "https://arxiv.org/abs/2612.34150",
+  "use_case": ""
+}

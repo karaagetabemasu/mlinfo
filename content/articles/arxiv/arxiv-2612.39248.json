@@ -1,0 +1,28 @@
+{
+  "abstract": "Thompson Sampling achieves logarithmic frequentist regret in conjugate exponential families, yet real-world bandit rewards are often multimodal, heavy-tailed, or lack known support bounds. In these settings, parametric Laplace approximations frequently freeze on suboptimal arms, whereas Non-Parametric Thompson Sampling (NPTS) and full-history Dirichlet Process Posterior Sampling (DPPS) require linear $\\mathcal{O}(t)$ per-step computation and, for NPTS, a known reward upper bound. We first clarify why Laplace-TS stalls: local inverse-Hessian curvature at a suboptimal mode underestimates tail uncertainty, causing unconditional linear regret on smooth non-concave likelihoods and exponential finite-horizon stalling on sparse-prior logistic bandits. We then propose and analyze a constant-time approximation of DPPS combining Vitter's without-replacement reservoir with finite stick-breaking truncation. Despite $\\mathcal{O}(1)$ per-step time and memory, the policy preserves stochastic optimism at any truncation depth, recovers logarithmic $\\mathcal{O}(\\sum_{a \\ne a^\\star} \\frac{\\log T}{Δ_a})$ regret once reservoir capacity scales logarithmically with $T$, and contains NPTS as an exact one-atom limit. Centering reservoir draws around the exact running mean removes empirical subsampling bias in practice, eliminating arm starvation across multimodal, jackpot, and logistic benchmarks.",
+  "abstract_ja": "",
+  "authors": [
+    "Sumit Vashishtha",
+    "Odalric-Ambrym Maillard"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39248",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Thompson Sampling achieves logarithmic frequentist regret in conjugate exponential families, yet real-world bandit rewards are often multimodal, heavy-tailed, or lack known support bounds. In these…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Bounded-Memory Dirichlet Process Posterior Sampling: Logarithmic Regret Where Parametric Approximations Stall",
+  "url": "https://arxiv.org/abs/2612.39248",
+  "use_case": ""
+}

@@ -1,0 +1,25 @@
+{
+  "abstract": "Temporal response functions (TRFs) model the relationship between time-varying predictors and neural responses across different time delays. In Eelbrain, TRFs can be estimated using boosting, which repeatedly evaluates small changes to individual coefficients. This process becomes computationally expensive when long recordings and many neural response locations are analyzed. We present a Gram matrix formulation of L2 boosting that reduces the computational cost of each iteration from $O(TP)$ to $O(P)$, where $T$ is the number of time samples and $P=DL$ is the number of TRF coefficients for $D$ predictor channels with $L$ lags each. The method precomputes inner products between lagged predictors and incrementally updates their inner products with the residual. These predictor-dependent matrices can be shared across neural targets. We adapt the formulation to Eelbrain's segment-specific convolution, cross-validation and stopping procedures. In 768 paired source-space MEG fits, 97.7% of the coefficient arrays were numerically identical, the largest absolute coefficient difference among non-failed fits was $1.73\\times10^{-18}$. In single-threaded benchmarks, Gram matrix-based fitting was slower for one vertex (38.4s versus 7.7s) because of precomputation. For 3,801 vertices in the cortical regions selected by Eelbrain's ftp parcellation, sharing the matrices reduced fitting time to 257.6s, including precomputation, making Gram matrix-based boosting approximately 144 times faster than the conventional solver (estimated at 10.3h). These results show that Gram matrix-based L2 boosting can substantially reduce fitting time in large-scale TRF analyses while retaining numerical agreement with the original solver in the tested settings.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiao Shao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36135",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Temporal response functions (TRFs) model the relationship between time-varying predictors and neural responses across different time delays. In Eelbrain, TRFs can be estimated using boosting, which…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
+  "url": "https://arxiv.org/abs/2612.36135",
+  "use_case": ""
+}

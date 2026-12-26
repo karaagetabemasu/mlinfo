@@ -1,0 +1,33 @@
+{
+  "abstract": "Vision-language models can read text from pixels, and rendering text as images is now used both to compress long contexts and to sidestep tokenizers that charge some languages more than others. But what does it cost a model to read a given script? We price each language at its legibility size, the font size at which the model reaches 90% of the accuracy it can attain, measured with psychometric curves for four models and 30 language variants in 21 scripts. Priced this way, pixels are far more unequal than they look at a fixed font size: for the models whose cost grows with page area, inequality across languages grows 2.6-3.3-fold, and almost every script that seems cheaper than English becomes more expensive. The size a script needs is not set by how complex its glyphs are. It is set by how much of the script the model has seen: a few hundred rendered pages make an unreadable script legible, and adapting the vision encoder alone does almost as much as adapting the whole model. An ideal reader that knows the glyphs but no words reads every script at 3.7 pixels per em or less, while the models need 6 to 29. The same curves tell us how to pay less. Three small probes per language read nearly as many languages well as one safe size for all, with a third to half of its tokens, and a forgetting schedule that shrinks personal data faster than the text around it erases phone numbers in every script we tested. For these models, legibility is learned, not seen.",
+  "abstract_ja": "",
+  "authors": [
+    "Xujun Che",
+    "Rajatsubhra Chakraborty",
+    "Ritabrata Chakraborty",
+    "Shuhan Yuan",
+    "Depeng Xu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35654",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Vision-language models can read text from pixels, and rendering text as images is now used both to compress long contexts and to sidestep tokenizers that charge some languages more than others. But…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "The Pixel Tax for Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.35654",
+  "use_case": ""
+}

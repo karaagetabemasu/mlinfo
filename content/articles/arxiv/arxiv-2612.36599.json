@@ -1,0 +1,31 @@
+{
+  "abstract": "Estimating chest, waist, and hip circumferences from a single clothed photograph paired with self-reported height and weight is an ill-posed inverse problem: purely visual regressors suffer from perspective scale drift and garment inflation, image-free biometric models discard visible torso and pelvic cues, and multi-second keypoint fitting lacks safeguards against gross weight-entry errors. We present Promptable Measurement-Space Anthropometry, or ProMA, a feed-forward geometric optimization framework built on neutral SMPL-X atop a frozen vision transformer backbone. Rather than regressing unconstrained scalars or single-pass shape offsets, ProMA reconciles uncertain numeric biometric prompts, prompt-decoupled visual proportion priors, and dimorphic population statistics through a four-step damped Gauss-Newton layer over an analytical Cauchy convex-hull measurement operator trained via approximate implicit differentiation. Projected 3D measurement cross-sections guide anatomical spatial queries without external keypoint detectors, while a low-cost fail-safe counterfactual gate scales solver precisions only under high-confidence discrepancies and post-gate split-conformal intervals flag domain and protocol shifts. Across six public clothed benchmarks totaling 576 test subjects, ProMA achieves 29.61 mm macro-average and 26.98 mm subject-weighted circumference error on SMPLest-X-H in 140.9 ms per image, running 12.0 times faster than keypoint fitting while cutting 20 kg weight under-reporting error by 27.53 mm at 0.016 mm clean cost, and transfers to SMPLer-X-H32 at 29.71 mm.",
+  "abstract_ja": "",
+  "authors": [
+    "Rui Hu",
+    "Shunbo Hu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36599",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Estimating chest, waist, and hip circumferences from a single clothed photograph paired with self-reported height and weight is an ill-posed inverse problem: purely visual regressors suffer from…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "ProMA: Measurement-Space Optimization for 3D Body Circumference Estimation From a Single Clothed Image and Biometric Prompts",
+  "url": "https://arxiv.org/abs/2612.36599",
+  "use_case": ""
+}

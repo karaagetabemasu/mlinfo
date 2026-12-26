@@ -1,0 +1,25 @@
+{
+  "abstract": "Three claims about label smoothing, that it improves calibration, helps accuracy only on some architectures and makes teachers worse for distillation, rest mainly on one study (Müller et al., 2019). We tested them on CIFAR-10/100 in an independent implementation, under verdict rules locked before the first run (a self-recorded date) and deposited publicly only after the core analyses. Calibration replicates: expected calibration error (ECE) falls by 0.142, against the original's 0.126. Accuracy replicates only in part: over ten seeds the standard CIFAR ResNet-56, half the width of the network in the code the original cites, gains +0.135 points on CIFAR-100 (registered 90% CI [-0.17, +0.44]), below the original's +0.6, though not significantly once its reported spread is allowed for, while our AlexNet on CIFAR-10 gains +1.89 where the original reported -0.1, a reversal confounded by recipe and by our AlexNet's departures from the original's. For distillation the registered rule returns replicated, but the three arms tie within seed noise, and the premise of a more accurate smoothed teacher is absent at our alpha=0.1, below the original's teacher grid. In a post-hoc count over 14 clean configurations, smoothing at alpha=0.1 raised ECE in the four with unsmoothed ECE below 0.06, worsening well-calibrated models, and lowered it in the other ten, to between 0.014 and 0.060. The threshold comes from a line fitted to four of them; it passed five of six registered test cells but missed on a new architecture and fails under corruption. Post hoc, temperature scaling alone matched smoothing within seed noise on ResNet-56/CIFAR-100 and beat it on both CIFAR-10 cells we compared.",
+  "abstract_ja": "",
+  "authors": [
+    "Harsh C. Parikh"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36649",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Three claims about label smoothing, that it improves calibration, helps accuracy only on some architectures and makes teachers worse for distillation, rest mainly on one study (Müller et al., 2019).…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "How Much Does Label Smoothing Help?",
+  "url": "https://arxiv.org/abs/2612.36649",
+  "use_case": ""
+}

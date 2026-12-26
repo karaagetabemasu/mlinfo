@@ -1,0 +1,28 @@
+{
+  "abstract": "Language models that carry out long tasks condition on their own earlier answers, mistakes included. When does a model repeat such a mistake? We insert errors into chat histories whose system prompt determines every correct answer, and measure the exact probability of the next answer in open-weight models of up to 72B parameters. In most models, the same wrong content is followed far more as an answer to the question than as a statement. After four identical wrong answers, Qwen2.5 and Gemma-3 models of 7B and larger repeat the error with probability near 0.9 or above, while the larger Llama models do not on lookup. The error drops when the same item is requested under a second name and, above 7B, when the history states the wrong content instead of answering with it. Order matters as well: a correct answer before the wrong ones lowers the error, but a correct user statement before wrong statements can raise it, from 0.010 to 0.91 in Qwen2.5-72B. On lookup, these models ignore a single wrong answer but follow two or three that agree, a threshold that depends more on the task than on size. Correcting or deleting the wrong answers removes most later errors, whereas a user's rejection does little against a repeated one. Commercial models also follow repeated errors, though the four largest do so only when the answer must be computed.",
+  "abstract_ja": "",
+  "authors": [
+    "Cheng Zhang",
+    "Jiesong Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35787",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Language models that carry out long tasks condition on their own earlier answers, mistakes included. When does a model repeat such a mistake?",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+  "url": "https://arxiv.org/abs/2612.35787",
+  "use_case": ""
+}

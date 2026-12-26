@@ -1,0 +1,34 @@
+{
+  "abstract": "Reward-based fine-tuning of text-to-image flow models typically relies on backpropagation through the generator. We introduce FlowDice, a method for aligning billion-parameter generators using forward passes alone. Holding the prompt and initial noise fixed, FlowDice perturbs the weights in opposite directions and uses the reward difference between the two resulting images to estimate an update. To find useful updates with just a few dozen probes, we restrict the search to the leading singular subspaces of the pretrained weight matrices. We calibrate the perturbation scale for each tensor by measuring its effect on the predicted flow velocity. In our main DrawBench comparison, FlowDice achieves the highest aggregate reward on SD3.5-Medium at both four and 40 sampling steps. In the four-step setting, FlowDice uses 44% of the H200 GPU-hours required to train RTDMD. On 5.6B-parameter FLUX.3, optimizing HPSv3++ alone also improves seven of the eight held-out metrics.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruoyu Wang",
+    "Hao Zhong",
+    "Yanming Yang",
+    "Jiahao Tian",
+    "Chunhua Shen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.38514",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Reward-based fine-tuning of text-to-image flow models typically relies on backpropagation through the generator. We introduce FlowDice, a method for aligning billion-parameter generators using…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models",
+  "url": "https://arxiv.org/abs/2612.38514",
+  "use_case": ""
+}

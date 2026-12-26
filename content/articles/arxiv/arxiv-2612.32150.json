@@ -1,0 +1,27 @@
+{
+  "abstract": "In a delta-rule memory, updating one key can erase information stored under another. We introduce memory kernel attention (MKA) to help recurrent networks learn to protect earlier writes during repeated edits. In the top recurrent layer of a Gated DeltaNet variant, MKA attends separately to past write keys and values. The retrieved vectors make bounded corrections to the current write, changing both what the layer erases and what it stores. We anneal the correction strength to zero and train for the final 10k of 40k updates with the original recurrence alone. In a synthetic recall task, we sample the untouched key's position uniformly from the first quarter of the initial writes and weight all queries equally during training. We evaluate retention after revising 47 of 48 keys 32 times each. Each test pair differs only in the untouched value. Success requires recalling that value correctly in both streams. Across 30 matched seeds, training with MKA raises mean strict recall from 88.57% to 92.92%, with gains on 28 seeds. After we restore the edited keys to their initial values, strict recall averages 89.44% for the baseline and 93.31% for the model trained with MKA. Blocking gradients from MKA to past writes preserves most of the gain after edits (4.08 percentage points compared with 4.35 under full backpropagation). These results show that access to past writes during training can improve retention even when inference relies entirely on the recurrent state.",
+  "abstract_ja": "",
+  "authors": [
+    "Sungwoo Goo",
+    "Hwi-yeol Yun",
+    "Sangkeun Jung"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32150",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "In a delta-rule memory, updating one key can erase information stored under another. We introduce memory kernel attention (MKA) to help recurrent networks learn to protect earlier writes during…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Learning Recurrent Dynamics with Training-Time Memory Kernel Attention",
+  "url": "https://arxiv.org/abs/2612.32150",
+  "use_case": ""
+}

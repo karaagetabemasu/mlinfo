@@ -1,0 +1,29 @@
+{
+  "abstract": "While batch effects in different dimensions in digital pathology AI have been studied, temporal robustness, which is the ability of models to maintain stable performance as data characteristics change over time, remains largely unexplored. We investigated this issue through a controlled longitudinal stress test: a fixed set of 119 prostate core needle biopsy slides was repeatedly scanned on a Hamamatsu NanoZoomer S60 scanner every 14 days for one year, alongside a color calibration slide to assess color quality assurance across histopathology stains. We evaluated foundation model (FM) encoders and diagnostic models trained on ~60,000 WSIs either end-to-end or relying on FMs. FMs encoded strong temporal signatures in their representations; task-specific training partially reduced this encoding, while end-to-end training nearly eliminated it. The degree of temporal encoding varied across encoders and corresponded only partially to downstream performance stability, demonstrating that prediction-level monitoring alone may not detect underlying representational vulnerabilities. Neither including target-domain data nor adding training data beyond a minimal threshold reliably mitigated temporal sensitivity. Scanner color reproducibility fluctuated over the study period, with a distinct shift after a scanner maintenance event, indicating a potential source of non-biological, time-related signatures. This study reveals that FM encoders inherently preserve time-related signatures, highlighting the need for representation-level quality assurance to ensure robust AI-assisted diagnostics over time.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyi Ji",
+    "Anders Blilie",
+    "Nita Mulliqi",
+    "Richard Salmon",
+    "Louise Collins"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36881",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "While batch effects in different dimensions in digital pathology AI have been studied, temporal robustness, which is the ability of models to maintain stable performance as data characteristics…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models",
+  "url": "https://arxiv.org/abs/2612.36881",
+  "use_case": ""
+}

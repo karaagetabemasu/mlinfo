@@ -1,0 +1,31 @@
+{
+  "abstract": "Given a familiar task in an unfamiliar view, humans typically seek a better viewpoint before acting, moving the head until the scene looks familiar or occluded regions become visible. Robot policies, in contrast, act on whatever the camera provides. Rotating the head camera shifts the input distribution of a vision-language-action (VLA) policy. In matched LIBERO evaluations, success across three backbones falls from 94-97% at the reference view to 38-67% at perturbed views. We propose Uncertainty-Guided Viewpoint Search (UGVS), which lets a robot with a movable head search for a view that a frozen policy already handles well. The challenge is that such views are unlabeled, and judging them by task success requires costly closed-loop rollouts. UGVS instead uses denoising acceleration (Accel) along the policy's flow-matching trajectory as an uncertainty signal before execution. This signal is informative on average but noisy at individual views, and in our comparisons local score-guided search underperforms random sampling. Through camera exploration, UGVS learns continuous head movements from past observations, poses, and scores. A scale-calibrated reward credits reductions in the lowest observed Accel and penalizes additional queries. The unchanged policy then acts from the selected view. Compared with direct execution from perturbed views, UGVS improves manipulation success rates across three backbones by 13.76 to 44.08 percentage points on LIBERO-HVP and by 4.98 to 17.36 percentage points on GR1-HVP, the two head-view perturbation benchmarks we construct. Mean success on four real-robot tasks rises from 20% to 35%.",
+  "abstract_ja": "",
+  "authors": [
+    "Junyu Long",
+    "Weiyu Guo",
+    "Ziyang Rao",
+    "Yiren Zhao",
+    "Guoying Sun"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.34207",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Given a familiar task in an unfamiliar view, humans typically seek a better viewpoint before acting, moving the head until the scene looks familiar or occluded regions become visible. Robot policies,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery",
+  "url": "https://arxiv.org/abs/2612.34207",
+  "use_case": ""
+}

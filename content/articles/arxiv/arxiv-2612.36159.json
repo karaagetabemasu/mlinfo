@@ -1,0 +1,28 @@
+{
+  "abstract": "When a model trains on several data sources, an order with lower prediction risk (expected squared error) at a checkpoint can lose its lead later. Once two runs switch to the same data mixture and continue forever, how much of their earlier order determines the limiting risk? We count all subsequences of source labels up to a fixed length, adjacent or not. We prove that for any such length the counts can agree while the limiting risks differ. Two Gaussian sources and one hidden unit suffice, and the result extends to any fixed width. Both runs follow periodic orders under population gradient flow, starting from the same arbitrarily small weights. Small weights grow or shrink exponentially, at a rate that depends on the order. The rates of the two orders differ by at most a constant times a power of the time per visit to a source. The exponent is the matched length rounded up to an even integer, and our examples attain it. We set weight decay so that small weights grow under the faster order but shrink under the slower order and on the mixture. After any sufficiently late switch to the mixture, the slower run's weights tend to zero. The faster run keeps its risk below that of always predicting zero by at least a fixed amount. In an explicit example we guarantee both outcomes for 70% of initial directions. With another target function the growth rates stay the same, yet both runs end up predicting zero, so the lead is lost.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiaxuan Guo",
+    "Jingxin Yang",
+    "Youran Sun",
+    "Fritz B. Prinz"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36159",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "When a model trains on several data sources, an order with lower prediction risk (expected squared error) at a checkpoint can lose its lead later. Once two runs switch to the same data mixture and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Matching Subsequence Counts Does Not Determine Whether a Network Learns",
+  "url": "https://arxiv.org/abs/2612.36159",
+  "use_case": ""
+}

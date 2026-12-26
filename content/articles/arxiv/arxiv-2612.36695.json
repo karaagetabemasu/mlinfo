@@ -1,0 +1,31 @@
+{
+  "abstract": "Event cameras offer high temporal resolution and dynamic range, but background activity (BA) noise can reduce the reliability of downstream vision tasks. BA-noise statistics may vary over time, across scenes, and between polarities, causing fixed thresholds to retain excessive noise or reject valid events. To address this problem, we propose Event-CFAR, a background-adaptive denoising method based on the constant false alarm rate principle. First, we construct P-count, a polarity-aware bidirectional statistic that measures local support by counting same-polarity events within short past and future spatiotemporal neighborhoods. Event-CFAR estimates the distribution of P-count under the background-noise hypothesis from the current background state and generates integer thresholds conditioned on temporal blocks and event polarities. By estimating positive and negative BA states separately within each temporal block, it tracks temporal variations and accounts for polarity-dependent noise characteristics. This mechanism reduces threshold mismatch and adapts to different noise levels and polarity distributions. We also construct BA-Shift, a controlled evaluation dataset containing temporal variations in noise intensity and shifts in the noise-polarity distribution. Experiments show that, using a single parameter configuration, Event-CFAR maintains a stable balance between noise suppression and event preservation across uniform and temporally varying BA noise, while remaining robust to controlled polarity-distribution shifts.",
+  "abstract_ja": "",
+  "authors": [
+    "Yunze Xiao",
+    "Liang Geng",
+    "Wenjia Ju",
+    "Nan Di",
+    "Hong Ren"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.36695",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Event cameras offer high temporal resolution and dynamic range, but background activity (BA) noise can reduce the reliability of downstream vision tasks. BA-noise statistics may vary over time,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Event-CFAR: Background-Adaptive Event Denoising via Constant False Alarm Rate Detection",
+  "url": "https://arxiv.org/abs/2612.36695",
+  "use_case": ""
+}

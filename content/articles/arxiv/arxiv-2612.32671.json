@@ -1,0 +1,27 @@
+{
+  "abstract": "Quadrotors with cable-suspended payloads are a mechanically simple platform for aerial transportation, and time-critical delivery requires them to carry payloads at high speed. Because a cable can only pull, agile maneuvers can drive its tension to zero, and the payload then moves ballistically on a slack cable. When the cable becomes taut again, a tension impulse abruptly changes the quadrotor and payload velocities, and its magnitude can grow with payload mass. Feedback cannot reduce this impulse once it occurs, so a controller must predict slack-taut transitions within its horizon and plan control inputs that account for them. Several existing hybrid MPC formulations either retain the detected cable mode throughout the prediction horizon or forecast a cable-mode sequence using nominal control inputs. The former cannot anticipate future transitions, whereas the latter may prescribe a mode sequence that becomes inconsistent with the optimized state and control trajectories. We introduce Tension-Implicit Model Predictive Control (TI-MPC), which relaxes cable complementarity constraints to obtain closed-form, differentiable dynamics and cable impulses evaluated from candidate states and control inputs during optimization. We solve the resulting problem using control-limited feasibility-driven differential dynamic programming. In the real-world experiments, TI-MPC reduces mean payload settling time by 27.1% relative to HPA-MPC. For a reference trajectory with a maximum desired payload speed of 4.41 m/s, TI-MPC reduces mean payload position RMSE by 39.1% relative to HPA-MPC. TI-MPC also completes all five hardware trials of the 5.74 m/s reference, whereas HPA-MPC completes none. Our hardware experiments also demonstrate agile transportation through slack-taut transitions with payload masses up to 0.415 kg, maximum payload speeds of 5.5 m/s, and estimated peak cable tensions near 80 N.",
+  "abstract_ja": "",
+  "authors": [
+    "Luis F. Recalde",
+    "Anirudh Nallawar",
+    "Guanrui Li"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.32671",
+  "likes_count": 0,
+  "publishedAt": "2026-12-19",
+  "source": "arxiv",
+  "subcategory": "timeseries",
+  "summary": "Quadrotors with cable-suspended payloads are a mechanically simple platform for aerial transportation, and time-critical delivery requires them to carry payloads at high speed. Because a cable can…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "TI-MPC: Tension-Implicit Model Predictive Control for Agile Aerial Transportation Across Slack-Taut Transitions",
+  "url": "https://arxiv.org/abs/2612.32671",
+  "use_case": ""
+}

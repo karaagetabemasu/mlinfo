@@ -1,0 +1,31 @@
+{
+  "abstract": "Single-chip millimeter-wave radars keep working in smoke, dust and darkness, but their odometry drifts, mostly in heading. Doppler measures translation but not rotation, so heading is integrated from frame-to-frame rotations and its error grows without bound. Existing systems add an inertial measurement unit (IMU) or remove the accumulated error afterwards through loop closure. We observe that indoor walls provide a heading reference that does not drift. Most indoor buildings are laid out along two orthogonal wall directions, so a scan that sees such walls measures the heading up to a $90^\\circ$ ambiguity. In three test buildings of the IQ1M dataset, 91% of the lidar frames show such walls. We present MARO (Manhattan-Anchored Radar-only Odometry). MARO estimates the wall direction from a learned bird's-eye-view occupancy scan, selects one of the four candidate headings with yaw-only registration of the same scan, and corrects the registered heading with a gain that tapers to zero at the ambiguity boundary, so no inertial sensor is needed. On 18 held-out traces of the IQ1M dataset, MARO reaches 1.56 m averaged over 20 runs, compared with 6.40 m without the wall reading, and its median heading error stays below $4^\\circ$ over 250 m. The same anchor lowers the error of the released Radarize pipeline from 0.86 to 0.52 m and that of radar-inertial odometry from 1.30 to 0.93 m. On twelve loops recorded on our own platform and processed zero-shot, MARO has a median drift of 3.4% of the path, compared with 8.0% for Radarize.",
+  "abstract_ja": "",
+  "authors": [
+    "Tingwei Chen",
+    "Yunxiao Shi",
+    "Pengshuo Li",
+    "Yingqi Wang",
+    "Min Xu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.39231",
+  "likes_count": 0,
+  "publishedAt": "2026-12-23",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Single-chip millimeter-wave radars keep working in smoke, dust and darkness, but their odometry drifts, mostly in heading. Doppler measures translation but not rotation, so heading is integrated from…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
+  "url": "https://arxiv.org/abs/2612.39231",
+  "use_case": ""
+}

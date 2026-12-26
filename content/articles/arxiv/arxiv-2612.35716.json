@@ -1,0 +1,29 @@
+{
+  "abstract": "We present Anchor, a system that uses an LLM to generate specifications and correctness proofs for software systems. Starting with specifications for top level functions, Anchor automatically generates and proves specifications of invoked internal functions. Large software systems also invoke external functions such as system calls and third party APIs. Verified systems come with specifications for these external functions but these specifications are typically trusted because the code is unavailable. For these external function specifications Anchor implements a feasibility check that identifies specifications that must be incorrect because no function exists that implements the specification. We evaluate Anchor on seven benchmarks: 1) five verified systems published in top operating system conferences, 2) a verified DHCP server from a private repository, and 3) the previously unverified kernel of the Lean theorem prover. Our results show that all verified systems rely on external functions with infeasible specifications, that these infeasible specifications hide implementation bugs and system-level specification issues, and that the negative effects of these bugs and issues include resource leaks, system crashes, and memory safety violations. Anchor also identifies seven bugs and two top level specification issues as confirmed by the Lean developers. Fixing these bugs and issues produces the first verification of the Lean kernel.",
+  "abstract_ja": "",
+  "authors": [
+    "Haoran Ding",
+    "Zhaoguo Wang",
+    "Martin Rinard"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.35716",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "We present Anchor, a system that uses an LLM to generate specifications and correctness proofs for software systems. Starting with specifications for top level functions, Anchor automatically…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Anchor: Automated Generation of Specification and Proof for System Verification",
+  "url": "https://arxiv.org/abs/2612.35716",
+  "use_case": ""
+}

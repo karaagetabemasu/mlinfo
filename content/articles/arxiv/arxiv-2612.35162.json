@@ -1,0 +1,31 @@
+{
+  "abstract": "Compressed segmentation networks are judged by a global overlap metric and a theoretical compute count, yet in oncologic PET/CT the error that matters clinically is a missed small lesion, which a volume-weighted score barely registers. We compressed a leakage-controlled ResEnc-L nnU-Net teacher to 50% and 30% of its multiply--accumulate operations (MACs) by structured pruning or by compact students trained from scratch, recovered every student with knowledge distillation (KD) under one protocol, and evaluated all models once on a sealed cohort of 304 FDG and PSMA studies (5,309 lesions) under an analysis frozen before the test set was opened. Pruning left Dice essentially unchanged (+0.004, -0.017) while recall for lesions below 1 mL fell by -0.045 and -0.084 (Holm p=0.0055, <0.001); larger lesions were unchanged. We prove that the Dice change caused by missed lesions is bounded by their share of tumour volume, which is 1.8% here although they are 38% of all lesions. Under the short recovery schedule, inherited teacher weights had a far larger effect on small-lesion preservation than the channel-selection criterion (+0.232 vs. -0.003), whereas the same compact architecture trained for the full schedule without KD matched the teacher at half the MACs. Halving the MACs sped the GPU up 1.28 times but a whole study only 1.07 times; peak memory fell by 33%. Compressed PET/CT segmenters should be reported beyond Dice and MACs: by lesion size, error volume, and measured runtime and memory. Code available at: https://github.com/mtliba/beyond-dice-petct.git",
+  "abstract_ja": "",
+  "authors": [
+    "Marouane Tliba",
+    "Taifour Yousra",
+    "Mohammed Oussama Benyahia",
+    "Mohamed Amine Kerkouri",
+    "Nour Aburaed"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/mtliba/beyond-dice-petct.git",
+  "hasCode": true,
+  "id": "arxiv-2612.35162",
+  "likes_count": 0,
+  "publishedAt": "2026-12-21",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Compressed segmentation networks are judged by a global overlap metric and a theoretical compute count, yet in oncologic PET/CT the error that matters clinically is a missed small lesion, which a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation",
+  "url": "https://arxiv.org/abs/2612.35162",
+  "use_case": ""
+}

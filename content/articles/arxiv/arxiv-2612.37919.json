@@ -1,0 +1,29 @@
+{
+  "abstract": "Face recognition training corpora typically contain many images per identity, whereas operational enrollment often provides a single photograph. Consequently, single-image identities only provide different-identity pairs, and the utility of such datasets for verification is not obvious, especially when evaluated at very low false match rates. The paper is composed of two parts: 1. We present a training procedure for classification-based learning on single-photo identities, which treats each identity as a class and initializes its classifier weight vector with the pretrained embedding of its single photo. 2. We propose an auxiliary loss, **QGap**, added to a margin-based softmax objective, which compares the current minibatch with a memory of embeddings from recent minibatches. The loss decreases the mean of the highest different-identity similarities at two target operating points, while increasing the mean of the lowest similarities between image embeddings and the weight vectors of their own classes. On public datasets, we show that the addition of 200,000 single-photo identities to a multi-image dataset for training reduces the same-identity rejection rate at a false match rate of $10^{-6}$ from 11.11% to 10.65% using the softmax objective alone, and to 9.67% using the QGap loss. With duplicate training labels merged, QGap outperforms a tuned method that uses the same embedding memory at false match rates from $10^{-4}$ to $10^{-7}$ on two held-out identity sets, by 0.29 points at $10^{-6}$ and 0.17 at $10^{-7}$. This holds for fine-tuned ResNet models, and across further settings neither method is consistently better at $10^{-7}$.",
+  "abstract_ja": "",
+  "authors": [
+    "Fu Dai"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.37919",
+  "likes_count": 0,
+  "publishedAt": "2026-12-22",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Face recognition training corpora typically contain many images per identity, whereas operational enrollment often provides a single photograph. Consequently, single-image identities only provide…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "A two-level quantile-gap loss on sample pairs: training face recognition with one photo per identity",
+  "url": "https://arxiv.org/abs/2612.37919",
+  "use_case": ""
+}
