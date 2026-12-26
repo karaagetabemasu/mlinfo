@@ -1,0 +1,31 @@
+{
+  "abstract": "On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function calling, we find that dense supervision yields a surprisingly concentrated learning signal. On average, the top 5% of tokens by gradient norm account for over 90% of the net projection, which holds across tasks and training stages. To efficiently identify these tokens, we introduce NormProxy, a lightweight scoring method that requires no per-token backpropagation. With just 1% of tokens per batch, NormProxy rivals full OPD's final performance across all three tasks. Although existing methods score tokens differently, effective selection strategies also tend to favor high-norm tokens and better preserve the full OPD gradient direction, suggesting a shared underlying mechanism. To understand what drives these gains, we decompose each method's AdamW update into components parallel and orthogonal to the full OPD update. Across six selection rules and three tasks, training with the parallel component alone preserves most or all gains, whereas the orthogonal component alone is ineffective or even harmful. Finally, our analysis reveals that high-norm tokens often mark decisions that steer and structure a response.",
+  "abstract_ja": "",
+  "authors": [
+    "Yifan He",
+    "Rui Su",
+    "Feng Lv",
+    "Yang Yang",
+    "Guanjun Jiang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40441",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work?",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
+  "url": "https://arxiv.org/abs/2612.40441",
+  "use_case": ""
+}

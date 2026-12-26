@@ -1,0 +1,30 @@
+{
+  "abstract": "Contact-rich manipulation tasks, such as wiping and polishing, require the robot to apply a contact force that depends on the material and on the surface. Therefore, demonstrations of a single task often contain several distinct force strategies. However, a diffusion policy trained on such demonstrations gives no direct control over the force it applies. In this work, we propose FORce-Targeted Execution (FORTE), a method that sets a force setpoint at deployment and regulates the measured force in closed loop. FORTE uses an action representation we call Factored Contact Targets (FCT), whose force channel is labeled in newtons and kept separate from the motion, so the setpoint can be written into it without changing the motion. Additionally, a setpoint applied without integral feedback leaves a force error that depends on the unknown surface, so a deterministic execution layer drives the measured force to the setpoint. Experimental validation was performed on a UR3e robot. The tasks were wiping an irregular sink surface and pivoting a box. FORTE wipes the same scene at 15 or 35 N, regardless of the visual cue, and its mean force over the middle of the stroke stays within 0.4 N of either setpoint. Under a heavy payload, a setpoint of 25 N raises the pivoting success rate from 0/15 to 15/15. The same setpoint sent as a target wrench without the execution layer flips 0/15. On a fragile object, a setpoint of 3 N flips 15/15 trials and reduces the bend from 40.2 to 17.8 degrees.",
+  "abstract_ja": "",
+  "authors": [
+    "Malek Aburub",
+    "Cristian C. Beltran-Hernandez",
+    "Masashi Hamaya",
+    "Kensuke Harada"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40440",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Contact-rich manipulation tasks, such as wiping and polishing, require the robot to apply a contact force that depends on the material and on the surface. Therefore, demonstrations of a single task…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution",
+  "url": "https://arxiv.org/abs/2612.40440",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm builds on a second-order analysis showing that updating more parameters may not reduce the loss further when curvature and privacy noise outweigh gains in gradient alignment. Guided by this analysis, the DUPLEX controller predicts loss changes for updates within the cumulative upload budget, tests the top candidates on unlabeled public inputs, and applies the update with the lowest measured loss. After distillation, each client retains only the public inputs on which the proxy and SLM agree. It uploads the corresponding input indices along with the updated proxy weights. Finally, the cloud reconstructs each proxy and its teacher set and uses both to train the LLM. Across three tasks, two cloud models, and two privacy budgets, DUPLEX-Half improves mean cloud ROUGE-L by 5.03 points over FedSVD, the strongest baseline, while reducing total communication by 92.6%. These results show that DUPLEX effectively balances utility, privacy, and communication.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaixuan Sun",
+    "Kangkang Sun",
+    "Xiuzhen Chen",
+    "Jianhua Li",
+    "Feng Sang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41260",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+  "url": "https://arxiv.org/abs/2612.41260",
+  "use_case": ""
+}

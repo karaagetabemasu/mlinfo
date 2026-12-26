@@ -1,0 +1,33 @@
+{
+  "abstract": "A light field simultaneously captures both the spatial positions and angular directions of light rays in a scene, providing an essential foundation for applications such as free-viewpoint synthesis, digital refocusing, and virtual reality. However, light fields are high-dimensional and exhibit strong spatial--angular coupling. Directly training a multilayer perceptron (MLP) on raw ray coordinates often incurs substantial optimization overhead, whereas employing dense high-resolution 2D feature grids leads to rapid parameter growth. To address these challenges, we propose an implicit light field representation based on spatial--angular structured encoding and multi-resolution hybrid features. Guided by the dominant spatial--angular correlations in a light field, the proposed method constructs a horizontal disparity plane, a spatial texture plane, and a vertical disparity plane to achieve structured encoding of 4D ray coordinates. At each resolution level of every plane, 2D grid features are concatenated along the channel dimension with the element-wise product of 1D line features along the two coordinate axes, forming a plane--line hybrid feature representation. The features across all resolution levels and all three planes are then concatenated sequentially and fed into an implicit color decoder to jointly model multi-scale information and spatial--angular correlations for continuous ray color prediction. While preserving continuous querying capability over the light field, the proposed method effectively reduces reliance on dense high-resolution 2D feature grids. Experimental results on public light field datasets demonstrate that the proposed method achieves an average PSNR of 36.79~dB across three datasets and an average training time of 21~min on INRIA Lytro, striking a favorable trade-off among reconstruction quality, parameter count, training time, and inference time.",
+  "abstract_ja": "",
+  "authors": [
+    "Yao Guo",
+    "Ligen Shi",
+    "Chang Liu",
+    "Xiaojuan Deng",
+    "Di He"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40451",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A light field simultaneously captures both the spatial positions and angular directions of light rays in a scene, providing an essential foundation for applications such as free-viewpoint synthesis,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "High-Fidelity Implicit Light Field Representation via Spatial--Angular Structured Encoding and Multi-Resolution Hybrid Features",
+  "url": "https://arxiv.org/abs/2612.40451",
+  "use_case": ""
+}

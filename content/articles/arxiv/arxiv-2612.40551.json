@@ -1,0 +1,34 @@
+{
+  "abstract": "Time series forecasting supports decision-making in domains such as energy and transportation, yet historical numerical values alone often miss external events, motivating the use of news and reports. Although existing text-enhanced methods incorporate such cues, lower forecasting error does not guarantee effective use of the text. In joint training, the numerical branch may dominate optimization and keep changing the errors left for the text branch to correct, while per-example losses do not supervise correction differences under similar histories. To address these issues, we propose ReMaTS, which trains text experts to predict the fixed residual between the ground-truth future and the base forecast, giving them a stable learning target while freezing the numerical backbone. Beyond per-example residual supervision, ReMaTS pairs training examples with similar numerical histories, retains the closest 25% (Match25), and supervises their correction differences without adding retrieval cost at inference. Moreover, it learns separate corrections from report and search texts and uses a dynamic router to adaptively combine them with the base forecast. Across nine Time-MMD domains, ReMaTS ranks first in 15 of 18 domain-metric combinations, reducing MSE by 4.10%, 8.96% and 11.96% over VoT in Environment, Economy and Agriculture, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Tu Lin",
+    "Zixian Lin",
+    "Xiaoyu Sun",
+    "Jingyao Guan",
+    "Xiang Tan"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.40551",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Time series forecasting supports decision-making in domains such as energy and transportation, yet historical numerical values alone often miss external events, motivating the use of news and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "time-series"
+    ],
+    "task": [
+      "forecasting"
+    ]
+  },
+  "title": "ReMaTS: Residual Learning with History-Matched Difference Supervision for Text-Enhanced Time Series Forecasting",
+  "url": "https://arxiv.org/abs/2612.40551",
+  "use_case": ""
+}

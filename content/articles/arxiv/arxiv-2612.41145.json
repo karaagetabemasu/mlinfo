@@ -1,0 +1,31 @@
+{
+  "abstract": "In routine breast cancer diagnostics, pathologists assess a tumor not only on the hematoxylin and eosin (H&E) slide but also on immunohistochemistry (IHC) stains. These include Ki-67, a marker measuring proliferation, and p53, a surrogate marker for TP53 mutational status, which is under evaluation as a potentially impactful diagnostic factor. Yet, most deep learning models predict slide-level outcomes from H&E alone, even when IHC slides were part of their pretraining, partly because no public data pair registered H&E and IHC images with slide-level labels. We introduce TRIAD-BC, a public dataset of 253 breast cancer specimens from 155 patients with registered H&E, Ki-67 and p53 slides, labeled for mitotic score, nuclear grade, TP53 mutation status and PR status. We further propose CoMuS, a Correspondence-guided Multi-Stain pipeline. It pretrains a JEPA-based multi-stain patch encoder on unlabeled data using registration-based local objectives, and, at inference, its multiple instance learning (MIL) model lets every H&E patch attend to its registered IHC neighborhoods. On the held-out test split, CoMuS ranks first on all four tasks, with a mean macro F1 score of 76.9 against 72.1 for the strongest of nine models covering H&E foundation models, multi-stain pretraining and multi-stain MIL.",
+  "abstract_ja": "",
+  "authors": [
+    "Mehran Hosseinzadeh",
+    "Hannes Armbruster",
+    "Johanna Kübler",
+    "Valay Bundele",
+    "Ivonne Aidee Montes Mojarro"
+  ],
+  "category": "mlops",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41145",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "deployment",
+  "summary": "In routine breast cancer diagnostics, pathologists assess a tumor not only on the hematoxylin and eosin (H&E) slide but also on immunohistochemistry (IHC) stains. These include Ki-67, a marker…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning",
+  "url": "https://arxiv.org/abs/2612.41145",
+  "use_case": ""
+}

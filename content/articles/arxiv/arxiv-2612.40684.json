@@ -1,0 +1,34 @@
+{
+  "abstract": "In-context segmentation (ICS) aims to segment a specified concept in a target image according to an annotated reference example. To improve segmentation performance, existing training-free methods usually combine vision foundation model with an additional heavy segmentor SAM or complex clustering and aggregation pipeline. In this paper, we propose an efficient and high-quality training-free framework, named EQ-ICS, which does not require such heavy or complex processing by exploiting intrinsic feature and attention information in DINOv3. Our EQ-ICS contains three components, including reference-target dual-branch contrast (RefDC), reference-guided attention propagation (RefAP), and target-similarity foreground recovery (TarFR). RefDC and RefAP jointly exploit the information from reference image to improve segmentation. Specifically, RefDC leverages patch-level and global-level reference-target contrastive information to adaptively generate the target mask logits, while RefAP dynamically selects the most effective attention heads to improve target mask logits according to their performance on occluded reference masks. Complementing these reference-guided modules, TarFR further exploits patch-level similarity map within target image to recover some missed foreground patches from background. Extensive experiments across nine datasets, covering one-shot semantic, part, and personalized segmentation, demonstrate the effectiveness and efficiency of our EQ-ICS. For example, our EQ-ICS achieves an average mIoU score of 60.0%, outperforming the existing training-free approach INSID3 by 4.9% while operating at 2.94 times inference speedup. Our source code:https://github.com/nano-fly/EQ-ICS",
+  "abstract_ja": "",
+  "authors": [
+    "Chaofan Ma",
+    "Jiale Cao",
+    "Jin Xie",
+    "Aiping Yang",
+    "Yanwei Pang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/nano-fly/EQ-ICS",
+  "hasCode": true,
+  "id": "arxiv-2612.40684",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "In-context segmentation (ICS) aims to segment a specified concept in a target image according to an annotated reference example. To improve segmentation performance, existing training-free methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation",
+  "url": "https://arxiv.org/abs/2612.40684",
+  "use_case": ""
+}
