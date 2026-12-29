@@ -1,0 +1,29 @@
+{
+  "abstract": "Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from the start, more activations stay positive, a sign of preserved plasticity, but dormant units remain about as common. We remove them instead of reviving them. Batch-shared N:M neuron masks keep the N most active of every M units, and transposable N:M weight masks sparsify the resulting compact block. Measured in wall-clock time on one CPU core, a masked network trains at the cost of a dense network of its live width. With a fixed 4:8 level, a 512-unit network trains half the parameters of dense 256-unit TD3 in 1.1 times its time at equal batch size, with the return of the dense reference (batch 256) on three tasks, higher on one, lower on two. Sparsity grown from a dense start ends with 12-37% of the dense parameters, loses no return significantly on four tasks against dense TD3 at batch 64, and in two configurations runs on average 8 and 17% faster after 1M steps.",
+  "abstract_ja": "",
+  "authors": [
+    "Isam Vrce",
+    "Andreas Kassler",
+    "Gökçe Aydos"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41557",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.41557",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a text-to-image planner, where one evaluation renders hundreds of images, several metrics trade off against one another, and failures stem from how the prompt is organized rather than from any single sentence. We find that in this regime evaluation is slow, noisy and costly, and that over successive rounds accumulated edits bloat the prompt with redundant and contradictory rules. Motivated by this, we introduce Step-Controlled Prompt Optimization (StePO), a training-free optimizer in which every decision---how far to edit, which structural moves to allow, which spans to keep, and what to compress---is driven by measured outcomes. Although developed in this demanding setting, StePO is a general method for any task-level prompt optimization problem. On LeadGrid, our internal benchmark for nine-panel ads, StePO is state of the art among the baselines and outperforms a coding agent with full access to the training artifacts. On ViStoryBench, it raises character-match count from 30.2 to 73.6, ahead of GEPA under the same budget. On BBH, it reaches 94.47% macro accuracy across 27 tasks, ahead of all baselines. It also cuts the LeadGrid prompt by 37% at no cost to the primary metrics.",
+  "abstract_ja": "",
+  "authors": [
+    "Shanshan Li",
+    "Zixin Ding",
+    "Xinru Zhang",
+    "Ming Yi",
+    "Zining Chen"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41747",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+  "url": "https://arxiv.org/abs/2612.41747",
+  "use_case": ""
+}

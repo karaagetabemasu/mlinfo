@@ -1,0 +1,30 @@
+{
+  "abstract": "Selecting low-rank adaptation subspaces from task gradients changes both the directions and magnitudes of weight updates. Under SGD, subspaces that capture more gradient energy can produce larger updates at the same learning rate, making it difficult to attribute gains over random subspaces to the choice of directions alone. We examine this problem in visual domain generalization using fixed-output adapters with frozen orthonormal bases on DINOv3 and C-RADIOv3-B. On DINOv3 PACS, extending the learning-rate search using source validation reduces the advantage of mean-gradient subspaces over random ones from 1.91 percentage points (pp) at a shared learning rate to 0.77 pp. On OfficeHome, a 0.67 pp gain remains, driven largely by the Art domain, where the advantage persists under AdamW and shared classifier initialization. Neither dataset exhibits a consistent benefit on C-RADIOv3-B. Paired in-distribution and out-of-distribution evaluations on DINOv3 further show that the gap between out-of-distribution and in-distribution gains is sensitive to the learning rate of random adapters and can shrink even when target accuracy deteriorates. Geometric analysis shows that source-gradient subspaces capture far more of the updates learned by Standard LoRA than random subspaces, yet higher retention does not guarantee larger transfer gains. For fused query, key, and value projections, sharing update coordinates introduces a reconstruction penalty that whole-matrix retention conceals, including poor reconstruction of value updates. Evaluating gradient-informed adaptation therefore requires tuning optimization jointly with subspace selection and separating weight-space alignment from downstream transfer performance.",
+  "abstract_ja": "",
+  "authors": [
+    "Seongmin Hwang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41902",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Selecting low-rank adaptation subspaces from task gradients changes both the directions and magnitudes of weight updates. Under SGD, subspaces that capture more gradient energy can produce larger…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "anomaly-detection"
+    ]
+  },
+  "title": "When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation",
+  "url": "https://arxiv.org/abs/2612.41902",
+  "use_case": ""
+}

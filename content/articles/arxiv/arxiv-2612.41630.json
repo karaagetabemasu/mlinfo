@@ -1,0 +1,31 @@
+{
+  "abstract": "A deployer who rewrites a safety contract in the system message expects a contract-conditioned model to change its behavior. We show when preference training can deliver that switch. When each contract has its own parameters, a contract-conditioned preference loss splits into one term per contract. Training on one contract then leaves the switch between two unseen contracts unsupervised: it can move only through parameters the contracts share. On Llama-3.1-8B, two contracts per request open a large switch on the trained contract pair (judge gap +0.51), while one contract at matched steps opens almost none. We then show that our own earlier evaluation itself made most of the switches it reported for one-contract models. Loading each model without the adapters it was trained on and scoring refusal by phrases both inflate the refusal shift, and the errors interact. Our checks find that a prompted instruction-tuned model switches the right way on all five contract pairs it never saw, while the trained switch carries to one to three of them, by seed. Contract switching must be trained as a contrast, and measured on the checkpoint that ships.",
+  "abstract_ja": "",
+  "authors": [
+    "Kapil Wanaskar",
+    "Gaytri Jena",
+    "Vinija Jain",
+    "Aman Chadha",
+    "Amitava Das"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41630",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A deployer who rewrites a safety contract in the system message expects a contract-conditioned model to change its behavior. We show when preference training can deliver that switch.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches",
+  "url": "https://arxiv.org/abs/2612.41630",
+  "use_case": ""
+}

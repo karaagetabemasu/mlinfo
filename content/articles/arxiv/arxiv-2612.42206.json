@@ -1,0 +1,34 @@
+{
+  "abstract": "We present Soccer4D, a system for 4D reconstruction of soccer matches from a single broadcast view. It recovers the ball's 3D trajectory and each player's position and body pose throughout a play. A reconstruction that closely matches the broadcast can reveal large errors in depth and pose from another angle. Distant players occupy few pixels, making their orientation and limb movements difficult to estimate. Even a small error in ball height can shift the reconstructed trajectory by several meters on the pitch. We calibrate the camera using pitch markings. Our perception module tracks players and the ball, estimates 3D body poses, and predicts ball height. We also fit physical models to the ball's 2D track during free flight and rolling. Each fit provides a local estimate of the ball's 3D trajectory. A vision-language model (VLM) identifies these intervals of passive motion by detecting when a player touches the ball or the ball bounces. The VLM then integrates the visual observations and physics-based trajectory estimates with its understanding of the play to assess their reliability and infer interactions between players and the ball. These judgments guide the reconstruction of the ball's 3D trajectory and each player's position and pose in a common coordinate system on the pitch. Finally, the VLM compares renderings of the reconstructed play with the original broadcast. The discrepancies it identifies guide joint refinement of the ball trajectory and player poses for synchronized replay from new viewpoints. Project page: https://soccer4d.github.io/.",
+  "abstract_ja": "",
+  "authors": [
+    "Yudian Wang",
+    "Renzhi Tian",
+    "Kaiwen Duan",
+    "Jiacheng Shao",
+    "Xinyue Huo"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42206",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "We present Soccer4D, a system for 4D reconstruction of soccer matches from a single broadcast view. It recovers the ball's 3D trajectory and each player's position and body pose throughout a play.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
+  "url": "https://arxiv.org/abs/2612.42206",
+  "use_case": ""
+}

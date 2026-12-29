@@ -1,0 +1,28 @@
+{
+  "abstract": "On the Visual Spatial Reasoning (VSR) benchmark, what changes after fine-tuning when a model receives the original image, a substitute image, a blank image, or only the statement? I evaluate Qwen2-VL-7B and SmolVLM2-2.2B before LoRA adaptation and after three fresh training runs per family. Across 2,195 test statements, matched-image accuracy rises by 5.06 percentage points at 7B (paired image-cluster 95% CI [3.53,6.61]) and 3.16 points at 2B ([1.98,4.32]). With one fixed image shuffle, the matched-minus-shuffled gap widens by 4.40 points ([2.77,6.05]) and 3.16 points ([1.84,4.50]), respectively. Shuffled accuracy changes little. On the 1,674 rows whose source image is absent from the full training manifest, matched gains persist at +4.56 [2.74,6.37] (7B) and +2.75 [1.41,4.07] (2B) points. The control predictions reveal a strong preference for one answer that depends on the checkpoint and input format. At 7B, the base checkpoint answers false on every blank-image and text-only input. After tuning, it answers true on 8.0--9.7% of blank-image inputs and 24.7--30.1% of text-only inputs. Relation substitutions elicit more answer changes in both families. On pairs scored as invariant to horizontal reflection, answer agreement stays near 89% while agreement with both assigned labels rises. The edited labels lack independent human validation. No evaluation image--statement pair occurs in the training manifest, although 491 of 2,195 evaluation rows (22.4%) share a source image with the training partition.",
+  "abstract_ja": "",
+  "authors": [
+    "Khagendra Khatri"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42431",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "On the Visual Spatial Reasoning (VSR) benchmark, what changes after fine-tuning when a model receives the original image, a substitute image, a blank image, or only the statement? I evaluate…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs",
+  "url": "https://arxiv.org/abs/2612.42431",
+  "use_case": ""
+}

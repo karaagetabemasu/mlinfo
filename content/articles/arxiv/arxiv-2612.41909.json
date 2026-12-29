@@ -1,0 +1,30 @@
+{
+  "abstract": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on visual predictions, which struggle to distinguish physically different interactions with similar visual appearances but distinct contact states and mechanical loads. Moreover, relating short-term predictions to eventual task success and using this relationship to refine action sequences remains challenging. To address these challenges, we propose DexWAR, a framework that uses a world model to guide action refinement for reliable dexterous manipulation. To capture load changes that are difficult to discern visually, we develop a torque-augmented world model that jointly predicts future visual features and torque trajectories for action sequences proposed by a vision-language-action (VLA) policy. We introduce an action evaluator that maps the world model's short-term predictions to a score indicative of eventual task success. We propose failure-aware state sampling (FASS) to train the evaluator by contrasting successful and failed rollouts that start from the same decision state with different actions. At inference time, DexWAR backpropagates the score gradient through the world model to the action sequence and iteratively refines the actions while keeping all model parameters fixed. In simulation, DexWAR achieves a mean success rate of 65.42% on eight DexSuite tasks. On eight DexJoCo tasks, the corresponding rates are 69.58% under rand-obj and 52.33% under rand-full. We will report results for the DexJoCo2 industrial tasks in a future update. On real-world industrial assembly tasks, DexWAR achieves a mean success rate of 41.5%, an improvement of 14.5 percentage points over the base policy.",
+  "abstract_ja": "",
+  "authors": [
+    "Changhong He",
+    "Xuetao Xing",
+    "Zhibo Zhang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41909",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on visual predictions,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+  "url": "https://arxiv.org/abs/2612.41909",
+  "use_case": ""
+}

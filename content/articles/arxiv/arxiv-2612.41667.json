@@ -1,0 +1,27 @@
+{
+  "abstract": "In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with only just 32 at this scale of 4.3M parameters. However, behind this small difference, our explorations revealed useful behaviours of G1. Much of what its gates depend on is the identity of the current token, and the gates are not sparse. Interestingly, the cost of removing the gates (replacing them with their mean values) is largest for multi-token words and names, which are the instances the model often has to copy from context, and it is larger again for repeated words.",
+  "abstract_ja": "",
+  "authors": [
+    "Chanuka Algama"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41667",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "When and Why Gating Helps Attention",
+  "url": "https://arxiv.org/abs/2612.41667",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights. However, it has been shown to work only with two hidden layers on toy RL tasks, and suffers from stability issues when scaling to deeper networks. We propose Adaptive Noise Control (ANC), a local mechanism that stabilizes WM for deep networks by regulating the output variance of each neuron, preventing variance from compounding across layers. Our experiments show that, applied to an eight-layer neural network, WM with ANC reaches 100.8% of backpropagation's return on MinAtar and 97.4% across five raw-pixel Atari games, significantly improving upon vanilla WM. We further evaluate WM with ANC on three supervised learning tasks, showing that it reaches 99.4% of the performance of backpropagation in deep networks. These results suggest that the general idea of neuron-as-agent can scale to train deep neural networks with proper local rewards and stabilizing mechanisms while remaining free of a backward phase.",
+  "abstract_ja": "",
+  "authors": [
+    "Stephen Chung",
+    "Wenyu Du"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41475",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "reinforcement"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+  "url": "https://arxiv.org/abs/2612.41475",
+  "use_case": ""
+}

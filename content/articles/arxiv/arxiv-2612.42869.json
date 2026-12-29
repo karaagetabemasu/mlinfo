@@ -1,0 +1,31 @@
+{
+  "abstract": "Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene. The challenge is to select the safest and most effective proposal when these candidates lead to different driving outcomes. We introduce DriveMem, a graph-memory framework for experience-guided selection from multimodal trajectory proposals. During offline candidate evaluation, DriveMem evaluates the selected trajectory and its alternatives. Successful selections and improved alternatives are organized into prototypes indexed by observable driving conditions and linked to their trajectory records. At inference time, a bounded, rarity-aware memory retrieves related prototypes, while a residual critic combines retrieved trajectory features with planner and scene features to predict each candidate's score change relative to the original choice. A risk gate switches candidates only when the predicted aggregate gain exceeds a calibrated threshold, and the predicted safety-score decreases remain within a specified tolerance. DriveMem achieves 91.6 PDMS on NAVSIM v1, 88.1 EPDMS on NAVSIM v2, and 24.67 combined EPDMS on NAVHARD. It also achieves the lowest reported displacement error at both 3s and 5s on the validation and test splits of WOD-E2E. These results show that offline-evaluated experience can improve selection among multimodal trajectory proposals without retraining the base planner or generating trajectories outside its candidate set.",
+  "abstract_ja": "",
+  "authors": [
+    "Haipeng Liu",
+    "Ben Lu",
+    "Huimin Wang",
+    "Yiming Shu",
+    "Pei Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42869",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene. The challenge is to select the safest and most effective proposal when these candidates lead to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.42869",
+  "use_case": ""
+}

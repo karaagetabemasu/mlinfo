@@ -1,0 +1,36 @@
+{
+  "abstract": "Visual counterfactual explanations (VCEs) aim to explain image classifier decisions by applying minimal, semantically meaningful interventions to an input image to shift the classifier's prediction to a desired target class. However, current state-of-the-art methods often rely on classifier gradients, requiring access to classifier weights and thus limiting their applicability to proprietary models. Gradient-based optimization also carries the risk of producing adversarial perturbations that alter predictions without yielding semantically meaningful explanations. Furthermore, when multiple visual factors change simultaneously, a final counterfactual alone offers limited evidence for attributing prediction changes to individual factors. We formulate VCE generation as a history-based decision process that tests visual variables through semantic interventions, assessing their effects through classifier prediction scores. These explicit interventions support black-box explanation while mitigating the risk of semantically uninformative adversarial solutions. Interventions that sufficiently increase the target-class score while satisfying a similarity constraint are retained, forming a sequence from the original input to a final counterfactual. Linking individual interventions to classifier responses provides fine-grained local evidence for decision attribution. To automate this process, we build AgenticVCE, a training-free agentic framework comprising a Planner, an Executor, and a Verifier, orchestrated by a code-based Controller. Experiments on ImageNet and BDD100K demonstrate black-box explanation, semantically meaningful interventions, and fine-grained attribution across diverse image classification tasks and target classifiers. In a medical imaging case study, AgenticVCE identifies potential shortcuts in a classifier built on a frontier proprietary multimodal large language model.",
+  "abstract_ja": "",
+  "authors": [
+    "Chao Wang",
+    "Chengan Che",
+    "Jiayuan Huang",
+    "Sophia Tsoka",
+    "Luis C. Garcia-Peraza-Herrera"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42641",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Visual counterfactual explanations (VCEs) aim to explain image classifier decisions by applying minimal, semantically meaningful interventions to an input image to shift the classifier's prediction…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "AgenticVCE: Explaining Black-Box Image Classifiers through Sequential Visual Counterfactual Explanations",
+  "url": "https://arxiv.org/abs/2612.42641",
+  "use_case": ""
+}

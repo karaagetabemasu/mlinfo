@@ -1,0 +1,33 @@
+{
+  "abstract": "Event cameras with microsecond temporal resolution and high dynamic range are well suited for tiny object perception. Nevertheless, segmenting tiny objects at the event level remains challenging since foreground events are extremely sparse among abundant background and noise responses. Existing segmentation algorithms commonly aggregate events into voxel-like representations or serialize raw events into global temporal sequences, which may blur fine-grained event structures or couple target events with spatially distant distractors. Moreover, they do not fully exploit target motion continuity in their spatiotemporal modeling. In this paper, we propose History-guided Local Cue Consolidation (HLC$^2$), a window-level causal framework for event-level tiny object segmentation. The core idea is to exploit two properties of flying tiny objects derived from motion continuity: short-term spatial locality and long-term trajectory coherence. HLC$^2$ first models event dependencies within multi-scale spatiotemporal grids, thereby exploiting the short-term spatial locality of tiny objects to extract local motion cues. It then propagates historical motion context across consecutive windows and injects it into local event features, leveraging long-term trajectory coherence to consolidate weak local motion cues for robust segmentation. Experiments on EV-UAV, EV-Flying, and FRED-Seg demonstrate that HLC$^2$ achieves IoU scores of 90.45%, 70.00%, and 63.51%, respectively, outperforming state-of-the-art approaches. Further analyses show that HLC$^2$ provides a controllable trade-off between stream-level processing time and online response latency. We will release the source code.",
+  "abstract_ja": "",
+  "authors": [
+    "Zikun Zhou",
+    "Ziwen Jiang",
+    "Xiaohuan Lu",
+    "Xinyi Zhuang",
+    "Lin Gao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42522",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Event cameras with microsecond temporal resolution and high dynamic range are well suited for tiny object perception. Nevertheless, segmenting tiny objects at the event level remains challenging…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Event-Level Tiny Object Segmentation with History-Guided Local Cue Consolidation",
+  "url": "https://arxiv.org/abs/2612.42522",
+  "use_case": ""
+}

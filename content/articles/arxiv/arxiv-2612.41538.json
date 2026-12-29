@@ -1,0 +1,33 @@
+{
+  "abstract": "Accurate printed circuit board (PCB) defect detection is essential for automated manufacturing inspection, yet the development of fully supervised detectors requires substantial amounts of manually annotated images. This study investigates semi-supervised PCB defect detection under restricted annotation budgets by adapting the Soft Teacher teacher-student paradigm to a YOLOv8n object detector. Experiments were conducted on the DeepPCB dataset containing six defect categories. The training data were reorganized into 10% and 20% labeled scenarios, with the remaining images treated as unlabeled data, while fixed validation and held-out test sets were used for model selection and final evaluation. A class-aware pseudo-label filtering strategy was introduced based on preliminary analysis of teacher prediction quality across defect categories. The proposed semi-supervised models achieved mAP@0.5 values of 0.7887 and 0.8702 under the 10% and 20% labeled settings, respectively, with corresponding mAP@0.5:0.95 values of 0.5293 and 0.6257. Increasing the labeled proportion from 10% to 20% improved detection performance for all six defect categories, although the magnitude of improvement varied substantially across classes. Short circuit remained the most difficult defect to detect in both labeling scenarios, while considerably better results were obtained for spurious copper and pin-hole. Despite the contribution of the unlabeled images, neither semi-supervised model reached the performance of its supervised counterpart. This suggests that pseudo-labeled data can support training when annotations are scarce but cannot fully substitute for reliable manual annotations.",
+  "abstract_ja": "",
+  "authors": [
+    "Serkan Savaş",
+    "Mehmet Milli"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41538",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "detection",
+  "summary": "Accurate printed circuit board (PCB) defect detection is essential for automated manufacturing inspection, yet the development of fully supervised detectors requires substantial amounts of manually…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "semi-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Reducing Annotation Requirements in PCB Defect Detection Through Semi-Supervised Learning",
+  "url": "https://arxiv.org/abs/2612.41538",
+  "use_case": ""
+}

@@ -1,0 +1,32 @@
+{
+  "abstract": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the outcome that followed. Because a successful demonstration reaches its goal, all three uses prescribe the same action when the query has the demonstrated goal. We tell them apart with interventions that change the goal or the outcome of a demonstration while keeping it physically valid. We apply them to small transformers in a task with a closed-form solution, to vision-language models with up to eight billion parameters that we fine-tune on manipulation tasks with hidden physics, and to language models that act as policies without any training on robot data. The demonstrations seen in training decide which use a policy learns. Successful demonstrations of the goal at hand teach copying, whereas successful demonstrations of other goals teach a policy to divide its reliance between goals and outcomes, in proportions that a minimum-norm analysis predicts from how strongly each enters the input. The division does not show in the success at new goals, but policies that rely on goals are misled by imperfect demonstrations and hardly learn from their own failed attempts. A small share of imperfect executions in the training contexts shifts the reliance to outcomes, which lets the policies correct themselves after a single failure on the mechanisms seen in training. Language models differ in their use when they answer at once, and all but the two smallest rely on outcomes after reasoning.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaizhen Tan",
+    "Xin Xu",
+    "Siru Tao",
+    "Hanzhe Hong",
+    "Yang Feng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42983",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+  "url": "https://arxiv.org/abs/2612.42983",
+  "use_case": ""
+}

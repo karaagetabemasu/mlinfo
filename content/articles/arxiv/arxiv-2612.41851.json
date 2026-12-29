@@ -1,0 +1,33 @@
+{
+  "abstract": "Autoregressive video diffusion models, the basis of interactive world models and streaming generation, generate a video frame by frame with a KV cache; even a four-step large model runs four denoising passes and a commit pass per frame. We present SpecAhead, in which a small Drafter drafts upcoming frames while a frozen large Target writes all the memory. After an anchor frame's first denoising step, Lookahead Scheduling predicts the drafting error of the next frames from the current anchor's difficulty estimate and a position prior and chooses how many to draft under a budget $λ$. Lockstep Speculative Decoding denoises the drafts at the anchor's noise level from the Target's in-flight features and clean estimate, has the Target commit every drafted frame, and trains the Drafter by lockstep trajectory distillation. With a 14B few-step Target and a 1.3B Drafter, SpecAhead speeds up the generation loop by a measured $1.73\\times$ when 51\\% of the latent frames are drafted, is orthogonal to step distillation, and spans Target-only generation to the densest route with one $λ$. On a VBench subset, SpecAhead maintains broadly comparable performance to Target-only generation across evaluated dimensions, with aesthetic, imaging, and consistency-related scores within 0.88 points.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruiqiang Zhang",
+    "Zhenxin Zhu",
+    "Zhijian Huang",
+    "Xiuyuan Ma",
+    "Bing Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41851",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Autoregressive video diffusion models, the basis of interactive world models and streaming generation, generate a video frame by frame with a KV cache; even a four-step large model runs four…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion",
+  "url": "https://arxiv.org/abs/2612.41851",
+  "use_case": ""
+}

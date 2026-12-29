@@ -1,0 +1,33 @@
+{
+  "abstract": "Synthesising a novel view midway between two cameras requires accurate image correspondences and a representation of scene geometry. Even accurate matches can produce visible distortions when a single mesh connects a foreground subject to a distant background. We present FILVEN, a training-free method for sparse stereo matching and layered novel view synthesis from rectified image pairs. FILVEN searches for corresponding patches along scanlines, verifies matches through neighbourhood consistency, and uses their disparity distribution to choose between a single mesh and separate foreground and background meshes. The layered representation estimates visibility directly from the input images without requiring a depth sensor. Across 12 rendered scenes sharing six camera placements at a 12 cm baseline, two-layer synthesis improved the mean peak signal-to-noise ratio by 3.24 dB over a single mesh using identical matches. With the same synthesis procedure for all matchers, FILVEN outperformed our earlier training-free stereo matcher (KRAFT-Clean) by 2.57 dB and scored 0.02 dB below a learned feature matcher (LoFTR). Across seven recorded multiview sequences, FILVEN achieved 26.70 dB, compared with 21.20 dB for KRAFT-Clean and 27.36 dB for LoFTR. The automatic layer selection rule occasionally missed opportunities to improve reconstruction quality in more complex scenes. On a desktop processor, matching took a median of 72 ms per image pair at 626 x 555 pixels. Two-layer synthesis required 4.62 s at full high-definition resolution, limiting real-time deployment of the current Python implementation.",
+  "abstract_ja": "",
+  "authors": [
+    "Jaroslav Venjarski",
+    "Richard Filák",
+    "Gregor Rozinaj",
+    "Marek Vančo",
+    "Ivan Minárik"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42361",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Synthesising a novel view midway between two cameras requires accurate image correspondences and a representation of scene geometry. Even accurate matches can produce visible distortions when a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "FILVEN: Training-Free Sparse Stereo Matching and Layered Novel View Synthesis on a CPU",
+  "url": "https://arxiv.org/abs/2612.42361",
+  "use_case": ""
+}

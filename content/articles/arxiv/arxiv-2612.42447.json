@@ -1,0 +1,26 @@
+{
+  "abstract": "Existing numerical methods for control design with a certified region of attraction typically learn a controller and a separate Lyapunov function, then spend substantial time verifying the Lyapunov decrease condition with a neural-network verifier. We address this limitation through two complementary contributions. First, we develop a fast GPU verifier that bounds the Lyapunov decrease rate with second-order Taylor models. For smooth networks and smooth dynamics, we observe that computing these bounds is much faster than linear relaxations such as CROWN. Applied to previously released networks, our verifier certifies their regions in 4-10 s instead of 21 h (cart-pole). Second, we enlarge certified regions by leveraging the fast verifier and two properties of optimal control: 1) along optimal trajectories, the value function decreases at a rate equal to the running cost; 2) for control-affine systems with suitable control costs, the optimal controller can be expressed explicitly in terms of the value function's gradient. Thus, a single network can serve as the value function, Lyapunov certificate, and controller. We train this network using continuous fitted value iteration, incorporating the fast verifier as a counterexample oracle and adapting the training state box to the certified region. Across 2-D, 4-D, and 6-D benchmarks, our certified regions are 18-81,000 times larger than those of prior work, with verification times of 13 ms to 64 s instead of seconds to hours.",
+  "abstract_ja": "",
+  "authors": [
+    "Yasin Sonmez",
+    "Murat Arcak"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42447",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Existing numerical methods for control design with a certified region of attraction typically learn a controller and a separate Lyapunov function, then spend substantial time verifying the Lyapunov…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Learning Controllers with Certified Regions of Attraction via Fitted Value Iteration and Second-Order Taylor Bounds",
+  "url": "https://arxiv.org/abs/2612.42447",
+  "use_case": ""
+}

@@ -1,0 +1,35 @@
+{
+  "abstract": "Testing video games relies on labor-intensive manual inspection to catch visual bugs such as clipping, physics violations, and animation glitches. Vision-Language Models (VLMs) could automate it, yet without property guidance they lack a specification of correct behavior, causing them to miss bugs that deviate from expected physics but remain visually plausible. Our key insight is that visually distinct bugs across games and engines can violate the same physical property, which can then be encoded as a visual oracle. We propose GlitchGuard, a property-testing technique that augments VLM prompts with visual properties of correct gameplay whose violations signal bugs, with a catalog of 32 generic physics-grounded properties and 120 game-specific properties spanning 10 open-world titles. On 270 clips (135 buggy, 135 clean) from 10 games and seven VLMs of different sizes and architectures, the game-specific configuration improves recall on every model by 5.2-14.8 percentage points and precision, the fraction of bug reports whose description is correct, on every model (to 50.0-67.7%). Gemini 3.1 Pro reaches 65.9% recall, a 14.8-point improvement, and Gemini 2.5 Flash reaches 40.0%, surpassing the unguided Gemini 2.5 Pro baseline of 31.9% at 3.5x lower logged token cost per clip. Structured title-specific guidance thus improves detection across model scales without training or game-engine access and can be more cost-effective than using a larger unguided model.",
+  "abstract_ja": "",
+  "authors": [
+    "Giorgi Merabishvili",
+    "Mohsen Esfandyari",
+    "Andrea Stocco",
+    "Marcelo d'Amorim"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42033",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Testing video games relies on labor-intensive manual inspection to catch visual bugs such as clipping, physics violations, and animation glitches. Vision-Language Models (VLMs) could automate it, yet…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "GlitchGuard: Physics-Grounded Visual Property Testing for Video Games",
+  "url": "https://arxiv.org/abs/2612.42033",
+  "use_case": ""
+}

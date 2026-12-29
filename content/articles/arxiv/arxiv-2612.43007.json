@@ -1,0 +1,31 @@
+{
+  "abstract": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a single NVIDIA B200 GPU, TLK-Edit edits a 49-frame 4K video in 111.87 seconds, achieving a 37.9x speedup over the full-attention Wan 2.2-5B baseline. Project page: https://ziyang1106.github.io/TLK-Edit/.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziyang Mai",
+    "Yijun Li",
+    "Yifan Gong",
+    "Soo Ye Kim",
+    "Chongjian Ge"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43007",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+  "url": "https://arxiv.org/abs/2612.43007",
+  "use_case": ""
+}

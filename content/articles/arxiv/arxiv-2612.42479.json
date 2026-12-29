@@ -1,0 +1,25 @@
+{
+  "abstract": "Conformal selection uses labeled calibration data from a source population to identify targets among unlabeled candidates from a test population while controlling the false discovery rate (FDR). This guarantee can fail when the mix of non-target classes changes, even if non-targets are equally common in both populations. When features are grouped into cells, fine-label shift allows class proportions to change while cell probabilities within each class remain fixed. Two test populations can then have identical overall cell probabilities but different non-target fractions in the same cell. We propose robust conformal selection (RCS), which uses a binary conformal score to indicate whether a candidate is proposed for selection. Using labeled source and unlabeled test data, RCS constructs a joint confidence region for the class-specific importance weights. For each proposal, RCS takes the largest weighted conformal p-value over this region and all possible non-target labels. Since all proposals have the same score, they receive the same p-value. All other p-values equal one, so the Benjamini--Hochberg procedure selects all proposals or none. We prove finite-sample FDR control for every class mixture consistent with the test cell probabilities. The bound accounts for the probability that the region misses the true weights. Numerical experiments demonstrate that calibration with a point estimate of the importance weights can fail to control FDR even when the weights are identifiable. This occurs when a target class and a non-target class have nearly identical cell distributions. Under partial identification, the same point estimate can yield FDR below the nominal level in one test population but above it in another with identical cell probabilities. With the same proposal rule, RCS controls FDR in both populations by selecting in fewer batches.",
+  "abstract_ja": "",
+  "authors": [
+    "Seungjin Choi"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42479",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Conformal selection uses labeled calibration data from a source population to identify targets among unlabeled candidates from a test population while controlling the false discovery rate (FDR). This…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Robust Conformal Selection under Fine-Label Shift",
+  "url": "https://arxiv.org/abs/2612.42479",
+  "use_case": ""
+}

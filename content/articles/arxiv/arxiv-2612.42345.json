@@ -1,0 +1,36 @@
+{
+  "abstract": "Vision-language models (VLMs) offer strong semantic reasoning for driving, but their 2D pre-training gives weak grounding in metric geometry and motion. Recent works distill 3D teacher features into added modules or tokens, inherit the teachers' errors, and learn motion from forecasts rather than observed flow. We introduce RPDrive, a driving VLM that distills geometry, semantics, and scene flow into its existing visual tokens, with no extra parameters or costs at inference. Offline refinement with LiDAR corrects the geometry teacher's depth, and feature refitting carries the correction into the distillation targets. The flow teacher supplies motion observed between frames, and questions at prompted pixels train the model to state depth, semantics, and motion all in language. RPDrive states depth more accurately than its raw teacher and other depth VLMs, surpasses larger models on spatial question answering, and has the lowest open-loop collision rate among compared methods, with no loss of general visual question answering ability beyond what regular language fine-tuning incurs. These results show that richer physical supervision can improve driving within a standard VLM.",
+  "abstract_ja": "",
+  "authors": [
+    "Jesper Ericsson",
+    "Thomas Gustafsson",
+    "Mohammad Nazari",
+    "Truls Nyberg",
+    "Olov Andersson"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42345",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Vision-language models (VLMs) offer strong semantic reasoning for driving, but their 2D pre-training gives weak grounding in metric geometry and motion. Recent works distill 3D teacher features into…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "qa"
+    ]
+  },
+  "title": "RPDrive: Rich Multi-Teacher Distillation for Plain Driving VLMs",
+  "url": "https://arxiv.org/abs/2612.42345",
+  "use_case": ""
+}

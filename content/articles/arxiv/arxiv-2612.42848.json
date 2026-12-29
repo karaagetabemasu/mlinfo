@@ -1,0 +1,35 @@
+{
+  "abstract": "Visual tokenization controls both the visual detail accessible to a multimodal large language model (MLLM) and its sequence cost. Tasks demand different granularities, from coarse scene summaries to the fine local detail that small text and GUI grounding need. Yet concatenation-based connectors (Concat-MLP) fix the merging window through their projection width, and local pooling or single-query resamplers collapse each window into one vector. We introduce Associative Memory Mergers (AMM), visual connectors that summarize each local window in a fixed-size multi-head associative memory of key-value pairs. Shared per-feature projections and a normalized terminal-state readout decouple parameter shapes from window size, so one set of weights can switch spatial and temporal rates. The memory can be built by ridge regression (AMM-TTR) or by gated delta updates (AMM-GDN). With frozen backbone blocks, AMM-GDN reaches Concat-MLP's final alignment loss in approximately 3.7 to $7\\times$ fewer steps across three language backbones and raises the main model's mean over 30 public benchmark families from 31.72 to 34.56. After joint training, AMM matches Concat-MLP at the native $2\\times2$ budget; with mixed-rate spatial training, one 29.9M-parameter AMM-GDN merger outperforms separately trained native-window Concat-MLP models and pooling or resampling baselines at $2\\times2$, $3\\times3$, and $4\\times4$. Exact state decomposition further shows that AMM-GDN allocates larger state-contribution shares to locally atypical patches.",
+  "abstract_ja": "",
+  "authors": [
+    "Ye Liu",
+    "Sihan Yang",
+    "Ruizhe Chen",
+    "Zihan Qiu",
+    "Bo Zheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42848",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Visual tokenization controls both the visual detail accessible to a multimodal large language model (MLLM) and its sequence cost. Tasks demand different granularities, from coarse scene summaries to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Associative Memory Mergers for Flexible Visual Token Compression",
+  "url": "https://arxiv.org/abs/2612.42848",
+  "use_case": ""
+}

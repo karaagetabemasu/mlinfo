@@ -1,0 +1,31 @@
+{
+  "abstract": "Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass. Loop-aware methods can overlap early drafts or screened copies with verification. Yet predicting earlier does not guarantee decoding faster. We compare four general-purpose methods with five loop-aware baselines across model families, math and code tasks, and serving loads. In each setting we tested, the fastest method uses a trained parallel drafter originally designed for conventional transformers. This holds even on tasks rich in repeated text. In pipelines that draft one token at a time, sequential dependencies limit progress even at high accuracy. As batches grow, the cost of verifying longer drafts can outweigh the benefit of accepting more tokens per pass. These results establish well-trained general-purpose drafters as a strong baseline for speculative decoding on looped transformers. Code is available at https://github.com/sunshy-1/LoopedSpec-Bench.",
+  "abstract_ja": "",
+  "authors": [
+    "Shengyin Sun",
+    "Yiming Li",
+    "Xianzhi Yu",
+    "Ying Zhang",
+    "Weihua He"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/sunshy-1/LoopedSpec-Bench",
+  "hasCode": true,
+  "id": "arxiv-2612.41996",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass. Loop-aware methods can overlap early drafts or screened copies with verification.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
+  "url": "https://arxiv.org/abs/2612.41996",
+  "use_case": ""
+}

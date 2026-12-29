@@ -1,0 +1,25 @@
+{
+  "abstract": "Modern matrix-orthogonalized optimizers accelerate hidden transformer layers, yet leave heavy-tailed vocabulary output matrices on diagonal AdamW. We prove and verify across a $34\\mathrm{M}$--$252\\mathrm{M}$ Chinchilla ladder that local coordinate adaptivity and global spectral conditioning form orthogonal preconditioning axes addressing distinct pathologies. Under Zipfian skew, negative softmax gradients on unchosen rare tokens share a rank-$1$ mode aligned with the residual mean $\\bar{h}$: diagonal AdamW equalizes row scales across frequencies yet projects this drift onto $\\mathrm{sign}(\\bar{h})$, collapsing embeddings ($\\mathrm{SR}=2.9$--$3.7$). Conversely, dropping second moments fails at steep skew: raw Muon bloats head-to-tail row norms ($2.86\\times$) and hurts rare tokens, while AF-Muon V2 stays collapsed ($\\mathrm{SR}=3.84$) at $9.4\\times$ slower embedding steps. Composing both axes via transposed $\\mathrm{NS}_5$ over AdamW moments (EmbOrth: $8$ lines, $0.0$ MB extra state, $<0.5\\%$ step overhead) retains Hybrid Muon's compute scaling while flattening Fisher-Rao pullback spectra ($-82.9\\%$ at $252\\mathrm{M}$), cutting peak activations $51.5\\%$--$73.2\\%$, and reducing static $\\mathrm{W8A8}$ error $2.81$ pp vs. Hybrid Muon ($18.75$ pp vs. AdamW) at minimal perplexity trade-off. Causal switching, untied dissection, and bias falsification isolate this effect to the softmax output head, establishing a Bulk-vs.-Crest law: spectral conditioning acts not as a perplexity trick, but as an independent geometric lever governing residual outliers and low-bit deployability.",
+  "abstract_ja": "",
+  "authors": [
+    "Pengbo Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41755",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Modern matrix-orthogonalized optimizers accelerate hidden transformer layers, yet leave heavy-tailed vocabulary output matrices on diagonal AdamW. We prove and verify across a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning",
+  "url": "https://arxiv.org/abs/2612.41755",
+  "use_case": ""
+}

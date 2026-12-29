@@ -1,0 +1,27 @@
+{
+  "abstract": "A robot is reaching for the BBQ sauce when the bottle disappears and the basket is moved. A reasoning model can work out what to do: take the ketchup, use the new basket position. But can the robot then do it? We find that a correct thought is often not enough, and neither is moving the hand to the right place: a vision-language-action (VLA) policy still fails when the scene looks unfamiliar. ThinkBackVLA closes this gap without training. It splits a plan into four pieces (what, from where, how, to where), uses tracking and reasoning to find which ones broke, repairs only those, and then shows the frozen policy the scene as it already knows it, while its moves are carried back to the real places. In 111 simulated cases that change while the arm is moving, with Qwen3-VL-4B reasoning and GR00T N1.7 acting, ThinkBackVLA succeeds in 69% on average. Telling the policy the same thought in words gives 1%; moving the hand to the right place first gives 21%. The lead is 36 points when one piece of the plan breaks and 59 when two break at once. We also report that step-by-step reasoning noticed a missing object in 86 of 86 questions but named a valid replacement in only one, and that our own reasoning steps did not pass a test against a one-sentence hint. Object positions and the familiar views come from the simulator, so the results show what the principle can achieve, not yet a deployable system.",
+  "abstract_ja": "",
+  "authors": [
+    "Tsung-Lung Yang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42533",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A robot is reaching for the BBQ sauce when the bottle disappears and the basket is moved. A reasoning model can work out what to do: take the ketchup, use the new basket position.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes",
+  "url": "https://arxiv.org/abs/2612.42533",
+  "use_case": ""
+}

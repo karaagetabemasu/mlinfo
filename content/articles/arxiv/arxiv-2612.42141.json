@@ -1,0 +1,31 @@
+{
+  "abstract": "Quadrupedal animals cross varied terrain with natural, efficient gaits such as walk, pace, and trot. Motion capture lets legged robots learn these gaits, yet such data mostly come from flat ground. On complex terrain, controllers that imitate the recorded motion either fall or drift into another gait, losing the benefits of the commanded one. We present PRISM, a Fourier motion prior that carries flat-ground animal gaits onto complex terrain without additional data. In a Fourier description of each limb's motion, the phases represent the relative timing of the limbs, and the amplitudes and offsets represent the motion shape, which has to adapt to the terrain. Applying this description to dog motion capture, we identify the inter-limb phase relations that distinguish the gaits. A skill policy is pretrained on the same data to reproduce each gait from a Fourier latent command. On terrain, PRISM locks the phase relations of the commanded gait in this command and lets a terrain policy adjust only its amplitudes and offsets, together with bounded joint corrections. Across eight simulated terrains, PRISM keeps the commanded gait in 83% of strides at 99% success, over twice the best motion prior. On a real Unitree Go2, PRISM reproduces the gaits of the dogs with mean touchdown phases within 0.09 cycles of theirs and preserves the commanded gait on stairs with 20 cm risers, gravel, sand, and uneven blocks. Videos and code are available at https://prism-locomotion.github.io.",
+  "abstract_ja": "",
+  "authors": [
+    "Haozhe Xu",
+    "Hongrui Sang",
+    "Wenhao Feng",
+    "Chenhui Dong",
+    "Yifei Zhao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42141",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Quadrupedal animals cross varied terrain with natural, efficient gaits such as walk, pace, and trot. Motion capture lets legged robots learn these gaits, yet such data mostly come from flat ground.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain",
+  "url": "https://arxiv.org/abs/2612.42141",
+  "use_case": ""
+}

@@ -1,0 +1,35 @@
+{
+  "abstract": "Reference-guided stylization transfers brushwork and colors from reference artworks while preserving scene structure. In frozen step-distilled multimodal diffusion transformers, direct reference attention copies layouts due to spatial token alignment from rotary position embeddings (RoPE). Blocking this attention prevents layout copying but weakens brushwork, while boosting the indirect prompt path reintroduces reference objects. Our four-step denoising depth analysis reveals early style injection corrupts layout and geometry, while deep single-stream blocks only refine brushwork. We propose Chiaro, a training-free decoupled style flow framework unifying stylized text-to-image (T2I) generation and image-to-image (I2I) transfer in four denoising steps, without inversion or backpropagation. Chiaro blocks direct reference attention to stop layout copying, and separates global and local style transfer: regularized whitening/coloring on predicted clean latents aligns global statistics, while a deep single-stream branch computes pre-RoPE style attention to recover brushwork. For artworks with large blank backgrounds (e.g., ink wash, watercolor), gated background suppression downweights blank regions without affecting dense paintings. For I2I, asymmetric depth routing assigns content and style references to separate depth ranges, retaining shallow content attention for structure preservation and activating deep pre-RoPE style attention. Generating $1024\\times1024$ images in four forward steps, Chiaro achieves the best aggregate style-content balance across T2I and I2I benchmarks against both training-free and learning-based baselines. It further supports strength control, dual-reference fusion, and cross-backbone transfer without retraining. Project page: https://jiagengyun-cs.github.io/chiaro_project.",
+  "abstract_ja": "",
+  "authors": [
+    "Xin Ma",
+    "Gengyun Jia",
+    "Tien-Tsin Wong",
+    "Cunjian Chen",
+    "Bing-Kun Bao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42013",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Reference-guided stylization transfers brushwork and colors from reference artworks while preserving scene structure. In frozen step-distilled multimodal diffusion transformers, direct reference…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization",
+  "url": "https://arxiv.org/abs/2612.42013",
+  "use_case": ""
+}

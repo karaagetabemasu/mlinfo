@@ -1,0 +1,33 @@
+{
+  "abstract": "Encoder-free multimodal large language models (MLLMs) process perceptual and language tokens inside one LLM backbone, embedding the perception-to-language interface implicitly across Transformer layers. When a modality underperforms, task accuracy alone cannot distinguish missing encoding, failed cross-modal transfer, and post-transfer underutilization. Building on prior observations of virtual encoders, we formalize this handoff as a virtual adapter. We use linear probes to assess which perceptual cues are decodable from hidden states and causal knockouts to test whether these cues influence predictions. Our analysis suggests distinct bottlenecks in Gemma-4: a utilization bottleneck for vision and a transfer bottleneck for non-speech audio. Guided by this diagnosis, virtual adapter repair introduces trainable parameters totaling less than 0.003% of the backbone parameter count while preserving non-target outputs bit-for-bit, more than doubling average sound recognition on Gemma-4 and consistently improving zero-shot visual reasoning across backbones. Post-repair analyses are consistent with improved transfer of acoustic cues and more effective use of visual cues.",
+  "abstract_ja": "",
+  "authors": [
+    "Katsuya Ogata",
+    "Yuta Nakashima"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42833",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Encoder-free multimodal large language models (MLLMs) process perceptual and language tokens inside one LLM backbone, embedding the perception-to-language interface implicitly across Transformer…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Diagnosing and Repairing Virtual Adapters in Encoder-Free MLLMs",
+  "url": "https://arxiv.org/abs/2612.42833",
+  "use_case": ""
+}

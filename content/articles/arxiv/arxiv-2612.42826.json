@@ -1,0 +1,31 @@
+{
+  "abstract": "General-purpose computer-use agents can operate robot arms without robot-specific training by iterating over deciding, acting, and correcting. This iteration presupposes a robot that can hold any intermediate state while a decision is pending. An aerial manipulator can hold only a hover clear of the scene: its cameras move with the body, a rotor strike cannot be undone, and disturbances near contact risk slips and drops. We present Dive2Sky, built on onboard closure: every request starts and ends in hover, and nothing in between waits for the agent. The agent decides what to do by requesting a skill at an image pixel; the vehicle decides how to act and verifies whether it succeeded. It keeps the selection valid as its viewpoint changes, declines any manipulation failing a whole-body rotor-clearance check before moving, and confirms the outcome, reporting unclear rather than guessing. In one real-time simulation episode, the agent moved an object from a drawer to a workbench across rooms in 16 requests, recovering from an induced drop detected on board. On public benchmarks, it completed 39 of 40 episodes across four AM-Bench tasks under a 15-min limit and reached both goals in 36 of 48 CrossFly navigation questions with zero rotor contact.",
+  "abstract_ja": "",
+  "authors": [
+    "Rui Jin",
+    "Haoran Zhao",
+    "Zekun Yang",
+    "Zetong Huang",
+    "Lihua Xie"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42826",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "General-purpose computer-use agents can operate robot arms without robot-specific training by iterating over deciding, acting, and correcting. This iteration presupposes a robot that can hold any…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation",
+  "url": "https://arxiv.org/abs/2612.42826",
+  "use_case": ""
+}

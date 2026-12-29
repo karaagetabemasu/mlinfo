@@ -1,0 +1,33 @@
+{
+  "abstract": "As vision-language models such as CLIP are increasingly deployed in real-world applications, model owners may need to remove sensitive or harmful visual concepts without retraining from scratch. Machine unlearning provides a natural framework for this goal: removing targeted information while preserving the model's general utility. However, suppressing a target class is not enough: the target can remain recoverable from visual features with only a few examples, and aggressive unlearning can degrade model performance on ordinary visual recognition tasks, including out-of-distribution (OOD) recognition. We propose LIFT, a Label-Indistinguishable Feature Transport method for utility-preserving CLIP class unlearning. LIFT treats unlearning as controlled feature relocation: instead of pushing target-class features toward arbitrary directions, it transports them toward cluster-specific distributions of real non-forget image features. These anchor distributions provide a natural destination in the original CLIP feature space. Across fine-grained unlearning benchmarks and comparisons with the most recent unlearning methods, LIFT strongly suppresses target zero-shot recognition, making the forgotten classes difficult to recover, and preserving the CLIP general utility. For instance, LIFT preserves original CLIP's zero-shot transfer ability while achieving a 48.4% relative OOD improvement over DAMP. We further evaluate a more challenging selective setting in which the retained classes are most semantically related to the forgotten ones. On several datasets spanning car manufacturers, food, remote-sensing scenes, textures, and common objects, LIFT reduces forget accuracy to at most 1.2% while preserving strong accuracy on the retained classes, whereas prior state-of-the-art unlearning methods leave the forgotten classes recognizable or substantially degrade the retained ones.",
+  "abstract_ja": "",
+  "authors": [
+    "Tran Dinh Tien",
+    "Zhiqiang Shen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42126",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "As vision-language models such as CLIP are increasingly deployed in real-world applications, model owners may need to remove sensitive or harmful visual concepts without retraining from scratch.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification",
+      "anomaly-detection"
+    ]
+  },
+  "title": "LIFT: Feature Transport for Utility-Preserving CLIP Unlearning",
+  "url": "https://arxiv.org/abs/2612.42126",
+  "use_case": ""
+}

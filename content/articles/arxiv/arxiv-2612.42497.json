@@ -1,0 +1,28 @@
+{
+  "abstract": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation faithfulness: models may produce correct answers despite misusing spatial evidence or making errors in intermediate derivations. Outcome-only evaluation and training cannot distinguish these trajectories from faithful ones yielding the same answer. To address this, we propose UrbanSDF (Urban Spatial Derivation Faithfulness), a framework for faithful urban spatial reasoning. UrbanSDF explicitly models how entity bindings determine tool arguments, how returned observations support spatial computations, and how these computations determine final decisions. To verify these dependencies, we construct executable derivation certificates that assess derivation faithfulness separately from outcome correctness. The resulting feedback guides a progressive training strategy: after tool-protocol supervision, we address detected errors via targeted process supervision with faithful demonstrations, improving faithful trajectory generation under limited sampling. Building on this supervision, Conditional-Dual GRPO separates outcome and process feedback during online interaction to favor faithful derivations among answer-correct trajectories. Across four spatial reasoning tasks, UrbanSDF maintains task accuracy while increasing the proportion of faithful trajectories among correct answers by an average of 31.0% relatively over the strongest baseline. Our code is available at https://github.com/yiiixuan12/urbansdf_v2.",
+  "abstract_ja": "",
+  "authors": [
+    "Yixuan Wang",
+    "Pengyang Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/yiiixuan12/urbansdf_v2",
+  "hasCode": true,
+  "id": "arxiv-2612.42497",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
+  "url": "https://arxiv.org/abs/2612.42497",
+  "use_case": ""
+}

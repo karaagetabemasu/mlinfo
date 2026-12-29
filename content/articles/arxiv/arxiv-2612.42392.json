@@ -1,0 +1,32 @@
+{
+  "abstract": "Deep learning models for tuberculosis (TB) detection on chest X-rays routinely report accuracies above 98% on public benchmarks. We asked whether these scores can guide model choice. Three ImageNet-pretrained CNNs (ResNet50, DenseNet121, EfficientNet-B0) and three lightweight YOLO classifiers (YOLOv8n, YOLO11n, YOLO12n) were trained under one protocol on TBX11K (8,400 images) and NIAID TB (4,200 images). Beyond accuracy, we measured paired significance and seed-to-seed variance, validation-chosen thresholds and predictive values, Grad-CAM agreement with radiologist boxes, bidirectional cross-dataset performance with a shortcut probe, and CPU latency. On the 1,680 image TBX11K test set, five ImageNet pretrained models scored 98.6 to 99.1% accuracy, with no significant pairwise difference after Holm correction. Retraining one CNN moved TB sensitivity by up to 6.9 points, against a 2.0 point gap between architecture means. YOLO12n reached 89.4% TB sensitivity with a COCO pretrained backbone but 79.4% from scratch. GradCAM peaks fell inside a radiologist box in 53% of TB images for YOLOv8n but 6% for ResNet50. TBX11K trained models kept 22 - 85% TB sensitivity on NIAID, and NIAID-trained models detected 1-8% of TBX11K TB cases. A logistic regression on 8 x 8 pixel thumbnails separated TB from normal with AUC 0.986 on NIAID, revealing strong acquisition shortcuts. YOLO11n matched the best CNN with 1.5 M parameters and 15 ms CPU latency. Accuracy on these benchmarks is saturated, variance, localisation and transfer should be reported before a model is called deployable.",
+  "abstract_ja": "",
+  "authors": [
+    "Nimai Chand Das Adhikari",
+    "Arpana Alka"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42392",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Deep learning models for tuberculosis (TB) detection on chest X-rays routinely report accuracies above 98% on public benchmarks. We asked whether these scores can guide model choice.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection",
+      "regression"
+    ]
+  },
+  "title": "Beyond accuracy: Seed variance, lesion localisation and cross-dataset failure of CNN and YOLO classifiers for tuberculosis detection on chest Xrays",
+  "url": "https://arxiv.org/abs/2612.42392",
+  "use_case": ""
+}

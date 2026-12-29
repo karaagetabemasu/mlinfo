@@ -1,0 +1,30 @@
+{
+  "abstract": "Diffusion transformers can run well beyond their training resolution by adjusting their positional encoding, but classifier-free guidance is left at its training-resolution setting. We show that this setting does not extrapolate: on Lumina-Image 2.0, an 11,800-image sweep from 1K to 4K finds the guidance weight that is optimal and flat at the native resolution collapses at 3K and 4K, where the best weight is four times larger and quality still far below native. A band dissection of the guidance signal locates the cause in the coarse band of the model's base prediction, an error shared by both branches, so no guidance weight can repair it. We propose Resolution-Equivariant Guidance (REG), a training-free rule with no per-resolution hyperparameters: the sub-native band of the prediction is taken from an extra pass at the native resolution on the average-pooled latent, whose noise level follows in closed form; further passes are added at every octave above native; and the band above the native Nyquist frequency receives three times the native weight. With the native weight unchanged, REG holds 29-31 HPS from 3K to 6K on Lumina-Image 2.0 where plain guidance at the same weight falls to 22, 14 and 8 at 3K to 5K, and it is above the best re-tuned plain weight at every size (+1.4, +3.4, +7.9 and +15.2 HPS, paired), with equal or better text alignment, texture statistics and subject counts, at 4-14% extra compute and no extra memory. The gains transfer to Qwen-Image at 3K and, under its stock schedule, at 5K (+4.4 HPS); on DrawBench REG leads the re-tuned weight by +6.6 HPS on Lumina-Image 2.0 at 4K and +5.4 on Qwen-Image at 3K, in every category. On GenEval at 4K, REG scores 0.68 against 0.24 for the re-tuned weight (0.72 at native resolution). The single-anchor case of REG recovers Upsample Guidance in flow-matching form; the diagnosis, the octave rule and the super-native term are new.",
+  "abstract_ja": "",
+  "authors": [
+    "Pourya Moghadam"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42348",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Diffusion transformers can run well beyond their training resolution by adjusting their positional encoding, but classifier-free guidance is left at its training-resolution setting. We show that this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers",
+  "url": "https://arxiv.org/abs/2612.42348",
+  "use_case": ""
+}

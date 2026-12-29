@@ -1,0 +1,31 @@
+{
+  "abstract": "Autoregressive video diffusion models typically require each video chunk to be fully denoised before generating the next, limiting their efficiency in real-time applications. While overlapping consecutive chunks offers a natural solution, naive overlap can introduce visible temporal seams, or abrupt changes at chunk boundaries. In this work, we show that the causal constraints of autoregressive video diffusion are finer-grained than commonly assumed. Different denoising steps require different levels of information from the preceding chunk, allowing early steps to proceed with coarse predictions while later steps benefit from progressively refined history. These observations suggest two principles for early reads. The relevant content should have largely settled, and its representation should be legible to the model. Building on these insights, we introduce StepRelay, a training-free framework that pipelines consecutive chunks across GPUs by progressively re-encoding clean predictions. StepRelay achieves a $1.93\\times$ denoising speedup while maintaining comparable video quality.",
+  "abstract_ja": "",
+  "authors": [
+    "Zekun Zhang",
+    "Yixiang Cai",
+    "Zhenyi Deng",
+    "Tianle Liu",
+    "Tianxiang Wang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41961",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Autoregressive video diffusion models typically require each video chunk to be fully denoised before generating the next, limiting their efficiency in real-time applications. While overlapping…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Causality Lives Between Steps: What Autoregressive Video Diffusion Needs from Its Past",
+  "url": "https://arxiv.org/abs/2612.41961",
+  "use_case": ""
+}

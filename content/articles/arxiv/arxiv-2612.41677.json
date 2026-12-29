@@ -1,0 +1,34 @@
+{
+  "abstract": "Existing Few-shot industrial anomaly detection (FS-IAD) methods face three limitations: (1) Most of them rely on a single view (i.e., a single FS-IAD paradigm like patch matching), causing view-specific detection bias. (2) The few recent methods that consider additional views usually adopt static view fusion (i.e., simple averaging or manually-set weights), which may lead to suboptimal performance. (3) They typically apply a fixed filter for anomaly score smoothing, making it hard to balance false alarm suppression and detection boundary sharpness. In this paper, we unveil a key observation: Anomaly maps from multiple views tend to reach consensus on genuine defects, but their false alarms often exhibit high disagreement, motivating us to propose Multi-View Consensus Equilibrium (MVCE), a novel training-free FS-IAD framework that readily overcomes the above limitations. Concretely, MVCE comprises Multi-View Evidence Extraction (MVE) and Agreement-guided Consensus Equilibrium (ACE): MVE extracts multi-view anomaly maps from multiple FS-IAD paradigms, which are normalized to serve as multi-view evidence for ACE. Then, ACE yields each image location's final anomaly score via the \"agree to trust, disagree to diffuse\" principle: If its scores on multi-view maps enjoy high agreement, those scores can be trusted to determine the final score. Otherwise, its final score is obtained by diffusing neighboring locations' anomaly scores to current location. To this end, ACE unifies agreement-aware multi-view fusion and adaptive smoothing in a strictly convex patch-graph objective, which admits a consensus equilibrium that can readily balance false alarm suppression and detection boundary sharpness. Under 1, 2, and 4-shot settings on MVTec AD, VisA, and MPDD, MVCE consistently achieves state-of-the-art performance, surpassing the strongest baseline by up to 5.8 percentage points in image-level AUROC.",
+  "abstract_ja": "",
+  "authors": [
+    "Rundong Xian",
+    "Siqi Wang",
+    "Guangpu Wang",
+    "Yuanze Hu",
+    "Sha He"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41677",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Existing Few-shot industrial anomaly detection (FS-IAD) methods face three limitations: (1) Most of them rely on a single view (i.e., a single FS-IAD paradigm like patch matching), causing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "Agree to Trust, Disagree to Diffuse: Few-Shot Industrial Anomaly Detection Based on Multi-View Consensus Equilibrium",
+  "url": "https://arxiv.org/abs/2612.41677",
+  "use_case": ""
+}

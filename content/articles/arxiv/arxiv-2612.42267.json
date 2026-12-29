@@ -1,0 +1,31 @@
+{
+  "abstract": "Existing model families typically consist of a small number of discrete pretrained models. Users seek flexible trade-offs between inference speed and model performance to suit their applications, but the available model variants offer limited choices. Training additional models to expand these choices is costly, constraining further expansion of model families. We therefore seek to broaden the speed-performance trade-offs attainable from frozen models, which together form the model family's capability surface. Such an expansion poses two questions that existing interpolation methods do not adequately address in a training-free setting: how can tolerated quality loss accelerate inference, and toward which generation behavior should fidelity be relaxed? Speculative decoding verifies draft proposals in parallel while preserving the larger model's distribution. Moving the sampling distribution toward the smaller model increases acceptance, amortizing verification over more output tokens and enabling faster inference. We propose SpecInterp, a training-free distribution-interpolation method that expands the speed-quality choices available from frozen model families through a KL-TV objective balancing target fidelity against draft acceptance. SpecInterp expands the capability surface, achieving 12.51% larger speed-quality coverage area on LlamaGen and 7.81% on FlexAR in pairwise comparisons against each task's strongest baseline. Our code is available at https://github.com/FastFwdAI/SpecInterp.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhi-Kai Chen",
+    "Mohan Ding",
+    "Wei-Xiang Mao",
+    "Jian-Dong Liu",
+    "De-Chuan Zhan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/FastFwdAI/SpecInterp",
+  "hasCode": true,
+  "id": "arxiv-2612.42267",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Existing model families typically consist of a small number of discrete pretrained models. Users seek flexible trade-offs between inference speed and model performance to suit their applications, but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "From Model Points to Capability Surfaces: Efficient Training-Free Interpolation via Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.42267",
+  "use_case": ""
+}

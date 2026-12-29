@@ -1,0 +1,27 @@
+{
+  "abstract": "A drone fleet searching a forest for a lost person must keep deciding whom to trust. An alarm may be the person or a jacket-coloured rock, and a silent teammate may have crashed or only be out of radio range. The goal is the fastest find with no forest left unsearched when drones fail. We give each drone three trust rules it checks on its own: slow down for a few seconds over a weak alarm to re-check it before calling a ground team (the slowed burst); take over a silent teammate's unsearched area only when that beats its own route (the value gate); and let exactly one drone claim each such area (the registry). In a field-calibrated forest simulator, a fleet using the burst finds the person 16.4-17.0 min sooner than the field threshold L1, the detector setting used in practice, on held-out worlds at every tested fleet size; at 65 drones the mean time to find, capped at two hours, falls from 83.6 to 66.6 min. The rules were found post hoc on development worlds, and no myopic sequential test, learned residual policy or per-condition tuned rule improves on the burst. Read as control, the rules can do the work of an online receding-horizon planner (model predictive control, MPC): errors that cannot be undone are charged as a terminal cost, and with shared resources priced, the best decision on each alarm or silence is a threshold on one local number. A development-cell pilot against a centralised MPC that sees the whole fleet instantly is reported, and a pre-registered held-out comparison against an equally tuned one is designed.",
+  "abstract_ja": "",
+  "authors": [
+    "Nicholas Cheng"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41474",
+  "likes_count": 0,
+  "publishedAt": "2026-12-24",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "A drone fleet searching a forest for a lost person must keep deciding whom to trust. An alarm may be the person or a jacket-coloured rock, and a silent teammate may have crashed or only be out of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
+  "url": "https://arxiv.org/abs/2612.41474",
+  "use_case": ""
+}

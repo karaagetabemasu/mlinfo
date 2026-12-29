@@ -1,0 +1,31 @@
+{
+  "abstract": "Relocalization is an important task in autonomous navigation where the 6-DoF pose of the sensor is estimated from a single LiDAR scan. This task is non-trivial owing to severe sensor noise, variations in sampling rate, view-specific occlusions, movement of dynamic objects and often noisy ground-truth poses in real-world scenarios. Scene coordinate regression (SCR) is a popular learning-based approach for this task. However, current SCR methods rely on sparse 3D convolutions and on added components such as semantic distillation, ground-plane rectification and sometimes temporal fusion, which increase their computational cost. To address this inefficiency, we propose DuoLoc, a single-scan SCR network built only from dense 2D convolutions. DuoLoc describes every point from two complementary projections of the scan, first a multi-planar bird's-eye view with a learned pillar encoder and second a full 360$^\\circ$ range view, and regresses its world coordinate with a lightweight point-wise head trained with a simple L1 loss. DuoLoc outperforms the current state of the art on QEOxford and is competitive on NCLT, with far fewer parameters and at real-time inference speed. We further show that the benchmark labels themselves are inconsistent, as QEOxford places the same location at different coordinates on different days. We propose MSCE, which optimizes the poses of all sessions of a scene jointly in one multi-session pose graph, and the resulting CEOxford labels are an order of magnitude more consistent across sessions than QEOxford. The project page is at https://ayaancdry.github.io/DuoLoc/.",
+  "abstract_ja": "",
+  "authors": [
+    "Ayaan Choudhury",
+    "Avinash Sharma"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42100",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Relocalization is an important task in autonomous navigation where the 6-DoF pose of the sensor is estimated from a single LiDAR scan. This task is non-trivial owing to severe sensor noise,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "detection",
+      "regression"
+    ]
+  },
+  "title": "DuoLoc: Fusing Multi-Planar Bird's-Eye and Range Views for Real-Time LiDAR Localization",
+  "url": "https://arxiv.org/abs/2612.42100",
+  "use_case": ""
+}

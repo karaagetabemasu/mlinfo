@@ -1,0 +1,29 @@
+{
+  "abstract": "Superpixels are used as image units, for example as tokens of vision transformers. This calls for methods that scale to large images and run on GPUs, both with and without gradients. We present CRISP, a superpixel algorithm that clusters a block-averaged image with SLIC and then refines the segment boundaries from coarse to full resolution while keeping every segment connected. On BSDS500, NYUV2, SBD, and SUNRGBD, CRISP is comparable to or better than ETPS in boundary recall and undersegmentation error and runs 12--39$\\times$ faster on a single CPU thread. It processes a 256-megapixel image at 43\\,MP/s on one thread, and a CUDA implementation reaches up to 374\\,MP/s on a Tesla T4. We also present SoftCRISP, a differentiable version with fused CUDA kernels. SoftCRISP has a lower undersegmentation error than DiffSLIC on all four datasets, and is 2.7--6.1$\\times$ faster than an accelerated DiffSLIC on a Tesla T4 while using less memory. Code: https://github.com/perrying/CRISP.",
+  "abstract_ja": "",
+  "authors": [
+    "Teppei Suzuki"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/perrying/CRISP",
+  "hasCode": true,
+  "id": "arxiv-2612.42204",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Superpixels are used as image units, for example as tokens of vision transformers. This calls for methods that scale to large images and run on GPUs, both with and without gradients.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "CRISP: Cluster-and-Refine Superpixels with a Differentiable Counterpart",
+  "url": "https://arxiv.org/abs/2612.42204",
+  "use_case": ""
+}

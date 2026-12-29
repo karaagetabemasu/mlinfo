@@ -1,0 +1,37 @@
+{
+  "abstract": "Rapid fluctuations in photovoltaic (PV) power complicate grid dispatch, making accurate ultra-short-term forecasts important for safe grid operation. Generative forecasting methods model cloud evolution by synthesizing future sky images, but pixel-level reconstruction adds computational cost. We propose PV-JEPA, a multimodal joint-embedding predictive architecture for PV power forecasting. During self-supervised pretraining, the Cross-modal Masking Mixture (CoMIX) creates different patterns of missing inputs. Independent encoders extract image and power representations. Horizon-queried Cross-modal Aggregation (HoCA) uses learnable position queries and parallel cross-attention to retrieve and adaptively fuse information from both modalities. The representation predictor then infers latent representations at masked positions from the fused context. During supervised fine-tuning, the model receives only historical sky images and power sequences, while future positions are masked. The encoders and HoCA remain frozen, and only the representation predictor and the multi-quantile head are fine-tuned. The pretrained inference process is thereby adapted to predict future representations. The multi-quantile head maps future representations to conditional quantiles of PV power to produce point forecasts and prediction intervals. On the SKIPP'D test split, PV-JEPA achieved a pooled $R^2$ of $0.8927$ across eight forecast steps and a skill score of $0.2833$ relative to persistence. Its pooled RMSE was lower than that of the compared full-supervision baselines. PV-JEPA provides a reusable representation learning framework for ultra-short-term PV power and uncertainty forecasting without the need to synthesize future sky images.",
+  "abstract_ja": "",
+  "authors": [
+    "Liang Pan",
+    "Xixi Sun",
+    "Yuyu Yin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41937",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "attention",
+  "summary": "Rapid fluctuations in photovoltaic (PV) power complicate grid dispatch, making accurate ultra-short-term forecasts important for safe grid operation. Generative forecasting methods model cloud…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "generation",
+      "forecasting",
+      "embedding"
+    ]
+  },
+  "title": "PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting",
+  "url": "https://arxiv.org/abs/2612.41937",
+  "use_case": ""
+}

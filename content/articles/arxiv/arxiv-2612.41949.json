@@ -1,0 +1,31 @@
+{
+  "abstract": "When several observations in a sequence convey much the same information, the response alone gives little guidance on how to weight them. We use this freedom to regularize a Transformer by making mild joint perturbations to its attention keys. Each time the model encounters a sequence, we draw a function from a Gaussian process to vary the keys of similar observations together. The queries then weight the same values differently, while squared error penalizes variation in the prediction. In fitted models, joint perturbations redistribute less attention than independent perturbations of the same marginal variance, yet have a greater effect on the weighted average of the values. Training under these variations improves generalization even when we discard the Gaussian process after fitting. For perturbations centered at zero, this leaves an ordinary Transformer whose test mean squared error is 3.34% lower on average than that of the same architecture trained without perturbations. All five tasks improve after averaging over matched depths.",
+  "abstract_ja": "",
+  "authors": [
+    "Shaoqi Wang",
+    "Siwei Lou",
+    "Dali Gao",
+    "Yuelin Yang",
+    "Chunjie Yang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41949",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "When several observations in a sequence convey much the same information, the response alone gives little guidance on how to weight them. We use this freedom to regularize a Transformer by making…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Mild Joint Perturbations of Attention Keys for Sequence Regression",
+  "url": "https://arxiv.org/abs/2612.41949",
+  "use_case": ""
+}

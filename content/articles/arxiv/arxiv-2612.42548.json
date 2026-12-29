@@ -1,0 +1,32 @@
+{
+  "abstract": "PromptRoute performs both multi-subject generation and content-preserving style transfer through simple routing prompts, yet it remains brittle in practice. Fixed input slots tie content and style to specific image indices and cause order confusion, unbalanced training mixtures bias empty prompts toward stylization, disjoint routing prevents joint subject-and-style composition across realistic and stylized domains, and uniform distillation trades off style fidelity against subject consistency. We propose \\textbf{SlotFree}, a drop-in training and inference framework that binds semantic roles to reference indices using zero-cost tags from the built-in Qwen2.5-VL-7B encoder. SlotFree combines order-swapped slot augmentation, temperature-balanced task sampling with an explicit null-prompt route, self-distilled domain-pair and compositional subject-and-style triplets, and route-weighted Phased DMD regularization. Across style transfer and multi-reference customization benchmarks, \\textbf{SlotFree} surpasses the best style transfer model \\textbf{TeleStyle V2}.",
+  "abstract_ja": "",
+  "authors": [
+    "Diego Espadero",
+    "Enzo Vega",
+    "Rafael Carlos"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42548",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "PromptRoute performs both multi-subject generation and content-preserving style transfer through simple routing prompts, yet it remains brittle in practice. Fixed input slots tie content and style to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SlotFree: Permutation-Invariant and Compositional Routing for Multi-Reference Image Customization",
+  "url": "https://arxiv.org/abs/2612.42548",
+  "use_case": ""
+}

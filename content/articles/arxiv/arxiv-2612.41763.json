@@ -1,0 +1,32 @@
+{
+  "abstract": "Feed-forward 3D reconstructors increasingly accept optional geometric priors -- depth maps, poses, intrinsics -- via modality-dropout conditioning, yet real-world priors vary widely in quality: degraded inputs can inflate depth error by more than 5x. Selective prior utilization -- deciding at inference time whether to trust upstream geometry -- has not been studied for these models. We propose Gate3R, a training-free confidence gate that runs the reconstructor with and without priors, compares multi-view confidence across the two paths, and retains the prior-conditioned output unless the image-only path exceeds it by a margin. Gate3R adds zero trainable parameters at 1.67x total model compute. On ScanNet++, Gate3R retains clean priors that reduce depth error by 60% while rejecting all harmful ones, cutting overall error by 11.0%; on a real COLMAP pipeline it converts a 52% naive degradation into a 1.4% improvement with 94% oracle agreement. The same rule transfers to Pow3R without retuning.",
+  "abstract_ja": "",
+  "authors": [
+    "ShaoWei Huang",
+    "Jiarui Chang",
+    "Ziyu Yang",
+    "Yuting Yu",
+    "Mingchi Sun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41763",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Feed-forward 3D reconstructors increasingly accept optional geometric priors -- depth maps, poses, intrinsics -- via modality-dropout conditioning, yet real-world priors vary widely in quality:…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction",
+  "url": "https://arxiv.org/abs/2612.41763",
+  "use_case": ""
+}

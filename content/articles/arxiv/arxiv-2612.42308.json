@@ -1,0 +1,34 @@
+{
+  "abstract": "Modern object detectors achieve strong accuracy by relying on large backbones and computationally expensive prediction heads, which limit their practical deployment, particularly on resource-constrained devices. While structured pruning offers a promising remedy, many existing approaches learn sparsity in the context of image classification and transfer it to detection, despite object detection being inherently multi-task and requiring the preservation of information for both holistic image-level category recognition and precise pixel-level spatial localization during pruning. In this paper, we propose DetVIB, a Variational Information Bottleneck (VIB) framework for compressing object detectors. Rather than assigning deterministic importance scores to prunable units, DetVIB learns probabilistic saliency distributions through stochastic multiplicative variables. The employed optimization strategy balances the detector training loss with a tractable information-theoretic regularizer that encourages the removal of units encoding irrelevant information to the object detection task. The learned signal-to-noise ratio of each stochastic variable is then used as pruning criterion to allow for removing units that carry little useful information for the detection task. Experiments on single-stage detectors and transformer-based ones show that directly optimizing the information bottleneck for object detection yields a favorable mAP--FLOPs trade-off.",
+  "abstract_ja": "",
+  "authors": [
+    "Nidhal Eddine Chenni",
+    "Peyman Rostami",
+    "Anis Kacem",
+    "Djamila Aouada"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42308",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Modern object detectors achieve strong accuracy by relying on large backbones and computationally expensive prediction heads, which limit their practical deployment, particularly on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection",
+  "url": "https://arxiv.org/abs/2612.42308",
+  "use_case": ""
+}

@@ -1,0 +1,32 @@
+{
+  "abstract": "In dual-arm cooperative manipulation, offline imitation policies suffer from limited demonstration coverage and open-loop action chunking, causing local errors to couple and amplify across both arms under closed-chain constraints and inducing relative-pose misalignment and coordination degradation. To address this, a novel residual reinforcement learning framework is proposed in this article, where a pretrained diffusion base policy is frozen to preserve coordination priors while per-step closed-loop corrections are learned via residual Twin Delayed Deep Deterministic Policy Gradient (TD3). First, because uniform residual penalties either disrupt cooperation or impede adjustment, a Predictor of Base-policy Completion (PBC) is constructed to estimate completion probability from observations and adaptively modulate residual L2 regularization, preserving priors in reliable states while relaxing constraints for recovery. Second, because critical contact and constraint-violation transitions are scarce in long-horizon trajectories, a prioritized experience replay (PER) scheme, Soft-Stage PER, is designed to modulate temporal-difference error with task-stage indicators and normalized closed-chain constraint diagnostics, prioritizing cooperative-correction samples and improving fine-tuning efficiency. Simulation and real-robot experiments demonstrate that, using multiview images, proprioception, and sparse binary rewards, the proposed framework substantially improves success rates, training stability, coordination consistency, and multistage execution efficiency. Project page and supplementary materials are available at https://le1a1le.github.io/bimanual-residual-rl/.",
+  "abstract_ja": "",
+  "authors": [
+    "Yongle Zhong",
+    "Bin Zhang",
+    "Shunshun Bao",
+    "Weiwei Shang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42096",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "In dual-arm cooperative manipulation, offline imitation policies suffer from limited demonstration coverage and open-loop action chunking, causing local errors to couple and amplify across both arms…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation",
+  "url": "https://arxiv.org/abs/2612.42096",
+  "use_case": ""
+}

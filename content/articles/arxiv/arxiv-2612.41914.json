@@ -1,0 +1,35 @@
+{
+  "abstract": "Multimodal large language models (MLLMs) generate timestamps for video temporal grounding as discrete token sequences and decode them greedily to maximize token-level likelihood. Yet temporal grounding necessitates continuous numerical timestamps, and token sequences that yield numerically close timestamps can differ entirely, so the maximum-likelihood sequence need not yield the best temporal localization. The probabilities assigned to these token sequences implicitly define a distribution over temporal intervals. Greedy decoding collapses this distribution to a single point, but Bayesian decision theory shows that under graded overlap evaluation, the optimal prediction depends on its full shape, not merely its mode. Though this marginal distribution has no closed form, it can be estimated from the model itself via importance sampling with provable convergence. Accordingly, we propose Numerical Marginal Decoding (NuMD), a training-free framework that estimates the marginal through constrained sampling with importance correction, and minimizes Bayes risk to approximate the Bayes-optimal prediction. Experiments on five benchmarks show consistent gains over greedy decoding, suggesting that the gap between greedy decoding and the optimum is largely structural rather than specific to one model, and the lost distributional information can be recovered at decoding time without model modification.",
+  "abstract_ja": "",
+  "authors": [
+    "Ao Li",
+    "Yongxin Ge",
+    "Huijun Liu",
+    "Wenshi Li",
+    "Heng Zhao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41914",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Multimodal large language models (MLLMs) generate timestamps for video temporal grounding as discrete token sequences and decode them greedily to maximize token-level likelihood. Yet temporal…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Numerical Marginal Decoding for Video Temporal Grounding",
+  "url": "https://arxiv.org/abs/2612.41914",
+  "use_case": ""
+}

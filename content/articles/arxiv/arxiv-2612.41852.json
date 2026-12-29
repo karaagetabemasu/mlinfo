@@ -1,0 +1,33 @@
+{
+  "abstract": "Multi-session LiDAR mapping aligns independent trajectories while keeping overlapping scans geometrically consistent. Pose graph optimization (PGO) corrects trajectory drift without eliminating point-cloud misalignment, whereas global LiDAR bundle adjustment (BA) scales poorly and local BA struggles with region selection, subproblem size control, and globally consistent fusion. We present DIVE-Mapping, a metric-divergence-guided framework for large-scale multi-session mapping. Evaluated directly on registered point clouds, metric divergence and its pose-information matrix provide a physically interpretable geometric criterion jointly capturing alignment evidence strength and directional observability across heterogeneous LiDARs and optimization stages. From coarsely aligned trajectories, DIVE-Mapping extracts and verifies continuous overlap regions, uses pre-BA information to split large regions into size-controlled, strongly coupled subproblems for local spatial BA, and weights global PGO factors with post-BA information to propagate local refinements across sessions without per-dataset tuning. Across public and self-collected datasets spanning five LiDAR types with a single parameter set, it outperforms multi-session SLAM, map-merging, and BA baselines in trajectory accuracy, map quality, and global relocalization, reducing average absolute trajectory error by $51.5\\%$ while running up to $6.0\\times$ faster and using up to $59.7\\%$ less peak memory than hierarchical BA.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyi Zhong",
+    "Lijie Wang",
+    "Xieyuanli Chen",
+    "Yuxin Fan",
+    "Shuhang Ji"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41852",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Multi-session LiDAR mapping aligns independent trajectories while keeping overlapping scans geometrically consistent. Pose graph optimization (PGO) corrects trajectory drift without eliminating…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+  "url": "https://arxiv.org/abs/2612.41852",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "When a shortcut becomes available, does a second task that uses the same intermediate judgment keep a Transformer relying on it? We train small causal Transformers to pack items by material, then make an item identifier predict the box perfectly while the material rule stays correct. From each trained checkpoint, one branch keeps checking material, one checks an unrelated attribute, and one only packs. The identifier took over packing in 23 of 24 material-check branches, 10 of 24 unrelated-check branches and all 24 packing-only branches, so the unrelated task protected the rule more often than the task that reused it. An independent reimplementation gave 24, 11 and 24. Without gradient clipping the unrelated-check count rose to 18, which traces part of the protection to the optimizer. With clipping and longer initial training it fell to 3. Reuse had a different effect. Averaging each final model's scores over the eight identifiers raised rule following on conflicting orders from 25.2% to 96.9% after material checks, compared with 62.4% after unrelated checks and 30.9% after packing alone. Restoring the packing classifier from before the shortcut also recovered the rule. A second task that reuses a judgment can keep the learned rule accessible while a shortcut controls the decision.",
+  "abstract_ja": "",
+  "authors": [
+    "Yichuan Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42114",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "When a shortcut becomes available, does a second task that uses the same intermediate judgment keep a Transformer relying on it? We train small causal Transformers to pack items by material, then…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Cross-Task Reuse Can Preserve a Rule While a Transformer Takes a Shortcut",
+  "url": "https://arxiv.org/abs/2612.42114",
+  "use_case": ""
+}

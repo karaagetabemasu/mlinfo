@@ -1,0 +1,25 @@
+{
+  "abstract": "Grokking is the delayed jump from memorization to generalization on small datasets trained for many steps. On the standard benchmarks, we show that one of two factors dominates the delay. With a standard initialization, the timing of weight decay matters most: decay applied before memorization can prevent it, and decay that stays weak afterwards keeps the model in the memorizing solution. With an enlarged initialization, the main factor is an excess weight norm that weight decay removes only slowly. We propose Phased Norm-Gated Weight Decay (\\pngwd{}). It raises weight decay at a memorization step detected online from the training accuracy or loss. It also shrinks the weights with a norm gate that acts only on an excess norm and switches itself off otherwise. On modular multiplication, MNIST, QM9 and sparse parity, against eleven baselines, \\pngwd{} reaches the threshold on all 30 runs and never ranks below third. Every method that is faster on one task fails or becomes much slower on another. On modular multiplication it is the fastest method, about twice as fast as Grokfast-EMA. Without the phases, modular multiplication and sparse parity fall back to the slow baseline, and without the gate, MNIST and QM9 do. An optional rule that sets the decay from the training loss reaches the threshold from start values spread over a factor of 16. For every method we analyze, the gradient concentrates on few weights at the same time as the model generalizes, not earlier, so it gives no advance warning. Code is available at https://github.com/hoangthangta/PNG-WD-Grokking.",
+  "abstract_ja": "",
+  "authors": [
+    "Hoang-Thang Ta"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/hoangthangta/PNG-WD-Grokking",
+  "hasCode": true,
+  "id": "arxiv-2612.41913",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Grokking is the delayed jump from memorization to generalization on small datasets trained for many steps. On the standard benchmarks, we show that one of two factors dominates the delay.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Phased Norm-Gated Weight Decay for Faster Grokking",
+  "url": "https://arxiv.org/abs/2612.41913",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Limited-angle computed tomography (CT) reconstruction is severely ill-posed, and paired reference images are often unavailable for model adaptation. We propose Listwise Policy Optimization with Forward-Process scores (LPO-FP) to adapt pretrained diffusion models without paired targets. A fixed reward combines projection fidelity, candidate agreement in weakly observed frequency components, and consistency with a frozen diffusion prior. This reward defines preferences over candidate reconstructions during training and selects a reconstruction at inference. Reference-relative denoising errors on forward-perturbed candidates define model scores. A forward-KL objective aligns the resulting preference distribution with the reward-defined target without differentiating through reconstruction or storing reverse sampling trajectories. A frozen TAP-CT encoder adjusts the strength of regularization toward the pretrained predictor. We evaluated LPO-FP with unconditional DDS and measurement-conditioned DOLCE on CT-RATE, LIDC-IDRI, and NSCLC-Radiomics under simulated 90-degree acquisition. The complete pipeline improved all five image-quality metrics over the corresponding pretrained backbones, with mean peak signal-to-noise ratio (PSNR) gains of 0.70 to 3.13 dB. With the same eight-candidate selection protocol before and after post-training, mean PSNR increased by 0.38 to 0.96 dB. All six 95% confidence intervals from paired patient-level bootstrapping excluded zero. TAP-CT control yielded higher mean PSNR than fixed-coefficient regularization in five of six backbone-dataset combinations. Shuffling reward assignments within candidate groups worsened all five mean metrics in all six combinations.",
+  "abstract_ja": "",
+  "authors": [
+    "Yu Shi",
+    "Wei Ding",
+    "Changsheng Fang",
+    "Shuyi Fan",
+    "Haodong Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41621",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Limited-angle computed tomography (CT) reconstruction is severely ill-posed, and paired reference images are often unavailable for model adaptation. We propose Listwise Policy Optimization with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction",
+  "url": "https://arxiv.org/abs/2612.41621",
+  "use_case": ""
+}
