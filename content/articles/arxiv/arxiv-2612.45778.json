@@ -1,0 +1,30 @@
+{
+  "abstract": "3D foundation models enable efficient feed-forward reconstruction by predicting cameras and geometry from many images in a single pass. However, we find that the rendering quality of a frozen foundation model barely improves with additional input views. Adapting its representation to each target viewpoint alleviates this issue, but the adaptation and Gaussian decoding are then performed separately for every viewpoint, which incurs a cost proportional to the number of target viewpoints. To this end, we propose VDASplat, a feed-forward framework that shares one adaptation among all target viewpoints of a scene and renders each viewpoint separately. In particular, we devise Adaptive Multi-Viewpoint Aggregation to condition this shared adaptation on all target viewpoints. Then, Viewpoint-wise Gaussian Modulation is introduced to decode the Gaussians once and adjust their attributes for each viewpoint. Extensive experiments on DL3DV and Mip-NeRF 360 show that the pose-free VDASplat achieves superior rendering quality compared with feed-forward methods taking ground-truth cameras as input, and generalizes beyond its training domain. On DL3DV with 16 input views, it renders all target viewpoints of a scene in only 4.12s, compared with 22.28s for per-viewpoint adaptation.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhijie Zheng",
+    "Xinhao Xiang",
+    "Jiawei Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45778",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "3D foundation models enable efficient feed-forward reconstruction by predicting cameras and geometry from many images in a single pass. However, we find that the rendering quality of a frozen…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering",
+  "url": "https://arxiv.org/abs/2612.45778",
+  "use_case": ""
+}

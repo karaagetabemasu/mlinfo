@@ -1,0 +1,29 @@
+{
+  "abstract": "Action-chunked robot policies reduce inference cost by predicting multiple future controls from a single observation, but their native training objectives generally do not explicitly evaluate the controller-space effect of the segment executed before replanning. Two considerations arise: \\textbf{1) variable execution horizons}, where only an unknown prefix may be executed before replanning, and \\textbf{2) locally varying command activity}, which can motivate different translation, rotation, and gripper penalties without assuming known semantic stages. In this paper, we introduce \\textsc{\\textbf{CHASE}} (\\textbf{C}hunk \\textbf{H}orizon-\\textbf{A}daptive \\textbf{S}tage-weighted \\textbf{E}rror), a training-only objective for action-chunked robot policies. While the native objective supervises the policy's predicted representation, \\textsc{CHASE} additionally supervises the controller-space effect of every plausible executed prefix. Specifically, \\textbf{1) Horizon-adaptive prefix risk} composes predicted and demonstrated pose commands in \\(SE(3)\\), evaluates translation, rotation, and gripper endpoint--occupancy discrepancies over all plausible executed prefixes, and applies a differentiable soft worst-case aggregation to emphasize high-risk horizons. \\textbf{2) Reference-activity-conditioned weighting} derives horizon-specific command-group weights from a causal, recency-weighted window of demonstrated actions, without identifying semantic stages. \\textbf{3) Plug-in supervision} preserves the original policy architecture, inference procedure, and native training objective, while adding no learned parameters and no inference-time cost.",
+  "abstract_ja": "",
+  "authors": [
+    "Qinglin Yang",
+    "Boxuan Zhang",
+    "Sheng liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43891",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Action-chunked robot policies reduce inference cost by predicting multiple future controls from a single observation, but their native training objectives generally do not explicitly evaluate the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Training Action-Chunked Policies for Variable Replanning Horizons",
+  "url": "https://arxiv.org/abs/2612.43891",
+  "use_case": ""
+}

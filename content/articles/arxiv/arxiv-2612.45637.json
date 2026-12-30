@@ -1,0 +1,27 @@
+{
+  "abstract": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations. Looped Transformers make this refinement explicit by reusing the same layers before selecting an output token. We investigate whether model predictive control (MPC) can guide this process during inference without retraining the language model. TransLoopMPC measures intermediate output distributions and changes in hidden representations, and uses an identified dynamical model to predict the effects of adjusting the attention and feed-forward residual gains. At each recurrent boundary, a constrained optimizer selects a sequence of gain adjustments, applies the first adjustment and repeats the calculation using new measurements. Experiments on the pretrained Ouro language model show that bounded variations in the gains influence subsequent computation and that the predictor captures part of this response. The controller adapts its decisions as computation progresses. Answer accuracy improves slightly over nominal inference in the evaluated samples, but a clear advantage over simpler control strategies is not established. Improvements in correct-answer probability on internal questions do not carry over to the external evaluation. The study establishes a framework for constrained predictive feedback within a pretrained looped Transformer and highlights the importance of predicting how control actions affect answer correctness.",
+  "abstract_ja": "",
+  "authors": [
+    "Athanasios Zeris"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45637",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations. Looped Transformers make this refinement explicit by…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
+  "url": "https://arxiv.org/abs/2612.45637",
+  "use_case": ""
+}

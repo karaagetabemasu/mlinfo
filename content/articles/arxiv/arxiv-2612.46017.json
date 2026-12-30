@@ -1,0 +1,27 @@
+{
+  "abstract": "Estimating multi-view tensors (including fundamental matrices) from point correspondences with mismatches usually relies on random sample consensus (RANSAC). We propose LOTTERY, a global and deterministic alternative that uses all correspondences at once, combining a trimmed Tyler's estimator (TTE) with local optimization (LO). Since the tensor satisfies linear equations given by the correct correspondences, its linear estimation is robust subspace recovery from the equations' coefficient vectors, with one twist: inliers and outliers are whole correspondences, each contributing a group of vectors. TTE iterates Tyler-weighted least squares and down-weights by a factor $γ< 1$ the correspondences currently estimated as mismatches. With noiseless inliers and a good initialization, it provably converges to the true tensor up to scale under suitable data conditions, including inlier fractions in the known worst-case hardness regime for robust subspace recovery. The local optimization pipeline refines the camera configurations obtained for several values of $γ$ before selecting the best one. We demonstrate state-of-the-art performance for the fundamental matrix and the trifocal and quadrifocal tensors.",
+  "abstract_ja": "",
+  "authors": [
+    "Archisman Bandyopadhyay",
+    "Teng Zhang",
+    "Gilad Lerman"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46017",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Estimating multi-view tensors (including fundamental matrices) from point correspondences with mismatches usually relies on random sample consensus (RANSAC). We propose LOTTERY, a global and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Not a Lottery but LOTTERY: Locally Optimized Trimmed Tyler's Estimator for Robust Multi-View Geometry",
+  "url": "https://arxiv.org/abs/2612.46017",
+  "use_case": ""
+}

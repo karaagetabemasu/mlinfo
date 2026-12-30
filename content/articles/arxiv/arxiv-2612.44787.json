@@ -1,0 +1,29 @@
+{
+  "abstract": "Centralized critics are widely used in cooperative continuous control multi-agent reinforcement learning, since coordinated policy improvement depends on estimating how joint actions shape future return. Strong task performance, however, only shows that the actor-critic system has learned a useful policy; it does not reveal whether the centralized critic faithfully represents the local action structure that drives policy updates. We therefore ask whether a critic that captures broad return variation can also reliably distinguish the consequences of nearby changes in individual agents' actions. We examine centralized action-value critics at three levels: global return agreement, within-state action ordering, and local action fidelity, measured by the sign agreement between the critic's action gradient and measured return gradient. Our analysis reveals a clear separation across these levels: critics achieve strong global return agreement, yet their within-state action ordering and local action fidelity remain only marginally above chance. Intervention experiments show that locally return-improving directions exist, but critic-derived gradients fail to identify them reliably. Motivated by these findings, we introduce Counterfactual Action Response Alignment (CARA), a critic regularization mechanism that estimates agent-specific return sensitivity through controlled counterfactual action perturbations and encourages the critic's action response to match these empirical estimates. Averaged over cooperative MaMuJoCo benchmarks, CARA raises the local action fidelity of MASAC and MATD3 by 8.6 and 6.4 percentage points, and their final evaluation return by 22% and 16%. These results highlight a gap between successful value prediction and local action fidelity, suggesting that aligning the critic's action response with empirical return sensitivities can help narrow this gap.",
+  "abstract_ja": "",
+  "authors": [
+    "Manas Shil",
+    "G N Pillai",
+    "Manu Kumar Gupta"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44787",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Centralized critics are widely used in cooperative continuous control multi-agent reinforcement learning, since coordinated policy improvement depends on estimating how joint actions shape future…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Beyond Value Prediction: Local Action Fidelity in Centralized Action-Value Critics for Multi-Agent Continuous Control",
+  "url": "https://arxiv.org/abs/2612.44787",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficiency with on-policy distillation (OPD), comparing candidate supervision signals and their combination under matched training. First, accuracy benefits from supervision that captures differences in visual understanding, whereas pairs of models before and after post-training mostly reflect changes in textual reasoning and often fail to improve visual performance. Second, visual reasoning contains repeated checks of uncertain image content and is more compressible than text-only reasoning, with smaller accuracy losses under the same concise-instruction training recipe. Third, unlike in the text recipe, the visual accuracy signal concentrates in the opening of the trace, where the model reads the image, while the efficiency signal is spread more evenly. Joint training retains most of the benefits of each signal. These findings lead to Lightning Vision, an OPD recipe that jointly distills the visual accuracy and efficiency signals. Across six students and five benchmarks, this recipe improves average accuracy by 1.54 percentage points and reduces generated tokens by 21.2% relative to the starting models. Compared with other post-training methods, it achieves state-of-the-art trade-offs between accuracy and response length.",
+  "abstract_ja": "",
+  "authors": [
+    "Yecheng Wu",
+    "Song Han",
+    "Han Cai"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46155",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficiency with on-policy…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+  "url": "https://arxiv.org/abs/2612.46155",
+  "use_case": ""
+}

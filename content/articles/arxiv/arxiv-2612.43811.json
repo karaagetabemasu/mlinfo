@@ -1,0 +1,32 @@
+{
+  "abstract": "Legged robots exploring planetary and volcanic terrain must climb loose granular slopes, where their feet sink and slip. Reinforcement learning (RL) policies trained on rigid terrain do not account for this, and granular simulators such as the material point method (MPM) are too slow to run inside RL training. Resistive force theory (RFT) models granular forces fast enough for training, but its 3D form for level beds, 3D-RFT, overstates the support of a tilted sand bed. We propose slope-aware 3D-RFT, which adds to 3D-RFT an analytical directional slope model that weakens the support of the sand depending on the tilt of the bed relative to its angle of repose. We identify it from implicit MPM simulations of sand at three friction levels, one of them a model of Etna sand calibrated against bench tests, and the model reduces the foot-force error of 3D-RFT in sand 2.2 times. We then train policies for the Aliengo quadruped. In simulation, rigid-terrain policies fail on a loose gravel slope from about 24$^\\circ$, while those trained with either RFT model climb it. With the same RFT-computed terrain penalties, our slope-aware 3D-RFT policies earn 15.2% more total reward on a 35$^\\circ$ sand slope than 3D-RFT ones, and when both are fine-tuned on slopes, the slope-aware ones use 7.1% less joint effort. In real-robot trials on the 20$^\\circ$ slope of a Mars-analogue soil not seen in training, the rigid-terrain policy sank deeper than the RFT-trained ones, slipped downward and stalled once.",
+  "abstract_ja": "",
+  "authors": [
+    "Ashutosh Mishra",
+    "Giulio Turrisi",
+    "Victor Barasuol",
+    "Claudio Semini"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43811",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Legged robots exploring planetary and volcanic terrain must climb loose granular slopes, where their feet sink and slip. Reinforcement learning (RL) policies trained on rigid terrain do not account…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes",
+  "url": "https://arxiv.org/abs/2612.43811",
+  "use_case": ""
+}

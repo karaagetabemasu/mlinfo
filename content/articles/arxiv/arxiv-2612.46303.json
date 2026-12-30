@@ -1,0 +1,33 @@
+{
+  "abstract": "Autonomous vehicles at unsignalized pedestrian crossings must select a speed before pedestrian intent is clear. Passing first and yielding can both be safe, whereas intermediate speeds may cause conflict. In safe reinforcement learning, model-based action masking can prune feasible speeds under model mismatch, while persistent training filters censor blocked-proposal outcomes from replay and limit lower-tail critic learning. We propose a prior-guided quantile-regression soft actor-critic controller using asymmetric speed capping, lifting a downward-only scalar cap after capped exploration and restoring it at deployment. One belief-conditioned bounded-rationality game over decoupled rollouts jointly yields this interpolated cap and a fine-grid soft prior. Twin quantile critics learn exposed return distributions while stored priors anchor a categorical actor ranking speeds by conditional value-at-risk. Analysis proves fixed-policy contraction, bounds single-backup lower-tail optimism in quantile-averaged soft evaluation, and splits excess model risk into cap interpolation and below-cap ranking terms. Across six CARLA suites, the controller clears all unobstructed crossings in the main evaluation and achieves the lowest pooled failure rate (2.07%) and highest utility among the compared learned controllers at about 24 ms per decision on nominal scenes. Under one shared cap, it significantly outperforms discrete soft actor-critic and safe reinforcement learning baselines in utility and fails significantly less often than discrete soft actor-critic, while matching online game planners in collisions and utility with fewer timeouts than the fine planner.",
+  "abstract_ja": "",
+  "authors": [
+    "Dongang Liu",
+    "Zhidong Wang",
+    "Dachuan Li",
+    "Chen Lv",
+    "Jing Na"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46303",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Autonomous vehicles at unsignalized pedestrian crossings must select a speed before pedestrian intent is clear. Passing first and yielding can both be safe, whereas intermediate speeds may cause…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Game-Guided Distributional Reinforcement Learning With Asymmetric Speed Capping for Vehicle-Pedestrian Interaction",
+  "url": "https://arxiv.org/abs/2612.46303",
+  "use_case": ""
+}

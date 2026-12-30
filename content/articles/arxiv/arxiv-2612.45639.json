@@ -1,0 +1,34 @@
+{
+  "abstract": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical adaptation framework that decomposes prompts into transferable semantic components and model-dependent structure and interface components, and optimizes only the non-transferable parts via budgeted search over system-level (L0) and template-level (L1) factors. Our optimization objective combines task utility with hard feasibility constraints (schema validity, parseability, policy compliance) and a risk penalty capturing output instability under stochastic decoding. On a large-scale structured prediction workload (128K labeled instances across text and multimodal settings), automated prompt translation matches expert human prompts while reducing manual iteration by 97%. Across varied model families, we observe consistent transfer patterns: semantic directives transfer reliably, whereas schema enforcement and provider-specific formatting require targeted adaptation; multimodal grounding improves recall but shifts the cost-performance frontier. These results frame prompts as portable programs and provide an auditable recipe for reliable pre-deployment prompt adaptation before upgrading foundation models in real-world deployments.",
+  "abstract_ja": "",
+  "authors": [
+    "Abhinav Shankaranarayanan Venkataraman",
+    "Athanasios N. Nikolakopoulos",
+    "Vishwanath Kumaraswamy",
+    "Tao Zhang",
+    "Sarath Chander"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45639",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+  "url": "https://arxiv.org/abs/2612.45639",
+  "use_case": ""
+}

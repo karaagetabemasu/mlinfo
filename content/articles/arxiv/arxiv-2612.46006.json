@@ -1,0 +1,33 @@
+{
+  "abstract": "Applications built on Vision-Language Models (VLMs) often rely on untrusted external images to support user tasks, making them vulnerable to visual indirect prompt injection (IPI), in which malicious instructions embedded in images may hijack model behavior. However, existing defenses struggle to cope with increasingly visually concealed attacks or incur substantial inference cost. To address these challenges, we propose CanaryIPI, which employs a lightweight, attack-susceptible auxiliary VLM as an early-warning guard before the protected model. Specifically, CanaryIPI jointly optimizes the auxiliary model via susceptible response learning to exhibit high susceptibility to IPI, and behavioral state regularization to enforce separability between injection-following and injection-ignoring behaviors in activation space. Based on these representations, a lightweight linear probe detects hijacking behavior at low cost, while a spatial head, trained through causal-intervention-based spatial evidence distillation, identifies the key image regions responsible for triggering hijacking behavior. This design avoids directly recognizing visually concealed instructions while keeping defense cost low. Extensive experiments demonstrate that CanaryIPI achieves a more favorable trade-off between defense effectiveness and task utility compared with existing methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Weikai Lu",
+    "Ziqian Zeng",
+    "Jiatai Zhou",
+    "Huiping Zhuang",
+    "Cen Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46006",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Applications built on Vision-Language Models (VLMs) often rely on untrusted external images to support user tasks, making them vulnerable to visual indirect prompt injection (IPI), in which malicious…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+  "url": "https://arxiv.org/abs/2612.46006",
+  "use_case": ""
+}

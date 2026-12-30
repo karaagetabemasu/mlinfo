@@ -1,0 +1,29 @@
+{
+  "abstract": "A lawyer who sends a client matter to a cloud language model discloses the client's identity to a third party. We describe AEGIS, an application that removes identifying details from a prompt on the lawyer's own computer, sends placeholders in their place, and restores the details in the answer. It combines a BERT named-entity model with 49 pattern detectors, a filter that keeps public legal references readable, a per-conversation placeholder table with coreference, and three levels that grade how much of a place or an amount the model may see. On 400 templated prompts with 2,586 planted direct identifiers, AEGIS removed 99.96% and kept all 494 legal references readable; Presidio in its default configuration removed 68.7% and kept 65.0%. On a held-out set of 180 prompts that a language model wrote from written instructions alone, AEGIS removed 89.0% of 1,117 direct identifiers (Presidio: 59.0%). Its misses were mainly identifying numbers in layouts it had not anticipated, the ZIP codes of addresses that carry a unit number, and names in capitals or in lower case. In a three-arm experiment on thirty legal tasks, redaction at the Standard level cost no measurable answer quality (-0.003 on a scale from 0 to 1; 95% interval -0.022 to +0.014), and the Strict level, which hides amounts, cost 0.032. We also report the eight leaking defects that an adversarial review found in an earlier version that had passed its own tests. All test data are synthetic.",
+  "abstract_ja": "",
+  "authors": [
+    "Or Cohen-Sasson"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43974",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A lawyer who sends a client matter to a cloud language model discloses the client's identity to a third party. We describe AEGIS, an application that removes identifying details from a prompt on the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models",
+  "url": "https://arxiv.org/abs/2612.43974",
+  "use_case": ""
+}

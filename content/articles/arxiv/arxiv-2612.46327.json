@@ -1,0 +1,31 @@
+{
+  "abstract": "Surgical vision encoders are commonly pretrained with self-supervision or with the narration of surgical lectures, and they are judged on benchmarks with labels from many patients. There, it is enough that the features contain the needed information; with labels from a few patients, the information also has to be easy to read out. We analyse which information dominates the features of 11 encoders with the concept preference W: whether a clip lies nearer to the same surgical concept in another patient or to a different concept in the same patient. On four benchmarks, the patient wins in 39 of the 44 encoder-benchmark pairs, and the standard probe does not show it. We propose cross-patient concept views (CPV), which fine-tune a pretrained encoder with a JEPA objective on pairs of clips that share a concept, selected by the narration of surgical videos, but come from different videos and uploaders; the encoder never sees text. From each of the three surgical self-supervised encoders among the 11, CPV raises W on all four benchmarks and improves 8, 11 and 10 of the 11 official metrics; with labels from only one to eight patients, it is above its starting encoder in 67 of 72 cases (three encoders x six metrics x four label budgets). Aligning the same clips with their captions helps in fewer cases (56) and loses part of what the captions leave out: on the two metrics whose labels the narration almost never names, CPV is above alignment in 10, 9 and 10 of the 10 comparisons per encoder (two metrics x five label budgets).",
+  "abstract_ja": "",
+  "authors": [
+    "Jiajun Cheng",
+    "Shan Lin"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46327",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Surgical vision encoders are commonly pretrained with self-supervision or with the narration of surgical lectures, and they are judged on benchmarks with labels from many patients. There, it is…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Cross-Patient Concept Views for Surgical Vision Encode",
+  "url": "https://arxiv.org/abs/2612.46327",
+  "use_case": ""
+}

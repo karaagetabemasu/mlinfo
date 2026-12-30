@@ -1,0 +1,30 @@
+{
+  "abstract": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference. However, the portfolio is designed heuristically by partitioning the data once by sampling frequency or domain. We present Auto-Chroma, an agentic framework that casts portfolio design as search over specialist configurations, with memory-augmented large language model (LLM) agents diagnosing evaluated portfolios and proposing new ones from search history. Under the same budget, Auto-Chroma outperforms both heuristics on validation, leads greedy and evolutionary search, and surpasses random search in a fraction of the rounds while post-training far fewer specialists. On CB-II and fev-bench-mini across three univariate and multivariate generalists (4M--28M), its portfolios achieve modest test gains over the frequency heuristic in five of six settings and remain competitive with large TSFMs. Evaluating all search candidates further shows that validation gains carry over reliably on tasks with many forecasts. On smaller tasks, this analysis clarifies how fitting ensemble weights and searching on the same validation split inflates scores and offers practical guidance for model selection.",
+  "abstract_ja": "",
+  "authors": [
+    "Quang Truong",
+    "Jiliang Tang",
+    "Liang Wu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44281",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "time-series"
+    ],
+    "task": []
+  },
+  "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios",
+  "url": "https://arxiv.org/abs/2612.44281",
+  "use_case": ""
+}

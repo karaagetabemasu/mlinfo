@@ -1,0 +1,35 @@
+{
+  "abstract": "Identifying traffic hazards requires understanding which scene entities matter to the ego vehicle, how each affects driving safety, on which side, and how urgently. Existing traffic scene graphs either enumerate numerous triplets that obscure safety-critical hazards, or reduce relations to generic spatial positions and scalar distance weights. HATS highlights ego-centric, hazard-aware relations, yet operates on a single image and leaves motion cues unobserved. We propose T-HATS, incorporating preceding clip frames to construct explicit, traffic-specific relational representations for interpretable hazard identification and prioritization. It encodes each reference entity with heterogeneous descriptors, fusing them across time via reference-anchored attention to decode severity level and, for relevant entities, effect mechanism and relative side. We augment 1500 Cityscapes sequences with 37528 entity-level severity annotations (19320 relevant entities with additional relational attributes) via an interactive web portal combining adaptive suggestions and mask-based verification. T-HATS matches HATS on relevance classification while substantially improving fine-grained reasoning. It raises prominence F1 from 84.1% to 91.6%, hazard-prioritization MRR@1 from 90.1% to 97.1%, relevant-entity scene-graph detection R@50 from 39.7% to 65.3% (62.3% mR@50), and relation-prediction R@1 by 9.7--15.7 points across mechanism, side, and severity. Ablations confirm the contribution of each component and show that wider temporal span outweighs higher frame density. Additionally, a lightweight risk head on frozen outputs remains competitive on drive-disjoint Honda-571 (AUC 0.908) and leads on syn-1043 (AUC 0.988). These findings demonstrate that reference-anchored temporal context enables interpretable, transferable hazard reasoning and risk assessment. Code and annotations will be released upon acceptance.",
+  "abstract_ja": "",
+  "authors": [
+    "Yaoqi Huang",
+    "Julie Stephany Berrio Perez",
+    "Mao Shan",
+    "Stewart Worrall"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44374",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Identifying traffic hazards requires understanding which scene entities matter to the ego vehicle, how each affects driving safety, on which side, and how urgently. Existing traffic scene graphs…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification",
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning",
+  "url": "https://arxiv.org/abs/2612.44374",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "Sending raw, high-resolution camera images over low-power wireless networks is difficult due to limited bandwidth, duty-cycle restrictions, and packet loss. We present an end-to-end framework for edge devices, such as Raspberry Pi, that extracts meaningful information and sends it based on priority. It uses YOLO object detection at 640x640 and 1280x1280 resolutions, with class-based fusion and confidence filtering. Mobile Segment Anything Model (MobileSAM, ViT-Tiny backbone) then turns bounding boxes into pixel-level Regions of Interest (ROIs). The system also creates 64x64 thumbnails and JSON metadata. Objects are grouped into three priorities: Priority 1 (Critical: full ROI + JSON, 10,000 bytes), Priority 2 (High: compressed ROI + JSON, 1,297 bytes), and Priority 3 (Routine: JSON only, 277 bytes). We test rateless-coded transmission with direct (TX-RX), one-helper (TX-H-RX), and two-helper (TX-H-H-RX) setups under a 1% source duty cycle. Helper setups reduce recovery time across all three priority levels",
+  "abstract_ja": "",
+  "authors": [
+    "Omm Swarup",
+    "Truptiranjan Rout"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45566",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Sending raw, high-resolution camera images over low-power wireless networks is difficult due to limited bandwidth, duty-cycle restrictions, and packet loss. We present an end-to-end framework for…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks",
+  "url": "https://arxiv.org/abs/2612.45566",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "Zero-shot 3D visual grounding finds the object that a sentence describes in a 3D scene, using a pretrained vision-language model (VLM) rather than a model trained for the task. Our goal is to enable small VLMs that can run on local hardware to achieve competitive grounding performance, despite the substantial gap between existing systems built on these models and those using larger or closed models. Existing systems either localize the target in a scene image, reaching any visible object but deciding within one image, or compare explicit 3D candidates, missing any target outside them; their errors therefore only partly overlap. DASH (Dual-path Assessment and Selection Harness) runs one path for each approach with the same frozen VLM and compares the results using hypothesis adjudication, which asks the same frozen VLM to compare the original decision hypotheses against the scene images when there is disagreement. With Qwen3.5-4B, DASH outperforms MCM-VG (230B reasoner) on ScanRefer and Z3D (235B) on Nr3D. Using the same Qwen3-VL-2B/4B/8B backbones, it improves ScanRefer Acc@0.25 over Z3D and OTG by 4.5-8.8 points. Scaled to Qwen3.5-27B, DASH sets a new state of the art among the compared zero-shot systems using open-weight VLMs on both benchmarks: 69.5% Acc@0.25 on ScanRefer and 70.3% on Nr3D. On Nr3D this is the best result among all compared systems, open or closed; on ScanRefer it is on par with systems built on GPT-5.6 and Gemini 3.8 Flash. The direct path and hypothesis adjudication add under 12% to the token cost of instance grounding; with Qwen3-VL-8B, DASH uses 4% more tokens than Z3D.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenting Xu",
+    "Kanchana Thilakarathna",
+    "Viorela Ila",
+    "Luping Zhou",
+    "Craig T. Jin"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44838",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Zero-shot 3D visual grounding finds the object that a sentence describes in a 3D scene, using a pretrained vision-language model (VLM) rather than a model trained for the task. Our goal is to enable…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "DASH: A Dual-Path Harness for Zero-Shot 3D Grounding with Small VLMs",
+  "url": "https://arxiv.org/abs/2612.44838",
+  "use_case": ""
+}

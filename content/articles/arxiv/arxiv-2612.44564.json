@@ -1,0 +1,30 @@
+{
+  "abstract": "Recent advances in neural video compression (NVC) have enabled real-time operation in low-delay settings, but efficient random-access (RA) coding remains challenging. Longer reference intervals introduce large inter-frame displacements that existing NVC flow estimators can struggle to capture accurately, while dense motion representations incur substantial decoding overhead. Conventional codecs pair sophisticated encoder-side motion search with block-level vectors, suggesting that accurate motion guidance need not require a dense representation. Inspired by this principle, we propose RT-B, a bidirectional neural video codec that combines accurate encoder-side motion estimation with motion coding on a coarse spatial grid. At the encoder, point tracking exploits intermediate frames to improve long-range alignment, while an ensemble of trackers and a pairwise flow estimator provide complementary motion candidates. Native-pool fusion selects reliable vectors directly from their native grids, retaining accurate motion guidance on the coarse grid while reducing motion decoding complexity. Evaluated on 1080p datasets using complete bitstreams, RT-B achieves an average BD-rate of \\(-2.74\\%\\) relative to VTM-17.0 RA at matched YUV-PSNR, with a decoding throughput of 57.68~FPS and an inter-frame decoding complexity of 224.4~kMACs/pixel. The code is available at https://github.com/ihuixiang/RT-B.",
+  "abstract_ja": "",
+  "authors": [
+    "Hui Xiang",
+    "Li Li",
+    "Dong Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/ihuixiang/RT-B",
+  "hasCode": true,
+  "id": "arxiv-2612.44564",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Recent advances in neural video compression (NVC) have enabled real-time operation in low-delay settings, but efficient random-access (RA) coding remains challenging. Longer reference intervals…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "RT-B: Bidirectional Neural Video Compression Towards Real-Time Decoding",
+  "url": "https://arxiv.org/abs/2612.44564",
+  "use_case": ""
+}

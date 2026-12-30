@@ -1,0 +1,28 @@
+{
+  "abstract": "Reliable field-robot path following on snow and ice requires accounting for terrain-dependent model mismatch, speed-dependent tracking demands, and lateral excursions under onboard computational constraints. This paper presents a hierarchy combining uncertainty-aware Gaussian process-based feedback-linearized model predictive control (GP-FBLMPC), curvature- and uncertainty-based speed scheduling, and external control Lyapunov function-control barrier function (CLF-CBF) command filtering. GP-induced prediction covariance is propagated over the horizon and incorporated into the MPC objective through a frozen-trajectory trace-gradient correction, which retains the closed-form nominal FBLMPC update while introducing a local first-order penalty on covariance growth. The scheduler adapts forward speed using path curvature and model uncertainty, and the filter modifies the current virtual input to promote convergence and nominal one-step lateral-corridor compliance. Field tests on a differential-drive robot covered predefined and teach-and-repeat paths, increased-speed operation, and a 176.08 m traversal. In five-run staged comparisons, the uncertainty-aware objective reduced lateral and heading RMSE and maximum absolute errors by 5.7% to 29.7% relative to mean-only GP-FBLMPC. At comparable mean commanded speeds, scheduling reduced these metrics by 30.3% to 66.7% relative to constant-speed operation. In system-level comparisons on three taught paths, the fused-pose estimates for the full framework showed no strict corridor exceedance on Paths 1 and 2 and a maximum exceedance of 3.8 mm on Path 3. These results support the proposed hierarchy under the tested snow-and-ice conditions. The external filter provides nominal one-step corridor regulation rather than a robust physical safety guarantee. Project webpage: ua-gp-fblmpc.github.io.",
+  "abstract_ja": "",
+  "authors": [
+    "Ilyas Dawoodjee",
+    "Wenjie Zhou",
+    "Jiayu Li",
+    "Jie Wang"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44045",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Reliable field-robot path following on snow and ice requires accounting for terrain-dependent model mismatch, speed-dependent tracking demands, and lateral excursions under onboard computational…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice",
+  "url": "https://arxiv.org/abs/2612.44045",
+  "use_case": ""
+}

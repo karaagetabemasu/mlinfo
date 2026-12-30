@@ -1,0 +1,29 @@
+{
+  "abstract": "Safe humanoid navigation on stairs and cluttered terrain requires anticipating how a walking policy responds to commands. Learned forward dynamics models (FDMs) predict motion and failure risk, but accuracy on recorded trajectories (rollouts) does not ensure reliable risk ranking among candidate commands from the same state. Near humanoid locomotion limits, small state and contact variations can change the outcome of identical commands, and planners may favor trajectories with underestimated risk. In this work, we present a decision-aware perceptive FDM for humanoid navigation that predicts command-conditioned trajectories with collision and fall probabilities. We restore planner states and re-execute plans and alternatives under shared perturbations, forming decision branches that expose optimizer-induced risk underestimation and support planner-aware evaluation and training. We also sample terrain geometry along each predicted path to refine failure forecasts for competing trajectories. Risk ranking accuracy on decision branches correlates more strongly with navigation success at matched failure rates ($ρ= 0.78$) than average precision on rollouts ($ρ= 0.06$). In simulation, our risk-aware model predictive path integral (MPPI) planner reaches 98.6% of goals with 0.7% failures among walls and blocks. On a real Unitree G1, the FDM guides a blind locomotion policy over terrain it cannot perceive. More videos and code are available on our project page at https://humanoid-fdm.github.io .",
+  "abstract_ja": "",
+  "authors": [
+    "Hanjun Kim",
+    "Dong-Guw Lee",
+    "Ayoung Kim"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44446",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Safe humanoid navigation on stairs and cluttered terrain requires anticipating how a walking policy responds to commands. Learned forward dynamics models (FDMs) predict motion and failure risk, but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
+  "url": "https://arxiv.org/abs/2612.44446",
+  "use_case": ""
+}

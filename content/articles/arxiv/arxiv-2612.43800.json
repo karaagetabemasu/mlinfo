@@ -1,0 +1,33 @@
+{
+  "abstract": "Do more complex agentic workflows reduce hallucinations in visual question answering? This paper examines the question in grounded VQA, where a system must pair each textual answer with pixel-level visual evidence while rejecting questions built on false premises. The baseline checks premises while answering. A separate check asks the same vision-language model (VLM) to list the question's presuppositions and verify them against the image without seeing its initial answer or masks. Whenever a premise clearly fails, the system states what is missing and discards all masks. On VistaQA, this veto-only check improves the joint answer-and-mask score (GROVE) by 1.55-1.94 points across three paired runs. The resulting system reached 75.29 GROVE and placed second among 12 teams in the VistaQA Zero-Shot Grounding Challenge at the NeurIPS 2026 VLM4RWD workshop. On the development set, multi-agent review and repair degrades performance, while re-localization, point prompts and multi-run selection yield no clear gains. With revised prompts on VistaQA, premise verification removes spurious masks in nearly half the cases where the baseline missed a false premise while rejecting only one in forty answerable questions, raising the mask score by over two points without refining a single mask.",
+  "abstract_ja": "",
+  "authors": [
+    "Michael Diskin",
+    "Artem Shelmanov"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43800",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Do more complex agentic workflows reduce hallucinations in visual question answering? This paper examines the question in grounded VQA, where a system must pair each textual answer with pixel-level…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "qa"
+    ]
+  },
+  "title": "Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA",
+  "url": "https://arxiv.org/abs/2612.43800",
+  "use_case": ""
+}

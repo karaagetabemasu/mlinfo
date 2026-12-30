@@ -1,0 +1,32 @@
+{
+  "abstract": "A coding agent can write a scene program that looks plausible from one camera while placing shared structures at inconsistent metric locations. We introduce SceneRecode, a workflow that uses a survey's coordinate frame during both construction and revision. The construction pass grounds program parameters in sparse or dense geometric evidence and uses semantic masks to associate measurements with scene components. The revision pass, called Spatial Feedback, aggregates visual and depth residuals from several cameras in shared 3D cells and returns the highest-priority regions with supporting views. We evaluate 56 independently constructed programs across seven indoor and outdoor sites with 4,189 photographs. For GPT-6.3 Astra, adding dense geometry to sparse tracks reduces mean absolute depth error from 1.462 to 1.133 meters, a 22.5% reduction, while mean LPIPS changes by 0.0002. Semantic masks improve visual similarity in the Dense setting but increase mean depth error by 9.35%, exposing the association between image regions and procedural components as a source of error. We then revise identical copies of each Dense program with and without Spatial Feedback. Across 838 views reserved for revision checks, feedback reduces site-balanced depth error from 1.107 to 1.062 meters. The reduction is 0.149 meters in views that see the selected regions and 0.021 meters elsewhere. These results show how a shared metric frame supports both the placement of scene elements and the localization of program changes.",
+  "abstract_ja": "",
+  "authors": [
+    "Lin Chen",
+    "Nuo Chen",
+    "Shuhui Bu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46035",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A coding agent can write a scene program that looks plausible from one camera while placing shared structures at inconsistent metric locations. We introduce SceneRecode, a workflow that uses a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "SceneRecode: Metric Grounding and Spatial Refinement",
+  "url": "https://arxiv.org/abs/2612.46035",
+  "use_case": ""
+}

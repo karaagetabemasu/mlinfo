@@ -1,0 +1,33 @@
+{
+  "abstract": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity. A checkpoint may load on available hardware even if the learner cannot tell which saved responses and teacher scores belong in its next update. We present NextUpdate, a system that validates which trainer state and in-flight work a learner can reuse in supervised fine-tuning (SFT), reinforcement learning with GRPO, and on-policy distillation. Its two-queue scheduler compares the work candidate victims could preserve, then revisits placement as pools offer capacity. An optional allocation rule checks whether the offered devices can sustain the job's original warm training rate. We evaluate NextUpdate on NVIDIA A100, H100 and GB200 GPUs, AMD MI350X, Google TPU v7 and MTIA Iris, with models up to 35B parameters. SFT met its quality targets on all four accelerator families. In five matched SFT restarts, one MI350X sustained 1.40 to 1.71 times the warm rate of one H100. In four paired H100 restarts, reusing completed rollouts shortened the mean time to train on all 64 outstanding groups by 28% relative to regeneration on the same engine. In three five-minute SFT trials with inputs prestaged and the home GPU unavailable for the first half, moving completed 48 updates versus 16 by waiting in each trial.",
+  "abstract_ja": "",
+  "authors": [
+    "Loki Chen",
+    "Li Han",
+    "Tianyi Chen",
+    "Gregory B. Rehm",
+    "Hongye Xie"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45686",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity. A checkpoint may load on available hardware even if the learner cannot tell which saved responses and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators",
+  "url": "https://arxiv.org/abs/2612.45686",
+  "use_case": ""
+}

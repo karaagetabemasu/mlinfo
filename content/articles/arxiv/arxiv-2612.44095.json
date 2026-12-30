@@ -1,0 +1,31 @@
+{
+  "abstract": "Many methods need to know what a language model predicts when given no context. Scoring rules based on pointwise mutual information, calibration methods, guided decoding and information measures all rely on such a term, yet it cannot be observed and must be estimated. A convenient shortcut feeds the model only its beginning-of-sequence or document-boundary token and reads off the next-token distribution. We test this shortcut with a minimal criterion. A distribution meant to carry no information should not assign a text higher surprisal than a uniform guess. The shortcut fails this test in 12 of 15 released models from three architecture families. In the worst case it gives 65.1 bits per token, against 15.6 for the uniform guess, even though the same model predicts the text well once it has context. We trace the failure in TinyLlama to padding in the training data, whereas in most other models even a boundary token that follows real text fails the test. We then validate an alternative, the average of the model's own predictions over held-out contexts, which passes in all 15 models and is stable late in training. Because its level depends on the averaging corpus, applications should report that corpus.",
+  "abstract_ja": "",
+  "authors": [
+    "Anton Kovalev",
+    "Raphael Anaadumba",
+    "Nazim A. Belabbaci",
+    "Mohammad Arif Ul Alam",
+    "Henriette Flore Kenne"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44095",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Many methods need to know what a language model predicts when given no context. Scoring rules based on pointwise mutual information, calibration methods, guided decoding and information measures all…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "The Baseline Is the Question: Degenerate Empty Contexts in Token-Level Information Measures for Language Models",
+  "url": "https://arxiv.org/abs/2612.44095",
+  "use_case": ""
+}

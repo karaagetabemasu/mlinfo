@@ -1,0 +1,34 @@
+{
+  "abstract": "High-speed human-robot interaction demands perception, prediction, and action within fractions of a second. Robot table tennis exemplifies this challenge: with the time between consecutive shots often under 500 ms in professional games, anticipating the opponent's shot before racket-ball contact is critical for pre-positioning and stroke preparation. Existing anticipation approaches rely on coarse observations such as player keypoints from low-resolution or single-camera video, and either omit ball spin or infer it from noisy trajectories, discarding fine-grained cues such as racket orientation that expert players routinely exploit. We propose a real-time pre-shot prediction framework that leverages rich, multi-modal game-state representations -- including racket position and orientation, ball position and spin, and player pose -- to predict the post-contact ball state in 3D space and time-to-contact. To enable this, we introduce a markerless racket pose estimation pipeline based on a CNN combining keypoint detection with gradient-based orientation fitting, achieving 3.2 deg accuracy at 100 Hz. Our framework achieves 0.94 m/s and 4.8 deg accuracy in predicting the opponent's shot velocity 200 ms before contact with real-time inputs, and 1.40 m/s and 5.0 deg for players unseen in training, cleanly outperforming prior approaches. We further present a large-scale table tennis dataset of over 55,000 shots from games of 38 professional and elite players, captured with 6-15 synchronized cameras and providing 3 mm ball localization, direct spin measurements, 6DoF racket pose, and player pose at 100-200 fps. To our knowledge, this is the first large-scale dataset of elite and professional games with spin, 6DoF racket pose, and player pose, and will be publicly released for research in game analysis as well as physics, player behavior, and human motion modeling.",
+  "abstract_ja": "",
+  "authors": [
+    "Naoya Takahashi",
+    "Yamen Saraiji",
+    "Yin Bi",
+    "Christian Conti",
+    "Etienne Walther"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44575",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "High-speed human-robot interaction demands perception, prediction, and action within fractions of a second. Robot table tennis exemplifies this challenge: with the time between consecutive shots…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis",
+  "url": "https://arxiv.org/abs/2612.44575",
+  "use_case": ""
+}

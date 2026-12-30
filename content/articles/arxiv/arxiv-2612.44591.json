@@ -1,0 +1,29 @@
+{
+  "abstract": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, large-scale noise can outrank weak steady signals and damping raw momentum suppresses the wrong modes. AdaPolar follows one principle: equalize gradient scales first, then shape the singular spectrum. Short-axis preconditioning ($k = \\min(m,n)$) removes scale skew without $\\mathcal{O}(m^2)$ states, turning selective polar shrinkage from hurting raw momentum into improving whitened updates even under optimized learning-rate schedules. Across basis refreshes, one scalar per row keeps rotated moments realizable, while our order-preserving quintic and online noise floor combine implicit and adaptive shrinkage into two tall polar GEMMs under one shared base learning rate. Pretraining LLaMA-1.2B (25.2B tokens), AdaPolar reaches 2.4460 validation loss, matches AdamW using 35% fewer tokens ($1.53\\times$) and 32% less wall time ($1.48\\times$; +3.7% full-run overhead), and transfers with unchanged defaults across heavy-tail noise, vision, 4 kHz nanopore decoding, and LoRA.",
+  "abstract_ja": "",
+  "authors": [
+    "Mingyu Gao",
+    "Yijun Liu",
+    "Changhong Cai",
+    "Youxin Jiang",
+    "Yilin Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44591",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
+  "url": "https://arxiv.org/abs/2612.44591",
+  "use_case": ""
+}

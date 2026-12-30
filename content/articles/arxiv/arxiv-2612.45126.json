@@ -1,0 +1,27 @@
+{
+  "abstract": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2004 and 2011 around Kolmogorov's superposition theorem (KST), with learnable piecewise-linear or B-spline functions on the network connections. Kolmogorov-Arnold Networks (KANs; Liu et al., 2024) share this principle. Such superpositions of univariate functions scale linearly with the input dimension and, with fixed knots, can be trained by direct least squares. This technical note shows that, within the range covered by the membership functions, an NFKN or MS-FNN layer with identity activation is a special case of a KAN layer, with zero residual branch ($w_b = 0$) and knots shared by all neurons of the layer. It compares how these networks match the range of the splines to the outputs of the preceding layer: affine rescaling onto $[0, 1]$ (2004/2007), per-epoch knot tracking to the training-set $[\\min, \\max]$ (2005/2009/2011), and KAN's sample-based grid updates with least-squares refitting of the spline coefficients, which must also accommodate its $\\mathrm{silu}(x)$ residual branch. It also documents the linear growth of the number of fuzzy rules with the input dimension, the native handling of categorical and missing inputs, and the deterministic SVD/PCA initialization. The original MATLAB code is archived on Zenodo, and a new open-source PyTorch package, nfkn, reimplements these networks with current training methods.",
+  "abstract_ja": "",
+  "authors": [
+    "Vitaliy Kolodyazhniy"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45126",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
+  "url": "https://arxiv.org/abs/2612.45126",
+  "use_case": ""
+}

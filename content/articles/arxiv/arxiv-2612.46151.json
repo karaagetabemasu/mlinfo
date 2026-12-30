@@ -1,0 +1,32 @@
+{
+  "abstract": "Generative models for robotic manipulation trained on unstructured play still struggle to execute precise physical interactions involving multiple objects. Prior work improves trajectory generation by scaling neural architectures, tuning chunk execution, or extracting robot waypoints, yet rarely isolates which modeling choice drives multi-stage success. In this paper, our main goal is to investigate the extent to which different factors affect manipulation performance. For this purpose, we develop a controlled experimental framework that extracts 3D contact locations from passive play using forward kinematics, learns to predict these locations from monocular images, and can explicitly constrain generated trajectories to the predicted contacts. Our experiments reveal that the advantage of expressive generative models over substantially simpler trajectory predictors diminishes when both start and end contact locations are explicitly constrained. On OGBench Cube rearrangement, combining contact grounding with explicit object ordering achieves 84.0% to 88.0% post-robot-withdrawal success, more than doubling matched flat and neural waypoint baselines (38.0% to 40.7%). On articulated OGBench Scene evaluations, the same interface reaches 75.3% to 84.0% success given oracle anchors, yaw, and order (0.0% for rigid templates). Our audits further expose hovering-without-release failures in flat policies, noise resilience from proprioceptive tracking, and limits in camera-shift sensitivity and three-cube stacking. These findings suggest that future generative models should embed contact geometry structurally, rather than only as auxiliary features, to improve precision while retaining generality.",
+  "abstract_ja": "",
+  "authors": [
+    "Adam T. Müller",
+    "Nicolaj C. Stache",
+    "Robby T. Tan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46151",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Generative models for robotic manipulation trained on unstructured play still struggle to execute precise physical interactions involving multiple objects. Prior work improves trajectory generation…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "On Relational Contact Grounding for Visual Robotic Manipulation from Play",
+  "url": "https://arxiv.org/abs/2612.46151",
+  "use_case": ""
+}

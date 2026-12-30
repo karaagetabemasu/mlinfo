@@ -1,0 +1,31 @@
+{
+  "abstract": "Deploying learning-based robots requires both a high success rate and a practical speed, but the speed of an imitation-learned policy is limited by the demonstration speed and the inference period. Compressing the reference trajectory in time makes the robot faster than the demonstrations, but because the inference period cannot easily be shortened, image-based correction cannot keep up and the success rate drops. We propose a method that speeds up the policy step by step without additional demonstrations through a cycle of fast execution by model predictive control (MPC) and continual learning. MPC executes time-compressed motions smoothly within the hardware constraints, and continual training on the successful data makes the policy itself fast, achieving a high success rate and speed without a shorter inference period. In a simulated two-arm lift at 2.5 times the demonstrated speed, the success rate rose from 55.7% to 91.3%. In a two-week garment-folding demonstration (4,530 trials) at Expo 2025 Osaka, Kansai, the robot achieved a mean success rate of 90.0% over the whole period at twice the demonstrated speed. A layout change at the venue temporarily lowered the success rate to 83.0%, but continual learning on successful operation data raised it to 95.8%, and reapplying temporal compression enabled four times the demonstrated speed.",
+  "abstract_ja": "",
+  "authors": [
+    "Yoshiki Kanai",
+    "Hiroshi Ito",
+    "Akira Kanazawa",
+    "Hideyuki Ichiwara",
+    "Takahiro Yoshida"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44065",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Deploying learning-based robots requires both a high success rate and a practical speed, but the speed of an imitation-learned policy is limited by the demonstration speed and the inference period.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning",
+  "url": "https://arxiv.org/abs/2612.44065",
+  "use_case": ""
+}

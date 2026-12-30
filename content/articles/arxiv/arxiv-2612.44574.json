@@ -1,0 +1,33 @@
+{
+  "abstract": "Sparse panoramic RGB-D capture enables efficient indoor scene digitization from only a few stations, yet the resulting 3D assets often fail to produce photorealistic novel-view renderings. Existing diffusion-based methods initialize generation from corrupted renderings, creating an inherent trade-off: preserving the rendering retains its artifacts, whereas stronger noising destroys useful target-aligned structure. We present PanoFix, which generates target panoramas from noise while using degraded renderings as spatial conditions rather than as generative initializations. To resolve the geometric challenges of panoramic scaffold conditioning, we introduce panorama-aware Plücker conditioning to model spherical cross-view geometry and camera relationships, together with a Target-Aligned Cue Adapter (TACA) that injects spatially aligned scaffold information. To support this reconstruction-restoration setting, we construct over 90,000 degraded-reference-target triplets from 9,000 RealSee3D scenes. On 1,000 held-out targets in a controlled evaluation that excludes target RGB, PanoFix improves PSNR over raw Poisson renderings by 4.04 dB on synthetic scenes and 4.52 dB on real scenes, while reducing real-scene LPIPS by 53.3%. Along fully novel trajectories, PanoFix also improves both Poisson and 3DGS renderings when neither target RGB nor target depth is used for reconstruction. These results show that imperfect reconstructions can serve as effective spatial scaffolds for generative restoration.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuntian Wang",
+    "Chunyu Lin",
+    "Jiyuan Wang",
+    "Zhijie Shen",
+    "Jiawei Jiang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44574",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Sparse panoramic RGB-D capture enables efficient indoor scene digitization from only a few stations, yet the resulting 3D assets often fail to produce photorealistic novel-view renderings. Existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas",
+  "url": "https://arxiv.org/abs/2612.44574",
+  "use_case": ""
+}

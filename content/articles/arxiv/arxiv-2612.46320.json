@@ -1,0 +1,28 @@
+{
+  "abstract": "Leader election is a fundamental problem in distributed computing: an algorithm must elect exactly one node. Classic algorithms assume nodes behave honestly, follow the protocol, and are indifferent to the identity of the winner; their goal is to reduce measures such as message and round complexity [Kutten et al., J. ACM 2016]. In rational distributed computing, nodes are selfish agents with preferences over outcomes and may deviate when a deviation gives them a preferred outcome. Thus, the algorithm must not only elect a leader correctly when all nodes follow the protocol, but also ensure that no node can profit by deviating from it [Abraham et al., ACM TEC 2019]. We study leader election in the rational Congested Clique model, extended to allow optional monetary transfers between nodes. Each node has a private valuation equal to the benefit it receives if elected leader. Because transfers occur only between nodes in the network, they cancel in aggregate utility, so maximizing social welfare is equivalent to electing the node with the highest valuation. We present an algorithm that elects the highest-valued node with probability 1-1/n and the second-highest-valued node with probability 1/n. We extend the problem to team formation: selecting a team of fixed constant size L>1, where each player has a private valuation for membership and the team's value is the sum of its members' valuations. We seek a team with maximum total valuation. We also study a threshold variant in which team members receive utility only if the selected team's total valuation is at least T. For both variants, we present a uniform random selection protocol and a Green-Laffont (GL)-inspired protocol, then compare the social welfare they achieve.",
+  "abstract_ja": "",
+  "authors": [
+    "Amitabh Trehan",
+    "Chhaya Trehan",
+    "Nithin Salevemula",
+    "Shreyas Pai"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46320",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Leader election is a fundamental problem in distributed computing: an algorithm must elect exactly one node. Classic algorithms assume nodes behave honestly, follow the protocol, and are indifferent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Towards Socially Optimal Distributed Leader Election and Team Formation",
+  "url": "https://arxiv.org/abs/2612.46320",
+  "use_case": ""
+}

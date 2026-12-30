@@ -1,0 +1,30 @@
+{
+  "abstract": "Text-to-image users ask for grids of options that are both correct and different. Reward tuning raises accuracy, yet correct images collapse: eight boats from a tuned model are all correct, only two distinct. Accuracy and pass@$k$ miss this loss. Yet for flat correctness rewards under marginal image KL, the optimum preserves base variety among correct images (online GRPO decays effective KL weight toward zero near accuracy 1; no-KL takes a normative $β{\\to}0$ reference; preference rewards grade correct images and reference base variety). A model's equal-accuracy shortfall is its \\emph{variety debt}. Across 12 public models, 5/12 lose distinct correct images at $k{=}8$ (4/12 Holm; 6/12 at $k{\\le}16$) vs.\\ 0/12 pass@8 after Holm, and debt reaches 39\\%. We introduce \\portfolio, a training-free calibration protocol over an architecture-adapted menu ($|\\mathcal{J}|{=}15\\text{--}23$, or compact 7--8) at 1$\\times$ compute. On accuracy-only targets across six models, \\portfolio gains 9--76\\% over tuned (93\\% no-KL debt repaid, beating 8$\\times$ best-of-$N$), matching the best reference; under ${\\ge}75\\%$ preference retention, single rewrites fail the floor and \\portfolio's mixes significantly beat every feasible single setting ($+1.25$ FLUX PickScore, $+0.26\\text{--}0.29$ SDXL DPO). \\ifdefined\\isarxiv Code: https://github.com/IemProg/MOSAIC",
+  "abstract_ja": "",
+  "authors": [
+    "Imad Eddine Marouf"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/IemProg/MOSAIC",
+  "hasCode": true,
+  "id": "arxiv-2612.44956",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Text-to-image users ask for grids of options that are both correct and different. Reward tuning raises accuracy, yet correct images collapse: eight boats from a tuned model are all correct, only two…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Correct, but All the Same: Reward-Tuned Image Models Lose Variety They Don't Have to Lose",
+  "url": "https://arxiv.org/abs/2612.44956",
+  "use_case": ""
+}

@@ -1,0 +1,39 @@
+{
+  "abstract": "Point cloud videos promise to move 3D perception from static shape analysis to dynamic world understanding, making self-supervised learning essential for exploiting unlabeled 4D observations without costly annotations. Yet existing 4D point cloud datasets, ranging from reconstructed RGB-D action datasets to human-object interaction benchmarks, often define action categories based on coarse semantics or distinctive poses, allowing models to perform well without explicitly modeling how actions evolve over time. Recent self-supervised methods have explored contrastive learning and masked reconstruction, but their deterministic objectives are limited in modeling multiple plausible action evolutions and tightly coupled local-to-global motion structures. To expose and address these issues, we propose CRAFT-4D, an evolution-aware benchmark that deliberately tests temporal chirality, phase-order sensitivity, subtle local geometry, and evolving human-object relationships. We further present M2M-Diff4D, a diffusion pretraining framework with micro-to-macro guidance for evolution-aware 4D representation learning. During denoising, micro residual guidance preserves local geometric structure and motion continuity through geometry-aware and motion-consistent neighbors. Macro residual guidance clusters tokens into semantic-structural slots that attract related action parts, while a Roche-style separation constraint preserves margins between incoherent slots. Experiments show that CRAFT-4D reveals a hidden gap in current models between coarse semantic recognition and evolution-aware discrimination, while extensive evaluations across diverse benchmarks demonstrate the superior performance of M2M-Diff4D. Collectively, CRAFT-4D and M2M-Diff4D establish a more diagnostic benchmark and a generative pretraining paradigm for truly 4D point cloud understanding.",
+  "abstract_ja": "",
+  "authors": [
+    "Jingkun Yan",
+    "Jiayi Shen",
+    "Hongwei Ge",
+    "Yuxin Jiang",
+    "Yiming Guo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45961",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Point cloud videos promise to move 3D perception from static shape analysis to dynamic world understanding, making self-supervised learning essential for exploiting unlabeled 4D observations without…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "self-supervised"
+    ],
+    "modality": [
+      "video",
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "generation",
+      "embedding"
+    ]
+  },
+  "title": "CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D",
+  "url": "https://arxiv.org/abs/2612.45961",
+  "use_case": ""
+}

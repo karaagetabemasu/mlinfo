@@ -1,0 +1,32 @@
+{
+  "abstract": "Proactive streaming video-language models decide every frame whether to stay silent or speak, though silent frames vastly outnumber triggers. Assuming unweighted cross-entropy (Standard CE) fails under this imbalance, prior systems adopt per-frame reweighting or subsampling, recovering alerts at the cost of frequent false alarms and commentary loops. Wait-horizon analysis reveals that Standard CE already preserves strong trigger-silence separation and fails mainly from horizon miscalibration. Adding a parameter-free wait-horizon bias to frozen Standard CE therefore matches focal reweighting without retraining. To enable threshold-free rollout without routing or cooldowns, we introduce HoldFire, a second-stage objective combining smooth-max silent-interval pooling, query-arrival and post-trigger silence guards, and reply-closing end-of-sequence supervision. Across seven streaming benchmarks on Qwen3-VL-4B and 8B, HoldFire keeps commentary duplication below 5%, limits premature query-arrival replies to roughly 2%, halves 8B negative-stream false alarms, and gains roughly 7 points over focal reweighting, with top averages even excluding commentary.",
+  "abstract_ja": "",
+  "authors": [
+    "Chenkun Tan",
+    "Pengyu Wang",
+    "Shaojun Zhou",
+    "Zhan Huang",
+    "Botian Jiang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44318",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Proactive streaming video-language models decide every frame whether to stay silent or speak, though silent frames vastly outnumber triggers. Assuming unweighted cross-entropy (Standard CE) fails…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue",
+  "url": "https://arxiv.org/abs/2612.44318",
+  "use_case": ""
+}

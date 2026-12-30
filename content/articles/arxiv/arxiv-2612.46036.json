@@ -1,0 +1,36 @@
+{
+  "abstract": "Recent vision-language models, such as the LocateAnything Model (LAM), have enabled universal localization through generative parallel box decoding; yet they still have gaps compared to strong dedicated vision models, such as SAM3, on dense scenes and small targets. We present LAM++, an enhanced LAM with higher accuracy and faster speed via post-training and speculative decoding. We first construct a high-quality corpus of over 30M localization examples. A supervised finetuning recipe that integrates high-resolution visual processing with single-query training is developed to substantially improve localization accuracy across all domains, and a sequence-level GRPO strategy is used to further strengthen performance. We then introduce a geometry-aware speculative decoding (GeoSpec) framework that reuses LAM's native parallel decoder for drafting and employs the autoregressive (AR) policy for verification. Unlike exact token-level verification of speculative decoding, GeoSpec exploits the geometric structure of localization outputs, accepting spatially equivalent coordinate proposals under a relaxed criterion and invoking AR correction only when necessary. GeoSpec achieves a decoding speedup of up to $3.46\\times$ over greedy AR with comparable localization accuracy and even surpasses AR on several localization benchmarks. Across a diverse suite of localization benchmarks that span different task formulations and visual domains, LAM++ outperforms SAM3 and remains competitive with larger and closed-source VLMs. The models, data, code, and training recipes are available at https://github.com/PolyU-VCLab/LAMpp.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinyu Wei",
+    "Shihao Wang",
+    "Zhiyuan Qi",
+    "Xuyang Liu",
+    "Lei Zhang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/PolyU-VCLab/LAMpp",
+  "hasCode": true,
+  "id": "arxiv-2612.46036",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Recent vision-language models, such as the LocateAnything Model (LAM), have enabled universal localization through generative parallel box decoding; yet they still have gaps compared to strong…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "LAM++: Enhanced LocateAnything via High-Resolution Post-Training and Geometry-Aware Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.46036",
+  "use_case": ""
+}

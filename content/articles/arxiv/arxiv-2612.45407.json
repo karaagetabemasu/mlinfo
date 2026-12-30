@@ -1,0 +1,33 @@
+{
+  "abstract": "When a high-resolution frame is shrunk to the input size that a real-time detector can afford, small objects are lost. Non-uniform resampling spends the pixel budget where the small objects are, but its gains are rarely compared with the simplest alternative: spending the same compute on a larger uniform input. We make this comparison the unit of measurement. With an unchanged YOLO26n on VisDrone, most methods do not pass it. A stitched warp grid, warps learned inside the detector and every paid source of zoom hints end at or below a uniform input of the same total cost, and tiling gains at most 0.4 AP. A main reason is object integrity: a small object torn by the resampling map is found in 9% of cases even when it is magnified at least twice, an intact one in 56%. We therefore propose cut-free piecewise resampling. The frame is partitioned so that no cut crosses a hinted object, and every piece is resized with its own scale into one canvas for one detector pass. With exact hints this gains +1.95 AP at equal cost, as much as 1.3 times the pixels would give. The detector's own previous output serves as a free hint and keeps +1.2 to +1.3 AP in a closed loop on still images. On a second domain, tablet counting, the same sampler without retuning gains +2.9 and +0.9 AP at two budgets. On aerial frames the gain depends on the share of small objects: on a video set where they are a minority we found none.",
+  "abstract_ja": "",
+  "authors": [
+    "Vira Filatova",
+    "Sanjeev Bhagat",
+    "Valentyn Fedorov",
+    "Dmytro Filatov"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45407",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "detection",
+  "summary": "When a high-resolution frame is shrunk to the input size that a real-time detector can afford, small objects are lost. Non-uniform resampling spends the pixel budget where the small objects are, but…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Cut-Free Piecewise Resampling: Object Integrity, Not Magnification, Governs Budgeted Small-Object Detection",
+  "url": "https://arxiv.org/abs/2612.45407",
+  "use_case": ""
+}

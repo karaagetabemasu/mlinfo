@@ -1,0 +1,31 @@
+{
+  "abstract": "Spiking neural networks are increasingly used for drone perception and control because neuromorphic hardware promises low power consumption and low latency. However, most security evaluations of SNNs focus on isolated classifiers, leaving unclear how attacks affect the mission-level behavior of autonomous drones. We address this gap through a closed-loop security evaluation of a simulated quadrotor whose perception, state estimation, navigation, and control are all implemented using SNNs. We evaluate 56 attacks across three attack classes, using 17,910 flights and pairing each attacked flight with an unattacked twin in the same environment. Generic attacks on learned models are the most effective, achieving a mean best attack success rate (ASR) of 0.84, compared with 0.48 for physical attacks and 0.12 for SNN-specific attacks. The control-loop timing, rather than the neuronal time constants, determines delay tolerance, as delays shorter than one 20.8 ms control tick rarely cause mission failure, whereas delays of two ticks cause every mission to fail despite a 13.5-fold variation in neuronal time constants. The spiking state estimator further amplifies errors by up to 4.9$\\times$, while slow position drift causes 61% of missions to fail without triggering an alarm under monitors calibrated to a 5% false-alarm rate. These findings show that securing spiking UAVs requires protecting learned-model integrity, enforcing data-path timing constraints, and detecting errors that propagate through the control loop, rather than focusing exclusively on spike-level behavior.",
+  "abstract_ja": "",
+  "authors": [
+    "Jamal Uddin Tanvin",
+    "Ahad Bin Islam Shoeb",
+    "Sayeed Shafayet Chowdhury",
+    "Imtiaz Ahmed",
+    "Liang Hong"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44496",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Spiking neural networks are increasingly used for drone perception and control because neuromorphic hardware promises low power consumption and low latency. However, most security evaluations of SNNs…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy",
+  "url": "https://arxiv.org/abs/2612.44496",
+  "use_case": ""
+}
