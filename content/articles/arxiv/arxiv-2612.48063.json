@@ -1,0 +1,34 @@
+{
+  "abstract": "Coordinated deployment of heterogeneous uncrewed aerial vehicle (UAV) swarms for suppression of enemy air defenses (SEAD) requires solving two tightly coupled problems: generating terrain-masked flight trajectories through mountainous topography and allocating differentiated weapon payloads under probabilistic attrition and inventory limits. This paper presents an end-to-end mission planning architecture that integrates digital elevation model (DEM) ingestion, high-dimensional vectorized 3D pathfinding with line-of-sight smoothing, and parallel multi-objective swarm allocation. The operational environment models a contested mountainous region characterized by extreme topographic relief, multiple strategic ground installations, and overlapping surface-to-air missile (SAM) threat envelopes. We formulate the joint problem of terrain-masked 3D waypoint navigation and heterogeneous payload allocation across kinetic strike munitions, active electronic warfare decoy jammers, and armed reconnaissance micro-munitions. Trajectory generation is accelerated via vectorized NumPy grid pre-computation and threat-constrained any-angle smoothing, while allocation optimization is performed using the Quantum-Inspired Evolutionary Optimization (QIEO) algorithm within BQPhy's QuantumNow solver. In an operational scenario spanning $27.5\\text{ km} \\times 16.7\\text{ km} \\times 2.4\\text{ km}$, the framework resolves full end-to-end planning in under 140 seconds on standard multi-core hardware. The pathfinder discovers terrain-masked ingress corridors that bypass SAM radar envelopes, allowing the QIEO solver to eliminate unnecessary decoy expenditure, deploy a lean wave of 15 platforms (10 strike and 5 reconnaissance assets), and achieve 100\\% target destruction with zero platform attrition.",
+  "abstract_ja": "",
+  "authors": [
+    "Anoop A",
+    "Aditya Singh",
+    "Abhishek Chopra",
+    "Rut Lineswala",
+    "Kandula Eswara Sai Kumar"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48063",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Coordinated deployment of heterogeneous uncrewed aerial vehicle (UAV) swarms for suppression of enemy air defenses (SEAD) requires solving two tightly coupled problems: generating terrain-masked…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain",
+  "url": "https://arxiv.org/abs/2612.48063",
+  "use_case": ""
+}

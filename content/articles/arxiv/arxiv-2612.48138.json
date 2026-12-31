@@ -1,0 +1,37 @@
+{
+  "abstract": "During underwater supermaneuvers, rapid turns can carry mapped landmarks out of view as similar obstacles overlap. An identity switch can then mimic camera motion. Our stereo-inertial system estimates the robot's pose in the map and the body-relative poses of unmarked rings of unknown size and location. Turn-Aware Localization (TAL) predicts gaps in feature coverage, refines the camera projection model online, and uses visual-inertial tilt at exposure to constrain map alignment when landmarks reappear. We train two recurrent policies by reinforcement learning. In Ring Association and Invariance-based Size Estimation (RAISE), the first policy assigns stereo observations to rings or defers ambiguous matches. Self-supervised regression uses each ring's constant diameter to correct view-dependent fitting bias. Consistency-Aware Motion Sharing (CAMS) jointly estimates camera motion from stationary rings over two time windows. Between stereo fits, the second policy selects a motion estimate using observation quality and inter-ring consistency. Across 113 underwater towing trials, TAL reduced median position root-mean-square error from 9.17 cm with initially aligned OpenVINS to 6.04 cm. RAISE correctly resolved all 792 decisions with known identities (691 matches and 101 waits). On 50 separately evaluated sequences, RAISE reduced mean absolute opening-diameter error from 1.972 cm with contour fitting to 0.648 cm. In dual-ring replay, CAMS reduced the 99th percentile of ring-center error by 44.1 percent relative to independent compensation. Compared with holding the last stereo fit, full compensation reduced the 95th percentile by 76.1 percent.",
+  "abstract_ja": "",
+  "authors": [
+    "Chuanjing Hu",
+    "Hang Xu",
+    "Likang Song",
+    "Song Xia",
+    "Dixia Fan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48138",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "During underwater supermaneuvers, rapid turns can carry mapped landmarks out of view as similar obstacles overlap. An identity switch can then mimic camera motion.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised",
+      "reinforcement"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "regression"
+    ]
+  },
+  "title": "Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers",
+  "url": "https://arxiv.org/abs/2612.48138",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Reusing a language model's layers lets us scale test-time compute without increasing its parameter count. Looped Transformers spend this extra computation revisiting the current position, often retaining a separate key-value (KV) history for each pass. We ask whether looking one token further ahead can help the model choose among plausible next tokens. We introduce Foresighter, which forms a soft draft of the next token. We condition a second pass through the same backbone on this draft and train it to predict what follows, a natural extension of autoregressive pretraining. The refiner uses this forecast twice, first to choose the next token and then to predict what follows the chosen token. The foresight pass reuses the prefix KV and discards its temporary KV, avoiding a second backbone history. With full-parameter supervised fine-tuning (SFT) of Qwen3.5-2B, Foresighter improves mean accuracy on 22 tasks by 0.97 percentage points over standard SFT and 1.48 points over looping with shared KV. The gains extend to dense and mixture-of-experts (MoE) pretraining. At comparable estimated forward compute, our dense model comes within 0.09 points of direct looping with roughly half its persistent KV. In Qwen and MoE, swapping forecasts between contexts lowers next-token accuracy, with a larger drop for the current forecast than for the previous one.",
+  "abstract_ja": "",
+  "authors": [
+    "Zihan Shao",
+    "Siyu Chen",
+    "Xuyuan Xiong",
+    "Jianliang He",
+    "Fengzhuo Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47510",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Reusing a language model's layers lets us scale test-time compute without increasing its parameter count. Looped Transformers spend this extra computation revisiting the current position, often…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Foresighter: Thinking Beyond the Next Token",
+  "url": "https://arxiv.org/abs/2612.47510",
+  "use_case": ""
+}

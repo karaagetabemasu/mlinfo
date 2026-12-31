@@ -1,0 +1,35 @@
+{
+  "abstract": "Predicting errors before a language model generates an answer could help determine when to retrieve supporting evidence or defer a response. We introduce Before Words, a probe that estimates the risk of an incorrect answer from a single forward pass over the prompt. The way a model's internal representations change across layers may provide early indications of an incorrect answer. We follow the hidden state of the final prompt token through successive transformer layers and represent the sequence of updates as a path. Using path signatures, we capture interactions between changes that occur at different stages of this path. A small classifier then uses these features to predict answer correctness. Across three language models and three closed-book question answering datasets, Before Words achieves higher mean test AUROC than the strongest of four baselines in all nine settings, with an average gain of 0.0124. Our analysis shows that the path through the layers carries predictive information beyond its endpoint, suggesting that the evolution of internal representations is useful for anticipating errors before generation.",
+  "abstract_ja": "",
+  "authors": [
+    "Muhammad Saif",
+    "Saad Bin Ather",
+    "Ali Hassan Khan",
+    "Maryam Bashir",
+    "Hajra Waheed"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46864",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Predicting errors before a language model generates an answer could help determine when to retrieve supporting evidence or defer a response. We introduce Before Words, a probe that estimates the risk…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "generation",
+      "qa"
+    ]
+  },
+  "title": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
+  "url": "https://arxiv.org/abs/2612.46864",
+  "use_case": ""
+}

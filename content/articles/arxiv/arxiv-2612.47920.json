@@ -1,0 +1,31 @@
+{
+  "abstract": "Adapting a pretrained language model usually requires gradient training on labeled examples, and reusing weights across models requires a shared architecture. We ask whether a classification skill can instead be written directly into the weights of a model with a different architecture, without gradients or recipient task labels. Transferless Transfer Learning (TTL) is a closed-form procedure that (i) fits a linear map between donor and recipient hidden states on unlabeled text, (ii) translates a linear classifier fitted on the donor into the recipient's coordinates, (iii) selects last-layer MLP units that are nearly silent on neutral prose, and (iv) overwrites them with a gated circuit that opens on task prompts. We evaluate four model families (124M to 7.6B parameters) on five benchmarks with 2 to 14 classes, editing 0.0015% to 0.036% of recipient weights. TTL beats matched random-direction controls by 14.5 to 79.3 percentage points. Topic classification transfers well: 85.5% on AG-News and 85.9% on DBPedia-14 in GPT-2, and 88.0%-88.8% and 89.4%-92.9% in 1.4B-1.7B recipients. Sentiment and emotion results are largely explained by removing recipient label bias. Aligning on prompts the donor classifier never saw changes AG-News accuracy by at most 1.2 points but costs about 2 points on DBPedia-14 in small recipients. On GPT-2 AG-News, TTL matches tuned, KL-regularized rank-8 LoRA (85.5%) with no perplexity increase and more than 3x lower drift on 20 unrelated prompts. Four skills fit in one GPT-2 checkpoint with at most 0.2 points of forgetting. We also report two failures: the gate is sensitive to prompt rewording, and last-layer edits do not repair free-form generation.",
+  "abstract_ja": "",
+  "authors": [
+    "Abdullah Al Musaddiq",
+    "S. M. Mahbub Uddin Ahmed"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47920",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Adapting a pretrained language model usually requires gradient training on labeled examples, and reusing weights across models requires a shared architecture. We ask whether a classification skill…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space",
+  "url": "https://arxiv.org/abs/2612.47920",
+  "use_case": ""
+}

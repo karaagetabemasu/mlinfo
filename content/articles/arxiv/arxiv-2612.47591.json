@@ -1,0 +1,29 @@
+{
+  "abstract": "Standard model predictive path integral control (MPPI) updates only the mean of its Gaussian proposal, fixing its exploration scale, while unconstrained covariance adaptation can collapse the search distribution. Signal-MPC addresses both by updating the mean and covariance from MPPI's own rollouts through natural-gradient steps, and tracking an entropy target across planning cycles to sustain exploration. In simulation on the 19-DoF H1 humanoid, its full-matrix update has the highest walking success at each of five rollout budgets, averaging 78% versus 54% for MPPI, and the lowest mean box-pushing cost among the sampling methods tested. On H1 walking at 256 rollouts, it adds only 2.9 ms of median planner latency over MPPI and meets a 20 ms deadline. In ablations at 64 rollouts, removing the entropy term cuts H1 walking success from 23/30 to 1/30 with all else fixed. Finally, we demonstrate real-world deployment on a Unitree Go2 using onboard state estimation.",
+  "abstract_ja": "",
+  "authors": [
+    "Jianghan Zhang",
+    "Irving Fang",
+    "Amey Joshi",
+    "Armand Jordana",
+    "Brian Plancher"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47591",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Standard model predictive path integral control (MPPI) updates only the mean of its Gaussian proposal, fixing its exploration scale, while unconstrained covariance adaptation can collapse the search…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients",
+  "url": "https://arxiv.org/abs/2612.47591",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Does post-training make language models more likely to repeat a false answer from a passage? We tested OLMo~2 7B on 4,798 PopQA items under two prompt formats and two generation limits. With plain text, the share of responses naming only the false candidate rose by 6.04 percentage points from direct preference optimization to reinforcement learning with verifiable rewards at 32 tokens. Scoring the same continuations at 128 tokens yielded a 1.40-point decline. With native chat, both changes were near zero. The budget effects differed by 7.46 points across formats (95\\% CI [6.65, 8.27]). With native chat at 128 tokens, all three post-trained checkpoints named only the false candidate on 97--98\\% of items. Even when a checkpoint had named only the correct answer without a passage, human raters estimated that it named only the false candidate 89\\% of the time. Our prompt invited passage use. On Tülu~3 8B, scoring against each checkpoint's own answer could relabel unchanged text. Among 53 inspected shifts to a match with only the checkpoint's prior answer, 46 involved identical passage responses. We recommend using native templates, allowing answers to finish, holding candidates fixed and reporting truncation rates.",
+  "abstract_ja": "",
+  "authors": [
+    "Md Arid Hasan",
+    "Sayeed Shafayet Chowdhury",
+    "Syed Ishtiaque Ahmed"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46119",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Does post-training make language models more likely to repeat a false answer from a passage? We tested OLMo~2 7B on 4,798 PopQA items under two prompt formats and two generation limits.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training",
+  "url": "https://arxiv.org/abs/2612.46119",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) remains costly on 30-180 s clips: 32-frame Qwen2.5-Omni-7B produces ~11,520 visual tokens plus audio, reserving 30.05 GiB VRAM and spending 59.9% of wall time on host decoding and preparation. In-LLM token pruners still decode and encode all 32 frames ($1.05\\times$-$1.08\\times$ speedup), while per-query semantic selectors add multi-second scoring overhead ($0.62\\times$) and block cross-query reuse. We present FasterOmni, a training-free, codec-aware system removing upstream decoding, encoding, and pipeline bottlenecks in the compressed GOP domain. A dual-threshold I-frame supply gate ($N_{\\min}{=}4, N_{\\text{floor}}{=}24$) inspects keyframe counts before decoding, falling back to P/B-frame sampling on keyframe-scarce clips and enforcing a retention floor on sparse web videos. Query-agnostic uniform I-frame sampling achieves provably minimax-optimal temporal coverage, and gated seek-first decoding with KL-calibrated visual token withdrawal (layer-19 VTW19 on Qwen) integrates with input reuse, asynchronous CPU prefetch (PrefetchRingBuffer), and cross-query feature caching (EncoderCache). Across 1,322 questions on 766 Video-MME, NExT-QA, and MVBench videos, FasterOmni-Full delivers $3.32\\times$ end-to-end speedup over 32-frame Qwen ($5.64\\times$ on follow-ups at 1.01 s/query; per-query FasterOmni-Core $1.52\\times$; $3.61\\times$ vs. OmniZip's $1.08\\times$ on 1,190 audio queries) and cuts peak reserved memory by 18.2% (30.05 to 24.58 GiB), retaining 76.85% vs. 78.21% accuracy ($p{=}0.063$) with exact Core-Full parity. Zero-shot gate transfer to MiniCPM-o 4.5 (9B) with calibrated VTW22 yields $2.16\\times$ speedup ($2.70\\times$ on Video-MME, $2.95\\times$ on follow-ups) at 77.00% vs. 77.76% accuracy ($p{=}0.295$). Code: https://github.com/holEeast979/FasterOmni",
+  "abstract_ja": "",
+  "authors": [
+    "Haodong Zhang",
+    "Rui Xu"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/holEeast979/FasterOmni",
+  "hasCode": true,
+  "id": "arxiv-2612.46762",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) remains costly on 30-180 s clips: 32-frame Qwen2.5-Omni-7B produces ~11,520 visual tokens plus audio,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+  "url": "https://arxiv.org/abs/2612.46762",
+  "use_case": ""
+}

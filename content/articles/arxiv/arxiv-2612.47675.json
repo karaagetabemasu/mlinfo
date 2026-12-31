@@ -1,0 +1,33 @@
+{
+  "abstract": "Creating a new motion often means combining existing ones, such as the arms from one clip and the footwork from another. We introduce multi-stream motion fusion, a new task that combines multiple reference motions under natural-language control, allowing users to specify which body parts to take from each source while generating the remaining movements. To learn fusion without any fused examples, we propose part-atomic self-supervision, which splits any motion clip by body part across virtual streams, leaves some parts unassigned, and trains the model to reconstruct the original. Our model, MotionFuse, builds on a flow-matching motion transformer with a head to assign each part to a reference, and additional part-level tokens, used for both conditioning and denoising, that keep each part faithful to its assigned reference stream. On 750 cross-video samples, MotionFuse lowers the time-aligned rotation error to the references to 10.0 degrees, against 25.5 degrees for a ViMoGen+Gemini baseline, and a VLM judge prefers it on 52-64% of samples. In a human study, annotators prefer MotionFuse to this baseline in 67.4% of their answers, against 20.0% for this baseline. On MBench, it raises motion consistency from 0.53 to 0.60 and cuts jitter from 0.0108 to 0.0077 relative to ViMoGen.",
+  "abstract_ja": "",
+  "authors": [
+    "E-Ro Nguyen",
+    "Hieu Le",
+    "Long Mai",
+    "Subhojyoti Mukherjee",
+    "Franck Dernoncourt"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47675",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Creating a new motion often means combining existing ones, such as the arms from one clip and the footwork from another. We introduce multi-stream motion fusion, a new task that combines multiple…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "MotionFuse: Multi-Stream Motion Fusion for Motion Generation",
+  "url": "https://arxiv.org/abs/2612.47675",
+  "use_case": ""
+}

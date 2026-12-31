@@ -1,0 +1,31 @@
+{
+  "abstract": "Statistical downscaling models are commonly trained using the perfect prognosis approach, where coarse predictors are obtained from reanalysis or by artificially degrading high-resolution fields, yet the degradation procedure itself is rarely treated as an explicit experimental factor. We compare degradation operators from three families: spectral low-pass filtering, area averaging, and bilinear interpolation. We degrade fields to a common nominal resolution of about 250 km (2.25° on the global grid) and train conditional flow-matching models under otherwise identical configurations. The main experiment uses the Copernicus European Regional ReAnalysis (CERRA; 5.5 km) on a projected Cartesian grid, covering surface solar radiation, 2-m temperature, precipitation, and 10-m wind components. It includes a matched-configuration evaluation for each operator and a cross-operator evaluation that quantifies the model's sensitivity to a change in the coarse-predictor construction between training and inference. A complementary experiment on the fifth-generation ECMWF global reanalysis (ERA5; 0.25°) performs the comparison directly on the native longitude-latitude grid, where the low-pass operator is implemented in spherical-harmonic space. Low-pass filtering consistently performed best. Cross-operator evaluation shows that models are sensitive to a change of degradation procedure: the low-pass-trained model is the most sensitive to operator mismatch, while bilinear interpolation is the most robust despite being the weakest operator. Low-pass filtering is therefore a good default choice when the coarse-graining operator is not otherwise constrained.",
+  "abstract_ja": "",
+  "authors": [
+    "Rachid El Montassir",
+    "Sebastien Guillon",
+    "Julien Boe",
+    "Luciano Drozda",
+    "Olivier Pannekoucke"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48169",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Statistical downscaling models are commonly trained using the perfect prognosis approach, where coarse predictors are obtained from reanalysis or by artificially degrading high-resolution fields, yet…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling",
+  "url": "https://arxiv.org/abs/2612.48169",
+  "use_case": ""
+}

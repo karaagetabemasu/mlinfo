@@ -1,0 +1,34 @@
+{
+  "abstract": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility theorem for continuous, translation-dependent kernels with finite-dimensional pose-separable bilinear factorizations. Exact left-SE(3) invariance forces both the query and key operators to be unbounded over SE(3). Guided by Mackey's induced unitary representations, we introduce Mackey-SE(3)-RoPE. It discretizes spherical plane waves on centrally symmetric spherical designs and exploits antipodal symmetry to pack complex waves into real-valued vectors. Using spherical quadrature of controllable order, our per-token encoding relaxes (i) only for continuous SO(3) rotations while preserving exact global $\\mathbb{R}^3$ translation invariance. It supports write-once KV caching with FlashAttention and FP8/INT8 and guarantees exact feature isometry (condition number 1). Experiments span camera-controlled video generation, view synthesis, wide-span 3D understanding, and streaming memory. By avoiding query-time re-encoding, Mackey reduces latency and workspace memory for frozen histories relative to query-dependent baselines, with task-dependent in-domain trade-offs. Compared with unbounded per-token encodings, it improves spatial extrapolation and low-precision stability. It also preserves finite predictions on real-world global-coordinate INT8 trajectories and enables zero-shot lifting of pretrained models under coordinate shifts.",
+  "abstract_ja": "",
+  "authors": [
+    "Heyun Zhang",
+    "Yabo Chen",
+    "Haibin Huang",
+    "Chi Zhang",
+    "Yuan Shen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46967",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii)…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+  "url": "https://arxiv.org/abs/2612.46967",
+  "use_case": ""
+}

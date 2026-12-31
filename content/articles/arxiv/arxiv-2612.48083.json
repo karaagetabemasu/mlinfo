@@ -1,0 +1,27 @@
+{
+  "abstract": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable memory allows knowledge from multiple tasks to co-exist in the same memory without severe interference. Separating rapid learning in short-term memory from long-term retention also provides a new perspective on controlling interference. In addition, the cost of memory retrieval during inference is independent of the number of learned tasks. In this paper, we therefore propose S2LMem, a pair of short-term and long-term content-addressable memory banks integrated into a pretrained vision transformer to facilitate continual learning. S2LMem is shared across tasks and transformer layers. Training for each task first updates the keys and values in the short-term memory through gradient backpropagation, then infuses the updated short-term memory into the long-term memory. However, such infusion could destroy historical knowledge stored in the long-term memory. We thus introduce stable long-term consolidation (SLC), which maintains and updates a protected set of frequently retrieved keys. Instead of overwriting the long-term memory, for keys in the protected set and values they address, corresponding entries in the short-term and long-term memory banks are effectively consolidated. On OmniBenchmark-1K after 301 tasks, S2LMem achieves 67.13% final accuracy versus 68.51% for CARE, with 94.4% fewer extra parameters and 19x the throughput. Across four benchmarks spanning 50 to 301 tasks, hybrid configurations combining S2LMem and task-specific adapters reduce extra parameters and increase throughput for both CARE and MiN. Final accuracy stays within 0.12 percentage points of CARE and improves on MiN by 2.19 to 4.92 points.",
+  "abstract_ja": "",
+  "authors": [
+    "Yunxiang Fu",
+    "Meng Lou",
+    "Yizhou Yu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48083",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences",
+  "url": "https://arxiv.org/abs/2612.48083",
+  "use_case": ""
+}

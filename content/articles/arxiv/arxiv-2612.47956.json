@@ -1,0 +1,35 @@
+{
+  "abstract": "We introduce \\textbf{MotionWorld}, a simple yet effective training-free analytical occupancy world model that decomposes 4D forecasting into static-scene propagation and instance-level motion extrapolation. For static background, we leverage ego-motion priors to warp historical background and present \\textit{Boundary-aware Conservative Completion} (BCC) to conservatively fill warping-induced holes. For dynamic objects, we propose \\textit{Trajectory Instance Association} (TIA) to recover a sparse trajectory per instance, and \\textit{Self-Validated Motion Extrapolation} (SVME) to select among stationary, constant-velocity, constant-acceleration, exponentially smoothed motion and turning hypotheses via historical replay. The extrapolated instances are then fused with the propagated background to produce future occupancy. We further present \\textbf{MotionWorld-Refine}, a compact variant that learns targeted corrections using the analytical forecast as a structured prior, improving accuracy while mitigating the structural distortions of unconstrained full-scene generation. On Occ3D-nuScenes, MotionWorld attains highly \\textit{\\textbf{competitive accuracy}} at \\textbf{265.19} FPS on a dual-core CPU, achieving a \\textbf{3.5$\\times$} speedup over the previous fastest approach running on an RTX 4090 GPU. Under the GT occupancy setting, MotionWorld-Refine establishes a new state of the art, surpassing the previous best method by \\textbf{1.26\\%} semantic mIoU and \\textbf{5.14\\%} geometric IoU with only \\textbf{13\\%} of its parameters. Over an 8-second horizon, it maintains the average gains of \\textbf{13.29\\%} and \\textbf{11.81\\%} in semantic mIoU and geometric IoU, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Guangfa Wang",
+    "Zhiqiang Yan",
+    "Wenxuan Fang",
+    "Yuan Wu",
+    "Jun Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47956",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "We introduce \\textbf{MotionWorld}, a simple yet effective training-free analytical occupancy world model that decomposes 4D forecasting into static-scene propagation and instance-level motion…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation",
+      "forecasting"
+    ]
+  },
+  "title": "Rethinking 4D Occupancy Forecasting as Structured Scene Evolution",
+  "url": "https://arxiv.org/abs/2612.47956",
+  "use_case": ""
+}

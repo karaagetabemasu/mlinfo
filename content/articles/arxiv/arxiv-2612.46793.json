@@ -1,0 +1,32 @@
+{
+  "abstract": "A gray image admits many plausible colorings, yet the strongest fast colorizers are deterministic regressors, and colorizers that sample need tens of network evaluations or a large text-to-image prior. ColorMF is a conditional pixel mean-flow model: a transformer trained from scratch that maps a luminance image and noise to chrominance in one forward pass. On ImageNet, with a frozen DINOv3 input, the base model samples a colorization in 2.5 ms and is level with DDColor in CLIP features (FD 6.09 vs. 6.15) and 0.42 behind in Inception FID (5.32 vs. 4.90), while its samples differ from each other; the large model is ahead in CLIP features (5.76) and 0.08 behind in FID at 7.8 ms. The diffusion colorizers we run in the same pipeline take two to three orders of magnitude longer. In a blind study, 358 participants preferred the post-trained base model to DDColor in 55% of 3867 pairs (p=0.004). On genuine black-and-white photographs DDColor leaves 40% of the images essentially gray, and our model colorizes all but 0.15%. We report four findings from controlled experiments. (i) One step matches, in FID, integrating the learned flow to convergence, and more steps do not help. (ii) Guidance should contrast with a partially masked luminance through a projected direction; against an empty image it lowers FID only by over- or desaturating colors. (iii) Without pretrained features, FID improves with every model size from 4M to 410M parameters, and a frozen self-supervised encoder lowers it by 1.4 at fixed size. (iv) Diversity can be traded for accuracy at inference and by post-training; about half of the difference between two samples is a global tint, partly set by the low frequencies of the noise. Code and models: https://github.com/AdelZakirov/ColorMF",
+  "abstract_ja": "",
+  "authors": [
+    "Adel Zakirov"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/AdelZakirov/ColorMF",
+  "hasCode": true,
+  "id": "arxiv-2612.46793",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A gray image admits many plausible colorings, yet the strongest fast colorizers are deterministic regressors, and colorizers that sample need tens of network evaluations or a large text-to-image…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization",
+  "url": "https://arxiv.org/abs/2612.46793",
+  "use_case": ""
+}

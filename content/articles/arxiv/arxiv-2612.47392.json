@@ -1,0 +1,31 @@
+{
+  "abstract": "Multi-temporal interferometric synthetic aperture radar (MT-InSAR) generally relies on pair-by-pair phase unwrapping and manual quality control, whose high time and labor costs hinder efficient regional-scale identification of creeping landslide hazards. We propose an automatic identification method based on the integration of stacked wrapped phase gradients. First, the stacked gradients are integrated using bilateral normal integration (BiNI), the elevation-related background phase is removed through local robust fitting with a digital elevation model (DEM), and the residual phase is weighted by posterior probability to suppress noise, yielding the deformation intensity. Second, landslide outlines from the Italian Landslide Inventory (IFFI) are used as morphological constraints to synthesize labeled training samples at the phase level. Finally, the SegMAN-T model automatically segments landslide hazards. Experiments show that the deformation intensity inversion effectively suppresses the background phase while preserving landslide morphology, and that the model trained solely on synthetic samples transfers directly to real data without manual annotation, achieving an intersection over union (IoU) of 84.50% in the real-data evaluation area. Applied to the Longyangxia-Liujiaxia reach of the upper Yellow River, the method identified 589 creeping landslide hazards covering approximately 112.29 km^2 by combining ascending and descending results. Excluding the interferogram generation time common to both methods, computing the deformation intensity required only 0.89% of the processing time of small baseline subset InSAR (SBAS-InSAR). The proposed method thus provides an efficient tool for regional screening of creeping landslides and helps prioritize key areas for detailed investigation and geohazard risk mitigation.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruixuan Zhang",
+    "Roberto Tomás",
+    "Haipeng Yu",
+    "Zhaojun Pang",
+    "Wu Zhu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47392",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multi-temporal interferometric synthetic aperture radar (MT-InSAR) generally relies on pair-by-pair phase unwrapping and manual quality control, whose high time and labor costs hinder efficient…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "From Phase Gradients to Creeping Landslides: Regional Screening via Gradient Integration and Synthetic Training Data",
+  "url": "https://arxiv.org/abs/2612.47392",
+  "use_case": ""
+}

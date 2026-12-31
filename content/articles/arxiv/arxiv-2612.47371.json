@@ -1,0 +1,30 @@
+{
+  "abstract": "The Kermany et al. dataset of children's chest X-rays is widely used for pneumonia detection, with high reported accuracies. I tested how reliable such results are. After removing duplicates, 5,824 images were partitioned by patient, and the official test set was divided into a calibration set (310 images) and an evaluation set (308 images). I compared 15 classical methods and 7 convolutional networks (five seeds each) on the original files and on a version re-saved at one JPEG quality, and tested the networks without changes on 1,077 paediatric radiographs from VinDr-PCXR (Hanoi, Vietnam). In the training set, file metadata alone separates the classes with AUC 0.9996, because normal and pneumonia images were saved at different JPEG qualities. The networks do not seem to rely on this: re-saving an image at the other class's quality changes the output probability by 0.001 on average. Mean validation AUC was 0.995 to 0.999 for all networks and ranked them poorly, while the seed alone changed a network's test AUC by up to 7.6 points on the original images and 9.7 points on the re-encoded images. An ensemble of three networks achieved AUC 0.986 on the evaluation set (95% CI 0.972 to 0.996), but 0.722 (95% CI 0.677 to 0.766) on VinDr-PCXR, where its screening threshold identified 1 of 170 pneumonia cases. Higher AUC on the Kermany test set did not correlate with higher AUC on VinDr-PCXR (Spearman -0.45 for 35 runs on the original images and 0.07 on the re-encoded images). Not every shortcut found by a metadata model is used by a CNN. The main issues with this dataset are weak separation of models on the validation set, large seed variance, thresholds chosen without a margin, and internal results that do not predict performance at another hospital.",
+  "abstract_ja": "",
+  "authors": [
+    "Muhammad Elias Muhammadi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47371",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "The Kermany et al. dataset of children's chest X-rays is widely used for pneumonia detection, with high reported accuracies.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "Beyond Saturated Validation: Auditing File Format Shortcuts and External Transfer Gaps in Paediatric Pneumonia Classifiers",
+  "url": "https://arxiv.org/abs/2612.47371",
+  "use_case": ""
+}

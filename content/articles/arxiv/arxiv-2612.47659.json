@@ -1,0 +1,29 @@
+{
+  "abstract": "SMOTE-derived oversamplers choose interpolation partners and place new points without regard to which features separate the classes. This paper examines whether feature attributions can change this. Attribution-Constrained SMOTE (AC-SMOTE) takes SHAP values from a Random Forest surrogate, uses them to weight the neighbor-search metric, and shortens the interpolation step along features with high attribution. It is compared with seven baselines on ten datasets (imbalance ratio 2.8 to 578) and three classifiers, using repeated cross-validation, Friedman and Wilcoxon tests, and Holm and Benjamini-Hochberg correction. AC-SMOTE improves G-mean and balanced accuracy over no resampling, but the other oversamplers do so as well. Against SMOTE, the median G-mean difference is below 0.002 for every classifier, no raw-feature win over a SMOTE-family baseline other than ADASYN on AUC-PR with XGBoost survives Holm correction, and equivalence tests bound the G-mean difference to +/-0.02 for all three classifiers over 15 to 16 datasets. The lowest mean rank reached with Logistic Regression on raw features, and a small deficit with standardized features, do not replicate across seeds. SHAP weights do no better than random or permuted weights; the weighting changes only 10-14% of the neighbors and does not reduce movement toward the majority class. Extra baselines, tuning, threshold moving and balanced ensembles do not change this. Overall, attribution-guided constraints showed no evidence of benefit over SMOTE.",
+  "abstract_ja": "",
+  "authors": [
+    "Uday Raj",
+    "Monika Sharma"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47659",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "SMOTE-derived oversamplers choose interpolation partners and place new points without regard to which features separate the classes. This paper examines whether feature attributions can change this.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification",
+      "regression"
+    ]
+  },
+  "title": "Attribution-Constrained SMOTE: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification",
+  "url": "https://arxiv.org/abs/2612.47659",
+  "use_case": ""
+}

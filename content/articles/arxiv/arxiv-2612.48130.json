@@ -1,0 +1,30 @@
+{
+  "abstract": "Local UAV planning requires a controller to explore alternative ways around an obstacle and adapt each maneuver to the observed geometry. A learned distribution of controls can propose several maneuvers, but scoring them for clearance cannot recover a detour absent from the candidate set. We investigate whether local distance measurements can improve the pro- posals themselves during generation. Our planner learns a conditional flow over acceleration sequences and evaluates the predicted path of each candidate during flow integration. It com- bines the gradient of a Euclidean signed distance field with multiscale probes that estimate a preference for motion along the obstacle surface. A regularized least-squares solve translates these displacements into acceleration updates that account for their cumulative effect on future positions. Across 900 simulated tasks, joint geometric conditioning and correction increased completion from 857 to 892 cases relative to a flow planner that used distances only for scoring. The improvement came from fewer failures to reach the goal within the time limit.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhao Tao",
+    "Bailing Tian"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48130",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Local UAV planning requires a controller to explore alternative ways around an obstacle and adapt each maneuver to the observed geometry. A learned distribution of controls can propose several…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "ESDF-Conditioned Local Control Flows for 3D UAV Path Planning",
+  "url": "https://arxiv.org/abs/2612.48130",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "A multi-camera detector can localize a car accurately and still discard that estimate in favor of a higher-scoring duplicate along the same viewing ray. We present ChronoTube-4D, an online 3D detector and tracker that uses sparse queries to estimate object depth, rank competing boxes and maintain identities across frames. We seed queries by adding a learned surface-to-center offset to the estimated surface depth. The decoder accounts for camera exposure times and compares overlapping views at seven positions along a ray to refine depth. Before selecting 300 query-class pairs, a learned head estimates how well each candidate will match an object at four distance thresholds. Gaussian transmittance provides a visibility cue for ranking the retained pairs. Across frames, the detector gives established tracks priority over nearby proposals and carries them through brief gaps in visibility. On nuScenes validation, enabling the learned match score on fixed candidates raises mAP from 48.76 to 49.86, with a 3.86-point gain in pedestrian AP. Track priority and persistence improve mAP across four configurations. At $256\\times704$, YOLO26l reaches 50.48 mAP and 60.47 NDS at 158.3 GMACs per six-camera sweep. With ViT-L, single-pass inference reaches 59.46 mAP and 66.43 NDS on the test server using detector weights trained on 700 scenes. A separate ViT-L model achieves 60.14 AMOTA on validation without an external tracker. After supervised fine-tuning, ViT-L reaches 27.6 mAP on Argoverse 2 and 33.29 mAP on TruckDrive.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiehe Huang",
+    "Jian Qin",
+    "Feng Ding",
+    "Donghao Zhang",
+    "Shan Tian"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47779",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A multi-camera detector can localize a car accurately and still discard that estimate in favor of a higher-scoring duplicate along the same viewing ray. We present ChronoTube-4D, an online 3D…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "ChronoTube-4D: Ray Localization and Pre-Selection Ranking for Sparse Multi-Camera 3D Detection",
+  "url": "https://arxiv.org/abs/2612.47779",
+  "use_case": ""
+}

@@ -1,0 +1,36 @@
+{
+  "abstract": "Cirrhosis surveillance and hepatocellular carcinoma (HCC) care require a complete multiphase CT inventory of liver observations, where lesion count, size, enhancement, and treatment status jointly guide surveillance, staging, and therapy. Public detectors trained mainly on large confirmed tumors miss most small and indeterminate findings, while exhaustively contouring multiphase lesions does not scale. We present LiSTAR, a two-stage multiphase CT framework that learns joint detection, segmentation, sizing, and enhancement characterization from clinically grounded 3D synthesis and routine radiology reports, without manual lesion labels for training. Guideline-informed four-phase synthesis cold-starts an examination-level detector and a lesion-level assessment network. Soft partial assignment with an unassigned state then adapts on reports by reinforcing supported lesions, suppressing qualified background, and protecting unresolved regions so omitted or ambiguous findings do not become false negatives. Image-only inference outputs structured per-lesion records linking native-space masks to Couinaud segments, diameters, and feature probabilities. On the UCSF temporal test set and the external ZSFG test set, LiSTAR achieves sensitivities of 91.33% and 84.09%, respectively, compared with 44.51% and 43.18% for MULLET. LiSTAR also improves detection of 10 to under 20 mm lesions (94.2% and 79.6% versus 30.2% and 30.6%) and pooled LR-3/4 observations (89.74% versus 66.67%). Diameter mean absolute error falls from 11.84 to 8.59 mm at UCSF and from 15.05 to 7.39 mm at ZSFG. On human-reviewed lesions, LiSTAR achieves AUROCs of 0.845 for arterial hyperenhancement and 0.745 for washout. LiSTAR also outperforms locally fine-tuned MULLET and semi- or report-supervised controls, remains resilient under missing phases, and transfers frozen across four public external cohorts.",
+  "abstract_ja": "",
+  "authors": [
+    "Hanxue Gu",
+    "Lily N. Tran",
+    "Pedro R. A. S. Bassi",
+    "Wenxuan Li",
+    "Jie Bao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47467",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Cirrhosis surveillance and hepatocellular carcinoma (HCC) care require a complete multiphase CT inventory of liver observations, where lesion count, size, enhancement, and treatment status jointly…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection",
+      "generation",
+      "segmentation"
+    ]
+  },
+  "title": "LiSTAR: Comprehensive Liver Lesion Analysis from Multiphase CT through Clinical Synthesis and Report-Guided Adaptation",
+  "url": "https://arxiv.org/abs/2612.47467",
+  "use_case": ""
+}

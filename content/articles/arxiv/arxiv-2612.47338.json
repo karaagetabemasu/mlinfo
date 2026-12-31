@@ -1,0 +1,31 @@
+{
+  "abstract": "Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame. We introduce Spacetimer, which follows a new camera path and a time map (the source instant each output frame shows), enabling bullet time, slow motion, reversal and other video effects. Training it needs videos of the same scene from another camera at other instants, which a monocular video cannot provide. We create them from ordinary monocular videos: two moving crops act as synchronized cameras, and reading one crop at other instants gives real-footage examples. Smaller-scale multi-view video, re-indexed in time the same way, adds parallax. The model gets no explicit camera or time inputs: an anchor video of the requested frames sets the time, and its token positions, computed from estimated depth, set the camera. On held-out synthetic and real multi-view ground truth, Spacetimer matches or exceeds every published method. Without retraining, it converts video to stereo better than all compared methods, and stabilizes handheld video with less jitter than full-frame stabilizers.",
+  "abstract_ja": "",
+  "authors": [
+    "Denis Rozumny",
+    "Christian Richardt",
+    "Romain Prévost",
+    "Marco Dal Farra",
+    "Peter Kontschieder"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47338",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame. We introduce Spacetimer, which follows a new camera path and a time…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Spacetimer: Space-Time Video Reshooting from Correspondence Alone",
+  "url": "https://arxiv.org/abs/2612.47338",
+  "use_case": ""
+}

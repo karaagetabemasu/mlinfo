@@ -1,0 +1,32 @@
+{
+  "abstract": "Medical images and their reports share clinical information, but each also contains information absent from the other. This shared information is central to image--report matching and identifying which visual features language can describe. Cosine similarity, commonly used for both tasks, leaves cross-modal dependence implicit, providing no explicit measure of dimension-wise sharing or feature predictability from text. This limitation is particularly relevant to sparse autoencoders (SAEs), where nearest-concept naming assigns semantic labels without establishing whether features are supported by language. To address this limitation, we introduce Gaussian-Coupled CLIP (GC-CLIP), which explicitly models the joint distribution of image and text embeddings and derives their pointwise mutual information (PMI) as the matching score, motivated by its relationship to optimal contrastive scoring. Modality-specific normalizing flows transform embeddings toward standard Gaussian marginals, while a learned diagonal Gaussian coupling captures cross-modal dependence through one correlation per latent dimension. Under this model, PMI admits an exact, temperature-free, closed-form expression incorporating dimension-specific dependence. The learned coupling further yields an analytical nameability criterion quantifying cross-modal predictability along SAE decoder directions and a PMI-derived score for assigning semantic names. With identical encoders and training budgets, GC-CLIP improves retrieval R-sum over CLIP from 264.7 to 282.7 on MIMIC-CXR, zero-shot Open-I R-sum from 61.9 to 67.9, and CheXpert AUROC from 0.834 to 0.849 across three seeds. Medical language model verification against reports shows improvements in report-supported naming of 2.1--6.1 percentage points across MIMIC-CXR, Open-I, and ReXGradient.",
+  "abstract_ja": "",
+  "authors": [
+    "Md Rakibul Haque",
+    "KM Arefeen Sultan",
+    "Tushar Kataria",
+    "Shireen Elhabian"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47241",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Medical images and their reports share clinical information, but each also contains information absent from the other. This shared information is central to image--report matching and identifying…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.47241",
+  "use_case": ""
+}
