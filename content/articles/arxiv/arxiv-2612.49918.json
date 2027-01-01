@@ -1,0 +1,29 @@
+{
+  "abstract": "Generalist robot policies predict action chunks comprising commands that low-level controllers translate into motion. Controller mismatch at deployment can cause identical commands to yield different physical consequences. Correcting such deviations requires specifying intended action consequences and using feedback on realized consequences to adjust subsequent actions. We propose a consequence-grounded action latent space for policy learning and reuse its learned connection to physical consequences at test time to compensate for deviations between intended and realized robot motion. The Consequence-Grounded Action Encoder (CGAE) encodes action chunks into latents, with a jointly trained consequence predictor mapping them to realized end-effector motion and gripper state. Supervised by the frozen CGAE's latents, a policy's action expert is fine-tuned to ground its latent action space in intended physical consequences. During rollout, Test-Time Consequence Alignment (TTCA) introduces a lightweight test-time adapter, which offsets the intended consequence by a learned compensation and maps the result back to the latent space. Updating this adapter from the discrepancy between intended and realized consequences, with gradients backpropagated through the reused consequence predictor, compensates for controller mismatch in closed loop without modifying the policy. On the four LIBERO suites under random controller perturbation, our method improves the average success of a representative WAM and VLA by 16.0 and 7.3 percentage points, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Chupeng Liu",
+    "Jialin Liu",
+    "Buqing Nie",
+    "Runkai Zhao",
+    "Yinchen Tian"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49918",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Generalist robot policies predict action chunks comprising commands that low-level controllers translate into motion. Controller mismatch at deployment can cause identical commands to yield different…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies",
+  "url": "https://arxiv.org/abs/2612.49918",
+  "use_case": ""
+}

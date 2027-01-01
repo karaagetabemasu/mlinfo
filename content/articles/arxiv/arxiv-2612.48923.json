@@ -1,0 +1,35 @@
+{
+  "abstract": "Breast ultrasound recognition relies on visual cues across multiple spatial scales whose reliability shifts markedly under acquisition-related perturbations. A single classifier trained on concatenated features does not account for the distinct sensitivities of coarse echogenicity, fine texture, and oriented structural cues. We present Echo-Trust, a multiscale probability mixture that estimates two complementary reliability costs for each scale-specific expert: conditional prediction error and expected probability drift under paired image interventions. Both supervisory targets are generated via source-image-grouped cross-fitting on the training cohort. At inference, reference-free reliability regressors estimate these costs from a single observed scan and its expert outputs, without access to an unperturbed counterpart or perturbation metadata, and an entropy-regularized allocation rule produces observation-specific mixture weights. We evaluate Echo-Trust on real clinical breast ultrasound imagery from BreastMNIST (MedMNIST v2), derived from 780 clinical scans of 600 female patients in the BUSI dataset, under the official partitions and five controlled perturbation families. On strictly held-out shadow-like and compound perturbations, Echo-Trust achieves an AUC of 0.7974 and a Brier score of 0.1510, outperforming an augmented joint-feature classifier (0.7864 AUC, 0.1805 Brier). Uniform multiscale fusion attains 0.7977 AUC and 0.1542 Brier, with a paired source-image bootstrap 95% interval of [-0.0069, 0.0010] for the Brier difference between adaptive and uniform fusion. These results show that multiscale representation diversity and augmentation drive substantial robustness gains, while highlighting the statistical uncertainty of incremental adaptive routing in low-sample ultrasound regimes.",
+  "abstract_ja": "",
+  "authors": [
+    "Junhao Shen",
+    "Yuxin Gao",
+    "Tang Jie",
+    "Zhenyu Luo",
+    "Wenbo Fang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48923",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Breast ultrasound recognition relies on visual cues across multiple spatial scales whose reliability shifts markedly under acquisition-related perturbations. A single classifier trained on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition",
+  "url": "https://arxiv.org/abs/2612.48923",
+  "use_case": ""
+}

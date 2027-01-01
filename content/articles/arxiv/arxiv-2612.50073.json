@@ -1,0 +1,30 @@
+{
+  "abstract": "A robotic endoscope may need to move before an external cue identifies which grasper jaw to inspect. Two crops of the same image can require different initial rotations. Because digital panning is rate-limited, extending a close-up can exclude paths that otherwise meet the alignment deadline. Working backward from both inspections, we identify feasible initial crop centers and construct a shared framing sequence until the cue. Matching motion bounds with feasible trajectories yields the minimum initial rotation for a required hold or the latest release within an angular budget. We screened 64 assemblies across four closed-loop CoppeliaSim tasks with 13 calibrated viewpoints, selecting at most one crop pair per assembly. In 17 assemblies, all with added occlusion and a late cue, shifting the crop center alone increased the required rotation. Allowing a shorter hold reduced initial rotation by 1.94° on average. The median hold reduction was 60 ms, and the minimum margin against image drift narrowed in 16 cases. Holding the shifted crop one frame beyond the predicted limit ruled out every path within the original angular budget. Releasing it at the limit restored the original camera trajectory and correction command for either jaw in all 17 assemblies.",
+  "abstract_ja": "",
+  "authors": [
+    "Yanchong Xue",
+    "Wanting Zhang",
+    "Lingtao Yu",
+    "Guochao Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50073",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A robotic endoscope may need to move before an external cue identifies which grasper jaw to inspect. Two crops of the same image can require different initial rotations.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "How Close-Up Framing and Hold Time Constrain Anticipatory Motion in Robotic Endoscopy",
+  "url": "https://arxiv.org/abs/2612.50073",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "Legged robots often operate in environments where GNSS is unavailable (such as indoors or underground) and where other sensors, such as cameras and LiDAR, suffer from degraded performance due to challenging operational conditions (e.g., darkness, dust, or high dynamics). Under these conditions, navigation relies solely on inertial sensors and leg odometry. In the latter, velocity measurements are corrupted by contact detection errors, foot deformation, and kinematic model inaccuracies, causing position error to accumulate with traveled distance. To enhance leg odometry performance, we propose QR-DOV, a DeepONet-aided framework that provides velocity updates to the navigation unscented Kalman filter without using external sensors. The branch network encodes a window of joint states, foot contacts, and inertial measurements, and the trunk network encodes the time within the window, so the network represents the body velocity as a continuous function of time. The network is trained with a window-end Sobolev loss, which matches both the velocity and its acceleration at the end of the window, and a velocity constraint sets the lateral and vertical velocities to zero when they are small. To further improve the performance, we employ velocity constraints. We evaluate our approach on two different datasets, with over 244 minutes and 5.6km of real-world recordings, using cross-validation in which the test data are never seen during training. Our approach reduces the position error by 43.9% compared with leg odometry and by 26.5% compared with a learning-based neural measurement network. These results show that by removing the dependency on external perception, our approach preserves navigational reliability under severe environmental degradation, where standard sensing pipelines become unreliable.",
+  "abstract_ja": "",
+  "authors": [
+    "Gal Versano",
+    "Itzik Klein"
+  ],
+  "category": "mlops",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50035",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "pipeline",
+  "summary": "Legged robots often operate in environments where GNSS is unavailable (such as indoors or underground) and where other sensors, such as cameras and LiDAR, suffer from degraded performance due to…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+  "url": "https://arxiv.org/abs/2612.50035",
+  "use_case": ""
+}

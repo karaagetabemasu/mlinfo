@@ -1,0 +1,35 @@
+{
+  "abstract": "Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent hybrid pipelines condition 3D diffusion models on features extracted from unposed, feed-forward reconstructors. However, treating dense 2D-3D correspondences as decoupled, static conditions leads to inherent coordinate inconsistencies. This separation necessitates brittle, multi-stage alignment processes and precludes deep spatial synchronization between the estimated poses and the generated geometry. We introduce TwinRecon, a generative framework that reformulates sparse, unposed 3D reconstruction as the joint diffusion of 3D canonical geometry and dense pixel-aligned pointmaps. By explicitly modeling view-dependent observations and 3D generation within a shared canonical space, TwinRecon enables a mutually reinforcing generation process. We achieve this via a dual-branch Diffusion Transformer (DiT) equipped with shared self-attention and modality-specific conditioning. Throughout the denoising trajectory, pointmaps anchor the geometry to localized pixel-level evidence, while the global 3D geometry prior provides structural coherence and enforces cross-view consistency. This coupled evolution ensures the recovered geometry is precisely synchronized with the input pixels, yielding robust camera pose recovery via standard PnP optimization. Extensive experiments on OmniObject3D and Dora-bench demonstrate that TwinRecon establishes a new state-of-the-art in both geometric fidelity and pose accuracy. Furthermore, our generated pointmaps serve as a robust primitive for downstream graphics tasks, enabling seamless texture baking and instance-level scene composition from in-the-wild inputs.",
+  "abstract_ja": "",
+  "authors": [
+    "Jinjian Zhao",
+    "Jiahao Chang",
+    "Yushuang Wu",
+    "Xianzu Wu",
+    "Yan-Pei Cao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50274",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+  "url": "https://arxiv.org/abs/2612.50274",
+  "use_case": ""
+}

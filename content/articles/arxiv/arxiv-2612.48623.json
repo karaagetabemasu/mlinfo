@@ -1,0 +1,31 @@
+{
+  "abstract": "When language models take turns in a dialogue, each typically reprocesses the turns it missed. This incremental prefill delays the first token after each switch. In hybrid models, catching up requires appending keys and values in full attention layers and updating a fixed-size state in each recurrent layer. We introduce CacheUp, which lets the returning model update its cache from its partner's activations without a full forward pass over the missed turns. In Gated DeltaNet layers, the returning model advances its own state by running its recurrence on translated inputs. In full attention layers, we find that the linear maps commonly used to transfer keys and values can shrink key norms and shift attention away from transferred tokens. CacheUp restores key norms per head and sharpens attention within long, repetitive segments. Across three Qwen3.5 pairs and three task groups, CacheUp trails incremental prefill by 1.44 points on average, outperforming all cache transfer baselines. When a larger Qwen3.5 model takes over from a smaller one, CacheUp achieves a $5.13$-$11.80\\times$ speedup in time to first token over incremental prefill on 32K-token histories with 4K or 16K missing tokens.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuanze Xu",
+    "Hao Qiu",
+    "Tianzhu Ye",
+    "Xiangxiang Dai",
+    "Dongfang Zhao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48623",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "When language models take turns in a dialogue, each typically reprocesses the turns it missed. This incremental prefill delays the first token after each switch.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "CacheUp: Incremental Cache Transfer When Hybrid Language Models Take Turns",
+  "url": "https://arxiv.org/abs/2612.48623",
+  "use_case": ""
+}

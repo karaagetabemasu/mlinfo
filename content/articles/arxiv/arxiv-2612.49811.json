@@ -1,0 +1,36 @@
+{
+  "abstract": "Object goal navigation in unseen environments requires an agent to turn semantic priors into actionable search decisions from incomplete visual observations. We formulate this conversion as a closed-loop grounding problem and present a visual navigation harness that coordinates perception and action through semantic evidence, geometric constraints, and active recheck feedback. Goal-conditioned evidence first schedules routine object detection and is then grounded in frontiers using bearing, visibility, and path constraints. Hierarchical semantic prioritization and within-tier geometric selection determine exploration goals. After a candidate is detected, an instance-locked active recheck uses new observations to assess category, instance consistency, and proximity. If the recheck fails, the agent can resume a valid exploration task. All mechanisms are realized with fixed pretrained models, reusing a local Qwen3-VL-8B-Instruct model for semantic inference, VLM candidate verification, and on-demand active rechecks without additional ObjectNav policy training, so that each decision remains traceable to its supporting evidence. The system achieves SR/SPL of 78.50%/40.10% on HM3D-v2 and 47.56%/22.29% on MP3D.",
+  "abstract_ja": "",
+  "authors": [
+    "Wei Li",
+    "Zhaoyang Zhang",
+    "Jiarong Lian",
+    "Yishan Gao",
+    "Ruizhi Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49811",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Object goal navigation in unseen environments requires an agent to turn semantic priors into actionable search decisions from incomplete visual observations. We formulate this conversion as a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.49811",
+  "use_case": ""
+}

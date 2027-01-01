@@ -1,0 +1,32 @@
+{
+  "abstract": "Superquadric decomposition abstracts a 3D object into a compact set of superquadric primitives and provides an interpretable representation for robotics and controllable generation. To keep the decomposition compact, recent feed-forward methods predict an existence probability for each primitive and remove primitives under a sparsity regularization. However, the sparsity regularization does not consider whether the region of a removed primitive remains covered by the other primitives. As a result, primitives representing actual object parts can be removed, which leaves regions uncovered or makes neighboring primitives extend over these regions. Moreover, the geometry of a removed primitive is effectively no longer updated, so the missing regions are hard to recover. To address these limitations, we propose CoverSQ, a superquadric decomposition framework that derives compactness directly from coverage. Specifically, coverage-driven activation keeps each primitive active according to how much the coverage degrades when the primitive is deactivated. Furthermore, instead of removing the inactive primitives, Residual-Complementary Learning (RCL) trains them on the residual regions that the active primitives leave uncovered, so that the inactive primitives can recover these regions and be reactivated. Experiments show that our framework achieves state-of-the-art accuracy with fewer primitives among feed-forward superquadric decomposition methods and generalizes to out-of-category objects and real-world scenes.",
+  "abstract_ja": "",
+  "authors": [
+    "Gilhan Park",
+    "Tae-Young Kim",
+    "Sanghoon Han",
+    "Jae-Pil Heo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50005",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Superquadric decomposition abstracts a 3D object into a compact set of superquadric primitives and provides an interpretable representation for robotics and controllable generation. To keep the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Coverage-Driven Primitive Activation for Superquadric Decomposition",
+  "url": "https://arxiv.org/abs/2612.50005",
+  "use_case": ""
+}

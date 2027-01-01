@@ -1,0 +1,25 @@
+{
+  "abstract": "Model-based control, estimation and design of flapping-wing robots require instantaneous aerodynamic force models, yet identifying one on a new platform demands intrusive force measurement in a controlled fluid, so experimental data are scarce where simulation is abundant. We study how to transfer a force model from simulation to a physical platform that shares the governing physics but differs in geometry, fluid medium, flapping frequency (${\\sim}100\\times$) and observable state. We first show, without any learned model, that a simulated wing in air and a dynamically scaled robotic wing in mineral oil obey a common non-dimensional normal-force law (shape $R^2 = 0.95$ after absorbing one scalar). We then propose a predictor that represents kinematics in stroke phase and factorises into a domain-private input map, a shared law operator and a domain-private two-parameter output scale. Calibrating only the two scalars gives $R^2 = 0.76$ on the target; fine-tuning on $128$ target trajectories gives $0.96$, against $0.87$ for target-only training, on every seed and budget. On a second platform, a water-tank wing with fixed kinematics, fine-tuning gains up to $0.13$ over target-only training. We prove that feature-distribution alignment, the dominant adaptation paradigm, conflicts with law sharing whenever the domains induce different response distributions, and derive a Wasserstein lower bound on the resulting law distortion. Across $105$ models of an alignment sweep, distortion stays above the floor the bound predicts, and the bound separates penalties that reduce the Wasserstein distance between representations from those that do not. Folding the angle of attack to its magnitude, by contrast, defeats every transfer method tested.",
+  "abstract_ja": "",
+  "authors": [
+    "Haichuan Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50116",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Model-based control, estimation and design of flapping-wing robots require instantaneous aerodynamic force models, yet identifying one on a new platform demands intrusive force measurement in a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Learning transferable aerodynamic laws across heterogeneous flapping-wing platforms: from simulation to a dynamically scaled robotic wing",
+  "url": "https://arxiv.org/abs/2612.50116",
+  "use_case": ""
+}

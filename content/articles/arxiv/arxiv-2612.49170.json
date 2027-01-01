@@ -1,0 +1,35 @@
+{
+  "abstract": "Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments. Existing RUAs generally follow an observe--think--act loop in which they perform detailed reasoning about visual feedback at the cost of substantial inference latency. To achieve fast action execution while preserving deliberate planning, we introduce Neso-Flash, a unified robot-use agent that integrates a Thinker-Actor paradigm into a single multimodal policy. Neso-Flash plans the task as a main Thinker agent that spawns an Actor subagent for one subtask at a time. Inheriting the Thinker's multimodal context and reasoning trace, the Actor executes closed-loop actions in non-thinking mode using fresh visual feedback and reports back with the latest observation for further planning. We train Neso-Flash from Neso-27B via end-to-end hierarchical reinforcement learning, which combines hierarchical progress-based credit assignment with shared-prefix tree training across forked trajectories. On LIBERO, Neso-Flash achieves $4.17\\times$ higher action throughput than Neso-27B while generating $79.1\\%$ fewer tokens per action, yielding a $2.18\\times$ wall-clock speedup on successful episodes (excluding simulation overhead). Besides, Neso-Flash improves success rates across LIBERO-Goal and Levels 2 and 3 of LIBERO-Enhance while matching Neso-27B overall in zero-shot transfer to dual-arm tasks on RoboDojo.",
+  "abstract_ja": "",
+  "authors": [
+    "Pengchong Qiao",
+    "Kehan Li",
+    "Zesen Cheng",
+    "Minghao Zhu",
+    "Kun Xiang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49170",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments.…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+  "url": "https://arxiv.org/abs/2612.49170",
+  "use_case": ""
+}

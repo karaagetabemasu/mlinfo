@@ -1,0 +1,34 @@
+{
+  "abstract": "Audio-visual Omnimodal Large Language Models (Omni-LLMs) pair linear acoustic streams with capped visual frame budgets. This tokenization asymmetry reverses modality dominance across clip duration. Dense visual patches dilute sparse speech cues in short clips, whereas linear audio streams overwhelm fixed visual frames in long videos. Existing training-free methods either evict key-value (KV) states permanently, run costly multi-pass decoding, or amplify only one modality. We introduce ProCal-Omni, a zero-tuning, single-pass, zero-KV-eviction controller anchored at audio-visual token parity. It unites early global-layer minority logit calibration via Prefix-Split attention and fused Triton decoding with pure-CPU matched-budget frame reallocation on short clips. Across Dense, Hybrid, and Sparse MoE backbones and four public benchmarks, ProCal-Omni delivers consistent bidirectional accuracy gains on starved regimes, stays neutral on balanced workloads, and preserves shared-prefix KV reuse. Leaving prefix KV bit-identical with zero extra persistent KV VRAM, it caps GPU prefill overhead under 1.1% and brings 30-min fused decoding within 2.0%.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhiruo Zhou",
+    "Zelin Li",
+    "Xiwen Chen",
+    "Yinghao Wang",
+    "Kangkang Dong"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48325",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Audio-visual Omnimodal Large Language Models (Omni-LLMs) pair linear acoustic streams with capped visual frame budgets. This tokenization asymmetry reverses modality dominance across clip duration.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs",
+  "url": "https://arxiv.org/abs/2612.48325",
+  "use_case": ""
+}

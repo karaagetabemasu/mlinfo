@@ -1,0 +1,32 @@
+{
+  "abstract": "When an image contains several similar-looking instances of one class and a model is asked about one of them, it frequently answers with a property belonging to a different instance. We call this attribute misbinding and argue that it is distinct from standard accuracy. We introduce DrstiBench, a diagnostic benchmark built from 469 redistributable Creative Commons images of dense, culturally rich crowd scenes, each containing at least 6 individually localizable, attribute-varied instances of one class. Unlike prior benchmarks based on short, ordered rows with human annotations, DrstiBench targets natural, unordered crowds with a median of 12 and over 20 instances. It requires no per-instance attribute annotations. Our self-referential protocol uses the model's answer on an isolated crop as the reference for the same target in the full image. Disagreement indicates a binding failure without requiring human attribute labels. Across 10 open vision-language models spanning 7B to 34B parameters and four model families, binding error ranges from 9% to 55%. In nine of ten models, 77% to 91% of errors copy an attribute from another instance in the same image. The failure does not track model size: a 34B model is the weakest binder, while a 9B model ties for the best. The effect generalizes across garment type, pattern, and action, as well as model-authored questions. Attention analysis shows that during misbinding, visual attention still lands on the correct target, suggesting a readout rather than visual routing failure. A label-free LoRA readout adapter reduces held-out binding error from 45.9% to 16.5%. Dataset manifest, download script, and evaluation code are available at https://github.com/NoviceCoderInfinity/DrstiBench and https://huggingface.co/datasets/Anupam_Rawat-IITB/DrstiBench.",
+  "abstract_ja": "",
+  "authors": [
+    "Anupam Rawat",
+    "Aman Verma",
+    "Biplab Banerjee",
+    "Subhasis Chaudhuri"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/NoviceCoderInfinity/DrstiBench",
+  "hasCode": true,
+  "id": "arxiv-2612.49252",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "When an image contains several similar-looking instances of one class and a model is asked about one of them, it frequently answers with a property belonging to a different instance. We call this…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "DrstiBench: Right Look, Wrong Word: Does Readout Break Attribute Binding in Crowded Scenes?",
+  "url": "https://arxiv.org/abs/2612.49252",
+  "use_case": ""
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that corrective intervention actually produces, where the next VLA must resume control. We present ARMS (Alarm-triggered Routing with Matched Supervision), which couples bounded VLM-based recovery with matched counterfactual supervision to route frozen VLA policies. SAFER-accel combines SAFE and accel into a joint failure alarm. During execution, SAFER-accel detects impending failures and triggers Specific-Memory-Augmented-GPT (SMAG) recovery, which grounds numerical end-effector corrections in hierarchically retrieved demonstrations under a fixed GPT chunk budget. To select the next VLA, we train a dual-head gain router on repeated retain and switch continuations forked from identical post-recovery states, comparing candidates under the same recovery realization. Across 2,500 rollouts on RoboCasa365 and 2,000 on LIBERO-Pro, ARMS achieves 52.44% and 58.70% pooled success, respectively. It outperforms the strongest standalone VLA by 6.84 and 4.95 percentage points, and the initial-owner baselines by 12.40 and 12.55 points, respectively. A dual-arm humanoid deployment using progress-based post-recovery routing achieves 71.67% success across three real-world tasks, surpassing standalone $π_{0.5}$ and $π_0$ by 5.00 and 10.00 percentage points, respectively.",
+  "abstract_ja": "",
+  "authors": [
+    "Jianyu Chen",
+    "Chenyang Jiang",
+    "Junyu Long",
+    "Guoying Sun",
+    "Yandong Guo"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50263",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+  "url": "https://arxiv.org/abs/2612.50263",
+  "use_case": ""
+}

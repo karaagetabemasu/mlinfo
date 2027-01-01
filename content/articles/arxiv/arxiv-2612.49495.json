@@ -1,0 +1,33 @@
+{
+  "abstract": "Continuous diffusion language models, and the flow-map models distilled from them, compute all positions of a block of tokens jointly in a continuous state. The positions are coupled in the computation of the distributions, but the endpoint of a call of the network factorizes into one distribution per position, so the token chosen at one position leaves the distribution at every other unchanged. Distilled flow-map models are used as drafters in speculative decoding of autoregressive models and as few-step generators, and both uses are limited by this endpoint: in speculative decoding, all branches of the verification tree are therefore given the same children; in reward training, the policy remains a product over positions. We introduce state writing, an approach for conditioning the calls of a flow-map model on chosen tokens. It feeds chosen tokens back into the state and resets the remaining positions to noise, and the next call conditions on them: we prove that the optimal denoiser returns the exact conditional at every position, and a released flow-map model never trained on written tokens already exhibits this conditioning. In speculative decoding, a second call that writes no token adds no accepted tokens, whereas writing the prefixes of the verification tree achieves the highest speed-up, 6.5x on Qwen3-8B, with no training and no change to the output, and 7.0x with a fine-tuned 32-token drafter. In generation, the task's reward trains which positions to write, and four-call accuracy on hard Sudoku rises from 71.8% with the tuned sampler to 82.2%, against 68.8% when the same reward trains the endpoint.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhiqi Li",
+    "Yuchen Zhu",
+    "Fred Zhangzhi Peng",
+    "Duowen Chen",
+    "Molei Tao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49495",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Continuous diffusion language models, and the flow-map models distilled from them, compute all positions of a block of tokens jointly in a continuous state. The positions are coupled in the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+  "url": "https://arxiv.org/abs/2612.49495",
+  "use_case": ""
+}

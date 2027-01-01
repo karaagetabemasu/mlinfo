@@ -1,0 +1,27 @@
+{
+  "abstract": "Dataset generation, large-scale evaluation and parallel simulation need many motion plans per second rather than one fast plan. This technical report presents tenkai, an open-source sampling-based motion planner (SBMP) that solves large batches of problems on a single GPU, currently with RRT-Connect. tenkai compiles a robot model into robot-specific GPU kernels and assigns one warp to each problem, with warps taking problems from a shared queue. For example, on simple Panda problems, an RTX 5090 solves 2.2 million problems per second, about 160X the throughput of single-threaded VAMP. Code: https://github.com/HiroIshida/tenkai.",
+  "abstract_ja": "",
+  "authors": [
+    "Hirokazu Ishida"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/HiroIshida/tenkai",
+  "hasCode": true,
+  "id": "arxiv-2612.49310",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Dataset generation, large-scale evaluation and parallel simulation need many motion plans per second rather than one fast plan. This technical report presents tenkai, an open-source sampling-based…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "tenkai: Throughput-Oriented Batched Sampling-Based Motion Planning on GPUs",
+  "url": "https://arxiv.org/abs/2612.49310",
+  "use_case": ""
+}

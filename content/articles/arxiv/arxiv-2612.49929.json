@@ -1,0 +1,30 @@
+{
+  "abstract": "Labelling the product crops of shelf photographs raises two questions that accuracy curves do not answer: which crops should a person look at next, and when can the team stop? The list of stock-keeping units (SKUs) is not known in advance, and there is no labelled validation set. We describe a workflow used for this task in production and evaluate it on three datasets. A classifier is retrained after every batch of labels; a fixed gate on its top softmax probability and top-two margin flags crops for a person to label; and the fraction of the pool that is not flagged, the coverage, is shown after every round as the progress measure. Annotation ends when the gate is empty. On two exhaustively labelled benchmarks, coverage reaches 99.9% with 30% and 33% of the pool labelled; at that point 99.85% and 99.55% of the pool carries a correct label. Coverage differs from the fraction of correctly labelled crops by the gate's unflagged errors minus its unnecessary flags; the two can cancel while both are large. A coverage threshold tuned to leave at most 1% of one benchmark wrong does so on the other, where rules based on model agreement or batch accuracy do not, but leaves 1.8% wrong on a third pool made of crops that an earlier gate had flagged; a threshold of 0.999 leaves under 1% wrong in every run. The strictly empty gate is reached slowly and is not stable under retraining. Most remaining errors are also made by a fully supervised classifier, and a random audit of 100 machine-labelled crops often finds none. Two expectations were not borne out: mixing training crops with outlier images raises early accuracy on the larger pools but was not needed for the gate to empty where we ablated it, and no score among softmax, margin, energy and feature distance is consistently the best detector of crops needing a label. We release the code, one benchmark and the per-round logs of every run.",
+  "abstract_ja": "",
+  "authors": [
+    "Balakumaran Nandagopal"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49929",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Labelling the product crops of shelf photographs raises two questions that accuracy curves do not answer: which crops should a person look at next, and when can the team stop? The list of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "When Is Tagging Done? Coverage as a Progress and Stopping Signal for Annotating Retail Shelf Crops with an Unknown SKU List",
+  "url": "https://arxiv.org/abs/2612.49929",
+  "use_case": ""
+}

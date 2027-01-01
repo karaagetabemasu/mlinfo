@@ -1,0 +1,26 @@
+{
+  "abstract": "The maximal update parametrization ($μ$P) enables hyperparameter transfer from smaller to wider neural networks (Yang & Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $μ$P formulation uses the attention multiplier $1/n$---i.e., $q^{\\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $μ$P uniquely select $1/n$, whereas under the same stability criterion, $1/\\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $μ$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $μ$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $μ$-attention parametrization ($μ$AP) covers all multipliers $n^{-γ}$ with $0\\leγ\\le1$ and recovers $μ$P at $γ=1$. At $γ=1/2$, $μ$AP enables maximal feature learning as in $μ$P by reducing the scale of queries and keys. The generalized $μ$-Principle also recovers $μ$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.",
+  "abstract_ja": "",
+  "authors": [
+    "Tansheng Zhu",
+    "Jian Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50218",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "The maximal update parametrization ($μ$P) enables hyperparameter transfer from smaller to wider neural networks (Yang & Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+  "url": "https://arxiv.org/abs/2612.50218",
+  "use_case": ""
+}

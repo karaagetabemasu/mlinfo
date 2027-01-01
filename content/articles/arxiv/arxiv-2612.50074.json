@@ -1,0 +1,32 @@
+{
+  "abstract": "Cameras lose vehicles at night and in bad weather, whereas 4D imaging radar keeps measuring, but its sparse point cloud is not intuitive to a human. A camera view generated from radar could serve remote operators and camera-based models in an intuitive form, but only if its vehicles can be found, and we show that a generator can come much closer to the real image without rendering more detectable vehicles. We therefore make detectability a training objective: a radar-gated detector-consistency loss, used only in training, asks a frozen detector to find in the generated image the vehicles that the radar observed. We pair it with Radar2Cam, a generator that keeps height in a sparse 3D encoder, projects every active voxel onto camera-plane tokens with the sensor calibration and fuses the tokens per cell, with 28% of the parameters of a projected-raster U-Net. On a held-out, sequence-disjoint highway test of K-Radar, the loss raises the vehicle recall of a frozen evaluator from 0.067 to 0.113 for Radar2Cam and from 0.067 to 0.094 for the raster U-Net, also under a detector that shares no weight with training and at matched false positives. The gain is tied to the measured radar: recall with radar from another sequence is unchanged by the loss, and recall falls to 0.011 when only the radar points on the vehicles are removed. With the loss on both generators, Radar2Cam is far closer to the real image (LPIPS 0.315 versus 0.411) and reaches about twice the recall in the night sequence (0.179 versus 0.088), at similar recall by day.",
+  "abstract_ja": "",
+  "authors": [
+    "Yumin Han",
+    "Dong-Hee Paek"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50074",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Cameras lose vehicles at night and in bad weather, whereas 4D imaging radar keeps measuring, but its sparse point cloud is not intuitive to a human. A camera view generated from radar could serve…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Radar2Cam: 4D-Radar-to-Camera Image Generation with Detector Consistency and Camera-Plane Radar Tokens",
+  "url": "https://arxiv.org/abs/2612.50074",
+  "use_case": ""
+}

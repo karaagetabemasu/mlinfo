@@ -1,0 +1,35 @@
+{
+  "abstract": "Training-free video editors often turn subject-token cross-attention from a hand-picked block into a spatio-temporal mask restricting where generation may change. Probing video diffusion transformers across blocks, backbones, and model scales reveals this signal does not behave like a coherent mask; instead, it forms an unstable latent field that shatters into scattered spatial islands and shifts sharply between consecutive frames. Intuitive layer heuristics fail in opposite directions: FlowDirector's hand-picked extraction block is the most fragmented in the network, whereas the most coherent block is an unselective trap diffusing across much of the scene. This exposes a structural split. Spatial fragmentation and temporal jitter are repairable after extraction, whereas missing figure-ground separation cannot be recovered by any smoother and requires layer selection. Natural transplants from image editing also fail on video backbones because video self-attention graphs are nearly fully connected across blocks and the frame axis is homogeneous rather than directional. We propose MAFIC, a training-free mask-field calibration framework reading all signals from the editor's existing forward pass. MAFIC scores blocks by figure-ground separation under an area prior, merges spatial fragments via local attention-conductance diffusion guided by adjacent-token self-attention affinities, and aligns consecutive frames with zero-phase bidirectional exponential filtering. Across FiVE and TGVE-2023, MAFIC stabilizes edit masks on nearly every video, jointly improves spatial overlap and temporal stability over FlowDirector, reduces background leakage without degrading target synthesis, remains effective when external segmenters fail on source-absent inserted objects, and lets FlowDirector remove velocity averaging for substantial latency reduction while exceeding default mask quality on both axes.",
+  "abstract_ja": "",
+  "authors": [
+    "Tong Zhang",
+    "Yuxuan Cheng",
+    "Bangjie Yin",
+    "Bo Li",
+    "Yun Peng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50053",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Training-free video editors often turn subject-token cross-attention from a hand-picked block into a spatio-temporal mask restricting where generation may change. Probing video diffusion transformers…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "detection",
+      "generation"
+    ]
+  },
+  "title": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+  "url": "https://arxiv.org/abs/2612.50053",
+  "use_case": ""
+}

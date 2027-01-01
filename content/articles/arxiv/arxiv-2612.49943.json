@@ -1,0 +1,32 @@
+{
+  "abstract": "Scale drift remains a central challenge in long-horizon monocular 3D reconstruction, progressively distorting camera trajectories and scene geometry. Repeated global bundle adjustment (BA) can be costly for optimization-based systems, while streaming feed-forward methods may struggle to maintain a consistent scale reference from compressed or selectively retained historical information. To address these limitations, we introduce ConsCa, which uses context-aware scale estimation to provide a persistent scale reference for local motion optimization. Specifically, a recursive estimator reconciles predictions from a multi-view 3D foundation model (3DFM) across overlapping windows. It fuses same-view depth ratios from overlapping windows with sparse metric-depth observations tied to a common scale reference. In this recursive fusion, the estimator adapts its temporal scale prior to window overlap. It estimates each window's scale while accounting for uncertainty in both historical estimates and current observations, balancing local agreement with persistent scale anchoring. ConsCa then uses these window scale estimates to derive translation-magnitude constraints from camera centers predicted by the 3DFM. Together with relative rotations refined using RGB correspondences, these constraints guide joint optimization of poses and depths in local BA without global trajectory optimization. The optimized poses and consolidated, scale-aligned depths then support dense point-cloud reconstruction. Experiments demonstrate that ConsCa achieves the lowest average ATE RMSE on KITTI, VBR, and Kimera-Multi, which include trajectories longer than 1 km, with a 30.9\\% reduction relative to the second-best method on VBR. It also achieves the highest F1 scores across the four dense-reconstruction benchmarks in the main comparison.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaohan Lu",
+    "Haocheng Tang",
+    "Jiaqi Zhang",
+    "Chuanmin Jia",
+    "Siwei Ma"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49943",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Scale drift remains a central challenge in long-horizon monocular 3D reconstruction, progressively distorting camera trajectories and scene geometry. Repeated global bundle adjustment (BA) can be…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction",
+  "url": "https://arxiv.org/abs/2612.49943",
+  "use_case": ""
+}

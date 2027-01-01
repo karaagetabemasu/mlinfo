@@ -1,0 +1,33 @@
+{
+  "abstract": "Many pre-processing techniques for structured data carry conceptual meaning: they mitigate bias, preserve privacy, or estimate how an observation would look if one of its variables were changed. For text, images, or audio, such operations are hard to apply, because the relevant concepts are only implicitly present in the input and entangled with each other. We propose \\emph{modular latent-space operations} (MLOs), a pipeline that translates debiasing operations defined on structured data into the latent space of a pre-trained encoder for unstructured data. The MLO pipeline consists of the \\emph{reader} that first infers a structured state from a latent representation, second a user-defined \\emph{operator}, which transforms this state, and third the \\emph{renderer} that writes the transformed state back into the latent representation. The conceptual pre-processing thus entirely resides in an explicit operation that can be exchanged without retraining the encoder, the downstream model, or any module of the pipeline. While MLOs are agnostic to the data modality, we illustrate the pipeline on the task of counterfactual fairness in text-based algorithmic hiring. We study two renderer families, \\emph{minimal edits} and \\emph{constant-noise edits}, in a controlled simulation study, which separates the errors of reading, operating, and rendering. The data is sampled from a known structural causal model and incorporates LLM-generated CVs with ground-truth counterfactuals as a test target. Our results indicate that several renderer implementations generate realistic counterfactual representations that faithfully reproduce the target state, preserve unobserved features, and lead to fairer predictions.",
+  "abstract_ja": "",
+  "authors": [
+    "Leonhard Kestel",
+    "Philip Boustani",
+    "Ludwig Bothmann",
+    "Christoph Kern"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48342",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Many pre-processing techniques for structured data carry conceptual meaning: they mitigate bias, preserve privacy, or estimate how an observation would look if one of its variables were changed. For…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "tabular"
+    ],
+    "task": []
+  },
+  "title": "Debiasing Text Representations with Modular Latent-Space Operations",
+  "url": "https://arxiv.org/abs/2612.48342",
+  "use_case": ""
+}

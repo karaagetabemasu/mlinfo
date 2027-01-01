@@ -1,0 +1,32 @@
+{
+  "abstract": "Visual token compression makes video understanding more efficient by removing redundant visual tokens, but the overall accuracy typically reported in prior work reveals little about how much the model's answers still rely on visual evidence. We find that compression tends to narrow the gap in predictions and representations between a model given video and Blind, which is the same model evaluated without video, and call this tendency Blind Drift. With Blind Drift, overall accuracy can stay roughly the same as the compressed model gains correct answers from Blind and loses correct answers that video helped produce. To mitigate the issue, we propose V-Sense, a Visual Sensitivity-aware selector that retains the visual tokens important to the model's prediction before compression. V-Sense uses the full model's own answer to compute gradients, and distills these gradients with respect to per-token attention biases into a lightweight question-aware selector that runs ahead of the frozen Video-LLM. To evaluate how well compression preserves the meaningful visual tokens, we introduce MustSee, a benchmark built from existing video question-answer (QA) sets by keeping only the questions for which a model needs video to answer correctly. On both Qwen2.5-VL-7B and LLaVA-Video-7B, V-Sense achieves state-of-the-art performance at the same token budgets across various video QA and temporal grounding benchmarks, and outperforms the strongest prior method by more than 4% on MustSee.",
+  "abstract_ja": "",
+  "authors": [
+    "Kanghee Lee",
+    "JaeHyeong Bae",
+    "Seungmin Park",
+    "Seungjin Jung",
+    "Jongwon Choi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50011",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Visual token compression makes video understanding more efficient by removing redundant visual tokens, but the overall accuracy typically reported in prior work reveals little about how much the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing",
+  "url": "https://arxiv.org/abs/2612.50011",
+  "use_case": ""
+}

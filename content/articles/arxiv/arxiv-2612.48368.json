@@ -1,0 +1,35 @@
+{
+  "abstract": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no direct assessment of intermediate denoising states. Moreover, optimizing a single sparse reward can compromise other aspects of generation quality. Prior methods mitigate this through additional reward models or regularization, increasing the computational cost. We introduce FlowMentor, a framework for T2I post-training that unifies RL and on-policy distillation (OPD) through a single latent generative critic, termed the Mentor. We adapt a pretrained flow-matching model into a dense discriminative evaluator for RL while preserving its generative capabilities to serve as a teacher for OPD. The Mentor is jointly optimized for image-text alignment and flow matching using a small set of high-quality image-text pairs and graded compositional negatives. During policy optimization, it provides dense alignment rewards and denoising targets directly in the policy's latent space. Ablations show that OPD alone approaches the Mentor's performance, while RL alone surpasses it in compositional alignment but degrades visual quality. Joint training accelerates learning and improves alignment while preserving visual quality. These gains scale to larger generators and increasingly complex compositions. FlowMentor with SD3.5-M outperforms prior RL and distillation methods across three benchmarks, while reducing policy training costs by over $10\\times$ compared with multi-reward and multi-teacher approaches. On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art among open-weight models.",
+  "abstract_ja": "",
+  "authors": [
+    "Zeeshan Khan",
+    "Xin Yu",
+    "Shizhe Chen",
+    "Cordelia Schmid"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48368",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
+  "url": "https://arxiv.org/abs/2612.48368",
+  "use_case": ""
+}

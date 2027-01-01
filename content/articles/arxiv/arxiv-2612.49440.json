@@ -1,0 +1,28 @@
+{
+  "abstract": "Predictive coding (PC) offers a biologically motivated neural network training alternative to gradient backpropagation (BP) through local prediction errors. However, the output loss can only influence one additional layer per PC update, hindering its effect on layers near the input and slowing training convergence as network depth grows. We observe that network blocks can be represented as a sequence of nodes on a grid along network depth, and that coarsening this grid allows a single PC update to span multiple blocks. Building on this insight, we propose GridPC, a multigrid framework for efficiently training deep networks with predictive coding. We formulate the training problem using an augmented Lagrangian and compute its dual update through multigrid credit assignment, where the solution to each coarse-grid approximation initializes the solution on the next finer grid, allowing credit to reach blocks near the input in substantially fewer steps. To accelerate coarse-grid updates and prolongation, we further introduce first-order credit transfer, which uses a single local derivative evaluation to approximate the chain of Jacobian multiplications governing credit transfer across network blocks. Together, these designs enable scalable neural network training with an accuracy comparable to BP. To our knowledge, GridPC is the first to scale predictive coding to 50-layer networks on ImageNet-1K, achieving accuracy within 1 percentage point of backpropagation while requiring up to $3.9\\times$ the training time.",
+  "abstract_ja": "",
+  "authors": [
+    "Muquan Yu",
+    "Yizhou Yu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49440",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Predictive coding (PC) offers a biologically motivated neural network training alternative to gradient backpropagation (BP) through local prediction errors. However, the output loss can only…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "GridPC: Scalable Predictive Coding via Multigrid Credit Assignment",
+  "url": "https://arxiv.org/abs/2612.49440",
+  "use_case": ""
+}

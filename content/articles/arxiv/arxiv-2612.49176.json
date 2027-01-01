@@ -1,0 +1,31 @@
+{
+  "abstract": "Generalized zero-shot learning progress is assessed on one fixed split meant to exclude ImageNet-1K classes, so protocol limitations shape how gains are interpreted. Yet top methods differ narrowly over very few unseen classes (10 on AWA2), and 24 of 26 audited codebases pick checkpoints using the test-set harmonic mean. We ask how reliable comparisons are when unseen classes rotate with selection separated from testing and whether ImageNet-1K overlap affects accuracy or rankings. We propose CS2CV, a nested cross-validation testing every class once as unseen and picking checkpoints on inner validation, and compare 22 inductive methods on AWA2, CUB, and SUN using bootstrap bands. Test-based checkpoint selection inflates scores unevenly and can flip close point-estimate rankings. Even with rotation, most top-five pairs separate on SUN, few on CUB, and none on AWA2. On AWA2 and CUB, the limit is the unseen-class count, not the test images. Overlapping classes score higher when seen (CUB, SUN) without clear unseen gains; masking them leaves those rankings unchanged, though pretraining effects remain possible. Comparisons should report validation-selected scores, unseen class counts, and paired confidence bands. These findings also inform zero-shot evaluation in foundation models, where pretraining and test categories overlap.",
+  "abstract_ja": "",
+  "authors": [
+    "J. J. Herrera-Aranda",
+    "G. Gomez-Trenado",
+    "Zihan Ye",
+    "Shreyank N. Gowda",
+    "I. Triguero"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49176",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Generalized zero-shot learning progress is assessed on one fixed split meant to exclude ImageNet-1K classes, so protocol limitations shape how gains are interpreted. Yet top methods differ narrowly…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Every Class Unseen Once: Nested Cross-Validation in Model Selection for Benchmarking Generalized Zero-Shot Learning",
+  "url": "https://arxiv.org/abs/2612.49176",
+  "use_case": ""
+}
