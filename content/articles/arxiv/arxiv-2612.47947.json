@@ -1,0 +1,30 @@
+{
+  "abstract": "Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success. We present OpenMotion, an open framework for building, reusing and evaluating legged controllers under common test conditions. For analytical feedback, model-based optimization, reinforcement learning and motion imitation, OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories. We used OpenMotion to evaluate walking policies in 4,500 simulation trials across 6 tasks on 8 bipeds. On Unitree G1, two policies shared the same steering rule, yet the policy with the higher overall completion rate completed fewer trials on rough terrain. To identify training choices suited to different tasks, we varied the training budget and sensing for velocity control and the prediction horizon for whole-body tracking on G1. On a walking sequence, extending the policy horizon reduced the root mean square error in joint angles by 74.5%. From these comparisons we derived reference training configurations for velocity control and motion tracking. We reused the tracking configuration to train a separate policy for each of 6 motions, including turns, crouches and jogging, and G1 completed all test trials on each motion. These findings support selecting controllers by task and reusing training settings across motions.",
+  "abstract_ja": "",
+  "authors": [
+    "Philip Niu",
+    "Xiaofeng Han",
+    "Sylvie Pan",
+    "Yang Wang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47947",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
+  "url": "https://arxiv.org/abs/2612.47947",
+  "use_case": ""
+}

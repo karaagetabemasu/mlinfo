@@ -1,0 +1,31 @@
+{
+  "abstract": "Articulated characters continually change pose as they interact with one another and their surroundings. To keep these interactions plausible, a system must tell when surfaces meet and how they should move apart. Collision and contact queries need that information quickly. A signed distance field reports both distance to a surface and which side a point lies on, but a skinned rig defines a deforming surface rather than providing these quantities directly. Mesh queries must re-skin it and update a bounding volume hierarchy (BVH) every frame, while learned body fields require motion-capture training data or posed runtime meshes. We present RigSDF, which learns a real-time signed distance field for a skinned articulated rig using only the rig itself as supervision. We sample training poses within per-joint angle intervals; the posed rig mesh supplies distance labels for each sampled pose, without 3D scans, registrations, or motion capture. At inference, RigSDF queries the field directly from shape and pose without a mesh or tree rebuild. Pose-dependent weights fold into compact part networks once per pose, and predicted part boxes skip most part evaluations across a 64-joint human body, a biped, and a quadruped. Compared with VolumetricSMPL , trained on the same parts and training poses, RigSDF improves near-surface distance and gradient accuracy. For batched uniform distance queries, it also runs faster than VolumetricSMPL and a GPU BVH. We demonstrate its use in grasping, self-penetration resolution, and cloth draping.",
+  "abstract_ja": "",
+  "authors": [
+    "Hunor Laczkó",
+    "Meysam Madadi",
+    "Sergio Escalera",
+    "Hugo Bertiche Argila",
+    "Thabo Beeler"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48117",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Articulated characters continually change pose as they interact with one another and their surroundings. To keep these interactions plausible, a system must tell when surfaces meet and how they…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs",
+  "url": "https://arxiv.org/abs/2612.48117",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Computing discrete convolution on a point cloud is a core operation in point-based networks. But its practical performance is limited by memory traffic and GPU under-utilization rather than computation. Standard implementations fragment the operator into separate neighborhood-aggregation, kernel-weighting, and linear-projection stages, materializing every intermediate tensor in global memory and relying on atomic operations during backpropagation. We address these bottlenecks with three optimizations: (1) a fused kernel pipeline that combines all PointConv stages, staging intermediates in on-chip shared memory; (2) an inverse KNN index mapping that precomputes, for each input point, the output points that reference it, turning the atomic gradient scatter from the backward pass into a conflict-free gather; and (3) tensorized computation via CUTLASS batched GEMMs. On an NVIDIA H100, evaluated on point clouds of up to 400,000 points, our approach achieves up to 1.9x faster forward and 1.6x faster backward execution than unfused baselines (1.8x at the kernel level in both passes), while sustaining full kernel occupancy and reducing backward-pass DRAM traffic by 15%. These improvements enable scalable, high-performance point cloud learning for demanding 3D perception workloads.",
+  "abstract_ja": "",
+  "authors": [
+    "Logeswaran Sivakumar",
+    "Stefan Lee",
+    "Li Fuxin"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45445",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Computing discrete convolution on a point cloud is a core operation in point-based networks. But its practical performance is limited by memory traffic and GPU under-utilization rather than…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Fused PointConv: High-Performance Point Cloud Processing via Kernel Fusion and Inverse KNN Index Mapping",
+  "url": "https://arxiv.org/abs/2612.45445",
+  "use_case": ""
+}

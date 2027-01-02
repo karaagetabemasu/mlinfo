@@ -1,0 +1,29 @@
+{
+  "abstract": "Microscaled 4-bit weight and activation quantization (W4A4) accelerates LLM inference, but maintaining accuracy at such low precision remains challenging. Activation quantization is a major source of this degradation, yet its effects on training dynamics remain underexplored. In this work, we show that this accuracy gap stems partly from optimization bias in the backward approximation, rather than solely from the limitations of low-bit representation. We consistently observe sustained growth in activation magnitudes and Pre-FFN RMSNorm weights during standard MXFP4 W4A4 quantization-aware training (QAT), a pattern that impairs optimization and is absent when activations remain unquantized. We trace this behavior to the conventional straight-through estimator (STE) used for activation quantization, which ignores the gradient contribution from each group's scale and biases gradients reaching the preceding RMSNorm. We propose TetraBack to restore this missing gradient contribution without modifying forward computation. Our method curbs the abnormal growth of activation magnitudes and RMSNorm weights, consistently improves performance across 3B-94B MoE models, and reduces the loss gap induced by activation quantization by up to 41%.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuxiang Chen",
+    "Pengle Zhang",
+    "Weiyu Huang",
+    "Damai Dai",
+    "Zhenda Xie"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45839",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Microscaled 4-bit weight and activation quantization (W4A4) accelerates LLM inference, but maintaining accuracy at such low precision remains challenging. Activation quantization is a major source of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+  "url": "https://arxiv.org/abs/2612.45839",
+  "use_case": ""
+}

@@ -1,0 +1,34 @@
+{
+  "abstract": "UAV visual place recognition (VPR) supports GNSS denied navigation by matching an aerial query image to a georeferenced map, but changes in viewpoint, appearance, and especially scale often make a single full-image match ambiguous. We address these limitations with S$^2$VPR, a backbone-agnostic inference framework for UAV VPR that requires no additional training. Instead of representing the full query with a single descriptor, S$^2$VPR converts it into a pseudo sequence of overlapping crops and uses a frozen VPR backbone to extract a descriptor from each crop and map image. Similarities between crop and map descriptors provide measurement likelihoods, while the known displacements between crop centers define deterministic ground plane motion for Monte Carlo localization over the full map. Across eleven general VPR backbones, S$^2$VPR improves mean R@1 by 20.58 and 10.41 percentage points on MHFlight and AnyVisLoc, respectively. With only one map scale per dataset, it exceeds multiscale map single image retrieval by 11.37 and 6.26 points while reducing the respective map stores by 92.86% and 70.65%. These results establish S$^2$VPR as a general framework for aerial VPR across diverse backbones and map configurations.",
+  "abstract_ja": "",
+  "authors": [
+    "Yongzhao Sun",
+    "Mengfan He",
+    "Xingyu Shao",
+    "Minglei Li",
+    "Chunyu Li"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48060",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "UAV visual place recognition (VPR) supports GNSS denied navigation by matching an aerial query image to a georeferenced map, but changes in viewpoint, appearance, and especially scale often make a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "S$^2$VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference",
+  "url": "https://arxiv.org/abs/2612.48060",
+  "use_case": ""
+}

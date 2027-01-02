@@ -1,0 +1,31 @@
+{
+  "abstract": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect argument values. We present an argument-level diagnostic study that separates these sources of failure and examines what improvements in accuracy actually repair. Across 25 models, schema enforcement removes nearly all structural failures, yet substantial argument errors remain. Our parameter-level attribution across eight models shows that 83% of diagnosable schema-valid failures contain incorrect values. To further investigate these failures, we conduct a case study on Llama-3.1-8B-Instruct, examining whether upcoming value errors are predictable and whether activation steering repairs them. Value correctness is predictable before generation, but this signal generalizes poorly across argument structures. Steering improves aggregate argument accuracy, but type repairs account for the net gain, with no improvement in value failures. These findings identify incorrect values as the dominant residual failure and demonstrate why argument-level attribution is needed to distinguish structural improvements from semantic repair. Together, this analysis contributes an argument-level diagnostic framework that localizes dominant argument error types and guides methods toward reliable tool use.",
+  "abstract_ja": "",
+  "authors": [
+    "Akiharu Esashi",
+    "Pawissanutt Lertpongrujikorn",
+    "Mohsen Amini Salehi"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41743",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+  "url": "https://arxiv.org/abs/2612.41743",
+  "use_case": ""
+}

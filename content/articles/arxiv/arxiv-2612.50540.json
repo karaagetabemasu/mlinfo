@@ -1,0 +1,25 @@
+{
+  "abstract": "Reasoning models spend many tokens on chain-of-thought, which raises inference cost. Several length-aware variants of GRPO center the length signal, so long but correct traces receive a negative advantage. We observe that under strong compression such a rule loses accuracy: with the literal L-GRPO formula, MATH-500 accuracy falls from 90.2% to 70.8% between 150 and 200 episodes. We propose BB-GRPO, which adds a non-negative, non-centered brevity bonus to the advantage of correct traces including in groups that also contain incorrect ones, proportional to how much shorter a trace is than the longest correct trace in its group; a single coefficient weights the bonus. The bonus and the policy loss are computed on reasoning tokens only, which reduces the number of tokens in each update. With Qwen3.5-4B and LoRA under an 8,192-token budget, BB-GRPO increases MATH-500 accuracy from 50.0% to 91.6-93.2% and cuts the median reasoning length from 7,475 to 508-534 tokens in two runs, without degradation over the same training budget. In the same protocol, it is 2.7x shorter and 2.6-4.2 points more accurate than the DDCA rule, and matches or exceeds the best checkpoints of L-GRPO and of the SCA think rule, both of which lose accuracy by the end of the same training budget.",
+  "abstract_ja": "",
+  "authors": [
+    "Anar Lavrenov"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50540",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Reasoning models spend many tokens on chain-of-thought, which raises inference cost. Several length-aware variants of GRPO center the length signal, so long but correct traces receive a negative…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "BB-GRPO: An Uncentered Brevity Bonus for Chain-of-Thought Compression",
+  "url": "https://arxiv.org/abs/2612.50540",
+  "use_case": ""
+}

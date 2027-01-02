@@ -1,0 +1,31 @@
+{
+  "abstract": "Robot-use agents (RUAs) express task knowledge as editable programs, but they lack a reliable way to anticipate and verify the physical consequences of their actions. As a result, they either keep a large language model (LLM) in the loop throughout execution, which is costly, or deploy frozen programs that can recover only from failures foreseen in advance. We argue that an agent should think only when its program can no longer proceed reliably, which requires evaluating each action both before and after execution. The key challenge is to establish a unified 4D physical representation in which the predicted and the actual outcomes can be evaluated under the same physical criteria. We present E5prit, a 4D-aware RUA framework that addresses this challenge with a 4D world action model (WAM). The 4D WAM jointly generates an action and predicts the resulting 4D state of the scene, in the same metric space as the actual state reached after execution. On this shared representation, we define the 4D contract, a set of physical criteria that each step of the program must satisfy. A Critic checks the contract on the predicted outcome before execution and on the actual outcome afterward, which allows the agent to reject actions likely to fail and to identify both execution failures and prediction errors. The LLM is thus invoked only when the program cannot resolve a violation on its own. These violations further drive recursive self-improvement (RSI), through which E5prit turns the experience gained from task execution into reusable skills and knowledge across episodes and tasks. Both with and without RSI, E5prit achieves state-of-the-art performance on RoboDojo. Project page: https://e5prit.github.io.",
+  "abstract_ja": "",
+  "authors": [
+    "Lingwei Dang",
+    "Yang Liu",
+    "Hanzhang Tu",
+    "Tianshun Han",
+    "Zhenhao Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43366",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Robot-use agents (RUAs) express task knowledge as editable programs, but they lack a reliable way to anticipate and verify the physical consequences of their actions. As a result, they either keep a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents",
+  "url": "https://arxiv.org/abs/2612.43366",
+  "use_case": ""
+}

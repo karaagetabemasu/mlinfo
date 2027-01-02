@@ -1,0 +1,30 @@
+{
+  "abstract": "We present LaminaFuse, a training-free method for combining color (RGB) and near-infrared (NIR) images to estimate depth at night, even when a robot's lamp overexposes nearby surfaces. The lamp reveals texture in the dark. Yet in 28% of the cases we tested, fusing RGB and NIR gave worse stereo depth than either input alone. We find that fusion also transfers broad variations in NIR brightness that can differ between views of the same surface. We separate this smooth component, the base, from local detail and derive how the share of NIR in the base affects the displacement of a match. The best share depends on the spatial scale of the brightness change as well as on its strength, and a search on images with known disturbances confirms the predicted shares. At night, however, a robot does not know the disturbance in advance, and a strong one can make any fixed share of NIR in the base costly. LaminaFuse therefore takes the base from RGB and the detail from both bands or from a fusion network. Which of the two inputs gives better depth depends on the scene and can change within seconds. Used alone, LaminaFuse has a lower mean stereo error than the better input in all three test sets, with no need to switch between them. After a fusion network, it lowers the mean error in 137 of 140 combinations of fusion network, stereo network, and test set. Across ten fusion networks, it reduces the depth error of 3D reconstructions by 26 to 46%.",
+  "abstract_ja": "",
+  "authors": [
+    "Daerhan Jianati",
+    "Guoyu Lu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48091",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "We present LaminaFuse, a training-free method for combining color (RGB) and near-infrared (NIR) images to estimate depth at night, even when a robot's lamp overexposes nearby surfaces. The lamp…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure",
+  "url": "https://arxiv.org/abs/2612.48091",
+  "use_case": ""
+}

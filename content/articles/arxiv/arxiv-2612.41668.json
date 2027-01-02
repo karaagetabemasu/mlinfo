@@ -1,0 +1,31 @@
+{
+  "abstract": "Large language model (LLM) inference serving systems adapt GPU kernels to batch size for performance. These choices can change floating-point reduction orders, causing identical prompts to produce different outputs across batch sizes and positions. This batch variance undermines reproducibility and stability during both inference and training. In this paper, we present Goyo, a system that ensures batch invariance when serving an LLM, i.e., the same outputs for the same input prompts irrespective of the batch size. While existing systems achieve batch invariance by sacrificing performance, Goyo ensures batch invariance with only small overheads over batch-variant state-of-the-art serving systems. Goyo achieves batch invariance by fixing numerical reduction orders while retaining fast GPU kernel execution. It has an offline phase that selects the maximum number of reduction splits from small batch sizes and runtime kernels that use this maximum split count for higher batch sizes, thus ensuring the same reduction order for all batch sizes. It provides efficient batch-invariant kernels for three important operations: Generalized Matrix Multiplication, Attention, and AllReduce, which collectively account for most of the end-to-end execution time. In our evaluation on NVIDIA H200 GPUs and Qwen3 models, Goyo produced bitwise-identical token outputs across all evaluated batch sizes while retaining at least 89% of vLLM's inference throughput. In an fp8 reinforcement-learning post-training scenario, Goyo ensures that there are no mismatches between training and rollout inference, achieving quality comparable to bf16 with 3% faster training.",
+  "abstract_ja": "",
+  "authors": [
+    "Seongyeon Park",
+    "Sebastian Burckhardt",
+    "Tyler Sorensen",
+    "Jinho Lee",
+    "Abhinav Jangda"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41668",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Large language model (LLM) inference serving systems adapt GPU kernels to batch size for performance. These choices can change floating-point reduction orders, causing identical prompts to produce…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+  "url": "https://arxiv.org/abs/2612.41668",
+  "use_case": ""
+}

@@ -1,0 +1,36 @@
+{
+  "abstract": "Vision-language models (VLMs) excel at reasoning yet struggle with centimeter-accurate 3D measurement from 2D views. Investigating this gap, we uncover an overlooked root cause: classical 3D segmentation tools optimize human-facing overlap (mIoU) rather than agent consumption, inducing three systematic failures---the \\emph{Box-and-Blob Tax}, the \\emph{1\\%-Outlier Crash} (with real-world \\emph{mIoU--metrology decoupling}), and \\emph{Blind-Trust Execution}. Inspired by how humans achieve metric precision using verifiable \\emph{instruments}, we propose an agent-centric 3D metrology paradigm and realize it in Vernier3D, a training-free layer combining floater-trimmed surface datums with calibrated intervals (ASDD), five analytical instruments (PVMI), and Parallax-Optimal Visual-Witness Verification for frozen 2D VLMs. Across RGB-D, SplatSeg-360 3DGS/2DGS, and LiDAR, this paradigm mitigates all three failures: lifting 5/5 real 3DGS segmentors by +12.0\\,pp over \\texttt{SOR+Q-OBB} ($15.9\\times$ faster), cutting ScanNet chair-seat MAE to 1.52\\,cm (91.7\\% all-5-PVMI VLM), raising frozen VLMs on VSI-Bench to 90.1\\% (+12.5--56.1\\,pp over prior 3D agents), and lifting real-photo audit BalAcc to 85.0\\%--86.7\\%. Despite remaining limits in scale, recall, and compact-VLM auditing, this work motivates metrology-first 3D agent interfaces.",
+  "abstract_ja": "",
+  "authors": [
+    "Wentao Sun",
+    "Yiping Chen",
+    "Zhengsen Xu",
+    "John S. Zelek",
+    "Jonathan Li"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45964",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Vision-language models (VLMs) excel at reasoning yet struggle with centimeter-accurate 3D measurement from 2D views. Investigating this gap, we uncover an overlooked root cause: classical 3D…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Vernier3D: Beyond Human-Centric 3D Segmentation Toward Agent-Centric 3D Metrology",
+  "url": "https://arxiv.org/abs/2612.45964",
+  "use_case": ""
+}

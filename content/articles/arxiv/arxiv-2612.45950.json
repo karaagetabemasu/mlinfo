@@ -1,0 +1,36 @@
+{
+  "abstract": "World-action models couple visual prediction and action generation through mixed video-action attention. We study two design choices governing this interaction: visual-token visibility and action-side positional encoding. Comparing the action-only, joint denoising (Joint), and inverse dynamics (IDM) training-inference conditioning paradigms, we find that access to noisy or denoised future tokens improves OOD robustness over observation-only conditioning. Matched masking and Gaussian future-value corruption further cause all evaluated future-aware variants to collapse when future-token access is blocked or replaced by noise, while removing direct observation access largely preserves performance. Together, these results establish functional dependence on predicted futures and their learned value representations under distribution shift. Beyond which visual tokens are visible, this reliance on spatiotemporal context makes positional alignment between action queries and the 3D video grid critical. Yet heterogeneous 1D action and 3D video RoPE does not guarantee cross-modal relative-position equivariance, motivating 3D Action RoPE in a shared rotary basis. By reshaping spatial attention over visual tokens, properly aligned 3D Action RoPE outperforms 1D RoPE in both Joint and IDM, achieving success rates of up to 99.0% on LIBERO, 70.6% on LIBERO-Plus, and 92.3% on RoboTwin 2.0.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiahao Li",
+    "Tinghe Ding",
+    "He Wang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45950",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "World-action models couple visual prediction and action generation through mixed video-action attention. We study two design choices governing this interaction: visual-token visibility and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "generation",
+      "anomaly-detection"
+    ]
+  },
+  "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+  "url": "https://arxiv.org/abs/2612.45950",
+  "use_case": ""
+}

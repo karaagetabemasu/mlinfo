@@ -1,0 +1,34 @@
+{
+  "abstract": "One-pass speech synthesis requires coordinating thousands of acoustic predictions without autoregressive decoding or iterative refinement. Training such models is equally difficult because timing and pronunciation variations across valid readings obscure which codec tokens cause a misread word. We introduce PACT-TTS, which uses word alignment for both parallel generation and fine-grained credit assignment. Predicted word boundaries establish a shared timeline across frames and codebooks while locating misread words in the model's own speech. We compare matched local edits of equal size and learn from replacements that uniquely restore the intended word. We then distill the corrected model's iterative block predictions so the one-pass model generates each word jointly with its acoustic context. Across four English benchmarks, PACT-TTS achieves the lowest latency among 19 systems, synthesizing four to five minutes of speech in under a second and running up to 412 times faster than autoregressive baselines while maintaining competitive intelligibility and predicted naturalness.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenxu Jia",
+    "Zihan Zhang",
+    "Dongjie Fu",
+    "Xize Cheng",
+    "Yongbo He"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43749",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "audio-gen",
+  "summary": "One-pass speech synthesis requires coordinating thousands of acoustic predictions without autoregressive decoding or iterative refinement. Training such models is equally difficult because timing and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "audio"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis",
+  "url": "https://arxiv.org/abs/2612.43749",
+  "use_case": ""
+}

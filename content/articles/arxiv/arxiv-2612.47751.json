@@ -1,0 +1,35 @@
+{
+  "abstract": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision (PreDSS), which allocates samples to pairs of ground-truth and initial predicted classes. The total weight of each stratum is proportional to its area. Within each stratum, we order local groups by their initial classification margins and rotate the sampled locations across visits. To compute the loss, we add the change in scores at each sampled pixel to the mean initial scores of nearby pixels in the same stratum. We adapt the Encoder-only Mask Transformer (EoMT) on 16 fully annotated CamVid frames per run, using 256 loss terms per image. After 192 updates, mean intersection over union (mIoU) reaches 78.52% on the validation video and 69.81% on a held-out video, exceeding class stratification by 0.27 and 0.34 percentage points, respectively. With sample locations and weights fixed, changing the scores used in the loss improves mIoU by about 0.12 percentage points on each video.",
+  "abstract_ja": "",
+  "authors": [
+    "Yi Liu",
+    "Delin Qu",
+    "Taofei Jiang",
+    "Jing Jin",
+    "Jie Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47751",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "classification",
+      "segmentation"
+    ]
+  },
+  "title": "Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models",
+  "url": "https://arxiv.org/abs/2612.47751",
+  "use_case": ""
+}

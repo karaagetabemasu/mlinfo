@@ -1,0 +1,35 @@
+{
+  "abstract": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\textbf{\\ours{}}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues, \\ours{} resamples random masks at each denoising step and replaces KV dropping with \\emph{unbiased historical value dropout}. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forcing, Causal Forcing, and LongLive, \\ours{} consistently improves visual quality, motion dynamics, and temporal stability at 60- and 240-second horizons, while reducing per-chunk inference latency by 11.1\\%.",
+  "abstract_ja": "",
+  "authors": [
+    "Zanwei Zhou",
+    "Yizhen Zhang",
+    "Xijun Wang",
+    "Xiaobo Shu",
+    "Ziheng Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49296",
+  "likes_count": 9,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+  "url": "https://arxiv.org/abs/2612.49296",
+  "use_case": ""
+}

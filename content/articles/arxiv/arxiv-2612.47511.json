@@ -1,0 +1,27 @@
+{
+  "abstract": "Fifteen years after it was recorded, KITTI still ranks odometry methods, with top ones fighting for hundredths of a percent. This work shows that its data carry small systematic errors that are larger than those differences, and we give a correction for each. (1) The azimuth that its LiDAR reports is off by about 0.035 deg. We read it from the clouds alone, in streets driven in both directions, and find the same value twenty months later in KITTI-360, which was recorded with the same LiDAR. (2) The published rotation between the GPS/INS and the LiDAR is off by about 0.3 deg in yaw. (3) The ground truth projects the coordinates of an ellipsoid as if the Earth were a sphere, so its distances are 0.19% short from east to west and 0.10% long from north to south. (4) Where the receiver lacked RTK corrections, the ground truth jumps. (5) The motion compensation of the published scans takes a whole number of GPS/INS samples, which adds noise. We prove a law for the first: an azimuth error turns the estimate by that error for every mean range of the points traveled, and only its once-per-turn term along the direction of travel does. The law predicts 25 to 30 deg/km per degree from single sweeps; seven odometry methods, with and without an IMU, give 19 to 27. Correcting the azimuth removes 30% of their absolute position error (geometric mean of 51 runs), and the opposite correction increases it by 60%. The errors partly hide each other: with the azimuth alone, the score of the benchmark gets worse. With the first three corrected, the translation error of four methods falls from 0.44-0.57% to 0.34-0.50%, and from 0.32-0.40% to 0.16-0.29% where the receiver estimates less than 10 cm of error. We release the corrections and the tools.",
+  "abstract_ja": "",
+  "authors": [
+    "José Luis Blanco-Claraco"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47511",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Fifteen years after it was recorded, KITTI still ranks odometry methods, with top ones fighting for hundredths of a percent. This work shows that its data carry small systematic errors that are…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "When Two Wrongs Almost Make a Right: Systematic Errors in the KITTI Odometry Benchmark",
+  "url": "https://arxiv.org/abs/2612.47511",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Region-mixing augmentation, including CutMix, Copy-Paste, and LesionMix, transfers annotated local content across cases. In retinal optical coherence tomography (OCT), however, lesions occur in specific layer compartments and may displace several neighboring interfaces. Direct transfer can therefore produce samples in which the lesion appearance, layer boundaries, and lesion mask no longer describe the same anatomy. We present RetinaMorph, a structure-first framework that treats OCT lesion augmentation as the coupled construction of lesion-conditioned anatomy and its matched local observation. In real cases, RetinaMorph compares the observed retinal boundaries with their estimated positions in the absence of the lesion. The differences reveal how neighboring boundaries move together. RetinaMorph adapts these displacement patterns to the lesion shape and local layer configuration. It aligns normal OCT texture with the resulting anatomy and uses a same-class reference to guide local diffusion within the editable support. The resulting OCT image, complete layer labels, and lesion mask therefore share the same anatomical configuration. On DukeDME and Aier-AMD, RetinaMorph achieves the lowest thickness-distribution distance with zero observed boundary-order violations. It also achieves the best mean performance across all four segmentation metrics on both datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Yue Zhang",
+    "Xiaoming Liu",
+    "Yicheng Qi",
+    "Jinxin Liang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45770",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Region-mixing augmentation, including CutMix, Copy-Paste, and LesionMix, transfers annotated local content across cases. In retinal optical coherence tomography (OCT), however, lesions occur in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Beyond Region Mixing: RetinaMorph for Constraint-Preserving Lesion Augmentation in Retinal OCT",
+  "url": "https://arxiv.org/abs/2612.45770",
+  "use_case": ""
+}

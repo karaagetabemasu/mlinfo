@@ -1,0 +1,25 @@
+{
+  "abstract": "A learner predicts every round but can wait for only one loss vector at a time. After each prediction, a service compares the same random cutoff with two quantities: today's delay and a known count of earlier rounds whose delays have not expired, whether requested or not. Moving the second answer from just before to just after the request decision changes minimax regret from \\(Θ(\\sqrt T)\\) to \\(Θ(\\sqrt{T(1+s)})\\). This holds for two experts, total delay at most \\(T\\), positive delays in at most \\(s\\) dyadic ranges, and cutoffs drawn independently with tail \\(1/(1+k)\\) at integers \\(k\\ge0\\). One input distribution witnesses both rates for each \\(T,s\\). Which rounds count matters when a few waits are very long. If only rounds within their age limits count and both answers come early, one policy guarantees \\(O(|S|+\\sqrt{(T+D_{\\bar S})\\ln K})\\) for every set \\(S\\) without knowing \\(S\\) or \\(T\\). Here \\(K\\) is the number of experts and \\(D_{\\bar S}\\) counts waiting time outside \\(S\\) within the horizon. On streams where at most \\(\\sqrt T\\) exceptions leave \\(D_{\\bar S}\\le T\\), counting \\emph{all} unexpired rounds instead costs \\(Θ(\\sqrt{T\\log(2T)})\\) for two experts even with both answers early.",
+  "abstract_ja": "",
+  "authors": [
+    "Chen Jia"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47656",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A learner predicts every round but can wait for only one loss vector at a time. After each prediction, a service compares the same random cutoff with two quantities: today's delay and a known count…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "One Slot for Delayed Expert Feedback: Calibrating Requests with Duration Signals",
+  "url": "https://arxiv.org/abs/2612.47656",
+  "use_case": ""
+}

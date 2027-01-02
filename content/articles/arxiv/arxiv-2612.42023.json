@@ -1,0 +1,31 @@
+{
+  "abstract": "Interactive autoregressive video generation requires balancing prompt responsiveness with temporal consistency. Retaining the key-value (KV) cache can hinder adaptation to a new prompt, whereas clearing it can disrupt visual continuity. Existing cache management strategies primarily focus on compressing or selectively retaining historical information. However, the roles of different memory sources in video generation remain poorly understood. By analyzing attention outputs across heads and denoising steps, we uncover a spectral division of labor among memory sources. Persistent sink memory primarily provides low-frequency information that supports global structure, whereas recent memory contributes relatively more high-frequency details that help maintain local continuity. Attention to the current block increases with motion magnitude. Motivated by these findings, we propose SpectralMemory, a training-free method that selectively attenuates high-frequency components in persistent sink values and low-frequency components in pre-switch short-term memory. The attenuation strength adapts to the semantic distance between prompts. We further introduce ARIS-256, a dedicated benchmark for interactive video generation comprising 256 prompt pairs across seven representative scenarios, from local object edits to complete scene changes. It jointly evaluates prompt adoption, source retention, and transition smoothness with scenario-specific weights. SpectralMemory achieves the highest ARIS scores on both Self-Forcing and LongLive, outperforming native caching by 2.0 and 2.4 points, respectively. Our work establishes spatial frequency as a complementary dimension to temporal position in autoregressive cache management, enabling finer control over the trade-off between prompt responsiveness and temporal consistency.",
+  "abstract_ja": "",
+  "authors": [
+    "Jia Li",
+    "Xiaomeng Fu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42023",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "video",
+  "summary": "Interactive autoregressive video generation requires balancing prompt responsiveness with temporal consistency. Retaining the key-value (KV) cache can hinder adaptation to a new prompt, whereas…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "SpectralMemory: Frequency-Aware Cache Control for Interactive Autoregressive Video Generation",
+  "url": "https://arxiv.org/abs/2612.42023",
+  "use_case": ""
+}

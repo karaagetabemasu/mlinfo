@@ -1,0 +1,33 @@
+{
+  "abstract": "Video world models are increasingly explored as simulators for robotics, autonomous driving, and content creation. In such scenarios, they must generate plausible scene appearances from previously unseen viewpoints, while preserving the identity of objects as the camera moves. This capability is particularly challenging in open-world environments, where objects may differ substantially from those encountered during training. However, whether current world models preserve scene and object consistency equally well for familiar and unfamiliar inputs remains largely unexplored. To address this question, we introduce a benchmark that pairs familiar objects drawn from the training data of every model we test, with unfamiliar objects whose input images we verify to be far from the models' camera-control training data. Each model orbits the camera 360 degrees around the object from a single input image and caption. We evaluate the generated views using two complementary metrics. Reference-View Fidelity (RVF) compares generated views against ground-truth images, whereas Expected-View Fidelity (EVF) assesses consistency against predefined expectations without requiring ground-truth references. Our evaluation reveals a substantial familiarity gap. Across five open-weight models, the background is preserved in 90% of reached views but the object in only 38%. Moreover, familiar objects outperform unfamiliar ones by 13.9 points and 16.8 points on RVF and EVF, respectively. We further propose a training-free 3D guidance method that synthesizes the unseen views, lifts them to a 3D asset, and uses it to condition each model. Across more than 100 flagged failure cases, our approach improves RVF from 26.3 to 59.2 and EVF from 29.9 to 76.4, while narrowing the familiarity gap from 13.9 to 4.8 RVF and from 16.8 to 2.6 EVF points. Our benchmark and code are publicly available.",
+  "abstract_ja": "",
+  "authors": [
+    "Amol Harsh",
+    "Jean Lahoud",
+    "Rao Muhammad Anwer",
+    "Hisham Cholakkal",
+    "Vineeth N Balasubramanian"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45474",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "Video world models are increasingly explored as simulators for robotics, autonomous driving, and content creation. In such scenarios, they must generate plausible scene appearances from previously…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+  "url": "https://arxiv.org/abs/2612.45474",
+  "use_case": ""
+}

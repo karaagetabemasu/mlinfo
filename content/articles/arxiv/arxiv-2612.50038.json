@@ -1,0 +1,29 @@
+{
+  "abstract": "It was recently established that vanishing sensitivities to fast decay rates can hinder shooting based training of stiff neural ODEs. Does addressing this difficulty require fundamentally new training methods? We investigate how established representation and training techniques can be combined to avoid differentiation through an initial value solve. Specifically, we combine a production rate parameterization with a derivative matching initialization and simultaneous collocation. Analytically, we show for the Dahlquist test equation $u'=-au$, $a>0$, that transformed derivative matching with exact targets retains a restoring gradient for overestimated rates. On one Radau IIA interval with fixed positive damping, the initial joint collocation step retains a nonvanishing log-rate correction as the corresponding shooting step vanishes. With sufficiently small damping and an interpolated initial trajectory, full joint steps converge to the discrete fit from any overestimate. We also show by counterexample that exact trajectory and derivative fits need not identify fast Jacobian eigenvalues. Experimentally, we evaluate both trajectory fitting and extrapolation on six stiff benchmarks. With the same architecture and derivative-matching initialization, collocation achieves lower minimum training errors than shooting on every benchmark where both methods complete. Extrapolation also improves on several systems, although even accurate training fits can extrapolate poorly.",
+  "abstract_ja": "",
+  "authors": [
+    "Jake Chuharski",
+    "Theodoros Xenakis",
+    "Saket Murali",
+    "Alan Edelman",
+    "Christopher V. Rackauckas"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50038",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "It was recently established that vanishing sensitivities to fast decay rates can hinder shooting based training of stiff neural ODEs. Does addressing this difficulty require fundamentally new…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Overcoming Stiffness Barriers in Neural ODE Training",
+  "url": "https://arxiv.org/abs/2612.50038",
+  "use_case": ""
+}

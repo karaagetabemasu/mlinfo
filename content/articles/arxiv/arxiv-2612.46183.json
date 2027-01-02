@@ -1,0 +1,33 @@
+{
+  "abstract": "Event cameras enable high-frequency visual perception with microsecond-level temporal resolution, offering advantages for dynamic scenes. For small objects, however, limited spatial support produces sparse and weak event responses that are easily corrupted by noise and background activity. The resulting target evidence is often fragmented in space and intermittent in time, although the underlying target motion remains continuous. To address this problem, we propose a Physics-inspired Advection-Consistent Transport framework, termed PACT, which formulates event evolution as motion-driven feature transport under a local velocity field. PACT propagates features along estimated motion trajectories and enforces advection consistency across time. This design preserves weak yet motion-consistent target evidence while progressively suppressing background responses that lack persistent transport support. Fine-grained event-level annotations directly support such continuous event modeling, whereas frame-synchronous bounding-box annotations provide target locations only at discrete timestamps. To extend PACT to this annotation setting, we further introduce Motion-Consistent Supervision Construction. It regards neighboring boxes as discrete observations of continuous target trajectories, extends their temporal support along the estimated trajectories, and uses preliminary PACT predictions to select trajectory-supported candidates. Extensive experiments on EV-UAV and ESOD demonstrate that PACT achieves superior detection performance and favorable computational efficiency under both direct event-level and frame-synchronous bounding-box annotations. Further analyses verify its temporal continuity and robustness to observation noise, severe event sparsity, and controlled label corruption.",
+  "abstract_ja": "",
+  "authors": [
+    "Wen Guo",
+    "Fulong Cai",
+    "Wuzhou Quan",
+    "Junyu Gao",
+    "Tianzhu Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46183",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Event cameras enable high-frequency visual perception with microsecond-level temporal resolution, offering advantages for dynamic scenes. For small objects, however, limited spatial support produces…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Advection-Consistent Spatiotemporal Modeling for Event-Based Small Object Detection",
+  "url": "https://arxiv.org/abs/2612.46183",
+  "use_case": ""
+}

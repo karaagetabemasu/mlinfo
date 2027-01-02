@@ -1,0 +1,33 @@
+{
+  "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiarun Liu",
+    "Yutang Ge",
+    "Xueqing Chen",
+    "Changhao Nai",
+    "Boxiao Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44685",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+  "url": "https://arxiv.org/abs/2612.44685",
+  "use_case": ""
+}

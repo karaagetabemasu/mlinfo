@@ -1,0 +1,34 @@
+{
+  "abstract": "Hierarchical robot agents pair a slow vision-language planner with a fast vision-language-action (VLA) policy. If the robot waits for each plan, planner latency multiplies completion time; if it plans ahead, cached plans carry stale coordinates and lookahead the planner does not yet know. We present a scheduler that needs no retraining of planner or VLA and requests plans before they are needed, chooses how far ahead to plan from the planner's lookahead accuracy, the remaining time and the latency, and re-grounds cached subgoals on the current image at adoption. A strong alternative is to select a fixed rule for each deployment condition on validation. In closed-loop simulation on a manipulation benchmark with injected latency, our scheduler matches such a selector with real planners without the per-condition search (the selector is up to 6 points better with a synthetic planner); when latency or deadline change after selection, the frozen selected rule falls behind in 15 of 18 transfers, by up to 38 points after a latency change and 12 after a deadline change, while the scheduler adapts at run time. With learned planner, grounder and completion detector and measured computation, the gain persists for a 17.6 s reasoning planner (on-time success 2.9% to 9.7%); no statistically significant improvement was observed with the 1.4 s local planner. Absolute success with fully learned components remains low.",
+  "abstract_ja": "",
+  "authors": [
+    "Junyan Liu",
+    "Cheng Peng",
+    "Song Hu",
+    "Kun Zou",
+    "Peijie Huang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41960",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "multimodal",
+  "summary": "Hierarchical robot agents pair a slow vision-language planner with a fast vision-language-action (VLA) policy. If the robot waits for each plan, planner latency multiplies completion time; if it…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+  "url": "https://arxiv.org/abs/2612.41960",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Tool-using LLM agents query a large target model at every step. A speculative cascade reduces this cost: a small draft model proposes each tool call, and when its samples agree, the agent executes the call without querying the target. Skipping the target, however, changes the trajectory, and in a stateful environment some changes cannot be undone. We find that the accuracy cost of a speculative cascade concentrates on irreversible actions: a confidence gate allows drafted writes (message sends, record edits, order cancellations), which make up about 30% of the calls it offloads. We propose RASC, a reversibility-aware speculative cascade that defers every drafted write to the target while still executing confident reads directly. On two $τ^2$-bench domains, RASC improves task success over a confidence-only cascade by 11.7 and 17.0 points under repeated execution, recovering 87-89% of the accuracy lost to skipping. On BFCL multi-turn, a rate-matched control shows that the recovery depends on which steps are protected rather than how many, and across five targets, skipping can help or hurt, with gains for our weak target and losses for our strong target. A cost model identifies the drafting-cost requirement for per-step savings.",
+  "abstract_ja": "",
+  "authors": [
+    "Zihe Song",
+    "Wenting Zhao",
+    "Ye Liu",
+    "Liangwei Yang",
+    "Weizhi Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47899",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Tool-using LLM agents query a large target model at every step. A speculative cascade reduces this cost: a small draft model proposes each tool call, and when its samples agree, the agent executes…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+  "url": "https://arxiv.org/abs/2612.47899",
+  "use_case": ""
+}

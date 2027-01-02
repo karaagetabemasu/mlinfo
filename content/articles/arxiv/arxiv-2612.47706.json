@@ -1,0 +1,29 @@
+{
+  "abstract": "Speculative decoding accelerates language model inference by letting a target model verify several tokens from a smaller drafter in parallel. Parallel block diffusion drafters reduce sequential work by proposing an entire block in one backbone pass. However, we find that they can correctly predict tokens beyond their training block size. We introduce DStretch, a training-free method for block-size extrapolation. We propose a carefully designed attention mask that hides the extension from native queries and all later positions from each added query. On SPEED-Bench, extending DSpark and DFlash drafts from seven to fourteen tokens with DStretch increases mean acceptance length by 9.59--15.95% over naive bidirectional extension. Moreover, the accepted native prefix length remains unchanged at almost all starts. With two positions added by DStretch, our five-token DSpark drafter for Qwen3-4B reaches 99.23% of our seven-token drafter's mean acceptance length while using an estimated 20\\% fewer matrix FLOPs per training step.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiahao Kuang",
+    "Yuanbin Wu",
+    "Tao Ji"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47706",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Speculative decoding accelerates language model inference by letting a target model verify several tokens from a smaller drafter in parallel. Parallel block diffusion drafters reduce sequential work…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters",
+  "url": "https://arxiv.org/abs/2612.47706",
+  "use_case": ""
+}

@@ -1,0 +1,25 @@
+{
+  "abstract": "Closing a city street normally worsens traffic, yet under Braess's Paradox, removing specific roads can strictly reduce total commuter travel time at Wardrop User Equilibrium by preventing selfish routing from overloading shared bottlenecks. Locating such streets on full-resolution urban road networks has remained computationally intractable: exhaustive single-edge screening requires $O(|E|)$ equilibrium solves, and $k$ simultaneous closures scale as $O(|E|^k)$ (exceeding $10^{29}$ combinations for $k=10$). We introduce Adjoint-Guided Braess Discovery (AGBD), a matrix-free implicit differentiation framework that scores every street simultaneously in $O(1)$ equilibrium solves. We diagnose and solve two failure modes of naive equilibrium gradients on real grids: (i) single-graph Laplacian adjoints collapse (0% recall) due to physically impossible counter-flow loops on two-way streets, cured via per-origin acyclic Wardrop bush projections (MOBA); and (ii) exact infinitesimal derivatives vanish when competing detours carry a small positive reduced-cost gap (0% recall in Austin, TX), cured via a strictly convex Reduced-Cost-Penalized Bush Adjoint (RC-MOBA) with self-congestion damping. Across 5 TNTP benchmarks and 8 real U.S. cities (OpenStreetMap arterials + Census LODES8 commute flows, rush-hour TTI = 1.40), AGBD achieves 4.6x-38x single-edge speedups and recovers the #1 Braess street in Eastern Massachusetts, Pittsburgh, and Austin (0% to 46.2% recall), while classic heuristics score 0/30 on Anaheim and Pittsburgh. We verify named street closures in 7 of 8 U.S. cities (up to -17.0% bottleneck relief in Manhattan), scale to $k=10$ closures (up to 6.6x gain in Boston; finite capacity ceiling $k^*$), and establish two urban laws: quiet shortcuts feeding loud bottlenecks ($p=0.0013$, CV ROC-AUC 0.722) and a rush-hour band-pass window (80%-120% demand).",
+  "abstract_ja": "",
+  "authors": [
+    "Joseph Call"
+  ],
+  "category": "generative-ai",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48613",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "audio-gen",
+  "summary": "Closing a city street normally worsens traffic, yet under Braess's Paradox, removing specific roads can strictly reduce total commuter travel time at Wardrop User Equilibrium by preventing selfish…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Differentiable Discovery of Real-World Braess's Paradox Subgraphs",
+  "url": "https://arxiv.org/abs/2612.48613",
+  "use_case": ""
+}

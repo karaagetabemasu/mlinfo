@@ -1,0 +1,27 @@
+{
+  "abstract": "Why do reasoning models think for so long when two sources disagree? They may be unsure which source is right, or undecided about which value to report. We measure what a conflict costs, then change one prompt sentence to see what removes the cost. Two conflicting Wikipedia passages cost 2.0-17.9 times the completion tokens of two that agree. Conflicting constructed notes cost 4.4-57 times as much, and more on one 7B model that often loops until its token cap. Almost all of the extra is reasoning. On 47 Wikipedia articles and four open models, naming the passage to answer from cuts the cost of a conflict from 2.9-17.9 times that of agreement under the same prompt to 1.04-1.22 times, even though the sentence says nothing about which source is right. A sentence that also calls the named source right does no better there, and on three Claude models, allowing either value saves about as much. The evidence favors undecided. A fixed choice, however, overrides other documents that could settle the conflict. Our stopping rule tells the model to check those documents first and to answer CONFLICT if they leave the question open. On generated documents, three of six open models gain. There, it cuts the cost of conflicts that cannot be settled by 46-88% and stays within 7 points of the unaided model's accuracy on those that can. It pays where such conflicts are common. It does not pay on the other three models, or when a third Wikipedia passage repeats one of the values.",
+  "abstract_ja": "",
+  "authors": [
+    "Rian Atri"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47999",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Why do reasoning models think for so long when two sources disagree? They may be unsure which source is right, or undecided about which value to report.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Unsure or Undecided?",
+  "url": "https://arxiv.org/abs/2612.47999",
+  "use_case": ""
+}

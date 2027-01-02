@@ -1,0 +1,27 @@
+{
+  "abstract": "We study sampling from a composite log-concave distribution $π\\propto \\exp(-f\\circ K - g)$ on $\\mathbb{R}^d$ using only separate evaluations and single-block proximal maps of $f$ and $g$, together with matrix-vector products with $K$ and $K^\\top$. Smoothing the two blocks via Moreau envelopes yields a differentiable potential but biases the stationary distribution. Our algorithm, Terminal-Rejection BPS (TR-BPS), simulates the Bouncy Particle Sampler on a quadratic-peeled Moreau surrogate, applies a single acceptance test to the trajectory endpoint using the exact blocks $f$ and $g$, and restarts independently upon rejection. A weighted-perimeter bound allows both smoothing scales to be fixed independently of the target accuracy $\\varepsilon$ while keeping the expected number of trials per accepted sample bounded by a universal constant. When the proposal potential is $β$-smooth and the proposal law satisfies a Poincare inequality with gap $a > 0$, TR-BPS outputs a sample within total variation distance $\\varepsilon$ of $π$ using $\\mathcal{O}(d\\sqrt{β/a} [1 + \\log((1+M_0)/\\varepsilon)])$ expected block queries from independent warm starts with chi-squared divergence at most $M_0$ from $π$. Complementing this guarantee, we prove that for a Gaussian restricted to the nonnegative orthant, any globally $β$-smooth dominating surrogate with bounded mass ratio must satisfy $β= Ω(d^2)$, and we show that incorporating piecewise-linear threshold crossings into the Poisson-thinning upper rate eliminates excess rejected bounce proposals along straight-line flights. On a nonsmooth benchmark, terminal rejection at a fixed smoothing scale used fewer block queries per output than direct smoothing at high accuracy. In logistic regression, tracking threshold crossings reduced the cost of simulating each trajectory.",
+  "abstract_ja": "",
+  "authors": [
+    "Qixuan Sun"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42296",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "We study sampling from a composite log-concave distribution $π\\propto \\exp(-f\\circ K - g)$ on $\\mathbb{R}^d$ using only separate evaluations and single-block proximal maps of $f$ and $g$, together…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "High-Accuracy Sampling by Smoothing and Terminal Rejection",
+  "url": "https://arxiv.org/abs/2612.42296",
+  "use_case": ""
+}

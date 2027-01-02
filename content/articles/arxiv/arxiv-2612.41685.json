@@ -1,0 +1,31 @@
+{
+  "abstract": "Path-tracking errors concentrate where a curve begins, because the steering must start before the curve is reached. Learning-based controllers observe the road ahead as uniformly spaced curvature samples over a fixed-length window, which matches neither where nor when the steering has to act. Consequently, the steering starts late, and a window chosen for one speed may not suit another. This paper proposes the kinematic spectral preview (KSP), a curvature encoding that enables a learned controller to steer at the right time, track sharp curves accurately, and operate across speeds without retuning. The KSP defines the preview window by travel time rather than distance, concentrates its samples near the vehicle, and compresses them into five coefficients describing where the curve starts and how sharp it is. A reinforcement learning policy maps these coefficients to a steering command, and a control-barrier-function filter prevents collisions while preserving the learned steering. In simulation, the KSP lowers the lateral RMS error by 24% relative to the best conventional encoding, and the filtered policy avoids all collisions. The proposed method has been validated on a full-scale drive-by-wire vehicle, where it lowers the lateral RMS error by 15-43% relative to the onboard model predictive controller.",
+  "abstract_ja": "",
+  "authors": [
+    "Xinyu Wang",
+    "Bingli Zhang",
+    "Zhihao Lin",
+    "Dezong Zhao",
+    "Yafei Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41685",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Path-tracking errors concentrate where a curve begins, because the steering must start before the curve is reached. Learning-based controllers observe the road ahead as uniformly spaced curvature…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving",
+  "url": "https://arxiv.org/abs/2612.41685",
+  "use_case": ""
+}

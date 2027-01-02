@@ -1,0 +1,37 @@
+{
+  "abstract": "If models trained on contemporary data can be applied to the past, four decades of Landsat imagery could enable mapping of variables lacking historical reference data. However, differences in Landsat sensors and acquisition conditions can alter surface reflectance even when the land surface remains unchanged, limiting the temporal generalization of mapping models. We introduce Landsat-LeJEPA, a model that uses self-supervised pretraining to transform Landsat surface reflectance into temporally consistent pixel-level features, termed representations. We generated 128-dimensional annual representation maps at 30 m resolution across the Korean Peninsula for 1984-2023. We evaluated temporal generalization using the Republic of Korea's national reference maps of seven land cover classes for 1989, 1999, 2010, and 2019. We trained classifiers on the 2019 reference data and applied them without retraining to the three earlier years. We compared three inputs independently derived from Landsat surface reflectance for land cover classification: Landsat-LeJEPA representations, features obtained by fitting time series with the COntinuous Monitoring of Land Disturbance (COLD) algorithm, and time-series spectral metrics summarizing surface reflectance observations within a year. Over the longest transfer interval (2019 to 1989), Landsat-LeJEPA representations yielded nearly identical macro-averaged F1 (macro-F1) scores for classifiers trained in 1989 and 2019 (60.2% versus 59.4%). Landsat-LeJEPA substantially outperformed both conventional inputs after transfer, as macro-F1 fell from 64.2% to 49.7% with COLD features and from 62.2% to 36.9% with time-series spectral metrics. By providing temporally consistent inputs across four decades of the Landsat archive, Landsat-LeJEPA enabled a land cover classifier trained on contemporary reference data to generalize across three Landsat sensor generations.",
+  "abstract_ja": "",
+  "authors": [
+    "Tackang Yang",
+    "Youngryel Ryu",
+    "Sungchan Jeong",
+    "Changhyun Choi",
+    "Wonseok Choi"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46077",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "If models trained on contemporary data can be applied to the past, four decades of Landsat imagery could enable mapping of variables lacking historical reference data. However, differences in Landsat…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "time-series"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Landsat-LeJEPA: Temporal Generalization for Historical Land Cover Mapping with Contemporary Reference Data",
+  "url": "https://arxiv.org/abs/2612.46077",
+  "use_case": ""
+}

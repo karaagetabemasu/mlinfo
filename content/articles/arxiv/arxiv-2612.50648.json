@@ -1,0 +1,35 @@
+{
+  "abstract": "Hierarchical robotic agents typically monitor execution progress by periodically querying a vision-language model (VLM). However, this paradigm frequently blocks the agent loop, incurs high API costs, and suffers from limited recognition accuracy. To address this limitation, we present TaskJev, a streaming verifier that scores continued execution, subgoal completion, and failure intervention from visual history. Trained on existing robotic manipulation datasets, TaskJev learns when to intervene and reliably distinguishes among the predefined states (Wait, Success, and Failure). For long-context efficiency, it retains recent details in a bounded attention window while recurrently compressing earlier states. We integrate TaskJev into a robotic agent and validate its reliability in closed-loop execution. Across three simulation benchmarks, TaskJev improves task performance and reduces VLM calls relative to periodic monitoring. As history grows, scoring latency stays nearly constant without notable score degradation. On an AgileX Piper arm, TaskJev achieves a 58.3% relative improvement in success rate over periodic VLM monitoring while reducing completion time and VLM calls.",
+  "abstract_ja": "",
+  "authors": [
+    "Jingqiu Wu",
+    "Lei Yao",
+    "Yirui Zhou",
+    "Lap-Pui Chau",
+    "Yi Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50648",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Hierarchical robotic agents typically monitor execution progress by periodically querying a vision-language model (VLM). However, this paradigm frequently blocks the agent loop, incurs high API…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents",
+  "url": "https://arxiv.org/abs/2612.50648",
+  "use_case": ""
+}

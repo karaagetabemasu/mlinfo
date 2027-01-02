@@ -1,0 +1,33 @@
+{
+  "abstract": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates, causing silent supervision loss or truncated predicted spans. We introduce CanonSpan, a diagnostic protocol pairing raw and NFC-normalized texts with exactly remapped annotations while fixing the tokenizer, settings, and consumer. Paired tests reveal consumer-dependent failures despite identical token offsets, including in run_qa, spacy-transformers, and GLiNER. Normalizer interventions isolate normalization as a cause: replacing Qwen2.5-0.5B's normalizer eliminates all 1,646 alignment support flips, while NFC grafting into three unaffected tokenizers reproduces them with vocabulary and merges fixed. Keep-and-Close preserves labels and restores final grapheme boundaries, gaining 17-23 F1 over endpoint labeling in four affected Yoruba NER configurations, while canonical grounding adds 15-25 F1 over exact-string lookup whenever LLM outputs and source text differ in Unicode form across nine models from five families.",
+  "abstract_ja": "",
+  "authors": [
+    "Haochen Shi",
+    "Lin Li",
+    "Jiahui Li",
+    "Xuan Luo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47637",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "classification",
+      "qa"
+    ]
+  },
+  "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+  "url": "https://arxiv.org/abs/2612.47637",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Real-world environments are often densely cluttered and subject to frequent changes due to human activity. A central challenge in mobile manipulation is instance-level spatial reasoning, which requires identifying the intended target among visually similar objects based on complex spatial relations expressed in natural language instructions. Existing methods often struggle to accurately localize targets due to incomplete visual observations, limited spatial reasoning capabilities, and inadequate verification and error correction mechanisms. We present CLARiM, a mobile manipulation system that integrates spatial reasoning, active perception, and closed-loop feedback. A spatial reasoning agent parses instructions to infer spatial relations among objects. We propose a task-driven next-best-view planner that constructs a joint region of interest (ROI) from the point clouds of candidate targets and reference objects. A geometric heuristic based on point cloud projection selects the optimal view by jointly considering coverage, projected scale, and motion cost. The corresponding end-effector observation pose is derived from the selected viewing frustum without constructing a probabilistic field or estimating information gain along rays. To resolve ambiguity in ROI selection, we introduce a closed-loop feedback mechanism guided by a local scene graph. When spatial relation verification fails, the agent uses the updated graph and failure history to backtrack through its spatial reasoning, reconstruct the ROI, and replan the next view. Real-world experiments show that CLARiM achieves 88.30% grounding accuracy and 69.15% task success, outperforming DovSG by 36.17 and 27.66 percentage points, respectively. The largest improvement in task success occurs under incomplete initial views and ambiguous ROI selection, rising from 28.95% to 63.16%.",
+  "abstract_ja": "",
+  "authors": [
+    "Wenhui Hu",
+    "Duoyao Xu",
+    "Xinhao Jiang",
+    "Chenyue Zhou",
+    "Zhijie Yan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42007",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Real-world environments are often densely cluttered and subject to frequent changes due to human activity. A central challenge in mobile manipulation is instance-level spatial reasoning, which…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation",
+  "url": "https://arxiv.org/abs/2612.42007",
+  "use_case": ""
+}

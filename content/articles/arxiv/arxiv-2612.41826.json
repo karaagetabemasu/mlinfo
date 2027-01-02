@@ -1,0 +1,32 @@
+{
+  "abstract": "A visual tracker pairs frozen visual model components with an online tracking controller: plain program logic that maintains state and determines how those components are used across frames. Although visual models have advanced rapidly, controllers still encode manually designed choices across four operations: where to search, how to estimate target state, which templates to retain, and when to recover. We introduce Code Refinement by Agents for Tracking (CRAFT), a framework in which coding agents propose and evaluate revisions to a seed controller offline while keeping visual components and their internal inference procedures fixed. Rather than modifying all four interacting operations at once, CRAFT first scopes proposals and evaluations to each operation independently, selecting its best revision by tracking performance on a development split. A composing agent then combines the four selected revisions into one controller. Guided by evidence from earlier revisions, joint refinement returns to the coupled controller space to address interactions across operations. The resulting controller runs as plain tracker code, with no language model at inference. Using only the TNL2K training split for tracking feedback, CRAFT improves the area under the success curve (AUC) on every reported held-out benchmark. LaSOT AUC rises from 72.6% to 74.6% for a base-scale one-stream tracker and from 77.6% to 78.8% for its stronger SAM3-augmented counterpart, with both trackers gaining 2.1 to 3.0 AUC points on $\\mathrm{LaSOT}_{\\mathrm{ext}}$ and the TNL2K test split.",
+  "abstract_ja": "",
+  "authors": [
+    "Xin Chen",
+    "Qiucheng Yu",
+    "Jiao Xu",
+    "Dong Wang",
+    "Huchuan Lu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41826",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A visual tracker pairs frozen visual model components with an online tracking controller: plain program logic that maintains state and determines how those components are used across frames. Although…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "CRAFT: Coding Agents for Visual Tracking Controller Design",
+  "url": "https://arxiv.org/abs/2612.41826",
+  "use_case": ""
+}

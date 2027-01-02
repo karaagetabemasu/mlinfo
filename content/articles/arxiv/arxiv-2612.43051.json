@@ -1,0 +1,29 @@
+{
+  "abstract": "Small programmable quadcopters are widely used in engineering education, yet both classroom mini-drone families officially supported by MathWorks The Parrot minidrones and the Ryze Tello series---have been discontinued. The Robolink CoDrone EDU is an actively produced classroom quadcopter officially supported only in Blockly and Python, with MATLAB listed as unsupported. This paper presents a native, toolbox-free MATLAB toolkit that controls the CoDrone EDU directly over the USB serial link of its Smart Controller without a Python bridge. The toolkit consists of a serial protocol driver (\\code{CoDroneEDU}), a manual flight interface with live telemetry and logging (\\code{CoDroneApp}), a mission planner (\\code{CoDroneMission}), and a connection diagnostic (\\code{CoDroneDiagnose}). The planner compiles constrained English commands, interactive waypoints, and six parametric patterns into one command format, rejects unrecognized text, and adds host-side altitude hold, obstacle avoidance, and command recording. The driver identifies the controller by USB vendor ID (\\code{0x0483}), runs a handshake covering six diagnostic outcomes, and conditionally switches non-relaying controllers to \\code{LINK} mode. The paper also documents the serial protocol recovered from the vendor's publicly distributed Python library. Hardware-free verification against an emulated Smart Controller uncovered six defects; after correction, all 30 command paths matched the vendor library byte for byte, all 8 connection scenarios returned the expected verdict, and the parser passed all 93 regression phrases. Hardware operation is demonstrated qualitatively; quantitative flight evaluation is left to future work.",
+  "abstract_ja": "",
+  "authors": [
+    "Abhishek Phadke"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43051",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Small programmable quadcopters are widely used in engineering education, yet both classroom mini-drone families officially supported by MathWorks The Parrot minidrones and the Ryze Tello…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "A Native MATLAB Toolkit for the Robolink CoDrone EDU: Serial Protocol Driver, Flight Interface, and Mission Planner",
+  "url": "https://arxiv.org/abs/2612.43051",
+  "use_case": ""
+}

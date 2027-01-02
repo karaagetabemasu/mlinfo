@@ -1,0 +1,35 @@
+{
+  "abstract": "Understanding full-length movies and retrieving highlighted action shots, requires video recognition models that remain invariant across extreme visual aesthetics ranging from live-action cinematography to various stylistic scenes. Existing spatiotemporal models overfit to domain-specific texture and color statistics, causing severe accuracy drops when evaluated on unseen artistic styles. In this paper, we present a complete, end-to-end style-agnostic cinematic shot understanding and retrieval framework. We first employ TransNet V2 to automatically partition untrimmed movies into atomic temporal shots, and then apply our lightweight action recognition backbone to classify each shot and index its representation for fast retrieval. To achieve true style invariance without sacrificing real-time throughput, we construct CineStyle-4M, a large-scale stylized video classification dataset of 4 million clips synthesized from MovieNet, Kinetics-400 and youtube movie clips across 31 diverse visual styles using TeleStyle V2. Architecturally, we upgrade super efficient Temporal Fully Connected Networks (TFCNet) with an embedded Style-Normalized TFC (SN-TFC) block that removes domain-specific channel statistics prior to global temporal mixing, and train the network with a joint cross-entropy and InfoNCE contrastive loss for style-agnostic action aggregation across cross-style video pairs. Extensive experiments demonstrate that our approach achieves state-of-the-art action recognition and shot retrieval across seen and unseen cinematic mediums while maintaining real-time shot processing with zero generative overhead at inference.",
+  "abstract_ja": "",
+  "authors": [
+    "Jose E. Lorenzo",
+    "Juan F. Quintero",
+    "Pedro R. Felix",
+    "Enrique D. Gallardo"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48049",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Understanding full-length movies and retrieving highlighted action shots, requires video recognition models that remain invariant across extreme visual aesthetics ranging from live-action…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "SCAR-Net: Style-agnostic Cinematic Action Recognition and Shot Retrieval via Augmented Stylization",
+  "url": "https://arxiv.org/abs/2612.48049",
+  "use_case": ""
+}

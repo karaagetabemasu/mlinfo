@@ -1,0 +1,30 @@
+{
+  "abstract": "Masked diffusion language models generate text by revealing masked tokens, often several at once. Tokens revealed together can strongly depend on one another, especially when they belong to the same word. We study how tokenization shapes these dependencies and identify words as dependency groups. Revealing one token reduces the prediction loss of its partner more for within-word pairs than for cross-word pairs matched on confidence, exact token distance, and decoding state. During training, independent masking often leaves words partially visible, and models learn to use these fragments. In contrast, during inference, confidence-ordered oracle reconstruction tends to leave words either fully visible or fully masked. Finer tokenization widens this mismatch and increases the loss gap between parallel and sequential reconstruction. Missed within-word conditioning is the largest component of this gap. Motivated by this, we test a simple rule that discourages revealing multiple pieces of the same predicted word in a single decoding step. In text infilling, it improves exact multi-piece word recovery and reduces external-LM conditional perplexity over confidence-based selection and matched shuffled groups. Thus, we motivate co-designing tokenization, masking, and decoding order, especially for multilingual models.",
+  "abstract_ja": "",
+  "authors": [
+    "Ekaterina Alimaskina",
+    "Vsevolod Piskunov",
+    "Gleb Molodtsov",
+    "Aleksandr Beznosikov"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50054",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Masked diffusion language models generate text by revealing masked tokens, often several at once. Tokens revealed together can strongly depend on one another, especially when they belong to the same…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Hidden Tokenization Tax in Masked Diffusion Language Models",
+  "url": "https://arxiv.org/abs/2612.50054",
+  "use_case": ""
+}

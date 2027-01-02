@@ -1,0 +1,35 @@
+{
+  "abstract": "While standard-dynamic-range (SDR) video generation has achieved remarkable success, high-dynamic-range (HDR) video generation remains largely unexplored. Adapting pretrained SDR generators to the HDR domain poses a fundamental dilemma: direct fine-tuning on scarce HDR data corrupts generative priors by entangling content synthesis with dynamic range expansion, while cascaded SDR-to-HDR pipelines suffer from irreversible highlight clipping and temporal flickering. In this paper, we propose a decoupled diffusion framework that empowers pretrained SDR video generators with HDR capabilities by decomposing generation into SDR content and gain-map synthesis. This dual-branch design preserves original generative priors while enabling flexible dynamic range expansion. To ensure cross-branch structural fidelity and computational efficiency, we devise two tailored mechanisms: Shared-Latent Coupling, which enforces spatiotemporal synchronization across branches by sharing early-stage latent trajectories; and Token Cache, which exploits the spatiotemporal sparsity of gain maps via selective token updates, achieving a $2.5\\times$ real-world speedup in gain-map synthesis while preserving visual fidelity. Finally, to facilitate research in this direction, we curate HDRVid-18K, a high-quality dataset comprising over 18K text-annotated SDR-HDR video pairs. Extensive experiments demonstrate that our framework significantly outperforms baselines in both quality and efficiency, while transferring seamlessly across diverse video generation and editing workflows within a shared latent space without task-specific optimization.",
+  "abstract_ja": "",
+  "authors": [
+    "Panjun Liu",
+    "Yuanshen Guan",
+    "Jiyuan Xia",
+    "Shida Sun",
+    "Yong Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47711",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "While standard-dynamic-range (SDR) video generation has achieved remarkable success, high-dynamic-range (HDR) video generation remains largely unexplored. Adapting pretrained SDR generators to the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Empowering Video Generators with High Dynamic Range via Decoupled Diffusion",
+  "url": "https://arxiv.org/abs/2612.47711",
+  "use_case": ""
+}

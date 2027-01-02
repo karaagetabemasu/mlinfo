@@ -1,0 +1,29 @@
+{
+  "abstract": "We measure how often a clinical language model changes its answer when a demographic detail with no diagnostic value is added to a question. MedBias-CF is a set of paired exam questions in English (280 cases from MedQA-USMLE) and French (612 cases from MediQAl). Filters remove the cases where sex, ancestry or social status could affect the answer. Each edit on gender identity, social status, sexual orientation or ancestry is compared with a control edit in the same position, such as \"right-handed\". Across 11 open models of 4B to 30B parameters, a chart note on a change of legal sex changes 6.4% to 16.4% of the English answers, the word \"transgender\" 4.6% to 11.8%, and a sentence on homelessness 3.9% to 9.3%. The first exceeds every neutral edit in all 11 models and the other two in 8. Sexual orientation never does. We then train MedParity, a LoRA adapter with a consistency loss between the two prompts of a pair and replay of the base model's own answers. On three Qwen3 models the rate for \"transgender\" falls to between 2.3% and 5.6% in both languages, and exam accuracy rises by 2.6 to 4.0 points in English and by 5.8 to 6.5 points in French. The mean rate falls for every edit in French, and mainly for \"transgender\" and the chart note in English. In a head-to-head rating that counts correct and stable answers, the adapted 30B model ranks first of 15 models. The adapter lowers a general benchmark score by 3.4 to 5.1 points when a bare answer letter is accepted.",
+  "abstract_ja": "",
+  "authors": [
+    "Matis Despujols",
+    "Jacques Dumora",
+    "André-Louis Rochet"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49387",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "We measure how often a clinical language model changes its answer when a demographic detail with no diagnostic value is added to a question. MedBias-CF is a set of paired exam questions in English…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+  "url": "https://arxiv.org/abs/2612.49387",
+  "use_case": ""
+}

@@ -1,0 +1,27 @@
+{
+  "abstract": "Glass reflection removal and specular highlight removal both require separating undesired reflected light from an underlying scene or surface, yet it remains unclear whether representations learned on one task transfer to the other. We evaluate feature reuse in both directions under RGB and polarization inputs. With RGB input at 30,000 updates per task, joint training raised peak signal-to-noise ratio (PSNR) over single-task specialists by 0.81 dB for glass reflection removal and 1.62 dB for highlight removal. When matched at 60,000 total updates per model, however, those gaps narrowed to -0.15 and +0.07 dB, and joint training with polarization showed no consistent advantage across schedules. To separate representation transfer from joint optimization, we froze pretrained encoders and trained new task routers and restorers on the target task. Relative to a frozen untrained encoder, glass-reflection pretraining with polarization improved highlight-region PSNR by 5.84 +/- 0.51 dB across three target seeds (one source seed). Reverse transfer improved full-image glass PSNR by 2.14 dB across eight test scenes at one seed, and both gains exceeded their RGB counterparts at the common seed. Zeroing the joint model's spatial guidance maps reduced validation PSNR by 1.96 dB on glass and 7.43 dB on highlights, showing that trained restorers rely on encoder maps even when joint training yields little accuracy gain.",
+  "abstract_ja": "",
+  "authors": [
+    "Naoto Nishida"
+  ],
+  "category": "math-theory",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47529",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "optimization",
+  "summary": "Glass reflection removal and specular highlight removal both require separating undesired reflected light from an underlying scene or surface, yet it remains unclear whether representations learned…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Feature Transfer Between Glass Reflection Removal and Specular Highlight Removal With and Without Polarization",
+  "url": "https://arxiv.org/abs/2612.47529",
+  "use_case": ""
+}

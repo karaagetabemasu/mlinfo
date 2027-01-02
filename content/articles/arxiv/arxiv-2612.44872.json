@@ -1,0 +1,28 @@
+{
+  "abstract": "Variable admittance control adjusts collaborative-robot compliance across free motion, contact, and hand-guiding, yet concurrent modulation of virtual stiffness $K_d(t)$ and inertia $M_d(t)$ with fixed-step execution introduces both parameter-variation power and numerical discretization energy. Building on continuous-time variable-admittance energy tanks and semi-implicit Euler (SIE) implementations, we derive an exact finite-$Δt$ discrete energy ledger for explicit-damping SIE admittance control with diagonal parameters. Stage (i) gates joint $K+M$ updates using only the pre-flow tank budget, paired with a post-projection convex-rescaling guard ($γ_k$) that enforces the realized budget in exact arithmetic, with an explicit float64 tolerance ($10^{-15}$ J) and rejection backstop. Stage (ii) harvests a fraction $β$ of the derived effective-damping matrix $B_{\\mathrm{eff},k+1}$, retaining an explicit nonnegative residual $R_k$ without asymptotic $\\mathcal{O}(Δt^2)$ approximations. The condition $B_{\\mathrm{eff},k+1}\\succ 0$ defines a per-axis passivity-certificate boundary; safety clamps operate outside the guaranteed pre-clamp internal port ($\\mathbf{F}_{\\mathrm{eff},k}\\mapsto\\tilde{\\mathbf{v}}_{k+1}$). In MuJoCo benchmarks evaluated at every tick, a stiffness-only tank ablation violates passivity by $0.0396$ J under joint $K+M$ modulation, whereas our controller reports $0.0000$ J at displayed precision and preserves $51.2$ mm RMS deflection versus $21.8$ mm for a high-damping comparison. Dedicated branch tests verify $γ_k$, pre-flow, clamp, and rejection paths. A sampling-period sweep brackets the $15.38$ ms certificate boundary, and 10-seed delay tests ($0\\text{--}6$ ms) confirm bounded outer-loop behavior. Guarantees apply only to the virtual internal port, not full robot dynamics or human safety.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhiyi Cheng",
+    "Shun Cheng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44872",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Variable admittance control adjusts collaborative-robot compliance across free motion, contact, and hand-guiding, yet concurrent modulation of virtual stiffness $K_d(t)$ and inertia $M_d(t)$ with…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control",
+  "url": "https://arxiv.org/abs/2612.44872",
+  "use_case": ""
+}

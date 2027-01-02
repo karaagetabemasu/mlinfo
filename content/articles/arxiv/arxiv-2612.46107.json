@@ -1,0 +1,31 @@
+{
+  "abstract": "Adapting speculative draft models to a new workload typically assumes access to abundant in-domain prompts or continuing user traffic. We study a cold-start regime in which only a few real prompts are available and ask whether on-policy adaptation can compensate for this prompt scarcity. We find that it cannot fully compensate: repeatedly sampling more target responses from the same prompts quickly saturates, whereas increasing the number of distinct prompts consistently improves adaptation. Gradient analysis reveals substantially greater redundancy among responses to the same prompt than across different prompts, while a simple hierarchical model captures the diminishing returns of response resampling and predicts the relative effectiveness of prompt-response allocations. These findings motivate expanding prompt support rather than merely increasing response multiplicity. We show that several synthetic prompt-generation strategies substantially improve few-seed drafter adaptation, indicating that the benefit is not specific to one generator. We further introduce a simple target-driven pairwise composition method that recombines scarce real prompts into new in-domain adaptation experience without changing the drafter objective or serving procedure. Across four domains, using only 16 real seed prompts, the method matches or exceeds adaptation with 1,024 real prompts on three domains and nearly matches it on the fourth.",
+  "abstract_ja": "",
+  "authors": [
+    "Jianghao Wu",
+    "Kecheng Chen",
+    "Ziru Liu",
+    "Daniel F. Schmidt",
+    "Jianfei Cai"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46107",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Adapting speculative draft models to a new workload typically assumes access to abundant in-domain prompts or continuing user traffic. We study a cold-start regime in which only a few real prompts…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Few Seeds Are Not Enough: Prompt Expansion for Speculative Drafter Adaptation",
+  "url": "https://arxiv.org/abs/2612.46107",
+  "use_case": ""
+}

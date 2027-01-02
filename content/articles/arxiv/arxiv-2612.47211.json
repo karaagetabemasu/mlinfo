@@ -1,0 +1,33 @@
+{
+  "abstract": "New products often need inspection before normal training images exist. For zero-shot defect localization, we ask what transductive inference over an unlabeled batch adds to a per-image anomaly foundation model. PriMuS (Prior and group-wise Mutual Scoring) trains no weights. It sums two batch-standardized maps: the released AnomalyVFM detector's tiled high-resolution output and a mutual score between its tokens across the batch. After preregistration, each method ran once on two benchmarks sealed during design, MVTec AD 2 and Real-IAD. The primary metric was the category-averaged area under the per-region overlap curve up to a false-positive rate of 0.05. PriMuS raised it over the detector's tiled map alone from 0.422 to 0.500 on MVTec AD 2 and from 0.807 to 0.902 on Real-IAD, with both Bonferroni-adjusted bootstrap lower bounds above zero. A preregistered replication on a second Real-IAD camera view also met its criterion (gain 0.120). Descriptively, PriMuS led nine zero-shot baselines wherever they had a result; the strongest reached 0.848 against 0.902 on Real-IAD. Post hoc and descriptive analyses attribute most of the gain to mutual scoring; the detector's map added pixel precision on Real-IAD and limited losses where the batch misled. On development data, blocks 12 and 18 of the backbone gave better mutual maps than its last block, and the mutual branch needed no anomaly-specific adaptation. Without tiles, PriMuS kept 87% of the second-view gain at 0.42 times the inference time. PriMuS needs a batch and is weakened by defects recurring within it.",
+  "abstract_ja": "",
+  "authors": [
+    "Nguyen Thanh Phong",
+    "Tran An Ky",
+    "Vo Nguyen Quoc Bao",
+    "Ngo Hoang Tu",
+    "Tran Thien Thanh"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47211",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "New products often need inspection before normal training images exist. For zero-shot defect localization, we ask what transductive inference over an unlabeled batch adds to a per-image anomaly…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "PriMuS: Transductive mutual scoring on foundation-model tokens improves a per-image anomaly detector for zero-shot industrial defect localization",
+  "url": "https://arxiv.org/abs/2612.47211",
+  "use_case": ""
+}

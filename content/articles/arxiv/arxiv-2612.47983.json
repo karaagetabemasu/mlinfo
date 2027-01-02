@@ -1,0 +1,30 @@
+{
+  "abstract": "Vision-language models (VLMs) are increasingly asked metric spatial questions, such as how far an object is from the camera or how far apart two objects are. The correct answer is determined by the scene geometry and the camera pose, and is independent of the focal length. Cropping an image and zooming the crop results in the image that the same camera would take with a proportionally longer focal length, apart from resolution, so metric quantities in the cropped region are invariant to the crop. We exploit this invariance in a consistency test, the zoom test, which needs no labels to measure the drift. We mark points on indoor images with ground-truth depth, show a model the full image and zoomed crops of it, and measure how its answers change as the zoom increases. We perform the zoom test on six open VLMs and show that all of them systematically underestimate the camera distance on zoomed crops, whereas the accuracy of their relative-depth judgments stays about the same. Including the field of view in the prompt, showing the crop at the original focal length, and explicit reasoning do not remove the drift. Post-hoc rescaling of the answer with the known zoom factor removes only part of it. Since the zoom test needs no labels, it also suggests a simple fix: we fine-tune a model to give its own full-image answer on zoomed crops, with no distance labels as targets. For four of the six models, this zoom self-distillation removes most of the drift and raises the accuracy on zoomed images, without the zoom factor at test time. For the other two models, the drift goes away mainly because their answers on zoomed images become less varied.",
+  "abstract_ja": "",
+  "authors": [
+    "Subrat Prasad Panda",
+    "Ankit Singh"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47983",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Vision-language models (VLMs) are increasingly asked metric spatial questions, such as how far an object is from the camera or how far apart two objects are. The correct answer is determined by the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Does Zooming In Move the Camera? Testing the Focal-Length Invariance of Metric Spatial Answers in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.47983",
+  "use_case": ""
+}

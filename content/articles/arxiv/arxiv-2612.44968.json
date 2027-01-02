@@ -1,0 +1,34 @@
+{
+  "abstract": "Pretrained vision-language models (VLMs) are increasingly used as training-free, closed-loop agents for language-conditioned robotic manipulation, yet acting reactively step by step from global 2D views leaves them with weak 3D spatial grounding, limited detail near contact regions, and repeated trial-and-error retries. We present VLMotion, a training-free, plug-and-play framework that shifts frozen closed-loop VLM agents from reactive control to plan-guided closed-loop refinement without robot demonstrations, policy training, or parameter updates. First, a single VLM call conditioned on embodiment rules, zero-shot task memory, and calibrated RGB-D scene grounding produces a verified initial 3D trajectory plan that guides execution as an editable geometric reference rather than an open-loop commitment. Second, to refine actions near contact regions, Active Visual Focus turns focus intent emitted alongside each action into a visibility-scored local crop via calibrated 3D-to-2D projection with zero extra VLM calls, supported by cold-start fallback and lightweight grasp-triggered keypoint updates. Evaluated across 142 tasks on three benchmarks, VLMotion consistently improves success over native closed-loop VLM agents on fixed-base bimanual manipulation in RoboTwin 2.0 (+5.2 percentage points) and RoboDojo (+2.4 percentage points), and achieves 97.2% overall success and 97.5% success on unseen tasks in RoboCasa365, alongside real-robot trials. Ablations show that language-steered active focusing outperforms passive plan-only cropping with fewer turns and tokens, while closed-loop visual feedback enables recovery from imperfect initial plans.",
+  "abstract_ja": "",
+  "authors": [
+    "Yichen Liu",
+    "Guoqing Ma",
+    "Yuming Dai",
+    "Canyang Zhao",
+    "Ziheng Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44968",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Pretrained vision-language models (VLMs) are increasingly used as training-free, closed-loop agents for language-conditioned robotic manipulation, yet acting reactively step by step from global 2D…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation",
+  "url": "https://arxiv.org/abs/2612.44968",
+  "use_case": ""
+}

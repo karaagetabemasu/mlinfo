@@ -1,0 +1,27 @@
+{
+  "abstract": "Multi-armed bandit (MAB) algorithms have been widely adopted for solving combinatorial optimization problems with unknown parameters in an online manner, including the classical shortest path problem. However, many real-world applications, such as transportation navigation, packet routing, and supply chain logistics, require not only minimizing the expected path cost but also accounting for variability in edge costs to ensure reliable performance. In this paper, we study the online learning of reliable shortest paths under a risk-aware objective that linearly combines the path mean and standard deviation (M-SD). We show that M-SD is a principled surrogate for Conditional Value-at-Risk (CVaR), exactly under Gaussian path costs and as a distribution-free upper bound in general. We characterize the reliability gap between nominal and reliable routing in terms of the non-diversifiable share of path variance. We propose a Lower Confidence Bound (LCB) algorithm, called Reliable-LCB, with a provable regret bound of $\\widetilde{O}\\big((1+λ)\\sqrt{(mLT)}\\big)$, where $m$ is the number of edges, $L$ is the maximum path length, $T$ is the number of learning rounds, and $λ> 0$ is the risk-aversion parameter. The algorithm further extends to known non-negative correlations among edge costs. Experiments on risk-concentrated synthetic instances demonstrate that Reliable-LCB consistently identifies paths with markedly lower CVaR than nominal bandit algorithms that ignore variability.",
+  "abstract_ja": "",
+  "authors": [
+    "Hins Hu",
+    "Samitha Samaranayake",
+    "Hongyi Jiang"
+  ],
+  "category": "math-theory",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46123",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "optimization",
+  "summary": "Multi-armed bandit (MAB) algorithms have been widely adopted for solving combinatorial optimization problems with unknown parameters in an online manner, including the classical shortest path…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Online Learning of Reliable Shortest Paths: A Combinatorial Bandit Approach",
+  "url": "https://arxiv.org/abs/2612.46123",
+  "use_case": ""
+}

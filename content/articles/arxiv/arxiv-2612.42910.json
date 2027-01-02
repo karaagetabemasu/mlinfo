@@ -1,0 +1,29 @@
+{
+  "abstract": "Kitting, assembly, and sorting cells place several robot arms in one workspace to raise throughput and save floor space, and every arm must reach its target without collision. Yet sampling-based planners compute full collision-free paths before any arm moves, a costly search when each arm's safe command depends on the others' future motion, and learned joint-output actors that pool all arms into one embedding must infer which command belongs to which arm. As its artificial-intelligence contribution, this work presents Coordinated Chunking for Multi-Arm Control (CC-MAC), a reinforcement-learning controller in which one shared flow-matching actor writes each arm's commands from that arm's state and its geometry toward each teammate. The actor proposes team action chunks (short command sequences for every arm), and task, coordination, and safety critics, trained from demonstrations and online experience, select the best. With order-invariant critics, relabeling the arms permutes the selected chunk, as our analysis predicts and trained controllers confirm. The engineering application is the coordinated motion of industrial arms that share one workcell. Extensive simulated reaching and pick-and-place evaluations show markedly higher full-team success than joint-output actors receiving the same centralized state, without the planners' path search before motion. A controller trained in a digital twin also transfers successfully to a physical dual-arm Meca500 cell. These results mark a step toward learned multi-arm cells coordinated one team chunk at a time.",
+  "abstract_ja": "",
+  "authors": [
+    "Abderraouf Maoudj",
+    "Brahim Brahmi",
+    "Abdelhadi Aouaichiaa",
+    "Abdelaziz Khatera",
+    "Azhar Aulia Saputrac"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42910",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Kitting, assembly, and sorting cells place several robot arms in one workspace to raise throughput and save floor space, and every arm must reach its target without collision. Yet sampling-based…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics",
+  "url": "https://arxiv.org/abs/2612.42910",
+  "use_case": ""
+}

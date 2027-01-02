@@ -1,0 +1,30 @@
+{
+  "abstract": "In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adversarial loss as an auxiliary term that adds realism. Indeed, when we remove the L1 and perceptual losses from an ESRGAN-style recipe, leaving only the adversarial loss, the output values of the generator (G) blow up and training diverges. In our experiments, this divergence is not a limitation of the adversarial loss: it occurs when the discriminator (D) cannot see G's output magnitude and nothing else constrains it. Since normalization erases feature magnitude, a D with normalization in its body, like that of ESRGAN, is insensitive to G's output magnitude. With L1 or the perceptual loss, the output does not grow even with the same D, so this problem stays masked behind them. When we let D see G's output magnitude, or constrain the output on the G side, models for four 64x64 tasks (unconditional generation, SR, semantic image synthesis, and inpainting) are trained with the adversarial loss alone without diverging. In SR, we let D also see the low-resolution (LR) input and leave it to D to keep the output consistent with it. In 4x natural-image SR trained on 256x256 crops, a G trained in this way with the adversarial loss alone is as consistent with the input as one trained with L1 alone. Its perceptual quality metrics still fall short of those of the ESRGAN-style recipe, which uses the perceptual loss, but are far better than those of the L1-only recipe.",
+  "abstract_ja": "",
+  "authors": [
+    "Dong-Wook Kim",
+    "Seung-Won Jung"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45904",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Adversarial-Only Super-Resolution Can Be Faithful to the Input",
+  "url": "https://arxiv.org/abs/2612.45904",
+  "use_case": ""
+}

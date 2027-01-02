@@ -1,0 +1,35 @@
+{
+  "abstract": "Accurate identification and localization of individual blastomeres and robotic micromanipulation end-effectors are essential for robotic cleavage-stage embryo biopsy in preimplantation genetic testing (PGT). However, dense blastomere overlap, indistinct boundaries, and redundant instance predictions challenge reliable visual perception. In this study, we propose a Structure-Aware Instance Segmentation Network (SAIS-Net) for integrated instance and semantic segmentation of embryo biopsy scenes. First, a structure-aware encoder combines local morphological features with image-level spatial context to predict the existence probability and identity embedding of each blastomere candidate. Second, a quality estimator evaluates the suitability of each candidate region for mask prediction. A determinantal point process (DPP)-based instance selector integrates existence probabilities, identity similarities, and quality scores to select representative candidates for distinct blastomeres. Third, a coarse-to-fine mask generator is designed and progressively refines the instance masks of the selected candidates. In parallel, a semantic segmentation branch delineates the overall blastomere region, the zona pellucida, the holding pipette, and the biopsy pipette. We built an EmbryoBiopsy dataset comprising 493 microscopic images with 2,016 annotated blastomeres and further evaluate the proposed SAIS-Net on the public CleavageEmbryo dataset. SAIS-Net achieves an average precision (AP) of 76.03% and an average recall (AR) of 83.95% on the self-built EmbryoBiopsy dataset, and an AP of 82.53% and an AR of 87.70% on the public CleavageEmbryo dataset. These results demonstrate the effectiveness of SAIS-Net in distinguishing overlapping substructures of cleavage-stage embryos and providing visual information for robotic embryo biopsy.",
+  "abstract_ja": "",
+  "authors": [
+    "Lin Wang",
+    "Jiehua Li",
+    "Huixi Li",
+    "Sheng Zhang",
+    "Jiaxi Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49814",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Accurate identification and localization of individual blastomeres and robotic micromanipulation end-effectors are essential for robotic cleavage-stage embryo biopsy in preimplantation genetic…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy",
+  "url": "https://arxiv.org/abs/2612.49814",
+  "use_case": ""
+}

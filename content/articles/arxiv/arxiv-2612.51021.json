@@ -1,0 +1,33 @@
+{
+  "abstract": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \\method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction as negative guidance (damped where positive data dominates), and that test-time gain depends on how much failure probability the positive policy still retains. Across seven RoboTwin tasks at fixed guidance scale 2.0, failed rollouts alone (0\\% teleoperation) lift \\method{} by +7.50pp over SFT, mainly on early-error tasks. At 25\\% teleoperation, expanding failures beyond 1:1 pairing raises mean success from 75.29\\% to 78.14\\%, beating HG-DAgger (71.79\\%) and RECAP (70.14\\%). At the 100\\% teleoperation ceiling, this residual failure probability nearly vanishes and \\method{} matches HG-DAgger (87.86\\% vs.\\ 87.29\\%), where single-branch imitation suffices. On three physical dual-arm tasks (12.5\\% teleoperation), \\method{} mirrors this trend, reaching 66.7\\% mean success vs.\\ 53.3\\% for HG-DAgger and 46.7\\% for RECAP.",
+  "abstract_ja": "",
+  "authors": [
+    "Xi Zhang",
+    "Caicheng Wang",
+    "Ziyuan Qin",
+    "Shuo Li",
+    "Zipeng Ye"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.51021",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+  "url": "https://arxiv.org/abs/2612.51021",
+  "use_case": ""
+}

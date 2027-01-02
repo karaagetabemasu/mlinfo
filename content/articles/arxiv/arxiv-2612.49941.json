@@ -1,0 +1,36 @@
+{
+  "abstract": "Trained and training-free anomaly detectors alike almost always use a $28 \\times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide? Enlarging the input hits two obstacles: memory selection slows down sharply, and image AUROC, the metric usually checked first, barely moves or drops. On the anomaly map, however, localization improves substantially across detectors and benchmarks. We introduce LiNA, a training-free detector that keeps a finer grid and resolves each obstacle in turn. A fixed-size random memory bounds search cost, whitened residuals across two self-supervised encoders improve ranking, and an image-guided filter aligns outlines to object edges. Because compressing peaks for sharp outlines buries small defects in pooled image scores, LiNA reads its shared features twice: a linear map ranks images, and a nonlinear map localizes defects. LiNA reaches 83.7% pixel AP on MVTec AD and 67.4% on VisA with the highest image AUROC, and with the same setting achieves 62.5% pixel AP on Real-IAD.",
+  "abstract_ja": "",
+  "authors": [
+    "Joongwon Chae",
+    "Lihui Luo",
+    "Yang Liu",
+    "Yiyi Cai",
+    "Roger Guangxuan Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49941",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Trained and training-free anomaly detectors alike almost always use a $28 \\times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide?",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+  "url": "https://arxiv.org/abs/2612.49941",
+  "use_case": ""
+}

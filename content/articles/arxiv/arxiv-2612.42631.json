@@ -1,0 +1,35 @@
+{
+  "abstract": "Blind Sweep Obstetric Ultrasound (BSOU) videos combined with Artificial Intelligence (AI) offer a promising approach to expanding access to obstetric imaging in low-resource settings. As BSOU research and deployment evolve - with new handheld devices, acquisition protocols, clinical tasks, and patient populations - models increasingly encounter distribution shifts that often require collecting and annotating new datasets for adaptation, an expensive and time-consuming process. Label efficiency and domain robustness therefore remain major challenges for scaling BSOU AI systems. Self-supervised learning (SSL) addresses this challenge by learning transferable representations from abundant unlabeled videos. Among SSL approaches, Video Joint-Embedding Predictive Architectures (V-JEPA) have shown promising performance for medical ultrasound. However, existing adaptations treat each video independently, overlooking a valuable self-supervisory signal inherent to BSOU: multiple sweep videos acquired from the same patient image the same fetus from different probe trajectories. To exploit this structure, we propose Cross-Sweep JEPA (CS-JEPA), a domain-specific adaptation of V-JEPA that learns to predict a shared patient-level representation from a single sweep. We hypothesize that this objective encourages representations that preserve consistent fetal anatomy while suppressing sweep-specific variation, improving both label efficiency and robustness to geographic, cohort and acquisition shifts. We pretrain CS-JEPA on 42,290 BSOU videos from 7,705 studies, representing the first large-scale V-JEPA pretraining on BSOU. Across four downstream tasks, CS-JEPA consistently outperforms competitive baselines under multiple annotation budgets and demonstrates superior zero-shot and few-shot transfer across cohorts collected on different continents using different acquisition protocols.",
+  "abstract_ja": "",
+  "authors": [
+    "Bishram Acharya",
+    "Prasiddha Bhandari",
+    "Nishant Luitel",
+    "Bishesh Khanal"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42631",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Blind Sweep Obstetric Ultrasound (BSOU) videos combined with Artificial Intelligence (AI) offer a promising approach to expanding access to obstetric imaging in low-resource settings. As BSOU…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "supervised",
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "audio",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound",
+  "url": "https://arxiv.org/abs/2612.42631",
+  "use_case": ""
+}

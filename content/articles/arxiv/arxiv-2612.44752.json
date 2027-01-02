@@ -1,0 +1,35 @@
+{
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) trains policies from automatically checked outcomes, yet answer correctness does not guarantee a sound solution process. Rigorous trajectories and those containing invalid intermediate steps, missing justification, or unnecessary detours can receive the same positive reward despite differing in training utility. This mismatch motivates selecting better trajectories for policy updates while preserving binary verification. We introduce Rubrics as Selectors (RaS), an online trajectory downsampling framework that uses a strong external LLM judge and an explicit, domain-adaptable rubric to rank verifier-correct rollouts by process quality. RaS retains higher-scoring correct trajectories and matched incorrect trajectories to form a half-size update set. Rubric scores guide selection only, while binary verifier rewards remain unchanged. Across two base models and mathematical-reasoning and code-generation tasks, RaS generally outperforms full-update RLVR, maximum-variance downsampling, and random or low-rubric selection in domain while remaining competitive out of domain. By retaining all rollouts but using quality-aware downsampling to halve trajectories for actor optimization, RaS improves both performance and end-to-end training efficiency across models and tasks.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiaye Feng",
+    "Jie Huang",
+    "Yuankun Liu",
+    "Tong Mo",
+    "Weiping Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44752",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) trains policies from automatically checked outcomes, yet answer correctness does not guarantee a sound solution process. Rigorous trajectories…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "audio"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards",
+  "url": "https://arxiv.org/abs/2612.44752",
+  "use_case": ""
+}

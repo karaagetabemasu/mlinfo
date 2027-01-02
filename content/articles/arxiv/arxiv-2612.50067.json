@@ -1,0 +1,32 @@
+{
+  "abstract": "Which improvements in automatic 3D car annotations carry over to detector training? DirectDraw asks a general-purpose vision-language model for oriented footprints in single-frame sensor views, without object proposals. It initializes vertical geometry from training-set statistics and refines it using object-centered views. In exploratory KITTI experiments at 0.7 IoU, replacing calibrated LiDAR heights with side-view estimates raised label 3D AP from 50.51 to 61.58 and the 3D AP of a SECOND detector trained on such labels from 57.23 to 65.75. Zoomed redrawing improved label bird's-eye-view (BEV) AP in a pre-specified test, but we detected no gain in the detector. With 100 manually labeled frames, self-training reached 73.00 3D AP, against 67.70 for manual labels alone and 66.40 when adding DirectDraw labels. In further pre-specified tests, claude-opus-5-6 exceeded claude-opus-5-5 by +46.79 BEV AP points on KITTI and +22.59 on K-Radar. Vertical geometry is thus a correctable source of error on KITTI, and annotations should also be judged by the detectors trained on them.",
+  "abstract_ja": "",
+  "authors": [
+    "Yumin Han",
+    "Dong-Hee Paek"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50067",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Which improvements in automatic 3D car annotations carry over to detector training? DirectDraw asks a general-purpose vision-language model for oriented footprints in single-frame sensor views,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "DirectDraw: Evaluating Proposal-Free 3D Car Annotation with Vision-Language Models for Detector Training",
+  "url": "https://arxiv.org/abs/2612.50067",
+  "use_case": ""
+}

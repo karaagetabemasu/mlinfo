@@ -1,0 +1,37 @@
+{
+  "abstract": "Imitation Learning for autonomous driving depends critically on the quality of training data, yet human driving data inevitably contains misbehaviors (e.g., unnecessary steering on a straight road). Identifying them through human annotation is labor-intensive, so the challenge is to remove incorrect actions without human filtering while retaining rare but useful behaviors. In our setting, the controller and training data evolve over rounds of training, filtering, and deployment. To address that challenge, we propose an agentic framework that autonomously executes the full loop of curating the imperfect data, training a controller, deploying it, collecting new data, and deciding hyperparameters. One contribution is a two-stage cleaning mechanism: a fully unsupervised vision-action autoencoder scores each image-action pair; the agent adaptively sets thresholds from evolving score distributions and deployment feedback; finally, only a small \"gray zone\" of data is sent to a Vision-Language Model (VLM) to review action appropriateness. Validated on a physical DonkeyCar platform, our proposed pipeline achieves an initial detection AUC of $0.94$ and reduces mean cross-track error (CTE) from $0.13$ to $0.09$ m over four deployment rounds. The final CTE is up to $10\\%$ lower than with fixed filtering rules, and selective VLM review across four rounds uses $92.0\\%$ fewer tokens than a single pass of full-dataset VLM cleaning.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuang Geng",
+    "Jianan Gu",
+    "Zhongzheng Ren Zhang",
+    "Kang Gao",
+    "Kang Yang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42925",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Imitation Learning for autonomous driving depends critically on the quality of training data, yet human driving data inevitably contains misbehaviors (e.g., unnecessary steering on a straight road).…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
+  "url": "https://arxiv.org/abs/2612.42925",
+  "use_case": ""
+}

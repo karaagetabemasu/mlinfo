@@ -1,0 +1,30 @@
+{
+  "abstract": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any global marker, including eccentric mounts on deforming six-degree-of-freedom (6-DOF) structural finite-element nodes, across product-of-exponentials pairs, principal-ball-rebased $\\mathrm{SO}(3)$ spherical joints, affine couplings, $t_0$ rank-revealing QR loop closures, and six-component subtree reaction recovery. A generation-stamped preorder window isolates perturbed evaluations while providing constant-time nominal marker lookup, and a moving-point spatial composite seven-tuple assembles the exact implicit backward differentiation formula tangent across rigid and eccentric 6-DOF finite-element roots in one $O((d_u+m_0)N_u+m_0^2)$ Newton-Euler sweep. On a spatial deployable truss with two pre-twisted Timoshenko ribs, the DAE contracts from $375$ to $119$ unknowns with root reaction norms recovered to $3.20\\times 10^{-5}$ normalized root-mean-square deviation. Preorder lookup accelerates loaded-chain residuals by $15.11\\times$, while shallow and deep spanning trees of a closed-loop ladder differ by $13.55\\times$ in runtime at identical $257$-equation dimension.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhiwen Xiao",
+    "Zhilu Qi",
+    "Jiayi Zhou",
+    "Gexue Ren"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.51133",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+  "url": "https://arxiv.org/abs/2612.51133",
+  "use_case": ""
+}

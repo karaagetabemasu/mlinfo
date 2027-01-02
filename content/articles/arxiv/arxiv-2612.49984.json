@@ -1,0 +1,27 @@
+{
+  "abstract": "Score centering for off-policy reinforcement learning requires an expectation over the rollout policy's vocabulary. To reduce communication, implementations transmit the top-$K$ probabilities and approximate the rest. How much does training benefit from recovering the missing information? Under clipped importance sampling, one scalar suffices to recover the exact correction for every head token. The remaining error concerns how the effective mass is distributed within the tail. Although this residual accounts for most of the logit-space centering error, correcting it alone reduces average accuracy by 8.1 percentage points in a three-seed experiment on a 4B LLM. Once the total mass is correct, the drop shrinks to 0.3 points. At a lower learning rate, correcting the residual alone improves accuracy on average. We also find that the scalar estimate that best preserves the batch gradient differs from the one that minimizes token-level error. Our estimator, log-normal score centering (LN-SC), uses the dispersion of the transmitted probability ratios to estimate the effective tail mass. With eight entries per token, it is competitive with top-32 centering on several reasoning and coding tasks at one quarter of the communication cost.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaokai Wei"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49984",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Score centering for off-policy reinforcement learning requires an expectation over the rollout policy's vocabulary. To reduce communication, implementations transmit the top-$K$ probabilities and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.49984",
+  "use_case": ""
+}

@@ -1,0 +1,33 @@
+{
+  "abstract": "Zero-shot 3D object perception aims to detect, segment, and estimate the 6D poses of unseen objects given only their 3D models. Existing pipelines typically suffer from premature commitment to object identity, unverified pose updates, and shape-agnostic duplicate suppression. Such decisions may discard valid hypotheses before sufficient geometric evidence is available. To address this limitation, we introduce Metric6D, a unified framework that resolves identity, pose, and instance ambiguities through hierarchical hypothesis reasoning. First, the framework decouples identity retrieval from orientation estimation and retains multiple candidate identities under visual ambiguity, each initialized with diverse pose candidates. Second, pose hypotheses are refined through bidirectional interaction between observed and rendered features, with alignment reassessed after each update. Third, Metric6D ranks competing identities by combining appearance and pose scores, then uses 3D geometry to suppress duplicates and obtain a unified set of object instances. This unified representation enables 6D detection, 6D localization, 2D detection, and instance segmentation using a single RGB model trained on synthetic data. It further supports RGB-D inference without additional training. Experiments across 13 BOP benchmarks show that Metric6D achieves state-of-the-art RGB performance and matches leading RGB-D methods. The trained model weights and code for inference and evaluation are publicly available.",
+  "abstract_ja": "",
+  "authors": [
+    "Yang Liu",
+    "Liuzhao Li",
+    "Xiang Gao"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47547",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "prompt",
+  "summary": "Zero-shot 3D object perception aims to detect, segment, and estimate the 6D poses of unseen objects given only their 3D models. Existing pipelines typically suffer from premature commitment to object…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "Metric6D: Zero-Shot 3D Object Perception via Hierarchical Hypothesis Reasoning",
+  "url": "https://arxiv.org/abs/2612.47547",
+  "use_case": ""
+}

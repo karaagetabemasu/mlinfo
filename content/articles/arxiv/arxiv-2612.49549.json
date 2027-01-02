@@ -1,0 +1,30 @@
+{
+  "abstract": "Cross-image visual place recognition (VPR) models let the images of a test batch attend to each other. On benchmarks with order-paired query and database lists, the released evaluation code sorts both lists by file name, so corresponding query and database batches hold the same places. For CricaVPR, SuperVLAD and D2-VPR, shuffling only the query order lowers Recall@1 by 2 to 19 percentage points on AmsterTime, SPED and Nordland. Pre-registered tests attribute this largely to matched batch membership: matched batches of random places recover 89-122% of the difference on AmsterTime and SPED, and inducing them on a diagnostic MSLS subset raises Recall@1 by 3 to 4 points for CricaVPR and SuperVLAD; on Nordland, route context also matters. The effect falls with batch size. Fair order changes the statistical outcome of 28 of 54 comparisons with single-image models, including 6 significant reversals. For a robot, the published order overstates accuracy at a cold start and with a short history; on recorded routes a Bayes filter largely hides model differences on dense maps, while sparse maps restore them. We release a three-stage audit that separates leakage from legitimate context.",
+  "abstract_ja": "",
+  "authors": [
+    "Azwad Raza Chowdhury"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49549",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Cross-image visual place recognition (VPR) models let the images of a test batch attend to each other. On benchmarks with order-paired query and database lists, the released evaluation code sorts…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation",
+  "url": "https://arxiv.org/abs/2612.49549",
+  "use_case": ""
+}

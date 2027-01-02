@@ -1,0 +1,29 @@
+{
+  "abstract": "Parallel drafters accelerate speculative decoding by predicting multiple tokens in one forward pass. However, accuracy declines at later positions, and early errors can block the acceptance of subsequent correct tokens. Iterative refinement can address both issues, but each additional pass incurs latency. We introduce DStream, a parallel speculative decoding framework that exploits the progressive availability of target hidden states to generate and refine drafts during verification. DStream first rescores the submitted block to anticipate likely verification outcomes. For each selected outcome, it generates an initial continuation using intermediate target features and revises its predictions as deeper features become available. This design allows multiple drafting passes to overlap with a single target verification pass. Across seven benchmarks, DStream achieves the highest average decoding speedup among the evaluated methods on both Qwen3-4B and Qwen3-8B under greedy decoding and stochastic sampling. At a matched block size of 32, DStream improves both acceptance length and decoding speed over DFlash in all 28 evaluation settings, achieving average speedups over autoregressive decoding of up to $5.56\\times$ under greedy decoding and $4.14\\times$ under stochastic sampling.",
+  "abstract_ja": "",
+  "authors": [
+    "Jinwei Gan",
+    "Zhihao Chen",
+    "Yong Wang",
+    "Zifeng Cheng",
+    "Dunyao Xue"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46599",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Parallel drafters accelerate speculative decoding by predicting multiple tokens in one forward pass. However, accuracy declines at later positions, and early errors can block the acceptance of…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "DStream: Parallel Speculative Decoding with Streaming Target Features",
+  "url": "https://arxiv.org/abs/2612.46599",
+  "use_case": ""
+}

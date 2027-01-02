@@ -1,0 +1,30 @@
+{
+  "abstract": "This study examines when learned receive apodization improves microbubble localization and B-mode image reconstruction. BeamLearner is a differentiable delay-and-sum beamformer that uses delayed channel signals to predict how much each receive element contributes to each pixel. In ultrasound localization microscopy, microbubble positions alone suffice to train the beamformer and a super-resolution localizer jointly. In clean simulations with the full array and equal receive weights, replacing radial symmetry with the learned localizer raised the Jaccard index for microbubble detection from 63.7% to 88.0%. Learning the weights increased the index to 88.6%. Learned apodization had a larger effect under clutter. With clutter augmentation during training and -1 dB simulated clutter at test time, the Jaccard index rose from 69.0% with equal weights to 81.2% with learned weights. For matched microbubbles, learned apodization also reduced the root mean square localization error by 29%. With the same training protocol, the relative error reduction on clean frames grew from 6% with 128 receive elements to 20% with 32. In one rat brain recording, a variant trained with auxiliary image supervision yielded more tracks than the model with equal weights. Fixing the sum of the weights at each pixel separated the effects of relative weighting and local gain. In B-mode imaging across eight sites, local gain adjustment accounted for nearly all of the reduction in reconstruction error. At -1 dB clutter, learned weights retained 63% of the reduction in microbubble localization error even at fixed gain.",
+  "abstract_ja": "",
+  "authors": [
+    "Christopher Hahne"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48023",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "This study examines when learned receive apodization improves microbubble localization and B-mode image reconstruction. BeamLearner is a differentiable delay-and-sum beamformer that uses delayed…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "audio"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "BeamLearner: Learnable apodization and super-resolution for delay-and-sum beamforming",
+  "url": "https://arxiv.org/abs/2612.48023",
+  "use_case": ""
+}

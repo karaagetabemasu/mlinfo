@@ -1,0 +1,34 @@
+{
+  "abstract": "Industrial anomaly detectors must identify defective items and localize defective pixels using only normal reference images. Without defect labels to learn fusion weights, many detectors multiply anomaly signals at inference time. Multiplication appears weight-free, yet to first order it weights each standardized score by its relative variation on normal images, $σ/m$, the standard deviation divided by the median. Even when two scores rank all images identically, a score with a high normal baseline receives little implicit weight and cedes the final ranking to the other signal. We isolate this effect with rank-preserving controls and predict product AUROC from factor AUROCs and class correlations without fitted parameters across industrial, medical, and tabular benchmarks. Guided by this insight, we introduce Tail-Aware Reference Anchoring (TARA), a training-free detector that stretches upper-tail map responses and removes normal baselines before multiplying a cross-encoder verification signal. Across seven detection and localization metrics, TARA ranks first overall among 12 configurations on both MVTec AD and VisA, and reaches 97.55% item AUROC on Real-IAD.",
+  "abstract_ja": "",
+  "authors": [
+    "Joongwon Chae",
+    "Lihui Luo",
+    "Yang Liu",
+    "Yiyi Cai",
+    "Roger Guangxuan Liu"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49874",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "tabular",
+  "summary": "Industrial anomaly detectors must identify defective items and localize defective pixels using only normal reference images. Without defect labels to learn fusion weights, many detectors multiply…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "tabular"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "TARA: The Implicit Weights in Products of Anomaly Scores",
+  "url": "https://arxiv.org/abs/2612.49874",
+  "use_case": ""
+}

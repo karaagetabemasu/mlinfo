@@ -1,0 +1,30 @@
+{
+  "abstract": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fully exploit complementary structural information encoded by topological descriptors. To address this limitation, we propose ViT-TDA, a topology-aware Vision Transformer framework that integrates Topological Data Analysis (TDA) features through token-level fusion. The standardized TDA feature vector is divided into eight segments, each projected into a 768-dimensional token representation and augmented with positional embeddings. These topological tokens are jointly processed with all 197 ViT tokens, including the class and patch tokens, through a transformer encoder to enable interactions between visual and topological representations. The final prediction combines the fused class token, the original ViT class token, and the average TDA token representation. Gradient clipping and differential learning rates are also employed to stabilize training. We evaluate ViT-TDA on the APTOS 2019 dataset for binary and five-class diabetic retinopathy classification and the IChallenge-AMD dataset for binary AMD classification. The framework achieves accuracies of 99.18\\%, 88.28\\%, and 94.25\\%, with corresponding AUC scores of 99.52\\%, 94.61\\%, and 95.78\\%, respectively. Ablation studies demonstrate consistent improvements over the standalone ViT baseline, while comparative evaluations show competitive performance against existing approaches. These results highlight the effectiveness of token-level topological fusion in enhancing transformer-based retinal image classification through complementary visual and structural representations.",
+  "abstract_ja": "",
+  "authors": [
+    "Faisal Ahmed"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42992",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
+  "url": "https://arxiv.org/abs/2612.42992",
+  "use_case": ""
+}

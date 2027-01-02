@@ -1,0 +1,32 @@
+{
+  "abstract": "Neural Radiance Fields (NeRFs) enable high-quality novel view synthesis but require hundreds of samples per pixel, making rendering computationally expensive. In this paper, we present TraNeRF, a novel method that accelerates rendering by drastically reducing the number of samples per ray. Our approach builds on the observation that the contribution of a ray segment to the final colour is determined by the difference in transmittance between its endpoints. This allows us to efficiently locate contributing intervals using a binary search-like sampling strategy that recursively subdivides the ray, evaluating transmittance at endpoints and skipping intervals with negligible transmittance variation. To make transmittance evaluation computationally efficient, we represent density as the derivative of a learnable representation. By the fundamental theorem of calculus, this allows the transmittance of any point along a ray to be computed with only two representation evaluations. We first validate TraNeRF as a standalone scene representation, where it renders $10\\times$ faster than NeRF with roughly half as many parameters, at some cost in image quality. We then use TraNeRF as a proposal representation in existing proposal sampling pipelines, where it consistently reduces rendering time relative to occupancy grid and standard proposal sampling while achieving comparable or better rendering quality in most cases.",
+  "abstract_ja": "",
+  "authors": [
+    "Mohammad Ali Moghimi",
+    "Mostafa Tavassolipour",
+    "Reshad Hosseini"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42674",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Neural Radiance Fields (NeRFs) enable high-quality novel view synthesis but require hundreds of samples per pixel, making rendering computationally expensive. In this paper, we present TraNeRF, a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields",
+  "url": "https://arxiv.org/abs/2612.42674",
+  "use_case": ""
+}

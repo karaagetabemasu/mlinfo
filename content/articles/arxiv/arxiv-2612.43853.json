@@ -1,0 +1,31 @@
+{
+  "abstract": "The Discrete Key-Value Bottleneck (DKVB) replaces continuous encoder representations with a set of learnable discrete key-value pairs, enabling efficient compression and interpretable memory-like behavior. It has shown promising performance in single-task classification benchmarks in NLP, but several of its aspects remain unexplored. We extend the DKVB for NLP along three dimensions relevant for multi-task and continual learning settings: First, we generalize the existing top-$1$ key retrieval mechanism to a distance-weighted top-$k$ key retrieval. Second, we study key usage statistics across tasks and examine simple strategies for updating rarely/never used keys. Third, we analyze how DKVB handles regression-style tasks by casting them into a binned classification problem with intervals. Our top-$k$ analysis shows that selecting multiple keys can moderately improve domain-incremental learning (DIL), whereas its effect in class-incremental learning (CIL) and task-incremental learning (TIL) remains limited. The key-reinitialization experiments show that refreshing underutilized keys can improve performance in TIL and, to a smaller extent, CIL. Finally, our experiments indicate that binning is generally a viable method to handle regression tasks with the DKVB, although the performance is somewhat sensitive to the datasets and dataset splits.",
+  "abstract_ja": "",
+  "authors": [
+    "Paul Böck",
+    "Julia Fellmeth",
+    "Ilja Sukhanov",
+    "Ansgar Scherp"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43853",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "The Discrete Key-Value Bottleneck (DKVB) replaces continuous encoder representations with a set of learnable discrete key-value pairs, enabling efficient compression and interpretable memory-like…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "classification",
+      "regression"
+    ]
+  },
+  "title": "Extending the Discrete Key-Value Bottleneck for Continual NLP",
+  "url": "https://arxiv.org/abs/2612.43853",
+  "use_case": ""
+}

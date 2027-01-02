@@ -1,0 +1,33 @@
+{
+  "abstract": "Standard vision-language models (VLMs) typically process videos using a fixed budget of frames, routinely missing transient visual evidence and leaving frames samples minutes apart for hour-long inputs. While embedding-based clip retrieval offers a partial workaround for video-question grounding, it ignores narrative structure, prioritizes superficial visual similarity over question semantics, and lacks interpretability. To address these limitations, we introduce Video PageIndex, a training-free framework that pre-indexes videos offline into a structured outline of chapters and short segments, pairing each time window with a concise title and summary. At inference time, an VLM scores every segment description for relevance with a single forward pass, and answers using frames sampled densely within the highest-scoring windows. Across six long-video benchmarks, Video PageIndex improves backbone Muse-Glimmer and Qwen 3.5 family over uniform sampling on every benchmark. Under a 32-frame budget, it raises accuracy by relatively 25% on CG-Bench and 49% on TimeScope (up to 3-hour videos); using just 8 frames, it outperforms uniform sampling with 128 frames on LVBench, CG-Bench and TimeScope. Video PageIndex also outperforms embedding-based frame selection and adaptive keyframe sampling, and in our open-model experiments, retrieving the same number of segments by caption similarity matches VLM scoring, showing that most of the gain comes from the language index itself. Overall, Video PageIndex highlights a simple design principle: structure a video once in language, and let the model decide where to spend its visual budget before inspecting frames closely",
+  "abstract_ja": "",
+  "authors": [
+    "Haixing Dai",
+    "Jun Xiao",
+    "Xiangjun Fan",
+    "Jianpeng Cheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49580",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Standard vision-language models (VLMs) typically process videos using a fixed budget of frames, routinely missing transient visual evidence and leaving frames samples minutes apart for hour-long…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Video PageIndex: Deciding Where to Look in Video Understandin",
+  "url": "https://arxiv.org/abs/2612.49580",
+  "use_case": ""
+}

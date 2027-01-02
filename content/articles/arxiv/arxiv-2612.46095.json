@@ -1,0 +1,31 @@
+{
+  "abstract": "National-scale evaluation of the accuracy of field-measured National Forest Inventory (NFI) tree heights remains limited. Deep learning-based canopy height maps (CHMs) can provide an independent reference for evaluating NFI accuracy, but predictions become unreliable in the tails of the height distribution, where training samples are sparse. We developed the Residual-corrected Adaptive Regression Ensemble (RARE) and applied it to a U-Net for canopy height mapping across the Republic of Korea, using Google Satellite Embedding as input and Global Ecosystem Dynamics Investigation (GEDI) data as the target. RARE uses inter-model disagreement as a proxy for data sparsity to adaptively reweight ensemble members and apply residual correction in sparsely sampled regions. In the GEDI-based evaluation, U-Net predictions without RARE began to saturate above 30 m. RARE reduced saturation and lowered balanced mean absolute error (bMAE) from 5.46 to 5.22 m, while MAE increased from 3.43 to 3.49 m and $R^2$ decreased from 0.72 to 0.70. When evaluated against independent airborne laser scanning (ALS) data, our GEDI-based CHM with RARE achieved a bMAE of 8.84 m, MAE of 3.34 m and $R^2$ of 0.37. Its bMAE was substantially lower than that of existing global CHMs (11.77-16.46 m) and our GEDI-based CHM without RARE (10.68 m). Nationwide, CHM values exceeded NFI height measurements by an increasing margin as slope increased. Using independent ALS data to determine the source of this discrepancy, we found that NFI heights were underestimated in broadleaf forests on slopes steeper than 15 degrees, with underestimation increasing with slope. These forests account for 39.9% of the forest area in the Republic of Korea, so NFI bias is likely to affect downstream applications such as the National Greenhouse Gas Inventory.",
+  "abstract_ja": "",
+  "authors": [
+    "Tackang Yang",
+    "Youngryel Ryu",
+    "Philippe Ciais",
+    "Changhyun Choi",
+    "Ibrahim Fayad"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46095",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "National-scale evaluation of the accuracy of field-measured National Forest Inventory (NFI) tree heights remains limited. Deep learning-based canopy height maps (CHMs) can provide an independent…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "regression"
+    ]
+  },
+  "title": "Tail-aware canopy height mapping reveals slope-dependent underestimation of National Forest Inventory tree heights in broadleaf forests",
+  "url": "https://arxiv.org/abs/2612.46095",
+  "use_case": ""
+}

@@ -1,0 +1,30 @@
+{
+  "abstract": "Can a language model build an image classifier solely by writing its numerical weights as text, without training data, code execution, or feedback? Listing every weight in text severely limits network size, keeping modern architectures out of reach. Even in compact fully connected and wide Kronecker-factored classifiers within this length limit, GPT-6.3 Astra trails supervised training across four vision benchmarks. Output length does not explain this gap: for every classifier Astra completes, a more accurate trained network fits inside the tokens spent. Layer-wise analysis instead reveals a split between writing early features and calibrating the final layer. In narrow fully connected networks, frozen first layers form interpretable, task-specific filters that consistently beat random weights and layers written for other tasks. Asking Astra to rewrite the final layer on its frozen features fails to raise mean accuracy, whereas fitting that layer with labels yields large gains. In wide Kronecker networks, label-fitted final layers boost accuracy even when random projections beat Astra's features. Large gains from refitting a head on frozen weights can thus misdiagnose feature quality.",
+  "abstract_ja": "",
+  "authors": [
+    "Yoshihiro Yamada"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41919",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Can a language model build an image classifier solely by writing its numerical weights as text, without training data, code execution, or feedback? Listing every weight in text severely limits…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming",
+  "url": "https://arxiv.org/abs/2612.41919",
+  "use_case": ""
+}

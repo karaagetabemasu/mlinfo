@@ -1,0 +1,32 @@
+{
+  "abstract": "Removing correlations with an unwanted attribute from image and text embeddings can alter the similarities used for retrieval. Minimizing changes to each embedding separately need not preserve their similarity. We therefore choose the edits jointly while requiring zero covariance with the attribute labels in each modality. For bilinear similarities such as dot products, we characterize the score matrices attainable under these constraints, allowing convex score-based objectives to be optimized directly in common dot-product models. We show that separate minimum-change erasure minimizes squared score change on independent pairs, derive when dependence permits improvement on matched pairs, and give conditions for attaining the separate score optima with shared edits across several modalities. In cosine retrieval on the COCO image-text dataset, we jointly erase associations with twelve groups of object categories. We measure recall at rank one, the fraction of queries with a correct match ranked first. Our edit penalizes changes in relative candidate scores and recovers $17$-$70\\%$ of the recall lost to separate erasure, with comparable residual concept covariance on new images. In an audio-video-text model, shared edits nearly halve the total mean squared score change of separate erasure.",
+  "abstract_ja": "",
+  "authors": [
+    "Saar Cohen",
+    "Michael J. Wooldridge"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44042",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Removing correlations with an unwanted attribute from image and text embeddings can alter the similarities used for retrieval. Minimizing changes to each embedding separately need not preserve their…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "audio",
+      "video",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Coordinated Concept Erasure for Multimodal Similarity Models",
+  "url": "https://arxiv.org/abs/2612.44042",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Contrastive learning can yield time series representations without labeled data. Its effectiveness depends on the contrastive strategy, including data augmentation, pair construction, loss function, and temperature. However, the best strategy varies across datasets. Searching for a suitable strategy from scratch on every new dataset requires hundreds of pre-training runs and discards knowledge gained from previous searches. Our key observation is that some strategy preferences are shared across datasets, while others, particularly those concerning input representations, are dataset-specific. We present AutoCLS, a framework that automatically transfers contrastive strategy preferences across time series datasets. AutoCLS extends the strategy space to include the input representation, such as a raw waveform or a spectrogram. We develop a Task-aware Contrastive Learning Strategy Comparator (T-CLSC). It learns a shared ranking of strategies and adjusts it according to the target dataset's similarity to source datasets and its preferences for different input representations. For an unseen dataset, T-CLSC guides strategy search without retraining, and only a small set of candidates is validated on the training split. AutoCLS achieves the highest average accuracy among nine methods on 29 UEA datasets and remains competitive on 128 UCR datasets. On five large-scale datasets, it improves the average accuracy from 0.810 for TS2Vec to 0.850. It also requires 11--43$\\times$ fewer encoder training iterations than AutoCL, which searches for strategies from scratch on each dataset.",
+  "abstract_ja": "",
+  "authors": [
+    "Junyu Ke",
+    "Zhichen Lai",
+    "Xu Cheng"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47726",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Contrastive learning can yield time series representations without labeled data. Its effectiveness depends on the contrastive strategy, including data augmentation, pair construction, loss function,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": []
+  },
+  "title": "AutoCLS: Automated Transfer of Contrastive Learning Strategies Across Time Series Datasets",
+  "url": "https://arxiv.org/abs/2612.47726",
+  "use_case": ""
+}

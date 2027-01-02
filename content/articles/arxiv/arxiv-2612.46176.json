@@ -1,0 +1,35 @@
+{
+  "abstract": "Contact-rich manipulation with highly compliant tools, such as wiping a surface with a sponge, challenges classical variable impedance control: the tool has nonlinear, hysteretic dynamics that are hard to model precisely. Reinforcement learning requires far more physical trials to tune gains. We adapt impedance online from a budget of 400 physical trials. A compact frozen surrogate reward model maps measured tactile states and candidate stiffness/damping gains to a bounded interaction-quality score. At each stroke boundary, a trust-region step along the model's analytic gradient updates gains for the next stroke, yielding smooth, bounded gain trajectories. A warm start combining a brief physical probe and model search handles expected context shifts, while online updates respond to abrupt changes. On an unseen low-friction surface, the controller recovers near-optimal compliance within roughly six strokes. On a high-friction surface far outside the training range, under identical reward and safety constraints, our bounded update keeps peak normal force about half that of Bayesian optimization and policy learning, which push the manipulator toward the 50 N cutoff. All methods optimize the same physical reward; the difference lies in their update rules. A bounded local gradient step on the fixed reward model keeps gains near the tested region and avoids out-of-distribution extrapolation. By contrast, exploration in acquisition functions and policy extrapolation drive gains toward untested extremes when surface properties change. This mechanism is validated on hardware and calibrated numerical simulations. Compared with trust-region Bayesian optimization, our surrogate achieves comparable performance and safety at much lower computational cost: a constant-time gradient step of about 0.3 ms instead of Gaussian-process refitting whose cost grows cubically with data size.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziqi Wang",
+    "Bruce Qing Tang",
+    "Lingbo Feng",
+    "Chang Liu",
+    "Zhibo Pang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46176",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Contact-rich manipulation with highly compliant tools, such as wiping a surface with a sponge, challenges classical variable impedance control: the tool has nonlinear, hysteretic dynamics that are…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "anomaly-detection"
+    ]
+  },
+  "title": "Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients",
+  "url": "https://arxiv.org/abs/2612.46176",
+  "use_case": ""
+}

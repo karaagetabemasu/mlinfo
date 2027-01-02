@@ -1,0 +1,28 @@
+{
+  "abstract": "Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic. In our experiments, the covariance condition numbers of baseline models range from $10^5$ to nearly $10^7$ at step 50. We introduce \\textbf{Ananke-WorldModel} (\\textbf{Ananke-WM}), a joint-embedding predictive world model that represents visual features as points on a product of unit hyperboloids $(\\HH^3)^K$, each with a separate log radius. Given recent observations and actions, a causal Transformer predicts a rotation and a Lorentz boost for each four-dimensional block. Both updates have closed forms, and the log radius decays exponentially. We study how the choice of embedding affects planning in planar pushing, navigation through a doorway, and two-joint reaching. \\textbf{Exact} mixes frozen visual features with a fixed orthogonal matrix $Q$ drawn from the Haar distribution before dividing them into blocks. \\textbf{\\Hsig} learns a projection with an Epps--Pulley regularizer on the tangent coordinates. Our default model, \\textbf{\\ResHsig}, learns a residual correction to the features before applying $Q$. We initialize the correction at zero, penalize its magnitude, and use a weaker tangent regularizer. For periodic motion, \\textbf{Hybrid} replaces half the hyperbolic blocks with circular coordinates. With a frozen CNN and the same residual configuration across tasks, \\ResHsig{} achieves 95.6\\% success on PushT (72.2\\% at 70\\% coverage), 48.9\\% on TwoRoom, and 98.9\\% on Reacher. Its mean success rate of \\textbf{81.1\\%} exceeds that of GeoWorld by 11.9 percentage points and that of the best baseline chosen separately for each task by 9.3 points.",
+  "abstract_ja": "",
+  "authors": [
+    "Zhongping Ji"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.43483",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Ananke-WorldModel via Contractive 4D Lorentz Dynamics",
+  "url": "https://arxiv.org/abs/2612.43483",
+  "use_case": ""
+}

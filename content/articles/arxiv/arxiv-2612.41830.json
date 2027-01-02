@@ -1,0 +1,35 @@
+{
+  "abstract": "Generalist robotics policies rely on timestamped, non-overlapping action labels across untrimmed manipulation video corpora, requiring sub-second temporal partitioning and structured open-vocabulary semantics. Existing paradigms fail to deliver both: closed-set detectors localize accurately at high frame rates but use fixed taxonomies and overlapping proposals, whereas autoregressive VLM segmenters unlock open vocabularies but face a sampling-topology dilemma. Sliding-window decoding incurs cross-window overlap and heavy compute, while single-pass decoding forces temporal downsampling that aliases brief contacts. Our key insight is that kinematic boundary perception and semantic annotation operate at incompatible temporal frequencies and inductive biases, and should be decoupled. We introduce Ego-chunking, factorizing the task into a high-frequency, class-agnostic visual-kinematic partitioner (1B) and a low-frequency, interval-conditioned semantic annotator. The partitioner selectively adapts upper layers of a self-supervised video world model via identity-preserving spatial attention pooling, combines multiscale proposals with explicit temporal-difference cues, and enforces exact zero-overlap timelines via overlap-tolerant dynamic programming. Conditioned on locked intervals, a VLM annotates all segments jointly from sparse global context without boundary drift. Across 3,804 test episodes spanning unseen tasks, multi-scene transfer, and WGO-Bench, Ego-chunking guarantees 0.0% overlap while beating 9B autoregressive baselines (FLORA, EgoCaptioner) by nearly 40 points on unseen-task segment F1 at 2.4x speed. With zero robot training data, it reaches 57.2% segmentation F1@0.75 on WGO-Bench (surpassing FLORA 50.3%, GPT-6 Astra 46.0%, Refiner 42.0%) and 37.4% joint semantic F1, beating FLORA (34.5%) and all open-weight models while trailing only GPT-6 Astra (39.0%).",
+  "abstract_ja": "",
+  "authors": [
+    "Bingxi Liu",
+    "Hong Zhang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41830",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Generalist robotics policies rely on timestamped, non-overlapping action labels across untrimmed manipulation video corpora, requiring sub-second temporal partitioning and structured open-vocabulary…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "task": [
+      "detection",
+      "segmentation"
+    ]
+  },
+  "title": "Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning",
+  "url": "https://arxiv.org/abs/2612.41830",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Height is the weakest coordinate of LiDAR-inertial odometry on the road. The estimated trajectory slowly tilts away from the horizontal, the map preserves the tilt, and after a few kilometres the height is wrong by tens of metres. The inertial sensor inside the estimator does not prevent this, because a tilted map and a biased accelerometer explain the same measurements. The earlier work LEVEL (arXiv:2612.34621) removes the systematic part of the tilt with a constant correction of the scans; this paper continues it, extends it to the use of an inertial sensor, and removes the part that no constant can. To this end, the missing reference is restored outside the estimator. A correction layer attached to the output of an unmodified odometry measures the direction of gravity from the accelerometer and from the velocity of the odometry itself over ten seconds, and turns the trajectory back towards it by a small fraction at every scan. The two errors that would corrupt this reference, the accelerometer offset and the error of the vertical at the start, are estimated online; they become distinguishable from a tilt of the odometry when the vehicle turns. A low-noise gyroscope, where available, reduces the lag of the correction. On 37 drives (161 km) from four public datasets with four different inertial sensors, the layer reduces the height error that FAST-LIO2 accumulates from the start of a drive from 81.4 to 1.36 m on average, and the error that remains after alignment of the whole trajectory from 11.1 to 0.56 m, without affecting the horizontal accuracy. With the same parameters it reduces the accumulated height error of LIO-SAM and of the LiDAR-only systems KISS-ICP and GenZ-ICP by factors of 22, 45 and 69.",
+  "abstract_ja": "",
+  "authors": [
+    "Lingtong Zhong",
+    "Binbin Li",
+    "Guoqing Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44508",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Height is the weakest coordinate of LiDAR-inertial odometry on the road. The estimated trajectory slowly tilts away from the horizontal, the map preserves the tilt, and after a few kilometres the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Gravity-Anchored Tilt Correction: A Plug-in Layer that Suppresses Height Drift in LiDAR-Inertial Odometry",
+  "url": "https://arxiv.org/abs/2612.44508",
+  "use_case": ""
+}

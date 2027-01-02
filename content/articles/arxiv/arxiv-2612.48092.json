@@ -1,0 +1,32 @@
+{
+  "abstract": "A robot driven by a language model can decide at once, reason before it acts, or do both in parallel, but benchmarks for embodied planning cannot compare these strategies fairly, because they stop the world while the model thinks. We present ThinkTime-Bench, a simulated benchmark for long-horizon manipulation in which the clock keeps running: each model call is charged the time it would take on a given GPU, and scaling that time emulates other hardware. We show that a real-time score factors into decision quality, measured with thinking free, and decision efficiency, the share of that score kept once thinking is charged, and that efficiency is predictable: for an agent that waits while it thinks, charging time delays its steps but barely changes them, so replaying one paused run predicts timed scores with a mean absolute error of 0.005-0.031. The benchmark then tells when each strategy pays. Within a minute on our reference GPU, deciding at once wins: reasoning before every action decides slightly better where objects must be found in the image, but keeps only 39-64% of its score and trails by 0.18-0.34 for three open models, as it does for most closed models at API speed. Reasoning catches up only with compute 1.8-8 times faster, when a thought takes about as long as the action it selects, or with a budget of several minutes. Doing both helps only where the fast decider makes errors that a slow reasoner can fix within seconds: even a perfect, instant one adds little to a strong fast decider. Fast deciders trained offline on the slow agent's decisions keep nine-tenths of its quality at full efficiency.",
+  "abstract_ja": "",
+  "authors": [
+    "Junheng Liang",
+    "Yuhang Yao",
+    "Tianyu Shi",
+    "Noah Feng",
+    "Pengbin Feng"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48092",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "A robot driven by a language model can decide at once, reason before it acts, or do both in parallel, but benchmarks for embodied planning cannot compare these strategies fairly, because they stop…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": []
+  },
+  "title": "ThinkTime-Bench: How Fast Must a Robot Think?",
+  "url": "https://arxiv.org/abs/2612.48092",
+  "use_case": ""
+}

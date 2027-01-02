@@ -1,0 +1,34 @@
+{
+  "abstract": "Vision foundation models (VFMs) transfer well across tasks, but they still fail under unforeseen distribution shifts. Source-free test-time adaptation (TTA) could close this gap, yet existing objectives are tied to task-specific outputs, confidence rules, or augmentation assumptions, making them hard to reuse across classification, detection, depth estimation, and other VFM applications. We present FATE: Foundation-model Adaptation with Task-aligned intErfaces. Our key insight is that stochastic depth can be turned from a training regularizer into a task-agnostic test-time learning signal. By keeping stochastic depth active during downstream finetuning, each sampled path becomes a task-trained probe. At test time, disagreement between the full path and a sampled path reveals sensitivity to the target shift. FATE converts heterogeneous task outputs into comparable task-aligned distributions and minimizes a unified detached anchor-to-probe KL objective, adapting shared VFM parameters for subsequent full-path predictions. Our analysis shows how source preparation controls cross-path mismatch and identifies FATE--target gradient alignment as a condition for local improvement. Across 4 VFMs, 4 downstream tasks, and 106 domain shifts, FATE demonstrates a unified and effective test-time learning capability for vision foundation models.",
+  "abstract_ja": "",
+  "authors": [
+    "Deyu Chen",
+    "Guohao Chen",
+    "Shuaicheng Niu",
+    "Qing Du",
+    "Mingkui Tan"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47253",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Vision foundation models (VFMs) transfer well across tasks, but they still fail under unforeseen distribution shifts. Source-free test-time adaptation (TTA) could close this gap, yet existing…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability",
+  "url": "https://arxiv.org/abs/2612.47253",
+  "use_case": ""
+}

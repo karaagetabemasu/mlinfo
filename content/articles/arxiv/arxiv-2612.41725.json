@@ -1,0 +1,28 @@
+{
+  "abstract": "Diffusion models are trained to predict the noise added to the data, the clean data, or a combination of the two. These targets are interconvertible by a fixed formula, yet the choice matters in practice. Existing analyses of why it matters rely on specific data or network models. The noise is the difference between the noisy input and the clean data, divided by the noise level. We prove that, where the data hardly vary, as at background pixels, a network that predicts the noise must amplify changes of its input by about the inverse of the noise level. A network that predicts the clean data needs, on average, no amplification, because the conversion formula performs the division. Both results hold for every data distribution with finite covariance. If a noise predictor supplies only a fraction of this amplification, its squared error at such a pixel is at least the square of the missing fraction. With noise prediction, our U-Nets attain the required amplification. Our multilayer perceptrons learn it only slowly when one network covers a wide range of noise levels. Dividing the input by the noise level applies this amplification before the network, and a multilayer perceptron then comes close to the required amount. The input scaling, together with the prediction target, therefore decides how much a diffusion network must amplify its input.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuta Endo",
+    "Michikazu Kobayashi"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41725",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Diffusion models are trained to predict the noise added to the data, the clean data, or a combination of the two. These targets are interconvertible by a fixed formula, yet the choice matters in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction",
+  "url": "https://arxiv.org/abs/2612.41725",
+  "use_case": ""
+}

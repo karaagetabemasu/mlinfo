@@ -1,0 +1,34 @@
+{
+  "abstract": "Multi-scale multiple instance learning (MS-MIL) combines local tissue morphology with broader spatial context for whole-slide image classification. When a high-magnification patch and its surrounding low-magnification region contain different tissue, feature fusion and graph models can let the region override the patch, so that normal tissue at a lesion border is predicted as lesion. We call this error contextual dilution and observe it on annotated slides in the MS-MIL models we test. We propose PathBox, which represents patches, regions and classes as boxes, axis-aligned hyperrectangles, in one feature space. The region changes the score of each patch, its instance score, only through the intersection of their boxes and by an amount with a proved upper bound. On four pathology cohorts, PathBox has the highest balanced accuracy and area under the ROC curve (AUROC) among the MS-MIL models on three. On CAMELYON16 it predicts 3.3% of the normal patches inside lesion regions (regions that are mostly lesion) as lesion, against 12.3-94.7% for the four baselines that score each patch and 36.3% without the bound, and it calls 90.9% of the slides with a metastasis below 2 mm positive, against 85.2% for its single-scale model (20$\\times$ only). On PANDA, the bound lifts its AUROC on patches whose labels differ from their regions above that of the same four baselines. On CAMELYON16 patches whose labels agree with their regions, its AUROC is 1.1 points below that of the single-scale model.",
+  "abstract_ja": "",
+  "authors": [
+    "Jongwoo Kim",
+    "Willmer Rafell Quiñones Robles",
+    "Jaejun Yoo",
+    "Hyunji Kim",
+    "Mun Yong Yi"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45223",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Multi-scale multiple instance learning (MS-MIL) combines local tissue morphology with broader spatial context for whole-slide image classification. When a high-magnification patch and its surrounding…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Bounding Regional Context in Multi-Scale Whole-Slide Classification",
+  "url": "https://arxiv.org/abs/2612.45223",
+  "use_case": ""
+}

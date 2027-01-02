@@ -1,0 +1,28 @@
+{
+  "abstract": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusion visual keys and values by image grid cell in a spatial state table, updates entries online under occlusion, cover motion, and reappearance, and records arm motion in a separate change-triggered event log read through the standard modulator. Base-camera patches attend to their spatially indexed table entries through zero-initialized rank-16 adapters trained end-to-end on action loss alone. At 512 active slots on RoboMME, StateKV solved 455 of 800 test episodes (56.9%) versus 364 (45.5%) for the locally evaluated FrameSamp+Modul checkpoint (+11.4 points, 95% CI [7.9, 14.9]), and reached 55.4% with 128 slots compared with 44.5% published for 512-slot FrameSamp+Modul. Improvements are largest on object permanence (+59.0 points, 83.5% vs. 24.5%) and visual reference (+9.0 points), while across seven test tasks with a 300-step static wait, StateKV maintained 65.7% accuracy versus 22.6% for FrameSamp+Modul.",
+  "abstract_ja": "",
+  "authors": [
+    "Xuji Zhang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50662",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul)…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+  "url": "https://arxiv.org/abs/2612.50662",
+  "use_case": ""
+}

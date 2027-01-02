@@ -1,0 +1,26 @@
+{
+  "abstract": "An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after another. A subgoal is often a complete observation, even when only part of it matters for the next step. For a robot moving a cube, a subgoal that also fixes the gripper's position may force the robot to reproduce an incidental detail of the demonstration. We introduce Neural Transition Stitching (NTS), a method for learning which observation coordinates to specify together in a subgoal. We call each such group a slot. We train a policy to predict actions from the current observation and a subgoal, then read the slots from its weights. The policy sees the full observation, including coordinates we omit from the subgoal. We then freeze the policy, discretize the slots and join transitions from different trajectories in a finite graph. We solve a Bellman equation on this graph to select subgoals. No network is trained on Bellman targets. Across 47 state-based OGBench datasets, NTS averages 73.0% success and exceeds every published mean we compare with on 24 datasets. On the four datasets with three or four cubes, NTS averages 69.9% success, and no published baseline exceeds 17% on any of them. NTS trails recent graph planners in many mazes, especially those with random teleporters. On 50 tasks specified by scalar rewards, we reuse the same slots and policies. Planning for return succeeds in 80.5% of episodes and inferring a single goal from rewards succeeds in 82.0%, compared with 60.3% for Flow Actor-Critic, the best published mean we compare with. This paper is a proof of concept that carefully learned features with strong inductive biases can outperform deep RL methods on many offline tasks, and it motivates rethinking how such features are learned.",
+  "abstract_ja": "",
+  "authors": [
+    "Pranaya Jajoo",
+    "Harshit Sikchi"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47550",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
+  "url": "https://arxiv.org/abs/2612.47550",
+  "use_case": ""
+}

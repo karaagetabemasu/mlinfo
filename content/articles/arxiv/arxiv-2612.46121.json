@@ -1,0 +1,33 @@
+{
+  "abstract": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This compact design dispenses with explicit perception supervision, reducing annotation costs and inference latency while mitigating cascaded perception errors. For temporal modeling, SimpleAD formulates scene propagation as a predict-update estimation process. An action-conditioned transformer-based scene predictor serves as a latent world model, producing task-relevant priors that directly inform planning at subsequent time steps. A cross-attention temporal encoder then updates these priors with current observations, yielding posterior scene representations for planning and further propagation. Trained solely with camera inputs and expert trajectory supervision, SimpleAD achieves 86.7 PDMS at 86.2 FPS on the large-scale NAVSIM benchmark with a ResNet-34 backbone, demonstrating a favorable balance between planning accuracy and computational efficiency. With a stronger self-supervised backbone, SimpleAD achieves state-of-the-art performance among perception-free methods, outperforming many perception-supervised approaches. On the photorealistic closed-loop benchmark, SimpleAD also matches or surpasses current leading baselines.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaoyu Li",
+    "Jiajia Fu",
+    "Xian Wu",
+    "Jianyun Xu",
+    "Chunyong Hu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46121",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "self-supervised"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.46121",
+  "use_case": ""
+}

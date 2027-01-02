@@ -1,0 +1,37 @@
+{
+  "abstract": "Video Temporal Grounding (VTG) aims to localize video segments matching a text query. Conventional VTG assumes each query corresponds to exactly one segment, which is often violated in real-world scenarios where events may occur zero, once, or multiple times. We formalize Any-Moment Temporal Grounding (AMTG), requiring models to predict an arbitrary number of segments, including none, and construct the AnyMoment dataset with zero-, single-, and multiple-segment queries. Reinforcement learning (RL) has recently become effective for optimizing multimodal large language models (MLLMs) for VTG. However, AMTG introduces two challenges: recognizing distinct event occurrences in complex videos and providing fine-grained learning signals for individual predictions. Sequence-level RL objectives assign one advantage to the entire response, potentially penalizing correct and incorrect predictions together. To address these challenges, we propose Event-wise Grounding Optimization (EGO), an RL framework for AMTG. First, a bivariate difficulty-aware sampling strategy jointly models the difficulty of recognizing event occurrences and locating their temporal extents, focusing RL on challenging yet learnable samples. Second, an occurrence-aware chain-of-thought strategy derives fine-grained descriptions of individual occurrences and converts them into discriminative subqueries, facilitating localization of multiple similar or closely related events. Third, fine-grained event-level credit assignment computes event-specific advantages within each rollout group and assigns them to corresponding output tokens, reinforcing correct predictions while penalizing erroneous ones. Experiments show that EGO achieves state-of-the-art performance on AnyMoment and public multi-segment VTG benchmarks, demonstrating its effectiveness across diverse temporal grounding scenarios. Code: https://github.com/oceanflowlab/AMTG.",
+  "abstract_ja": "",
+  "authors": [
+    "Minghang Zheng",
+    "Jingli Wei",
+    "Hong-Yi Yang",
+    "Hong Gao",
+    "Yutong Xu"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/oceanflowlab/AMTG",
+  "hasCode": true,
+  "id": "arxiv-2612.48006",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Video Temporal Grounding (VTG) aims to localize video segments matching a text query. Conventional VTG assumes each query corresponds to exactly one segment, which is often violated in real-world…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text",
+      "video",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model",
+  "url": "https://arxiv.org/abs/2612.48006",
+  "use_case": ""
+}

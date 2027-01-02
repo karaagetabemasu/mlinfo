@@ -1,0 +1,31 @@
+{
+  "abstract": "Classifier-Free Guidance (CFG) is standard in Diffusion Transformers, yet running conditional and unconditional passes doubles compute. Prior alternatives rely on guided teachers, modified losses, or multi-block adapters. We show that one linear layer can eliminate CFG on a frozen backbone under its original denoising mean squared error (MSE) loss. Even when unguided samples appear blurry, pre-trained models encode semantic features in deep blocks. One input linear layer (InL) feeds normalized deep features into the first block so every self-attention block uses global semantics. Training InL directly with MSE stalls near the conditional mean, so we pair it with two temporary upper-half shortcuts during training and discard them at inference. Deep features vary little across steps, so caching previous-step features runs $N$-step sampling in $N$ function evaluations (NFE) at half the compute of CFG. Across five ImageNet-256 models ($130\\text{M}$--$675\\text{M}$), InL scales with capacity, surpasses $500$-NFE CFG in $250$ NFE on DiT-XL/2 ($1.76$ FID) and SiT-XL/2 ($1.90$ FID), and reaches $1.32$ FID on REPA-SiT-XL/2. It lowers zero-shot MS-COCO FID from $23.20$ to $18.16$ on FLUX.2-klein-base-4B without guidance and applies even when pre-training uses no label dropout. These results suggest that pre-trained Diffusion Transformers already compute the semantic features needed to replace CFG, and one linear layer suffices to use them.",
+  "abstract_ja": "",
+  "authors": [
+    "Bocheng Li",
+    "Linli Xu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44509",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Classifier-Free Guidance (CFG) is standard in Diffusion Transformers, yet running conditional and unconditional passes doubles compute. Prior alternatives rely on guided teachers, modified losses, or…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
+  "url": "https://arxiv.org/abs/2612.44509",
+  "use_case": ""
+}

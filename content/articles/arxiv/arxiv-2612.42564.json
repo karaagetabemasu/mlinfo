@@ -1,0 +1,37 @@
+{
+  "abstract": "Multimodal large language models have advanced visual grounding, but unifying precise object perception and relational reasoning across free-form tasks remains challenging. Textual coordinates locate regions without explicitly preserving the visual evidence needed to distinguish similar instances or reason over reference objects. Sequential coordinate generation also increases latency as targets multiply and biases later predictions toward earlier coordinates. We introduce ReferAnything, a unified grounding foundation model that extracts visual evidence and decodes target boxes in parallel. Anchor-Grounded Latent Reasoning (AGLR) uses a coarse patch-level anchor to generate continuous visual latents that form a region state. Visual and spatial supervision helps each state retain evidence for box decoding and subsequent grounding. State-Guided Parallel Decoding (SGPD) recovers all target boxes in four geometry-constrained rounds, conditioning each box on its region state and reasoning context. This removes cross-box autoregression and keeps decoding depth independent of the number of boxes. Gaussian targets centered on ground-truth coordinates provide distance-aware supervision. We also introduce dual-teacher on-policy self-distillation, with referring and geometry teachers providing step-level supervision for target selection and coordinate refinement beyond GRPO's response-level rewards. Experiments across more than 30 benchmark settings, covering object detection, referring expression comprehension, visual-prompt grounding, pointing, multi-image and multi-turn grounding, trajectory grounding, OCR, layout grounding, and GUI grounding, show that ReferAnything outperforms all evaluated models on multiple benchmarks.",
+  "abstract_ja": "",
+  "authors": [
+    "Yi Pan",
+    "Tianyi Gao",
+    "Chuyi Wang",
+    "Zhengda Zhou",
+    "Changwei Lin"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42564",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Multimodal large language models have advanced visual grounding, but unifying precise object perception and relational reasoning across free-form tasks remains challenging. Textual coordinates locate…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection",
+      "generation",
+      "regression"
+    ]
+  },
+  "title": "ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding",
+  "url": "https://arxiv.org/abs/2612.42564",
+  "use_case": ""
+}

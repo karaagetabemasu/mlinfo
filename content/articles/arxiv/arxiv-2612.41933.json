@@ -1,0 +1,31 @@
+{
+  "abstract": "Distilling a large language model (LLM) requires choosing which aspects of its computation a smaller student should preserve. A student can match its teacher's answers yet respond differently when an intermediate value changes. We introduce Hierarchical Causal Distillation (HCD) to select supervision that preserves the teacher's responses. HCD trains students with different combinations of supervision on answers, reasoning programs, their circuits, and internal states. All candidates face the same intervention requirements. Among those that meet the requirements, Unified Causal Minimum Description Length (UCMDL) selects the shortest joint description of the teacher's computation and its correspondence to the student. We give a finite-family confidence bound for this selection rule. On two controlled transformers with known programs, behavioral, program, and circuit supervision (BPC) yielded the shortest descriptions that met the empirical thresholds. Across seven arithmetic and medical-domain tasks with a 27B teacher and 2B students, BPC matched the teacher most closely on average, ahead of DIITO and Circuit Distillation. Answer matching alone never preserved all four required responses. Simpler combinations nevertheless sufficed on some tasks, including students that used a reasoning step correctly without direct supervision on that step. These findings suggest a principle for distilling large language models: test which reasoning behaviors a smaller model already preserves, and use that evidence to decide what to teach it.",
+  "abstract_ja": "",
+  "authors": [
+    "Jacqueline C. K. Lam",
+    "Victor O. K. Li",
+    "Yang Han",
+    "Tingyu Mo",
+    "Jon Crowcroft"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41933",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Distilling a large language model (LLM) requires choosing which aspects of its computation a smaller student should preserve. A student can match its teacher's answers yet respond differently when an…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Hierarchical Causal Distillation: Selecting Sufficient Causal Supervision",
+  "url": "https://arxiv.org/abs/2612.41933",
+  "use_case": ""
+}

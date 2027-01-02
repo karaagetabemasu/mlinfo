@@ -1,0 +1,31 @@
+{
+  "abstract": "A new product reaches the shelf with a pack-shot thumbnail and no labelled shelf images. We study how to train a stock-keeping-unit (SKU) classifier from that thumbnail alone, and how much rendering realism the task needs. The answer is very little. Our synthesis is deliberately cheap: the thumbnail's silhouette becomes a thin mesh, simplex noise crumples it, and Blender's real-time rasteriser renders it under a few lights and rotations, in about 0.1 seconds per image and with no product-specific 3D model. On a benchmark of 190 salty-snack SKUs photographed on real retail shelves, a small DINOv3 classifier trained only on this synthetic data, without real images, reaches 84.5% top-1, against 70.0% for 2D augmentation of the thumbnail and 74.3% for cut-paste compositing. The controlled comparison is the one in the title: the same crumpled sheets, poses, lights and backgrounds rendered once with the rasteriser and once with a path tracer give classifiers that differ by 0.1 points, well inside the spread between training seeds. A path-traced shelf scene built on a bag mesh takes about five times longer to render and does no better. What does move accuracy in this sim-to-real setting is the training recipe: augmentation and a mixup loss are worth several points each, far more than photorealism. Measured against labelled data, the renders are worth more than one real shelf crop per SKU and less than five, and they still help when five are available. We release the code, both datasets (thumbnails, renders and real shelf crops) and the predictions of every run.",
+  "abstract_ja": "",
+  "authors": [
+    "Balakumaran Nandagopal"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47361",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "A new product reaches the shelf with a pack-shot thumbnail and no labelled shelf images. We study how to train a stock-keeping-unit (SKU) classifier from that thumbnail alone, and how much rendering…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "generation"
+    ]
+  },
+  "title": "Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails",
+  "url": "https://arxiv.org/abs/2612.47361",
+  "use_case": ""
+}

@@ -1,0 +1,32 @@
+{
+  "abstract": "Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a monocular method, however, it cannot recover metric scale. In this paper, we present OGAM-VO, a learned stereo visual odometry system that extends sparse patch tracking to a calibrated stereo pair. For each patch, we introduce a single additional correspondence in the right image of the same stereo pair, which makes metric scale and patch depth observable without camera motion. Previous systems obtain this correspondence either with a network trained on monocular video or with a matching step outside the network. In contrast, we design and train the recurrent update operator for this stereo correspondence. The operator encodes the correlation along the epipolar line with a dedicated encoder, aggregates stereo and temporal information for each patch, and is trained on synthetic stereo sequences through a differentiable bundle adjustment. With a single network trained only on synthetic images, OGAM-VO achieves a mean scale error below 0.6% on sequences recorded with a car, a legged robot, an aerial vehicle, and a handheld rig. It obtains a mean absolute trajectory error of 0.166 m on 16 legged-robot sequences of M3ED and 1.09 m on KITTI 00-10. On an NVIDIA Jetson AGX Orin, it runs in real time on all four evaluated datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Tolga Demirdal",
+    "Bora Güneş",
+    "Arda Alnıak",
+    "Afşar Saranlı",
+    "M. Mert Ankaralı"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50580",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches",
+  "url": "https://arxiv.org/abs/2612.50580",
+  "use_case": ""
+}

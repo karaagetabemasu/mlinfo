@@ -1,0 +1,31 @@
+{
+  "abstract": "Image classifiers can rely on shortcuts, such as the background, and fail where the shortcut does not hold. Image editors can remove a shortcut from training data, but an edit can also change the class. Confidence filters do not bound how often this happens. In Certified Edits, a generator writes edit instructions from image captions, and each instruction names the class to keep. A vision-language model checks sampled edits, and a sequential betting test certifies, per class, that it reads few label changes, or abstains. Only certified edits retrain the last layer, and no step reads group labels. On UrbanCars, a data set we had not used before, we preregistered the test. Without being told the shortcuts, the generator ranked the background first and nearby scene objects second. Certified edits raised worst-group accuracy over the baseline, a tuned last layer without edits, as much as hand-written edits did. Post hoc, the same setup gave the same result on Waterbirds. On CelebA, they only equalled the baseline, and hand-written edits were better. On MetaShift, no method clearly beat the baseline. Unchecked class flips beat the certified edits only on UrbanCars. Last layers trained on validation images were strong where those images are balanced in the shortcut. In every preregistered test, certified mixtures held no planted label-changing edit.",
+  "abstract_ja": "",
+  "authors": [
+    "Ali Alavi"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42317",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Image classifiers can rely on shortcuts, such as the background, and fail where the shortcut does not hold. Image editors can remove a shortcut from training data, but an edit can also change the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Certified Edits: Automatic Shortcut Edits with a Per-Class Label Test",
+  "url": "https://arxiv.org/abs/2612.42317",
+  "use_case": ""
+}

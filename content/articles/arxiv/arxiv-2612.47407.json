@@ -1,0 +1,33 @@
+{
+  "abstract": "Recent work on quantization (e.g., TurboQuant) and dimensionality reduction (e.g., Matryoshka Representation Learning) demonstrates that text embeddings contain substantial representational redundancy. To enforce extreme sparsity (retaining only a small number of active dimensions), prior methods either (1) concentrate information in predetermined leading dimensions (i.e., prefix-based), as in MRL and Matryoshka-Adaptor, or (2) project embeddings into a higher dimensional space to identify sparse representational axes, as in Contrastive Sparse Representations (CSR) and CSRv2. We show that neither is necessary. We train a lightweight adapter, namely a Sparsified Expert (SE), over any base model with a weighted top-$k$ objective to obtain elastic sparse representations within the original embedding dimension. Since extreme sparsity favors task-specific performance, we further introduce Mixture of Representations from Sparsified Experts (MORSE), which combines representations from multiple SEs to recover generality while maintaining sparsity. Across three base models, SEs outperform prior methods at ultra-low dimensions, and MORSE improves cross-lingual generality over individual SEs and a multilingual SE, revealing a Pareto frontier between representational sparsity and generality.",
+  "abstract_ja": "",
+  "authors": [
+    "Francesco Caporali",
+    "Millennium Bismay",
+    "Abhilasha Sancheti",
+    "Sailik Sengupta",
+    "Danilo Neves Ribeiro"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47407",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Recent work on quantization (e.g., TurboQuant) and dimensionality reduction (e.g., Matryoshka Representation Learning) demonstrates that text embeddings contain substantial representational…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "embedding"
+    ]
+  },
+  "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings",
+  "url": "https://arxiv.org/abs/2612.47407",
+  "use_case": ""
+}

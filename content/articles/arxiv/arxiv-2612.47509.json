@@ -1,0 +1,29 @@
+{
+  "abstract": "We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify schedulability proofs, but none checks the schedulability decisions in a scheduler that an LLM writes. In ScheduleBench, a model writes a scheduler and its schedulability test from a written specification. ScheduleBench then generates task sets on which common tests fail, decides each with an exact oracle that does not depend on the specification, scores only the decisions the specification determines, and runs every program in the same containerized environment. We evaluate five LLMs on three versions of a university course-level specification with 75 generated programs and over 1.2 million runs. Our evaluation shows three findings. (1) The models follow the specification closely and carry its hidden assumptions into the code: the programs of four of the five models call 23-35% of unschedulable task sets schedulable. (2) Most models know better than the specification. In 9 of 24 responses, the model states when a test is valid, but its program applies the test without checking that precondition. When we remove the tests from the specification, four of the five models call at most 4.4% of unschedulable task sets schedulable. (3) Once the specification states the missing preconditions, 21 of 22 programs make no wrong decision. Our code is available at: https://github.com/Trustworthy-and-Responsible-AI-Lab/ScheduleBench",
+  "abstract_ja": "",
+  "authors": [
+    "Sanghyun Hong",
+    "Sibin Mohan",
+    "Thidapat Chantem"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/Trustworthy-and-Responsible-AI-Lab/ScheduleBench",
+  "hasCode": true,
+  "id": "arxiv-2612.47509",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "ScheduleBench: Evaluating LLM-Generated Real-Time Schedulers",
+  "url": "https://arxiv.org/abs/2612.47509",
+  "use_case": ""
+}

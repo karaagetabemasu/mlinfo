@@ -1,0 +1,31 @@
+{
+  "abstract": "Under a limited cloud budget, language model cascades must decide which local answers are worth escalating. Repeated verification provides finer-grained confidence estimates at the cost of additional inference. Yet a single self-check leaves many queries indistinguishable, even when escalation would correct some answers and spoil others. In a preliminary study with a 50% cloud budget, 61.74% of queries tie at the budget cutoff. We propose CheckGain, a lightweight framework for single-check edge-cloud routing that prioritizes low-confidence queries and resolves cutoff ties by expected net gain. Using locally available features, CheckGain estimates the probability of rescuing an incorrect answer minus the probability of spoiling a correct one. We train a gain predictor on a separate source model pair for each held-out domain and transfer it to four unseen edge-cloud pairs without target-specific retraining. Across 20,000 questions from five benchmarks, CheckGain outperforms seven budget-matched baselines, improving exact match over single-check AutoMix by 1.02-1.28 percentage points. With Qwen3.5-9B and Qwen3.8-Flash, it achieves comparable accuracy to four-check AutoMix with 75% fewer verification calls.",
+  "abstract_ja": "",
+  "authors": [
+    "Qian Zha",
+    "Jiaxing Zhao",
+    "Hanwen Wang",
+    "Yuzhen Lei",
+    "Shuangxue Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48412",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Under a limited cloud budget, language model cascades must decide which local answers are worth escalating. Repeated verification provides finer-grained confidence estimates at the cost of additional…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "Rescue, Don't Spoil: Expected Gain Ranking for Single-Check Routing to the Cloud",
+  "url": "https://arxiv.org/abs/2612.48412",
+  "use_case": ""
+}

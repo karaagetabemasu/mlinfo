@@ -1,0 +1,32 @@
+{
+  "abstract": "World action models generate action sequences through iterative denoising, but fixed inference budgets do not account for how the imminent actions evolve during refinement. We introduce ED-WAM, an execution-aware adaptive denoising method that accelerates Fast-WAM without retraining the base network. Within the actions scheduled before the next observation, ED-WAM compares end-effector geometry, gripper commands, and action phases across recent predictions. Phase-dependent minimum budgets constrain when this agreement can trigger an early exit. A lightweight residual correction then reuses denoising history to approximate omitted refinement, with offline-fitted coefficients and no additional action-network evaluations. The method retains full visual conditioning and the original denoising schedule prefix. Compared with Fast-WAM, ED-WAM achieves $1.7\\times$ and $3.5\\times$ speedups in mean whole-policy inference on LIBERO and RoboTwin 2.0, respectively, without reducing average success rates. Video demonstrations are available on our project page at https://dammongao.github.io/ed-wam/.",
+  "abstract_ja": "",
+  "authors": [
+    "Hongbo Gao",
+    "Sifan Zhou",
+    "Ao Li",
+    "Yicheng Tang",
+    "Yumeng Ji"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46225",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "World action models generate action sequences through iterative denoising, but fixed inference budgets do not account for how the imminent actions evolve during refinement. We introduce ED-WAM, an…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "ED-WAM: Execution-Aware Adaptive Denoising for World Action Models",
+  "url": "https://arxiv.org/abs/2612.46225",
+  "use_case": ""
+}

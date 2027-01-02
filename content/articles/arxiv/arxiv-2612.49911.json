@@ -1,0 +1,33 @@
+{
+  "abstract": "Panoptic symbol spotting aims to assign semantic and instance labels to geometric primitives and identify symbol instances in computer-aided design (CAD) drawings. Existing methods typically rely on point- or line-based representations of CAD primitives, facing challenges in capturing the full spatial extent of each primitive while maintaining computational efficiency. We introduce DraftFormer, a raster-vector framework that integrates visual features from a pretrained Vision Transformer (ViT) with geometric representations of CAD primitives. Specifically, we extract ViT features at multiple locations along each primitive and aggregate them into a single primitive-level representation, capturing visual information across each primitive without subdividing it into points or segments. In parallel, a vector branch encodes primitive-level geometric attributes and models inter-primitive relationships through drawing-wide self-attention. The two branches are fused to jointly capture visual appearance, geometric structure, and global contextual information. We further introduce copy-family completion, a training-free post-processing strategy that identifies geometrically identical symbol copies and propagates high-confidence predictions to recover missed instances. On FloorPlanCAD, DraftFormer achieves 89.1 panoptic quality (PQ) without relying on layer, color, or text attributes, surpassing the previously reported best result without CAD-specific metadata by 0.7 points under the conventional evaluation protocol. The model is trained for 50 epochs on a single GPU.",
+  "abstract_ja": "",
+  "authors": [
+    "Sungwook Yoon",
+    "Jingdao Chen",
+    "Gunho Sohn",
+    "Jong Won Ma"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49911",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Panoptic symbol spotting aims to assign semantic and instance labels to geometric primitives and identify symbol instances in computer-aided design (CAD) drawings. Existing methods typically rely on…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "DraftFormer: Drawing-wide Attention for Panoptic Symbol Spotting in CAD Drawings",
+  "url": "https://arxiv.org/abs/2612.49911",
+  "use_case": ""
+}

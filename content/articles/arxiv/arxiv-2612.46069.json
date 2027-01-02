@@ -1,0 +1,33 @@
+{
+  "abstract": "Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control. Recent weight-space programming methods enable foundation models to synthesize neural controllers without gradient training, yet existing approaches operate blind on fixed scene geometry because reasoning models cannot construct pixel-level visual encoders from scratch. We introduce V2W, a training-free, three-stage framework that integrates modular visual foundation models with weight-space programming for closed-loop visual manipulation. First, a frozen, model-agnostic visual front end extracts structured 3D geometric representations and continuous object tracks from onboard camera streams without task-specific fine-tuning. Second, a multimodal foundation model synthesizes the initial architecture and weights of a stateful neural policy from task semantics, robot kinematics, and grounded visual geometry, encoding motion trajectories and alignment priors before physical interaction. Third, across physical rollouts, the foundation model inspects multimodal execution feedback offline to diagnose errors and revise policy weights and structure, requiring no demonstrations, reward functions, simulators, or gradient updates while remaining entirely outside the online control loop. Validated on a physical 6-DoF manipulator performing precision three-prong power-plug insertion under randomized placements, orientations, clutter, and execution perturbations, a single frozen V2W controller achieves an 80.0% blind insertion success rate by round five and 95.5% by round fourteen.",
+  "abstract_ja": "",
+  "authors": [
+    "Haochen Liu",
+    "Xing Liu",
+    "Yaowen Hu",
+    "Zhenyu Zou",
+    "Shichuang Wang"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46069",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "fine-tuning",
+  "summary": "Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control. Recent weight-space programming methods…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+  "url": "https://arxiv.org/abs/2612.46069",
+  "use_case": ""
+}

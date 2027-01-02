@@ -1,0 +1,30 @@
+{
+  "abstract": "Learned iterative solvers are often trained without solution labels by minimizing post-correction residuals. For symmetric positive-definite systems, this can underweight low-eigenvalue error that remains large in the solution. The energy-decrease variant of the Deep Conjugate Direction Method (E-DCDM) trains learned conjugate directions to maximize exact one-step energy decrease, normalized by the error energy visible on a small coarse space. The loss uses no solution labels and leaves the deployed solver unchanged. With identical networks and matched recurrent training states, it reduces solution error by factors of $6.6$-$9.8$ across paired seeds on Darcy and screened Poisson after eight operator products under a shared optimizer recipe. Separately tuning each loss reduces the screened-Poisson gain to factors of $3.3$-$5.4$. Tests on fresh data with fixed checkpoints preserve the advantage. Numerical eigenmode and weighting controls support contributions from both spectral priorities and training-state weighting. Extensions to 3D operators and static linear elasticity show that solution error can improve while residual error grows. Coarse-space selection remains empirical, and the timing results do not establish a general advantage over classical solvers or algebraic multigrid. Code: https://github.com/rezaakb/E-DCDM",
+  "abstract_ja": "",
+  "authors": [
+    "Reza Akbarian Bafghi",
+    "Rahul Sharma",
+    "John L. Davenport",
+    "Maziar Raissi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/rezaakb/E-DCDM",
+  "hasCode": true,
+  "id": "arxiv-2612.41720",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Learned iterative solvers are often trained without solution labels by minimizing post-correction residuals. For symmetric positive-definite systems, this can underweight low-eigenvalue error that…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Energy-Decrease Training for Learned Conjugate Directions",
+  "url": "https://arxiv.org/abs/2612.41720",
+  "use_case": ""
+}

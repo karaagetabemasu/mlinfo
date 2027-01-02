@@ -1,0 +1,29 @@
+{
+  "abstract": "Causality-enforced evolutional networks (CEENs) improve physics-informed learning of time-dependent partial differential equations (PDEs) by enforcing temporal causality through sequential minimization of local losses constructed from classical temporal discretizations. However, the second-order time discretization and Adam-based local training in the original CEENs formulation can become computational bottlenecks when higher accuracy is required over longer time intervals. To address these limitations, we propose HiQ-CEEN, which generalizes the trapezoidal formulation of CEENs to a unified framework that accommodates implicit Runge--Kutta (IRK) schemes of arbitrary order while preserving the sequential training structure. At each time step, we systematically construct coupled discrete residuals from the integral form of the governing PDE and solve the resulting local least-squares problem using self-scaled quasi-Newton optimization. We analyze the interplay between temporal discretization and local training errors and show that, with sufficiently accurate training, HiQ-CEEN can retain the formal temporal order of the underlying IRK method. We further investigate how the stability of the time integrator affects error propagation in sequential neural PDE solvers. Using representative IRK schemes of orders three to five, we demonstrate the accuracy and computational efficiency of HiQ-CEEN on a variety of one- and two-dimensional PDEs, including long-time integrations up to $T=100$.",
+  "abstract_ja": "",
+  "authors": [
+    "Heechang Kim",
+    "Seojun Myeong",
+    "Jae Hyuk Lim",
+    "Kyongmin Yeo",
+    "Minseok Choi"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49831",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "Causality-enforced evolutional networks (CEENs) improve physics-informed learning of time-dependent partial differential equations (PDEs) by enforcing temporal causality through sequential…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
+  "url": "https://arxiv.org/abs/2612.49831",
+  "use_case": ""
+}

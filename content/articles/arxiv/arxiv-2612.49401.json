@@ -1,0 +1,32 @@
+{
+  "abstract": "In high dynamic range (HDR) 3D reconstruction, the camera response function (CRF) plays a central role in mapping exposure-scaled scene radiance to low dynamic range (LDR) pixel intensities. However, an inaccurate CRF can compensate for errors in the estimated HDR radiance, yielding high-quality LDR novel views despite physically inaccurate radiance recovery. Despite this ambiguity, little attention has been paid to how CRF modeling affects HDR radiance recovery. Existing methods typically parameterize CRFs using neural networks (\\textit{e.g.}, MLPs) without explicitly enforcing monotonicity. Some even apply the CRF before radiance compositing, violating the physical image formation process. We therefore propose \\textbf{CalCRF}, which guarantees monotonicity by modeling each channel's log-slope with a spline and jointly calibrates white balance and exposure and apply it to each pixel after compositing. To our knowledge, this paper is the first systematic study of how CRF parameterization and placement affect HDR radiance recovery across various scene representations. Our controlled $3\\times4$ study evaluates three CRFs (including CalCRF) on four backbones, both before and after compositing where CalCRF achieves the best HDR recovery on every backbone. Source code will be publicly released.",
+  "abstract_ja": "",
+  "authors": [
+    "Kaixuan Zhang",
+    "Minxian Li",
+    "Mingwu Ren",
+    "Xiatian Zhu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49401",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "3d",
+  "summary": "In high dynamic range (HDR) 3D reconstruction, the camera response function (CRF) plays a central role in mapping exposure-scaled scene radiance to low dynamic range (LDR) pixel intensities. However,…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Monotone Camera Response Calibration for HDR 3D Reconstruction",
+  "url": "https://arxiv.org/abs/2612.49401",
+  "use_case": ""
+}

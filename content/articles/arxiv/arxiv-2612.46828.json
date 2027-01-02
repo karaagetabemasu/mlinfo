@@ -1,0 +1,30 @@
+{
+  "abstract": "Classical work on reinforcement learning (RL) in average-reward Markov decision processes (AMDPs) has focused primarily on asymptotic convergence and optimizing policy performance. The optimal relative $Q$-function $Q^*$ also plays a central role in policy improvement, yet establishing sharp finite-sample guarantees for $Q$-learning remains challenging. A key obstacle is that the average-reward Bellman operator need not be contractive in the span seminorm, making it difficult to control the propagation of errors across $Q$-learning iterations. While introducing discounting restores contraction, it generally introduces approximation bias in $Q^*$. In this paper, we address this difficulty through $λ$-targeting, which iteratively adjusts the rewards of an auxiliary discounted MDP while keeping the discount factor fixed at $1-λ$. Under the unichain assumption, we establish sample complexity upper bounds of $\\widetilde{O}(|\\mathcal{S}||\\mathcal{A}|t_{\\mathrm{avg}}^4\\varepsilon^{-2})$ and $\\widetilde{O}(t_{\\mathrm{avg}}^4μ_\\wedge^{-1}\\varepsilon^{-2}+t_{\\mathrm{avg}}t_{\\mathrm{mix}}(P_{π_b})μ_{\\wedge}^{-1})$ which accommodate both synchronous and asynchronous settings, respectively. $\\mathcal{S}$ and $\\mathcal{A}$ denote the state and action spaces, respectively; $t_{\\mathrm{avg}}$ is the averaging time, $t_{\\mathrm{mix}}(P_{π_b})$ stands for the mixing time of the Markov chain induced by the behavior policy $π_{b}$, and $μ_{\\wedge}$ is the minimum stationary state-action occupancy probability under the behavior policy. Furthermore, by incorporating the variance reduction technique, we propose an algorithm that matches the minimax lower bound of $\\widetildeΘ(|\\mathcal{S}||\\mathcal{A}|t_{\\mathrm{avg}}^{3}\\varepsilon^{-2})$ in estimating $Q^*$. Finally, we validate our theoretical findings through numerical experiments in an inventory management setting.",
+  "abstract_ja": "",
+  "authors": [
+    "Zijun Chen",
+    "Shengbo Wang",
+    "Zaiwei Chen",
+    "Nian Si"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46828",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "Classical work on reinforcement learning (RL) in average-reward Markov decision processes (AMDPs) has focused primarily on asymptotic convergence and optimizing policy performance. The optimal…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [],
+    "task": []
+  },
+  "title": "Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning",
+  "url": "https://arxiv.org/abs/2612.46828",
+  "use_case": ""
+}

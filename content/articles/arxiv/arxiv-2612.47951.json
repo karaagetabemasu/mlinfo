@@ -1,0 +1,29 @@
+{
+  "abstract": "Indoor environments often contain thin structures, such as walls and floor slabs, whose two faces are close together but face opposite directions. When a scan is registered to the map in such structures, a scan point can be matched to a map point on the occluded face. As such matches accumulate over scans, the two faces merge into one in the map and the odometry accuracy degrades. Viewpoint-oriented normals can reject these erroneous matches, but they are not always reliable, since noisy points and grazing views make their direction uncertain. This letter presents VON-LIO, a LiDAR-inertial odometry framework that quantifies this uncertainty in two steps, first for the tilt of the plane fitted to neighboring points and then for the side of this plane that faces the viewpoint. Accordingly, only reliable normals reject matches to the occluded face, while the map keeps the normals of both faces separately and refines them with later scans. Experiments on two public benchmark datasets show that VON-LIO is more accurate than the baseline methods in most environments. In particular, the resulting map keeps the two faces of each slab apart in a stairwell, where the absolute trajectory error is 43% below that of the best baseline.",
+  "abstract_ja": "",
+  "authors": [
+    "Jeongsang Ryu",
+    "Hangyo Cho",
+    "Cheolhyeon Kwon"
+  ],
+  "category": "reinforcement-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47951",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "ppo",
+  "summary": "Indoor environments often contain thin structures, such as walls and floor slabs, whose two faces are close together but face opposite directions. When a scan is registered to the map in such…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "VON-LIO: Uncertainty-Aware Viewpoint-Oriented Normals for Indoor LiDAR-Inertial Odometry Under Structural Occlusion",
+  "url": "https://arxiv.org/abs/2612.47951",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Moment and sum-of-squares (SOS) relaxations provide a route to certifiable trajectory optimization, but the resulting semidefinite programs (SDPs) remain expensive to solve. GPU first-order solvers exploit temporal sparsity but often reach only moderate accuracy. We investigate the hypothesis that the same chain structure enables GPU acceleration of interior-point methods while retaining high SDP solution accuracy. We prove that eliminating stage interiors from the sparse Newton base leaves a block-tridiagonal interface system with a global border. For fixed local, interface, and border sizes and a fixed number of right-hand sides, the structured Newton solve has $O(N)$ work and $O(\\log N)$ parallel depth for $N$ stages. We develop ChainSDP, a GPU interior-point solver that implements this structure through batched local elimination and parallel block cyclic reduction. Experiments on PushT, PushBox, and vehicle landing provide initial evidence: ChainSDP achieves reported errors below $10^{-6}$ on all eleven pushing instances, an $11.1\\times$ runtime advantage over MOSEK on the largest PushBox problem, and solves landing instances that exceed MOSEK's memory budget.",
+  "abstract_ja": "",
+  "authors": [
+    "Yicheng Huang",
+    "Hongpei Li",
+    "Shucheng Kang",
+    "Dongdong Ge",
+    "Huikang Liu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47725",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Moment and sum-of-squares (SOS) relaxations provide a route to certifiable trajectory optimization, but the resulting semidefinite programs (SDPs) remain expensive to solve. GPU first-order solvers…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "ChainSDP: A GPU Interior-Point Solver for Certifiable Trajectory Optimization",
+  "url": "https://arxiv.org/abs/2612.47725",
+  "use_case": ""
+}

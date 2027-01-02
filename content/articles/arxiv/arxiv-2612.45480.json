@@ -1,0 +1,31 @@
+{
+  "abstract": "Stateful defenses detect query-based black-box attacks by looking for patterns in past requests. Yet an adversarial example transferred from another model can fool a classifier on the first request. We present DISSENT, a stateless defense that uses model mutation to limit adversarial transferability. Simply switching models offers little protection if the same perturbations fool them all. We therefore learn a distribution of diverse model variants that share fewer vulnerabilities, using Bayesian low-rank adaptation (LoRA) of a frozen backbone. The variants are trained to agree on clean inputs, and each learns to predict the correct label on adversarial examples crafted against the others. Each query is answered by one independently sampled variant in a single forward pass, without voting or aggregation. Even an adaptive attacker who averages repeated responses using Expectation over Transformation (EOT) faces a transfer problem: an example that fools the mean may still fail on the variant that answers the next query. We analyze this setting in a linear model, deriving the probability that an example optimized against the exact mean margin fools a freshly sampled variant. We evaluate DISSENT against standard query attacks on CIFAR-10 and ImageNet, and against EOT and transfer attacks on CIFAR-10. With ResNet-50 on CIFAR-10, averaging 30 responses per point instead of one reduces conditional robust accuracy under Square Attack only from 62.8% to 59.5%. In the same setting, the strongest randomized baseline, Adv-BNN, retains 23.1%. On CIFAR-10, DISSENT also achieves the highest robust accuracy among the compared defenses on examples transferred from surrogate models.",
+  "abstract_ja": "",
+  "authors": [
+    "Guoming Wu",
+    "Lannan Luo",
+    "Qiang Zeng"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.45480",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "cnn",
+  "summary": "Stateful defenses detect query-based black-box attacks by looking for patterns in past requests. Yet an adversarial example transferred from another model can fool a classifier on the first request.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity",
+  "url": "https://arxiv.org/abs/2612.45480",
+  "use_case": ""
+}

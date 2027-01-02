@@ -1,0 +1,28 @@
+{
+  "abstract": "Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference serving remains challenging. Although recurrent passes share weights, each pass may require a separate attention history. Existing parallelization strategies incur repeated communication across GPUs, while token-synchronous batching makes requests with fewer passes wait for those with more. We observe that the same weight sharing that enables depth recurrence also allows a server to distribute attention histories across GPUs and batch computations across different depths. We present PassFlow, a distributed serving system that partitions the unrolled model by layer invocation and schedules one recurrent pass at a time. Each GPU retains the key-value cache it builds during prefill and batches ready passes locally during decoding. For four-pass Dory with a 256K prompt on eight NVIDIA H20 GPUs, PassFlow decodes $2.07\\times$ as fast as elastic sequence parallelism with distributed caches, but takes 18.2\\% longer to produce the first token. On a mixed-depth Dory workload, it reduces median per-token latency for two-pass requests by 83\\% relative to token-synchronous batching padded to the maximum depth.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruiyang Ding",
+    "Zhicheng Xu",
+    "Xianlong Lv",
+    "Yuze Sun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49994",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "PassFlow: Serving Looped LMs One Pass at a Time",
+  "url": "https://arxiv.org/abs/2612.49994",
+  "use_case": ""
+}

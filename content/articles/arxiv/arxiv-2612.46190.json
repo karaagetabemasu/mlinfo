@@ -1,0 +1,31 @@
+{
+  "abstract": "Context parallelism (CP) scales linear attention to long contexts, and hybrid models adopt zigzag partitioning to balance causal attention workloads. However, recovering boundary states across non-contiguous chunks under non-diagonal transitions remains challenging, incurring high communication and storage costs. In this paper, we propose Bidirectional Folded Prefix Scan (BFPS), an efficient three-stage CP strategy supporting zigzag partitioning and non-diagonal transitions. First, adjacent devices exchange affine summaries to fold chunks into contiguous two-chunk intervals. Second, odd and even device domains concurrently run prefix scans over their sequence halves. Third, BFPS distributes the prefixes in one round for boundary-state recovery. This design achieves logarithmic communication depth and per-device transfer volume with constant temporary storage, while overlapping computation and communication via head-group pipelining. On 256 Ascend 950DT NPUs, BFPS accelerates Kimi Delta Attention (KDA) by $2.36\\times$ over KCP at a sequence length of $16\\text{K}$ per NPU. For a 1B hybrid model with a sequence length of $1\\text{K}$ per NPU, BFPS improves end-to-end training throughput by $49.7\\%$ while keeping the temporary memory required for the KDA scan nearly constant as the CP size increases.",
+  "abstract_ja": "",
+  "authors": [
+    "Ruiyu Qiu",
+    "Weiqiang Wu",
+    "Peng Guo",
+    "Zhi Li",
+    "Jiangben Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46190",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Context parallelism (CP) scales linear attention to long contexts, and hybrid models adopt zigzag partitioning to balance causal attention workloads. However, recovering boundary states across…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention",
+  "url": "https://arxiv.org/abs/2612.46190",
+  "use_case": ""
+}

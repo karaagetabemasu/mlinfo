@@ -1,0 +1,28 @@
+{
+  "abstract": "Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections. Automatic factuality verifiers differ substantially in accuracy, latency, and failure modes, yet evaluation pipelines typically rely on a single verifier or incur verification cost before deciding whether to escalate. We introduce EfficientEval, a cost-aware pre-call routing framework that selects exactly one factuality verifier before any verifier is executed. Using six inexpensive source--summary features, the router predicts how close each verifier comes to the best available verifier for that pair and combines it with measured serving cost. In pooled evaluations spanning four factuality corpora and two evaluation protocols, EfficientEval achieves a non-dominated quality--latency operating point against all evaluated fixed verifiers. On the official test split, it reaches $0.8226$ AUROC at $106$ ms per summary; no fixed baseline is both more accurate and faster. Ablations show that instance-specific routing, learning how close each verifier comes to the best verifier for each input, and cost-aware selection are central to the improvement. These results show that pre-call routing can improve the quality--latency trade-off of factuality evaluation while requiring exactly one verifier call per summary. Our code is available at https://anonymous.4open.science/r/efficienteval/.",
+  "abstract_ja": "",
+  "authors": [
+    "Zeyu Wang",
+    "Guanghua Wang",
+    "Kuan Huang",
+    "Xiao Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41846",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections. Automatic factuality verifiers differ substantially in…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
+  "url": "https://arxiv.org/abs/2612.41846",
+  "use_case": ""
+}

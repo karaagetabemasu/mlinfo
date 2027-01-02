@@ -1,0 +1,32 @@
+{
+  "abstract": "Vision-language-action (VLA) policies achieve high in-distribution accuracy, yet often fall back on vision shortcuts under counterfactual instructions, executing familiar scene-specific behaviors instead of acting on the requested target. Uniform action-space guidance strengthens language conditioning, but creates a debiasing-manipulation conflict that corrupts gripper commands, inflates wrist rotation, and over-accelerates nominal reaches. We propose Decoupled Counterfactual Action Distillation (DeCAD), which combines expert imitation with bounded counterfactual targets on open-gripper frames using a same-backbone empty-prompt visual prior. Unlike dual-model baselines such as VA-CAG, DeCAD distills this counterfactual behavior into a single-pass 7B policy, running at 41.65 actions/s on OpenVLA-OFT while keeping 99.87% of native LIBERO performance. At test time, our optional Stage-Dominance Latch (SDL) shares visual features between the student and prior, latches prior dominance at reach onset, removes hesitant forward acceleration while keeping lateral steering, and turns off pose guidance once gripper closure is predicted. Across four core LIBERO-CF suites, DeCAD+SDL more than doubles mean completion over VA-CAG (4.68% vs. 2.20%) at 99.48% native retention. Transferred zero-shot to $π_0$-LIBERO, SDL alone raises CF-Spatial completion by 7.00%.",
+  "abstract_ja": "",
+  "authors": [
+    "Jinyi Li",
+    "Jingbo Wang",
+    "Xuemiao Xu",
+    "Zilai Wang",
+    "Yiyang Yao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41990",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Vision-language-action (VLA) policies achieve high in-distribution accuracy, yet often fall back on vision shortcuts under counterfactual instructions, executing familiar scene-specific behaviors…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.41990",
+  "use_case": ""
+}

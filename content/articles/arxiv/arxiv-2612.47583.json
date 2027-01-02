@@ -1,0 +1,34 @@
+{
+  "abstract": "High-resolution 3D medical images produce long sequences of visual tokens, making inference costly for medical vision-language models. Existing compression methods often select representative slices or prioritize salient tokens, overlooking the anatomical continuity across adjacent slices. Consequently, repeated observations of the same structure may consume the limited token budget at the expense of localized evidence. We propose ClipForest, a training-free, model-agnostic framework for visual token compression in 3D medical image understanding. Before visual encoding, ClipForest partitions a volume into clips and merges highly similar slices within each clip, reducing encoder computation without introducing learnable parameters. After encoding, ClipForest constructs a forest within each clip. Anatomical Continuity Trees capture recurring anatomical structures through local cross-slice correspondences, while a Local Volumetric Tree captures salient regions that emerge later in the clip. On DeepTumorVQA, Lingshu-7B with ClipForest achieves 103.5% of its original accuracy while retaining only 5% of visual tokens and reducing time to first token (TTFT) by 48.0%. Extensive experiments across three medical vision-language models and three 3D CT benchmarks demonstrate that ClipForest achieves a state-of-the-art accuracy-latency trade-off at target token retention rates of 5%, 10%, and 20%.",
+  "abstract_ja": "",
+  "authors": [
+    "Junyu Lu",
+    "Yueqin Diao",
+    "Hao Lin",
+    "Huihui Fang",
+    "Yanwu Xu"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47583",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "High-resolution 3D medical images produce long sequences of visual tokens, making inference costly for medical vision-language models. Existing compression methods often select representative slices…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images",
+  "url": "https://arxiv.org/abs/2612.47583",
+  "use_case": ""
+}

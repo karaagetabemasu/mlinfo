@@ -1,0 +1,31 @@
+{
+  "abstract": "Block-sparse attention accelerates video generation by computing selected blocks exactly and approximating the remaining blocks with compact summaries. However, the accuracy of a block summary depends on the queries that actually read it. We introduce BlockFit, a training-free method that refines block summaries while preserving the original routing decisions and representative keys. BlockFit samples queries as probes and uses their attention weights to determine how their output residuals contribute to each summary update. We jointly optimize representative values and a shared attention-weight multiplier within each head. A quadratic upper bound yields closed-form solutions through a single matrix factorization. We prove that, before quantization, the joint fit incurs no greater total squared probe error than fitting representative values alone under the same probes and regularization. We further introduce a history correction based on latent differences and noise intervals. Across five Wan2.2 text-to-video scenes, BlockFit improves mean PSNR over Spark by 1.169 dB at the same exact-block fraction of 19.96%, achieving higher PSNR and SSIM in all five scenes.",
+  "abstract_ja": "",
+  "authors": [
+    "Runzhou Jiang",
+    "Sheng Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46412",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Block-sparse attention accelerates video generation by computing selected blocks exactly and approximating the remaining blocks with compact summaries. However, the accuracy of a block summary…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "BlockFit: Fitting Block Summaries for Sparse Video Attention",
+  "url": "https://arxiv.org/abs/2612.46412",
+  "use_case": ""
+}

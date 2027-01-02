@@ -1,0 +1,35 @@
+{
+  "abstract": "For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate 3D cues to enrich scene representations, yet inferring appropriate robot actions from incomplete scene geometry remains challenging under occlusion. Forward kinematics grounds actions in a shared 3D space with depth observations, offering a physically grounded basis for bridging scene geometry with robot actions. Building on this insight, we introduce KineBridge-WAM, a WAM trained in two stages that connects the visual-depth and action branches of a Mixture-of-Transformers (MoT) through a learnable scene-action bridge grounded in kinematics-derived 3D velocities. We introduce a visual-depth branch that fuses video tokens with Spatial Grounding Tokens (SGTs), combining inherited video priors with independent depth supervision to learn geometry-aware representations. Within the MoT, Kinematic Bridge Queries (KBQs) aggregate scene and action information through block-sparse attention, forming a learnable interface between the visual-depth and action streams. In Stage 2, the Kinematic 3D Velocity Field (K3DV) provides auxiliary supervision for KBQs through the frame-to-frame motion of fixed gripper-surface points computed via forward kinematics along recorded trajectories, tying geometric understanding to action generation. Experiments show that KineBridge-WAM sets a new state of the art on LIBERO-Occ both with and without wrist-camera observations, reaches 92.73% average success on RoboTwin 2.0, and supports real-world deployment with efficient action-only inference. Code is available at https://github.com/ViTracing/research-kinebridge-wam",
+  "abstract_ja": "",
+  "authors": [
+    "Chupeng Liu",
+    "Jialin Liu",
+    "Zijun Qiu",
+    "Yinchen Tian",
+    "Yantong Hao"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/ViTracing/research-kinebridge-wam",
+  "hasCode": true,
+  "id": "arxiv-2612.49933",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate 3D cues to enrich…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video",
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models",
+  "url": "https://arxiv.org/abs/2612.49933",
+  "use_case": ""
+}

@@ -1,0 +1,29 @@
+{
+  "abstract": "Image editors can depict how a scene would look after a requested manipulation. Can robots draw on this pretrained knowledge to achieve the same change through continuous actions? We introduce RIVE (Repurposing Image Editors for Visual Embodiment), a framework for multitask control. Its Edit-to-Action (E2A) architecture treats an instruction as a request to edit the current scene. Language specifies the desired relationship between objects, and visual feedback guides the robot toward it. Qwen3.5-4B decomposes a long-horizon task into stage instructions. RIVE uses intermediate features from a frozen image editor to identify which instances serve as the manipulated and reference objects and to track them as they move. A recurrent planner learns to generate actions from future motion in demonstration videos and switches instructions as the task progresses. In stacking experiments, we hold object positions fixed and vary only the color order in the instruction. On 87% of unseen layouts, the policy changes its first grasp with the instruction and selects the correct block for all three orders. By reusing existing weights and cached features, RIVE adapts jointly to stacking and sorting in just 0.74 GPU-hours. On a single A100, RIVE generates 32.35 action steps per second, meeting the throughput requirement for real-time control. Code is available at https://github.com/S1inetzz/RIVE.",
+  "abstract_ja": "",
+  "authors": [
+    "Pengfei Wei",
+    "Yangen Zhang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/S1inetzz/RIVE",
+  "hasCode": true,
+  "id": "arxiv-2612.43755",
+  "likes_count": 0,
+  "publishedAt": "2026-12-27",
+  "source": "arxiv",
+  "subcategory": "rnn",
+  "summary": "Image editors can depict how a scene would look after a requested manipulation. Can robots draw on this pretrained knowledge to achieve the same change through continuous actions?",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "RIVE: Can Image Editors Learn to Act Across Worlds?",
+  "url": "https://arxiv.org/abs/2612.43755",
+  "use_case": ""
+}

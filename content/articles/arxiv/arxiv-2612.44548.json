@@ -1,0 +1,34 @@
+{
+  "abstract": "A logical anomaly violates a constraint on the components of an object, such as a missing screw or a cable connected to the wrong lever, although each component appears normal. Most detectors output only an anomaly score or map, and methods that explain their decisions in natural language rely on a large language model (LLM) or on component annotations. We propose RuleBookAD, a training-free method that learns a readable rule book from normal images, so that each violated rule explains an anomaly in one sentence. It segments each image into named components and represents it as a knowledge graph, whose nodes hold the counts, sizes and colors of the components and whose edges hold geometric relations, such as offsets and contacts. Every attribute that is stable across the normal images becomes a graph rule, with a tolerance derived from the number of rules and images. One appearance rule per component also detects structural anomalies, such as scratches or stains, and as all rules share one scale, the anomaly score is the highest violation score, with no fitted threshold. Without network training, an LLM or image annotations, RuleBookAD achieves state-of-the-art image-level AUROC on MVTec LOCO AD (97.6%) and VID-AD (96.1%). On MVTec LOCO AD, the graph rules detect 99% of the logical anomalies, and for 85.8% of these, the rule with the highest violation score identifies the anomalous component. Code is available at https://github.com/LengSenghak/RuleBookAD.",
+  "abstract_ja": "",
+  "authors": [
+    "Seng Hak Leng",
+    "Odilbek Urmonov",
+    "Rizwan Ali Shah",
+    "Hyungwon Kim"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/LengSenghak/RuleBookAD",
+  "hasCode": true,
+  "id": "arxiv-2612.44548",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "llm",
+  "summary": "A logical anomaly violates a constraint on the components of an object, such as a missing screw or a cable connected to the wrong lever, although each component appears normal. Most detectors output…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "detection",
+      "anomaly-detection"
+    ]
+  },
+  "title": "RuleBookAD: Learning Readable Rule Books for Logical Anomaly Detection",
+  "url": "https://arxiv.org/abs/2612.44548",
+  "use_case": ""
+}

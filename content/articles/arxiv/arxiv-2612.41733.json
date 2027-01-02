@@ -1,0 +1,30 @@
+{
+  "abstract": "When learning latent actions from unlabeled video with OnlyAct, the image encoder DINOv2-L trails the video encoder V-JEPA 2. We narrow this gap by preserving motion across views and predicting optical flow and relative depth changes. A single branch already captures most of the DINOv2-L gain. We introduce State-Motion Disentanglement to improve both encoders further. The motion branch predicts flow and depth changes from the difference between features computed in opposite frame orders. The state branch matches the same transition across backgrounds using forward features. Inference requires only two RGB frames. Across 12 datasets, our full method closes 90.2% of the gap in mean $R^2$ between DINOv2-L and V-JEPA 2. Swapping the motion branch between opposing actions usually changes the predicted arm direction even when gripper labels match. When source and target motions conflict, our method improves motion transfer accuracy over OnlyAct by 46.3 percentage points for DINOv2-L and 5.1 for V-JEPA 2.",
+  "abstract_ja": "",
+  "authors": [
+    "Yuejia Li",
+    "Yiyang Gu",
+    "Xiao Luo"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41733",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "When learning latent actions from unlabeled video with OnlyAct, the image encoder DINOv2-L trails the video encoder V-JEPA 2. We narrow this gap by preserving motion across views and predicting…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "Do We Really Need Video Pretraining for Learning Latent Actions?",
+  "url": "https://arxiv.org/abs/2612.41733",
+  "use_case": ""
+}

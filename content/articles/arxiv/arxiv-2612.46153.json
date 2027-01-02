@@ -1,0 +1,28 @@
+{
+  "abstract": "One-step mean-flow models (MeanFlow) enable efficient image super-resolution (SR) by learning interval-averaged velocity fields. However, existing methods use frequency-agnostic linear white-noise interpolation, ignoring the stark disparity in conditional uncertainty from low-resolution (LR) inputs across spatial frequencies. Moreover, straighter paths do not automatically yield well-behaved training targets and can cause unstable velocity supervision. In SR, strong LR constraints on low frequencies create a severe data-noise scale mismatch, causing sharp marginal probability-flow acceleration near clean data and amplifying the MeanFlow interval correction. We propose Adapt-LP-X-ESQI, a frequency-selective, singularity-free mean-flow framework for one-step SR. We derive the closed-form link among conditional spectral scale, marginal acceleration, and MeanFlow correction, calibrating per-frequency residual scales offline via two-fold cross-fitting. Under the signal schedule $1-t$ uniquely fixed by affine transport of unknown conditional means and a white-noise endpoint, we construct the unique nonnegative noise envelope yielding linear low-frequency scale evolution while preserving exact high-frequency linear flow, with a mismatch-safe straightening range. We further prove the inevitable clean-end singularity theorem: under fixed $1-t$ and $σ(t) \\ge t$, strictly lowering clean-end acceleration forces a diverging samplewise velocity label. Exact clean-domain elimination and frequency-adaptive bounded normalization remove the singular derivative in linear time, guaranteeing uniformly bounded noise coefficients ($\\le 1$) and exact high-frequency linear equivalence under a standard 1-NFE interface. DIV2K $\\times 4$ experiments confirm substantial gains in low-frequency trajectory straightness, training stability, and one-step reconstruction quality.",
+  "abstract_ja": "",
+  "authors": [
+    "Hanyu Xie",
+    "Liuqian Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46153",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "One-step mean-flow models (MeanFlow) enable efficient image super-resolution (SR) by learning interval-averaged velocity fields. However, existing methods use frequency-agnostic linear white-noise…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Singularity-Free Spectral Straightening for One-Step Super-Resolution",
+  "url": "https://arxiv.org/abs/2612.46153",
+  "use_case": ""
+}

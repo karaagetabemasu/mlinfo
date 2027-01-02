@@ -1,0 +1,31 @@
+{
+  "abstract": "Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive drafters preserve strong causality by conditioning each token on preceding ones at the cost of sequential latency, whereas block-parallel drafters achieve single-pass speed by predicting positions independently, causing acceptance to drop rapidly along the block. Bridging both remains challenging because strong causal conditioning requires sequential token decisions, forcing prior designs to sacrifice parallel speed or settle for weak dependencies. We present DLeap, which achieves both single-pass parallelism and strong causality by reformulating block-parallel drafting as candidate recall followed by parallel conditional context retrieval. Because one parallel backbone pass already captures most target tokens in a compact candidate pool per position, DLeap's Conditional Refinement Layer (CRL) queries the cached context in parallel across top candidate predecessors at all positions to re-rank each pool. A Role-Aligned Loss trains the drafter jointly from scratch, prioritizing candidate recall in the backbone and conditional accuracy in CRL. To avoid wasting target compute under high concurrency, DLeap pairs CRL's conditional probabilities with a lightweight Null Candidate probe for calibrated dynamic verification that truncates low-acceptance draft suffixes. Across dense and MoE targets up to 196B parameters, DLeap outperforms prior parallel and built-in drafters, reaching average speedups of up to 5.04x on Qwen3-8B and 2.67x on Qwen3.8-27B, peaking at 7.44x and 2.93x, while lifting high-concurrency mean speedup by up to 27%. Project resources and checkpoints are available at https://github.com/LAMDA-effML/DLeap.",
+  "abstract_ja": "",
+  "authors": [
+    "Hao-Cong Wu",
+    "Yu-Yang Qian",
+    "Song Yuan",
+    "Kunling He",
+    "Lanxiang Hu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "https://github.com/LAMDA-effML/DLeap",
+  "hasCode": true,
+  "id": "arxiv-2612.49871",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive drafters preserve strong causality by conditioning each token on preceding ones…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text"
+    ],
+    "task": []
+  },
+  "title": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+  "url": "https://arxiv.org/abs/2612.49871",
+  "use_case": ""
+}

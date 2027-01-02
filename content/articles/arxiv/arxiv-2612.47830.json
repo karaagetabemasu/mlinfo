@@ -1,0 +1,30 @@
+{
+  "abstract": "Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a misstep before it turns into a failure. For step labels with known consequences we build AgentSlips: 12,000 simulated tool-agent episodes in four domains with injected errors of nine types and emergent outcomes. We propose STITCH, a sub-million-parameter causal transformer that scores every proposed action before it executes, and four algorithms around it: a schema-agnostic encoding for unseen tools, a conformal alarm threshold with a guaranteed false-alarm rate calibrated from successful runs alone, late fusion with a feature model, and transfer to real traces. STITCH detects erroneous actions before execution with 0.975 AUROC and 0.982 when fused; the schema-agnostic encoding raises held-out-domain AUROC by up to 0.20; and acting on alarms in closed loop raises task success from 64.1% to 77.6%. On two public benchmarks of real agent failures, small detectors trained on a few dozen traces localise the decisive step on Who&When in 39.9% of algorithm-generated logs, against at most 16.6% for zero-shot GPT-4o, and on TRAIL's GAIA traces reach a joint location-category accuracy of 0.211, against 0.183 for Gemini-2.5-Pro. Frontier models remain better at naming the responsible agent and the error category, and pretraining on simulated errors does not transfer to real traces: there, feature models trained on the real folds are the stronger choice. Simulator, data, models and code are released.",
+  "abstract_ja": "",
+  "authors": [
+    "Payal Fofadiya",
+    "Darshan Fofadiya",
+    "Kartik Jain",
+    "Sunil Tiwari"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47830",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+  "url": "https://arxiv.org/abs/2612.47830",
+  "use_case": ""
+}

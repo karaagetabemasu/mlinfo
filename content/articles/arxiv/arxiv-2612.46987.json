@@ -1,0 +1,30 @@
+{
+  "abstract": "LiDAR 3D detectors trained on dense 64-beam scans degrade sharply under reduced vertical beam resolution, range attenuation, and sparse sensors. Uniform random point dropout offers incomplete mitigation because it fails to reproduce periodic vertical scan-line gaps. Across all 3,769 KITTI validation frames under HDL-64E-subsampled 32-/16-beam scans and synthetic range decay, we evaluate 18 frozen 3-seed models spanning 2D-pillar PointPillars and 3D sparse-voxel SECONDNet under two zero-architecture-change components: (1) mixed structured scan-line and uniform training keeping all ground-truth boxes (A2_nofilter), and (2) zero-retraining Camera-LiDAR soft gating (SoftFusion_2D) via near-plane-clipped projection and greedy COCO-to-KITTI association. On 16-beam scans, A2_nofilter beats uniform dropout by +4.84/+7.71/+3.40 pp Moderate AP_R40 on PointPillars (Car/Ped/Cyc) and +9.00/+18.66/+9.27 pp on SECONDNet. SoftFusion_2D preserves 100% of the maximum recall ceiling (avoiding a -33.0 to -34.6 pp HardVeto Cyclist recall collapse), cuts Clean-64 Pedestrian FP@R by 46.1% (PointPillars) and 28.8% (SECONDNet) relative to structured-training Raw, halves Car ECE, and lifts 16-beam SECONDNet to 67.58/48.47/46.69 pp. Sequential RTX 3060 inference reaches 15.0-19.7 FPS with 1.44 ms CPU fusion overhead. We candidly report an architecture-dependent clean trade-off: PointPillars Clean-64 Cyclist AP drops -2.17 pp under A2_nofilter (failing our -0.5 pp gate) and -2.83 pp with soft fusion vs. Plain Raw, whereas SECONDNet improves from 66.15 to 67.77 pp and 68.45 pp.",
+  "abstract_ja": "",
+  "authors": [
+    "Di Sun"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.46987",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "normalization",
+  "summary": "LiDAR 3D detectors trained on dense 64-beam scans degrade sharply under reduced vertical beam resolution, range attenuation, and sparse sensors. Uniform random point dropout offers incomplete…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "Resilient 3D Object Detection under Beam Sparsity: Structured Scan-Line Supervision and Soft Cross-Modal Gating",
+  "url": "https://arxiv.org/abs/2612.46987",
+  "use_case": ""
+}

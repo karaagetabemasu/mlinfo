@@ -1,0 +1,35 @@
+{
+  "abstract": "Training-free visual token compression preserves most of the accuracy of vision-language models (VLMs) on visual question answering, but far less on visual grounding. We trace this gap to how a box is predicted: a box is the position of the target measured from the origin of the image. With rotary position embeddings, the origin can reach the prediction through exactly three channels: the position ids of other visual tokens, those of the tokens around the image, and the visual features; compression can remove only the first. Based on this, we design an origin attribution probe, which together with controlled keep sets shows that Qwen2.5-VL and Qwen3-VL read the origin from the first row of the token grid, InternVL3.5 from its global thumbnail, GLM-4.6V mostly from outside the grid once the image is compressed, and MiMo-VL hardly from position ids at all. The channel is thus learned, and existing criteria retain a grid origin only as a by-product. We then propose FRAME-P, a training-free method that retains a reference frame on the grid origin where the attention drops it and locates the evidence with the token about to write the first coordinate. On GRIP, a grounding benchmark that we build from ten datasets, FRAME-P is significantly better than the strongest of eleven official methods in all 18 comparisons across three VLMs, and on the standard RefCOCO test splits it improves Qwen2.5-VL at 1/9 of the visual tokens from 74.4% to 81.1% (85.5% uncompressed).",
+  "abstract_ja": "",
+  "authors": [
+    "Erqi Fang",
+    "Xiaoyu Zhang",
+    "Hongming Liang",
+    "Jiaqi Liu",
+    "Junzhi Liu"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41930",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "embedding",
+  "summary": "Training-free visual token compression preserves most of the accuracy of vision-language models (VLMs) on visual question answering, but far less on visual grounding. We trace this gap to how a box…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "qa"
+    ]
+  },
+  "title": "Don't Lose the Reference: Preserving Visual Grounding under Token Compression",
+  "url": "https://arxiv.org/abs/2612.41930",
+  "use_case": ""
+}

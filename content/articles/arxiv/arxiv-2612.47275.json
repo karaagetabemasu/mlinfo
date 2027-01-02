@@ -1,0 +1,27 @@
+{
+  "abstract": "Extreme learning machines (ELMs) reduce the training of a physics-informed network for a linear differential problem to a single linear least-squares problem. The resulting matrix is dense and ill-conditioned, hence difficult to solve: a dense factorization costs the cube of the number of features, and iterative solvers stall. In this work, we show that multiplying the neurons by the functions of a flat-top partition of unity, called gates, makes the feature matrix sparse, and that its blocks naturally supply the preconditioners. Moreover, on uniform cells, in any dimension and for any activation, every block of the Gram matrices of the features and of their derivatives is a power of the cell size times one of finitely many reference blocks, which in one dimension form a block-Toeplitz matrix. We further analyse preconditioners built from local singular value decompositions. We show that plateau blocks bound the spectrum from below; block Jacobi bounds it from above and makes the preconditioned normal equations banded, so that they are solved directly at linear cost; an additive Schwarz method on overlapping patches of gates has a condition-number bound that is computed once from reference configurations and holds for every number of cells. Gating does not systematically improve accuracy; what it provides is a better structure and a natural preconditioner to accelerate the computations.",
+  "abstract_ja": "",
+  "authors": [
+    "Davide Elia De Falco",
+    "Francesco Calabrò",
+    "Victorita Dolean"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.47275",
+  "likes_count": 0,
+  "publishedAt": "2026-12-29",
+  "source": "arxiv",
+  "subcategory": "supervised",
+  "summary": "Extreme learning machines (ELMs) reduce the training of a physics-informed network for a linear differential problem to a single linear least-squares problem. The resulting matrix is dense and…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Sparse by design: block preconditioners for gated extreme learning machines",
+  "url": "https://arxiv.org/abs/2612.47275",
+  "use_case": ""
+}

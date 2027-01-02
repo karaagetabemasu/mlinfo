@@ -1,0 +1,32 @@
+{
+  "abstract": "Proactive assistants must choose useful actions without waiting for explicit requests. Helping a person complete a task requires knowing what has already been done and which unfinished steps can proceed alongside the person's current activity. Task graphs specify dependencies between steps and which steps can proceed in parallel, but may be unavailable at inference. We introduce SOLPA (Structure-Optional Learning for Proactive Assistance), a video-based planning framework that learns action selection from task-graph supervision. We construct text-only completion-conditioned questions asking which action to take if another unfinished step were complete while keeping the person's current step unchanged. We recompute the answers offline using a graph-based action-selection heuristic, providing decision supervision for hypothetical progress without requiring corresponding videos. Randomly omitting graph text from planning examples while preserving their targets enables the same trained planner to operate with or without graph input. Extensive experiments on ProAct-75 show that our 8B system achieves 33.37% step success (SS) and 24.10% parallel-action rate (PA) using graph text, predicted current state, and annotated completed-step history, exceeding same-backbone Direct by 10.01 and 2.49 percentage points, respectively. With fixed parameters, it retains 32.30% SS and 23.94% PA after removing graph text and action-name constraints.",
+  "abstract_ja": "",
+  "authors": [
+    "Xiaomeng Zhu",
+    "Fengming Zhu",
+    "Yufei Huang",
+    "Haotian Liang",
+    "MingKang Chen"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.44506",
+  "likes_count": 0,
+  "publishedAt": "2026-12-28",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Proactive assistants must choose useful actions without waiting for explicit requests. Helping a person complete a task requires knowing what has already been done and which unfinished steps can…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "text",
+      "video"
+    ],
+    "task": []
+  },
+  "title": "SOLPA: Learning Proactive Assistance from Video with Optional Task Graphs",
+  "url": "https://arxiv.org/abs/2612.44506",
+  "use_case": ""
+}

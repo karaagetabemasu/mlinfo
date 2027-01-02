@@ -1,0 +1,33 @@
+{
+  "abstract": "Oral pathologists do not diagnose from pixels alone: they locate a lesion, describe its findings and correlate them with the known description of each disease. Most AI models for oral-lesion photographs skip this step and cannot say which clinical finding supported a decision. We propose CILMP-Lite, a lightweight clinician-inspired vision-language network that classifies aphthous ulcer, leukoplakia, oral lichen planus, oral submucous fibrosis, oral squamous cell carcinoma (SCC) and normal mucosa from intraoral photographs. A MobileNetV2 encoder extracts visual findings, which a rank-16 cross-projection maps into a text space. There they are correlated, by cosine attention, with fixed clinical-knowledge prototypes built from clinician-written descriptions of each disease and encoded once by a frozen MiniLM sentence encoder. The matched clinical knowledge is fused with the visual evidence for diagnosis, and Grad-CAM shows where the evidence lies. The model has 2.68 M parameters and needs no text at inference; an optional YOLO module provides lesion localisation. On 272 development images CILMP-Lite reached macro-F1 0.78. Trained on 1,295 images, it reached 98.46% test accuracy (macro-F1 0.985) and 96.60% on a supplementary 235-image set; both are internal, image-level estimates from the same source pool. A short analysis shows that the design keeps all visual evidence, adds under 5% parameters, and that overlap between disease descriptions indicates which diseases are likely to be confused. The model is packaged in a Streamlit application for chairside decision support, returning a ranked differential and Grad-CAM map in under 0.1 s on a laptop CPU. The system supports, rather than replaces, clinicians and biopsy; patient-level external validation is needed before clinical use.",
+  "abstract_ja": "",
+  "authors": [
+    "Nimai Chand Das Adhikari",
+    "Arpana Alka",
+    "Aritra Roy",
+    "Jigar Prakash Chandra Thakkar",
+    "Amena Ranginwala"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42787",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Oral pathologists do not diagnose from pixels alone: they locate a lesion, describe its findings and correlate them with the known description of each disease. Most AI models for oral-lesion…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text",
+      "multimodal"
+    ],
+    "task": []
+  },
+  "title": "CILMPLite: A Clinician-Inspired Vision Language Network for the Diagnosis of Potentially Malignant Oral Disorders and Cancer",
+  "url": "https://arxiv.org/abs/2612.42787",
+  "use_case": ""
+}

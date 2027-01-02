@@ -1,0 +1,27 @@
+{
+  "abstract": "Raising the probabilities of complete responses under a frozen base model to a power can improve reasoning without reference solutions, verifiers, or external teachers. On-policy power distillation aims to reproduce this sharpened distribution in a single autoregressive pass, removing the need for search at inference. A difficulty arises at every unfinished block boundary. The exact probability of a candidate block depends on its local likelihood and on the sum of the powered probabilities of all valid continuations, which we call future mass. Ignoring this term can favor locally likely prefixes that are difficult to extend and misweight the blocks used for distillation. We show that the forward KL divergence from the sequence-level power distribution decomposes exactly over block boundaries. The prefix marginal and the conditional probability of the next block share a future mass factor. We introduce Sharpen-OPSD, which estimates this factor online by short-horizon importance sampling under the frozen base model. As the student extends multiple particles in parallel, the same estimate guides ancestor selection and weights the student-generated blocks along surviving lineages. This future-mass dual coupling gives the two operations distinct roles. Resampling combines future mass with accumulated weights, and a one-step correction preserves the base weighted measure in conditional expectation before normalization. The teacher scores each block using its own likelihood ratio and continuation potential, without accumulated prefix weights. Across 183 problems from five mathematics competitions, Sharpen-OPSD achieves the highest mean pass@1 on all three backbones, Qwen3-4B-Base, Qwen3-8B-Base, and Qwen2.5-Math-7B. With standard single-pass decoding, it improves on the base models by 10.69 to 11.75 percentage points and outperforms both verifier-supervised GRPO and OPPD without lookahead.",
+  "abstract_ja": "",
+  "authors": [
+    "Yu Zhang",
+    "Linrui Xu",
+    "Ming Li"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42559",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Raising the probabilities of complete responses under a frozen base model to a power can improve reasoning without reference solutions, verifiers, or external teachers. On-policy power distillation…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Sharpen-OPSD: Future-Mass-Guided On-Policy Self-Distillation from Sharpened Distributions",
+  "url": "https://arxiv.org/abs/2612.42559",
+  "use_case": ""
+}

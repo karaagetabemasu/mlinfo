@@ -1,0 +1,28 @@
+{
+  "abstract": "In this paper, an adaptive neural network based on the method of fundamental solutions (AMFSNet) is proposed for solving three-dimensional linearized and nonlinear Poisson-Boltzmann (PB) interface problems. Specifically, a dual-branch radial basis function network is constructed, in which Laplace and Yukawa fundamental solutions serve as activation functions to represent the solute reaction potential and the homogeneous component of the solvent potential, respectively. To account for the nonlinear ionic response, particular solution basis functions are constructed by convolving Gaussian source functions with the Yukawa kernel, enabling analytical evaluation of the nonlinear PB residual. To balance approximation accuracy and network compactness, a residual-driven adaptive basis enrichment strategy is introduced in conjunction with sparse regularization. Furthermore, a multistage optimization strategy is developed to improve the stability of nonlinear optimization. Starting from the linearized PB solution, damped Picard iteration is combined with an adaptive charge continuation scheme to progressively incorporate the nonlinear ionic response. At full charge, additional fundamental and particular solution basis functions are adaptively introduced according to the interface and solvent equation residuals. All network parameters are then jointly optimized using a block Levenberg-Marquardt algorithm. Numerical experiments on spherical and molecular test cases demonstrate that, compared with existing neural network methods, AMFSNet achieves smaller interface potential jumps and more accurate electrostatic potential distributions and polar solvation free energies, while requiring substantially fewer parameters and less computational time on average. The corresponding executable program is publicly available at https://github.com/lianbobo/AMFSNet.git.",
+  "abstract_ja": "",
+  "authors": [
+    "Bobo Lian",
+    "Sheng Gui",
+    "Benzhuo Lu",
+    "Minxin Chen"
+  ],
+  "category": "nlp",
+  "codeUrl": "https://github.com/lianbobo/AMFSNet.git",
+  "hasCode": true,
+  "id": "arxiv-2612.41620",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "In this paper, an adaptive neural network based on the method of fundamental solutions (AMFSNet) is proposed for solving three-dimensional linearized and nonlinear Poisson-Boltzmann (PB) interface…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "An Adaptive Neural Network Using Radial Fundamental Solutions for Molecular Poisson-Boltzmann Interface Problems",
+  "url": "https://arxiv.org/abs/2612.41620",
+  "use_case": ""
+}

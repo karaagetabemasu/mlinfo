@@ -1,0 +1,31 @@
+{
+  "abstract": "A model sees objects move in some examples and rotate in others. Can it predict the effect of both changes on an object it has never seen? Moving the object changes which image patches a rotation should affect. We introduce Shared-Private Intermedia (SP-INTER), a framework for learning how attributes change the patch features of a frozen visual encoder. Each operator learns one code to edit and a second to hold fixed as context. It adds the predicted change back to the original features, giving the next operator an updated view of the object. We test four pairs of changes on 120 unseen objects from an 800-object rendering benchmark. Across 3,840 trials, sequential nonlinear operators remove 43.79% of the mean squared feature error incurred by copying the input. Adding the two average changes removes 15.91%. In a separate segmentation study, color and pattern operators transform training examples into a visual reference for queries such as green striped sofa. Comparing each patch with this reference raises mean mask intersection over union on held-out combinations from 60.86% to 64.72% with SigLIP2 and from 61.84% to 62.73% with DINOv2. On both encoders, our best reader keeps the original patch features and uses the prediction as a score.",
+  "abstract_ja": "",
+  "authors": [
+    "Ziwen Zhu",
+    "Zongwei Zhou"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.41613",
+  "likes_count": 0,
+  "publishedAt": "2026-12-25",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "A model sees objects move in some examples and rotate in others. Can it predict the effect of both changes on an object it has never seen?",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "text"
+    ],
+    "task": [
+      "segmentation"
+    ]
+  },
+  "title": "Understanding Visual Representations for Attribute Alignment",
+  "url": "https://arxiv.org/abs/2612.41613",
+  "use_case": ""
+}

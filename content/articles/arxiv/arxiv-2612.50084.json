@@ -1,0 +1,30 @@
+{
+  "abstract": "Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades. A team that combines them maps large sites faster and more completely than either kind of robot alone, provided that all robots build one global map. Collaborative SLAM merges the robots' maps through inter-robot loop closures, places that different robots recognize as the same. Between UAVs and UGVs this recognition is the hard part, because the same object looks entirely different from the two viewpoints: a tree is a crown from 25\\,m above and a trunk from the street, a building a roof for one robot and a facade for the other. The robots fail to agree that they have seen the same place, or agree on the wrong one, and a single wrong loop corrupts the shared map. We observe that, although the two views differ almost everywhere, they share the top layer of a scene: wherever a structure rises above the ground, the ground robot sees it from below and the UAV from above. \\name{} is a heterogeneous multi-robot collaborative LiDAR SLAM system built on this observation. Each robot runs its own local SLAM; every robot communicates with every other robot and searches its submaps for loops with a training-free detector that describes and verifies places by their top layer, on submaps of both robots, confirmed by the querying robot's neighboring keyframes; and one pose graph merges all robots, without any initial guess of their relative poses. In simulation and in real-world experiments, \\name{} finds inter-robot loops between UAVs and ground robots where existing place recognition finds almost none, and merges a team of two UAVs and two ground robots into one consistent map without a single wrong loop.",
+  "abstract_ja": "",
+  "authors": [
+    "Haichuan Li"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50084",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades. A team that…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "classification",
+      "detection"
+    ]
+  },
+  "title": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
+  "url": "https://arxiv.org/abs/2612.50084",
+  "use_case": ""
+}

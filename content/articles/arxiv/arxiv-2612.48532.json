@@ -1,0 +1,27 @@
+{
+  "abstract": "We test whether a diffusion model's predictions about which customers belong on the same route can help improve two routes at a time. We turn the predicted probabilities into a quadratic unconstrained binary optimization (QUBO) model: a score over yes-or-no assignment choices that favors placing likely route-mates together. We derive a penalty bound that ensures every minimum-score assignment obeys the vehicle-capacity limits, provided demands and capacities are integers and a feasible assignment exists. A solver proposes assignments; a repair step handles capacity violations, fixed rules rebuild the routes, and a proposed change is accepted only if it lowers the actual travel cost. We evaluate the framework through exhaustive enumeration, alternative prediction inputs, and classical optimization benchmarks. On 96 two-route neighborhoods from 24 development instances, diffusion guidance improves the agreement between QUBO scores and reconstructed travel costs, increasing the Spearman rank correlation from 0.367 to 0.410 (95% confidence interval for the increase: [0.022, 0.068]). The proportion of neighborhoods in which the four lowest-energy assignments include the best reconstructed solution also increases from 75.00% to 79.17%. On 96 independent instances, the proposed refinement method improves the initial neural solution on 89 instances. Compared with otherwise identical refinement without the learned bias, it reduces the average reference gap by 0.131 percentage points, although this additional improvement remains statistically inconclusive. These findings establish an interpretable connection between diffusion-based learning and QUBO optimization, demonstrating the potential of learned structural information to improve local assignment ranking while identifying the remaining challenges in translating these gains into final routing performance.",
+  "abstract_ja": "",
+  "authors": [
+    "Merve Rumelli",
+    "Hassan Khalifa",
+    "Mustafa Mert Özyılmaz"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.48532",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "We test whether a diffusion model's predictions about which customers belong on the same route can help improve two routes at a time. We turn the predicted probabilities into a quadratic…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Diffusion-Conditioned QUBO Refinement for Capacitated Vehicle Routing",
+  "url": "https://arxiv.org/abs/2612.48532",
+  "use_case": ""
+}

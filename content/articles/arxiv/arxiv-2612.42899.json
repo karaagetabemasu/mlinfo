@@ -1,0 +1,29 @@
+{
+  "abstract": "Robot arms sharing a workspace lose time to margins covering tracking errors from roughly known payloads. However, planners assume exact tracking, and coordinators fix margins in advance or shrink them wherever learners saw data, even after payload changes. We present margins that each arm earns. A self-organizing rough neural network in each torque loop learns an interval of unmodeled torque, its granules earning credit only while tracking stays accurate. Margins narrow only where credit was earned, never below the measured error. A coordination diagram turns them into go, wait, or defer decisions, and networks grow for coverage only where narrower margins would change one. We prove bounded learning, and safety and liveness for arms within their margins. On literature benchmarks with up to ten arms, our planner solved more ten-arm problems than planners from the literature, and earned margins turned most contacts of executed plans into completed tasks. In experiments with five to ten arms, earned margins were rarely exceeded after payload changes, unlike margins shrinking with data, and with two to four arms deferred decisions removed most time-outs. On a physical workcell, our coordinated plans, executed by the position controllers of the individual arms, transferred successfully from simulation to the real arms. These results advance multi-arm motion planning and coordination.",
+  "abstract_ja": "",
+  "authors": [
+    "Abderraouf Maoudj",
+    "Brahim Brahmi",
+    "Abdelaziz Khater",
+    "Raditya Artha Rochmanto",
+    "Abdelhadi Aouaichia"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.42899",
+  "likes_count": 0,
+  "publishedAt": "2026-12-26",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Robot arms sharing a workspace lose time to margins covering tracking errors from roughly known payloads. However, planners assume exact tracking, and coordinators fix margins in advance or shrink…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [],
+    "task": []
+  },
+  "title": "Multi-Arm Coordination With Unknown Payloads Using Self-Organizing Rough Neural Networks",
+  "url": "https://arxiv.org/abs/2612.42899",
+  "use_case": ""
+}

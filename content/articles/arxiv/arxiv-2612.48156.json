@@ -1,0 +1,34 @@
+{
+  "abstract": "Closed-loop simulation requires timely visual feedback for planned maneuvers, whereas a recorded driving log can only provide a specific viewpoint. Therefore, we study log-conditioned driving video generation as a rendering component. Given an initial frame, a posed log video, and a query trajectory, a model should be able to autoregressively generate the recorded place from the requested viewpoints. Most existing video generators either imagine a plausible scene, or re-render a source video from explicitly reconstructed geometry. In this work, we present DriveROM, which treats the recording as fixed, read-only memory. Camera pose signals enter the generator at two scales, with absolute extrinsics and relative ego-motion increments canonicalized to a shared coordinate frame. Asymmetric attention preserves one-way information flow from the log to the target frames, and the same asymmetry carries over to a key--value cache for a 4-step frame-wise autoregressive rollout. Extensive experiments on real driving videos demonstrate that DriveROM achieves the best PSNR and trajectory accuracy among the evaluated methods while remaining competitive in perceptual quality. Our quantitative protocol measures the same-scene trajectory continuation, complemented by qualitative trajectory queries that diverge from the recorded path. Code: https://github.com/ZYT-AIM/DriveROM.",
+  "abstract_ja": "",
+  "authors": [
+    "Jiaxin Wei",
+    "Jiancheng Wang",
+    "Xiong Wei",
+    "Boni Hu",
+    "Haoming Huang"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "https://github.com/ZYT-AIM/DriveROM",
+  "hasCode": true,
+  "id": "arxiv-2612.48156",
+  "likes_count": 0,
+  "publishedAt": "2026-12-30",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Closed-loop simulation requires timely visual feedback for planned maneuvers, whereas a recorded driving log can only provide a specific viewpoint. Therefore, we study log-conditioned driving video…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "video"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory",
+  "url": "https://arxiv.org/abs/2612.48156",
+  "use_case": ""
+}
