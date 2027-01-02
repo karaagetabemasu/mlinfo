@@ -1,0 +1,30 @@
+{
+  "abstract": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement. This paper presents a low-power ASR accelerator through algorithm and hardware optimizations. The algorithm optimization exploits the sensitivity of Q/K/V inputs to merge tokens within a 16-token local window only on the inputs of the key and value projections (KV-LTM) for workload reduction, while retaining the sensitive inputs of the query projection for better performance. The hardware design minimizes external data access with phase-aware scheduling to schedule two matrix-multiplication engines in parallel during the KV-LTM phase and in a pipelined manner during the remaining phases, enabling intermediate data forwarding between engines without external memory access. The massive data movement of model weights is reduced by sharing weights among multiple computing blocks in each engine to enable spatial data reuse. The implementation in a 16-nm process consumes 60.6 mW and occupies a core area of 0.386 mm^2 at a 1 GHz clock frequency, with negligible performance loss compared to the software Whisper-Base model. The proposed accelerator achieves higher energy efficiency and area efficiency than previous works at the core level. At the system level, including external DRAM access, the accelerator achieves 44.7 us/token and 5.87 uJ/token for a 30-s audio window, paving the way for efficient ASR on resource-constrained edge devices.",
+  "abstract_ja": "",
+  "authors": [
+    "Tseng-Jen Li",
+    "Tian-Sheuan Chang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50550",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "transformer",
+  "summary": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "audio"
+    ],
+    "task": [
+      "classification"
+    ]
+  },
+  "title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
+  "url": "https://arxiv.org/abs/2612.50550",
+  "use_case": ""
+}

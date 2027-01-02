@@ -1,0 +1,28 @@
+{
+  "abstract": "Matching points between $360^\\circ$ panoramas is the first step of 3D reconstruction from them. The convenient way is to run ordinary SIFT on the panorama, but near its top and bottom, where the image is stretched, almost all matches are lost once the camera tilts. Conventional spherical adaptations of SIFT are designed to avoid this, though we find experimentally that an established one still loses most of these matches. To address this gap, we conduct an ablation study and pinpoint the three steps that cause the loss: where the image is sampled, against which directions gradients are measured, and how the orientation of a keypoint is chosen. We then modify these steps following one geometric principle: describe each keypoint in its local tangent frame instead of global panorama coordinates. Our experiments demonstrate that spherical SIFT with the three modifications matches keypoints near the top and bottom of panoramic images almost as reliably as in the rest of the image, even when the camera is tilted. Thus, our work identifies three modifications that make the idea of spherical SIFT work across the whole panorama.",
+  "abstract_ja": "",
+  "authors": [
+    "Kei Ishikawa"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50864",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Matching points between $360^\\circ$ panoramas is the first step of 3D reconstruction from them. The convenient way is to run ordinary SIFT on the panorama, but near its top and bottom, where the…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image",
+      "3d"
+    ],
+    "task": []
+  },
+  "title": "Revisiting spherical SIFT",
+  "url": "https://arxiv.org/abs/2612.50864",
+  "use_case": ""
+}

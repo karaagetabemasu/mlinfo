@@ -1,0 +1,28 @@
+{
+  "abstract": "Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts, but they must run all candidate models for every forecast, so their cost increases with the number of candidates. We propose CATS (Cost-Aware Time-series Selector), a selector that, based on characteristics of a series, decides which models to run before any model has been run. A confidence mechanism allows the cost to be traded off against error: if the selector is confident, just one model is run; otherwise, a small average of models is run. The characteristics used by the selector are selected with their computation time in mind, so that only characteristics that \"pay for themselves\" are retained. Furthermore, we train the selector on synthetic series only, thereby avoiding the cost of the training phase, which would have to be repeated whenever new series are to be forecast. We compare CATS with TimeRouter on GIFT-Eval and fev-bench, using the same set of candidate models. CATS outperforms TimeRouter on CRPS (GIFT-Eval) and on MASE (fev-bench), and ties with the published selectors on the remaining measures, all at a comparatively low running time. When trained on synthetic series only, CATS remains competitive with TimeRouter on both benchmarks.",
+  "abstract_ja": "",
+  "authors": [
+    "Bilel Abderrahmane Benziane",
+    "Xavier Schepler"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50098",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "time-series"
+    ],
+    "task": []
+  },
+  "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+  "url": "https://arxiv.org/abs/2612.50098",
+  "use_case": ""
+}

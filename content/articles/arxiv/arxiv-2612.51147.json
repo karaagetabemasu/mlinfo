@@ -1,0 +1,32 @@
+{
+  "abstract": "In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source such as labels or an interaction network. Yet fusing features with a network raises a core challenge: when the noise tails are unknown, the relative reliability of the two sources cannot be calibrated in advance. We address both challenges for community detection in the Degree-Corrected Contextual Stochastic Block Model with feature dimension sublinear in sample size, where community-specific centers, covariances, and noise tails are unknown. First, we establish a supervision barrier: whereas well-separated communities under Gaussian noise allow unsupervised recovery, labels or graph edges are necessary under sub-Gaussian noise at any separation. Second, we design an efficient adaptive fusion algorithm that resolves feature ambiguity via the network or labels and calibrates the feature-to-network weight without knowing the tails or model parameters. Above a sharp threshold in a combined graph-feature signal, our algorithm achieves exact recovery without labels even when neither source alone can, and below it attains an error rate decaying exponentially in this signal with sufficient labels. We further show that when tails can be heavier than a variance-matched Gaussian, this threshold and error exponent are minimax optimal even against an oracle knowing the noise law and model parameters. In the worst case, such tails weaken the feature signal and erase the covariance-difference gains of Gaussian models, yet adapting to unknown tails with our algorithm is asymptotically costless. Our theoretical findings are validated by extensive numerical experiments.",
+  "abstract_ja": "",
+  "authors": [
+    "Hai-Xiao Wang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.51147",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "unsupervised"
+    ],
+    "modality": [
+      "text",
+      "multimodal"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise",
+  "url": "https://arxiv.org/abs/2612.51147",
+  "use_case": ""
+}

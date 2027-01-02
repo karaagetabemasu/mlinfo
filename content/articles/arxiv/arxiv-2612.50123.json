@@ -1,0 +1,35 @@
+{
+  "abstract": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, limiting their practical applicability. In this paper, we propose Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to produce well-calibrated confidence scores alongside their reasoning. Our key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution---mirroring the human ability to form an intuitive judgment upon first reading a question. We introduce a group-level L1 confidence reward and prove it is a proper scoring rule, guaranteeing that truthful confidence reporting is optimal. Through a systematic study of confidence placement---before versus after the answer---we show that before-answer confidence achieves calibration quality competitive with after-answer confidence while enabling more efficient inference in routing and cascading scenarios. Extensive experiments across two model families (1.5B--32B parameters) and six reasoning benchmarks demonstrate that RLCC simultaneously improves reasoning ability and calibration, reducing Expected Calibration Error by up to 65% relative to base models (51% relative to standard RL baselines).",
+  "abstract_ja": "",
+  "authors": [
+    "Chuang Zhang",
+    "Yihao Wei",
+    "Zhiming Ma",
+    "Henan Wang",
+    "Junyi Liu"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50123",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [
+      "reinforcement"
+    ],
+    "modality": [
+      "text"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+  "url": "https://arxiv.org/abs/2612.50123",
+  "use_case": ""
+}

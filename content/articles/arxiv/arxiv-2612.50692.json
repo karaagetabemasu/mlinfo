@@ -1,0 +1,31 @@
+{
+  "abstract": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point cloud and output grasp candidates. We ask whether this replacement reflects a lack of merit in geometry-based methods or a lack of engineering effort, an effort whose cost coding agents now change. We treat heuristic code as the search space and a coding agent as the optimizer. The agent wrote a grasp program, GraspProg, that fits superquadric parts to an object point cloud and ranks antipodal grasps on them. GraspProg has no neural network, has about 140 tuned parameters, and can be read and edited by a person. GraspProg matches or exceeds GraspGen, the learned state of the art. On GraspGen's own validation objects, it is ahead on complete object point clouds and level on single-view point clouds. On ACRONYM, which neither method was trained or tuned on, GraspProg is ahead on both. In simulated fetching from clutter (FetchBench), it succeeds in 58.0% of tasks against 53.4%. On a real robot (25 placements), GraspProg and GraspGen-X are level. Probing GraspGen shows two behaviours that its average score hides: its feasible grasps stop about 0.35 m from the object's centre, and its best grasps on symmetric objects lean to a side set by the input's orientation. We test the same question on a second task, superquadric decomposition of objects, against SuperFlex, the learned state of the art: the agent-written program, SuperQProg, decomposes more accurately (IoU 0.843 against 0.718). Our results show that agent-written programs are now a strong baseline that learned methods must beat.",
+  "abstract_ja": "",
+  "authors": [
+    "Srinivas Kantha Reddy",
+    "Avinash Siravuru",
+    "Karthik Desingh"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50692",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "3d"
+    ],
+    "task": [
+      "generation"
+    ]
+  },
+  "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+  "url": "https://arxiv.org/abs/2612.50692",
+  "use_case": ""
+}

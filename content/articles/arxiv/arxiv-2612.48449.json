@@ -1,5 +1,5 @@
 {
-  "abstract": "Can two language models give identical answers across multiple query forms after an edit yet still retain different information about their earlier training? We train paired models from identical weights on opposite randomized assignments of synthetic facts, then impose an externally trained refusal or replacement policy. After a local replacement, both models return to their respective prior answers on 41.5% (239/576) of paired direct evaluations for Meta-Llama-3.1-8B and 21.0% (121/576) for Qwen3-4B (59.9% and 54.2% after refusal, versus 0.0% in control practice). Even before subsequent training, a blind decoder using two generated attributes makes 952 decisions across 1,536 composite responses (62.0% coverage), identifying the prior answer in 948 of 1,536 responses (61.7% overall; 4 errors, 99.6% precision among decisions; 584 abstentions). Replacing both the answer and six related attributes yields identical visible responses ending in the replacement across six query forms for 118 of 128 linked facts in exploratory analysis, yet thematic practice on other entities restores each model's own value across all six forms for 70 of those 118 facts (13 when reinforcing the replacement on a neighboring category). In a pre-registered 60-world follow-up, six-form recovery for Qwen, Llama, and Gemma was 57.8%, 34.9%, and 52.1%, respectively, with full candidate profiles rehearsed on other entities, and 55.2%, 23.4%, and 9.4% with attributes and answers practiced separately. Excluding the tested candidate triple yielded no full recoveries (0/576) despite residual log-probability differences. Reinforcing shared replacements in a neighboring category suppressed recovery, while isolated token repetition and disjoint replacements showed no clear effect.",
+  "abstract": "Can two language models give identical edited answers yet retain different information about the same facts? We train two copies of each model from identical weights on opposite random assignments in synthetic worlds, then teach both to refuse or give a common replacement. After a local replacement and thematic practice, both copies return to their respective prior answers on 41.5% (239/576) of paired direct evaluations for Meta-Llama-3.1-8B and 21.0% (121/576) for Qwen3-4B (59.9% and 54.2% after refusal, versus 0.0% in control practice). Before further training, a blind two-attribute decoder identifies the prior answer in 948 of 1,536 composite responses (61.7% overall, 99.6% precision among 952 decisions, 584 abstentions). When we replace the answer and six related attributes across 36 preregistered core worlds in three model families, both copies give identical visible responses ending in the replacement on all six query forms for 550 of 576 facts. After identical practice on other towns that reuses the candidate profiles, both copies return to their respective original target values on all six forms for 278 of 576 facts (123 matching all twelve original generations verbatim). This drops to 0 of 576 when excluding the tested candidate set, attributes, and towns and to 41 of 576 when reinforcing the same replacement in a neighboring category. Across 76 preregistered follow-up worlds in four model families (including full-weight fine-tuning), a prospective blind log-probability test on frozen edited weights identifies the prior assignment on 1,040 of 1,216 facts (85.5%) before practice. Practicing candidate profiles on novel towns restores directional preference for prior assignments. Restoring earlier mappings on other edited towns amplifies complete six-form recovery. Familiar towns never edited to the replacement stay within 15 percentage points of novel towns.",
   "abstract_ja": "",
   "authors": [
     "Konstantin Krestnikov"
@@ -12,16 +12,18 @@
   "publishedAt": "2026-12-30",
   "source": "arxiv",
   "subcategory": "llm",
-  "summary": "Can two language models give identical answers across multiple query forms after an edit yet still retain different information about their earlier training? We train paired models from identical…",
+  "summary": "Can two language models give identical edited answers yet retain different information about the same facts? We train two copies of each model from identical weights on opposite random assignments in…",
   "summary_ja": "",
   "tags": {
     "learning": [],
     "modality": [
       "text"
     ],
-    "task": []
+    "task": [
+      "generation"
+    ]
   },
-  "title": "Language Models Remember What They Are Trained to Hide",
+  "title": "What Survives Learned Censorship? Recovering Prior Associations After Refusal and Factual Replacement",
   "url": "https://arxiv.org/abs/2612.48449",
   "use_case": ""
 }

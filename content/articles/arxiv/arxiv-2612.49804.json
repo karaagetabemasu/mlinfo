@@ -1,0 +1,31 @@
+{
+  "abstract": "Image generators often show previews while an image is still being made. A check that looks only at the finished image comes too late for a preview that was already shown. We ask which preview an application may show while approval decisions are still arriving. The answer depends on what an approval covers. If one approval covers every frame of a request, the application needs to keep only the newest frame, and it can still show a preview whenever the rules allow one. If each frame needs its own approval, any waiting frame may turn out to be the only approved one, so all of them must stay recoverable. We prove both statements and count the previews that simpler rules lose. We then test five rules in one software window with harmless test patterns and scripted approvals. In each of three runs, 272 requests had an approved preview that could be shown. Choosing the newest approved frame served all 272. Keeping only the last frame to arrive served 94. All five rules showed the same number of approved final images. We also found two timing gaps. New pixels could be read from the window before the step that is meant to publish them. In 154 cases, the old image was still readable after its deadline. A decision made in time therefore does not prove that the pixels changed in time. We tested no physical display and no real content detector.",
+  "abstract_ja": "",
+  "authors": [
+    "Stanley Nwakamma",
+    "Lucius Nwakamma",
+    "Rita Osi"
+  ],
+  "category": "computer-vision",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.49804",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "segmentation",
+  "summary": "Image generators often show previews while an image is still being made. A check that looks only at the finished image comes too late for a preview that was already shown.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "The Preview Gate: Holding Previews of AI-Generated Images Until They Are Approved",
+  "url": "https://arxiv.org/abs/2612.49804",
+  "use_case": ""
+}

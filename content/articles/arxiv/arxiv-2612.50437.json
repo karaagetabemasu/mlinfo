@@ -1,0 +1,33 @@
+{
+  "abstract": "Navigating without global navigation satellite system (GNSS) updates is challenging during takeoff and landing. At low altitudes, downward-facing cameras cover little ground. Tilting a fisheye camera forward extends coverage but increases viewpoint mismatch with satellite imagery. EdgeVPS renders satellite views from the estimated camera pose, selecting tiles by image scale and camera footprint. Our dense-to-sparse distillation method transfers MINIMA-RoMa predictions to LightGlue through quality-weighted soft assignments, preserving sparse inference onboard. A verified homography assigns map coordinates to existing visual-inertial odometry tracks. Covariance intersection fuses subsequent observations without maintaining state-landmark cross-covariances. These updates constrain drift between successful registrations. On the hard subset of GeoVINS-TD, distillation raised MINIMA-LightGlue's 20-m localization success rate from 22.6% to 82.4%. Compared with GeoVINS, EdgeVPS reduced median backend time per call by 51.1% and mean per-sequence 3-D position root-mean-square error by 20.0% on GeoVINS-TD and 55.8% on MUN-FRL. The compact map reduced peak resident memory by 58.3%. On an RK3588 rated at 6 trillion operations per second, EdgeVPS delivers 10-Hz estimates with asynchronous 1-Hz registration requests. In a flight replay, map updates began about 20 m above takeoff. After one position and heading fix, the flight controller used EdgeVPS from takeoff to landing without switching to GNSS.",
+  "abstract_ja": "",
+  "authors": [
+    "Chunyu Li",
+    "Haolong Wang",
+    "Chao Chen",
+    "Junhui Liu",
+    "Jiaqi Jiang"
+  ],
+  "category": "deep-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50437",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "efficient",
+  "summary": "Navigating without global navigation satellite system (GNSS) updates is challenging during takeoff and landing. At low altitudes, downward-facing cameras cover little ground.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight",
+  "url": "https://arxiv.org/abs/2612.50437",
+  "use_case": ""
+}

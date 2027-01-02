@@ -1,0 +1,27 @@
+{
+  "abstract": "Small parts on a shelf are often only partly visible, because the shelf board above hides their back from the robot's head camera. Yet the section that the robot can grasp may be in the hidden part. We ask whether a robot can locate this graspable section just by lightly touching the part from above with one finger. Each touch tells only whether there is a tall section of the part around that point. In simulation with two part types, this simple touch was enough to grasp the part with a high success rate, without knowing its whole shape. But where to touch matters. Touching where the result is already known tells nothing new. Even an unpredictable result does not help if it says nothing about where the graspable section is. Our rule chooses points where the result is unpredictable and narrows down where that section is. To do so, it keeps many candidate shapes that fit the camera image and touches where the expected grasp success after the touch is highest, as predicted by a small neural network trained on 8,000 simulated grasps. We tested it in MuJoCo with a Unitree G1 humanoid and a three-finger hand, on 240 layouts for each of two part types. For a part with a low flange in front of a graspable body, success after one touch was 91.7%. Touching where the shape is most uncertain gave only 75.8%, because the finger hit the body almost every time. Touching where the result is hardest to predict gave 90.8%, because on this part such points lie only near the edges of the body, so the result narrows down where the body is. We then added a box behind the body that is too wide to grasp. Our rule kept 92.5%, but touching where the result is hardest to predict fell to 76.7%, as it often touched around the box instead of the body. The code, trained model, and raw results are public.",
+  "abstract_ja": "",
+  "authors": [
+    "Naoshi Nishihashi"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50477",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "feature",
+  "summary": "Small parts on a shelf are often only partly visible, because the shelf board above hides their back from the robot's head camera. Yet the section that the robot can grasp may be in the hidden part.",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most",
+  "url": "https://arxiv.org/abs/2612.50477",
+  "use_case": ""
+}

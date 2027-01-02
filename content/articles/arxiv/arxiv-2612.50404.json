@@ -1,0 +1,29 @@
+{
+  "abstract": "Detecting closely spaced objects in remote sensing images requires resolving the narrow gaps between adjacent instances. Adding a detection head at stride 4 typically changes both the spatial detail available to the detector and the density of its prediction grid, obscuring the contribution of each. We propose SFI-YOLO, a detector based on YOLOv10n that allows the original heads to use shallow features independently of the additional head. Shallow feature injection (SFI) fuses backbone and neck features at stride 4 and returns the result to the neck at stride 8 through a residual connection. A high-resolution detection layer (HRDL) predicts directly from the same fused map before downsampling. On VisDrone test-dev, SFI alone improves mean average precision (mAP50:95) by 1.05 percentage points, and HRDL adds 0.66 points. Relative to YOLOv10n, SFI-YOLO gains 4.42 points on RS-STOD validation and 1.71 points on VisDrone test-dev, with larger gains for neighboring objects than for isolated ones on both datasets.",
+  "abstract_ja": "",
+  "authors": [
+    "Muyang Li"
+  ],
+  "category": "nlp",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50404",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "rag",
+  "summary": "Detecting closely spaced objects in remote sensing images requires resolving the narrow gaps between adjacent instances. Adding a detection head at stride 4 typically changes both the spatial detail…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": [
+      "detection"
+    ]
+  },
+  "title": "SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery",
+  "url": "https://arxiv.org/abs/2612.50404",
+  "use_case": ""
+}

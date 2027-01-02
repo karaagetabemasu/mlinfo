@@ -1,0 +1,31 @@
+{
+  "abstract": "Robust camera tracking is a fundamental capability of any perception stack. KLT (Kanade-Lucas-Tomasi) feature tracking has become the standard in commercial computer vision systems due to its low computational overhead and ease of parallelization. However, it remains brittle to large inter-frame displacements since it requires good initialization. Increasing the frame rate can mitigate this issue but increases power consumption and bandwidth. The SynSense Aeveon is an image sensor that reduces the costs of high-frame-rate capture by compressing its VGA stream using on-chip wavelet encoding with configurable intra-frame period at up to 1000 fps, and produces one motion vector per 8x8 block for every frame. We propose Aeveon-VOCA, a codec-aware visual odometry system that extends VOCA, originally designed for H.264 motion vectors, for high-speed tracking with these chip vectors. We show that these high-rate motion vectors let a KLT feature tracker follow motion at the sensor's full frame rate while decoding 50x fewer frames. To evaluate the tracking performance of the system, we record the first handheld high-frame-rate stereo visual odometry dataset with Aeveon, with challenging fast motion and motion-capture ground truth. At 20 fps, Aeveon-VOCA completes 76% of the sequences, 1.6x more than the codec-aware VOCA and 2.7x more than KLT tracking without a prior, and it matches KLT tracking's performance at 100 fps while decoding 5x fewer frames with 3.3x less compute in real time on a single laptop CPU core.",
+  "abstract_ja": "",
+  "authors": [
+    "Bharghav Kota",
+    "Paul Fox",
+    "Mateo de Mayo",
+    "Nouri Alexander Hilscher",
+    "Daniel Cremers"
+  ],
+  "category": "machine-learning",
+  "codeUrl": "",
+  "hasCode": false,
+  "id": "arxiv-2612.50785",
+  "likes_count": 0,
+  "publishedAt": "2026-12-31",
+  "source": "arxiv",
+  "subcategory": "timeseries",
+  "summary": "Robust camera tracking is a fundamental capability of any perception stack. KLT (Kanade-Lucas-Tomasi) feature tracking has become the standard in commercial computer vision systems due to its low…",
+  "summary_ja": "",
+  "tags": {
+    "learning": [],
+    "modality": [
+      "image"
+    ],
+    "task": []
+  },
+  "title": "Tracking Between Frames: High-Rate On-Chip Motion Priors for Visual Odometry",
+  "url": "https://arxiv.org/abs/2612.50785",
+  "use_case": ""
+}
